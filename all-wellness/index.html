@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>All Wellness, Kermt | Sauna, whirlpool en zwemspa op maat</title>
+<meta name="description" content="Sauna's, infraroodcabines en hammams op maat uit eigen atelier, whirlpools en zwemspa's geplaatst tot in je tuin. Familiezaak met toonzaal in Kermt (Hasselt).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --nacht:#1E1713; --nacht2:#2A201A; --lijn:#3C3029;
+  --ceder:#8A5A3B; --gloed:#F0A65A; --water:#6FD3D6;
+  --kalk:#F4EFE8; --rook:#B9AB9E; --inkt:#2B231E;
+  --sans:"Bricolage Grotesque",system-ui,sans-serif;
+  --serif:"Newsreader",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--nacht);color:var(--kalk);font-family:var(--sans);font-size:17px;line-height:1.6;font-variation-settings:"opsz" 14;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gloed);outline-offset:3px}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+
+/* header */
+.kop{position:fixed;inset:0 0 auto;z-index:20;transition:background .4s}
+.kop.vast{background:rgba(30,23,19,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--lijn)}
+.kop .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.merk{display:flex;align-items:center;gap:12px;text-decoration:none}
+.merk img{height:38px;width:auto}
+.merk span{font-weight:600;font-size:19px;letter-spacing:-.01em;font-variation-settings:"opsz" 24,"wdth" 90}
+.nav{display:flex;align-items:center;gap:30px;font-size:15px}
+.nav a{text-decoration:none;opacity:.85}
+.nav a:hover{opacity:1}
+.nav .knop{opacity:1}
+.knop{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:40px;background:var(--gloed);color:var(--nacht);font-weight:600;text-decoration:none;font-size:15px;border:0;cursor:pointer;font-family:inherit;transition:background .2s}
+.knop:hover{background:#F7BC7D}
+.knop.licht{background:transparent;color:var(--kalk);border:1px solid rgba(244,239,232,.45)}
+.knop.licht:hover{border-color:var(--kalk);background:rgba(244,239,232,.08)}
+.menuknop{display:none;background:none;border:0;color:var(--kalk);width:44px;height:44px;cursor:pointer}
+.menuknop span{display:block;width:24px;height:2px;background:currentColor;margin:6px auto;transition:transform .3s,opacity .3s}
+.menuknop[aria-expanded="true"] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.menuknop[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menuknop[aria-expanded="true"] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* film */
+.film{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#000}
+.scene{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}
+.scene img{width:100%;height:100%;object-fit:cover;transform:scale(1.07);transition:transform 9s linear}
+.scene.aan{opacity:1}
+.scene.aan img{transform:scale(1)}
+.film::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,15,12,.55) 0,rgba(20,15,12,0) 22%,rgba(20,15,12,0) 45%,rgba(20,15,12,.88) 100%);pointer-events:none}
+.film .tekst{position:absolute;z-index:2;left:0;right:0;bottom:0;padding-bottom:clamp(28px,6vh,64px)}
+.film h1{font-weight:620;font-size:clamp(42px,7.4vw,112px);line-height:.93;letter-spacing:-.012em;font-variation-settings:"opsz" 96,"wdth" 88;max-width:12em}
+.film h1 span{display:block}
+.ondertitel{font-family:var(--serif);font-style:italic;font-size:clamp(19px,1.7vw,24px);color:var(--kalk);opacity:.92;margin-top:18px;min-height:1.5em;transition:opacity .5s}
+.film .onder{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;margin-top:30px;flex-wrap:wrap}
+.film .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.scenes{display:flex;gap:6px;list-style:none}
+.scenes button{background:none;border:0;color:var(--kalk);font-family:inherit;font-size:13px;cursor:pointer;text-align:left;width:112px;padding:10px 0 0;opacity:.7;position:relative}
+.scenes button::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:rgba(244,239,232,.3)}
+.scenes button::after{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:var(--kalk)}
+.scenes button[aria-current="true"]{opacity:1}
+.scenes button[aria-current="true"]::after{animation:balk var(--duur,7s) linear forwards}
+.film.stil .scenes button[aria-current="true"]::after{animation:none;width:100%}
+@keyframes balk{to{width:100%}}
+
+/* intro */
+.intro{padding:clamp(80px,11vw,150px) 0 clamp(60px,8vw,100px)}
+.intro p{font-family:var(--serif);font-size:clamp(24px,2.6vw,36px);line-height:1.35;max-width:24em;color:var(--kalk)}
+.intro p em{color:var(--rook)}
+
+/* warmte en water */
+.keuze{padding-bottom:clamp(80px,10vw,140px)}
+.keuze h2,.sectiekop{font-weight:600;font-size:clamp(34px,4.4vw,64px);line-height:1;letter-spacing:-.02em;font-variation-settings:"opsz" 72,"wdth" 88}
+.keuze h2{margin-bottom:44px}
+.paar{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.paneel{background:var(--nacht2);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;border-top:3px solid var(--k)}
+.paneel.warm{--k:var(--gloed)}
+.paneel.nat{--k:var(--water)}
+.paneel figure{aspect-ratio:16/10;overflow:hidden}
+.paneel figure img{width:100%;height:100%;object-fit:cover}
+.paneel .in{padding:30px 32px 34px;display:flex;flex-direction:column;gap:20px;flex:1}
+.paneel h3{font-weight:600;font-size:32px;letter-spacing:-.015em;font-variation-settings:"opsz" 48,"wdth" 90;line-height:1}
+.paneel h3 small{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:19px;color:var(--rook);margin-top:8px;letter-spacing:0}
+.paneel ul{list-style:none;display:grid;gap:0}
+.paneel li{padding:14px 0;border-top:1px solid var(--lijn);display:grid;grid-template-columns:12px 1fr;gap:14px;align-items:baseline}
+.paneel li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--k);transform:translateY(-1px)}
+.paneel li b{font-weight:600;display:block}
+.paneel li span{color:var(--rook);font-size:15.5px}
+.paneel .knop{align-self:flex-start;margin-top:auto;background:transparent;color:var(--kalk);border:1px solid var(--k)}
+.paneel .knop:hover{background:rgba(244,239,232,.06)}
+
+/* werkwijze */
+.werk{background:var(--kalk);color:var(--inkt);padding:clamp(80px,10vw,140px) 0}
+.werk .citaat{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,80px);align-items:center}
+.werk blockquote{font-family:var(--serif);font-size:clamp(28px,3.3vw,46px);line-height:1.2;letter-spacing:-.005em}
+.werk blockquote footer{font-family:var(--sans);font-size:15px;color:#6E6159;margin-top:22px;font-style:normal}
+.werk .citaat img{border-radius:6px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.lijnstappen{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:clamp(60px,7vw,96px);counter-reset:s;position:relative}
+.lijnstappen::before{content:"";position:absolute;left:0;right:0;top:17px;height:1px;background:#CDBFB2}
+.lijnstappen li{counter-increment:s;position:relative}
+.lijnstappen li::before{content:counter(s);display:grid;place-items:center;width:35px;height:35px;border-radius:50%;background:var(--inkt);color:var(--kalk);font-size:14px;font-weight:600;position:relative;margin-bottom:22px}
+.lijnstappen h3{font-size:21px;font-weight:600;font-variation-settings:"opsz" 28,"wdth" 92;letter-spacing:-.01em;margin-bottom:8px;line-height:1.2}
+.lijnstappen p{font-size:15.5px;color:#5C514A}
+
+/* realisaties */
+.reel-sectie{padding:clamp(80px,10vw,140px) 0 clamp(60px,7vw,100px)}
+.reel-kop{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:36px}
+.reel-kop p{color:var(--rook);max-width:30em;margin-top:14px}
+.pijlen{display:flex;gap:8px}
+.pijlen button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(244,239,232,.35);background:none;color:var(--kalk);cursor:pointer;font-size:20px;line-height:1;font-family:inherit}
+.pijlen button:hover{border-color:var(--kalk)}
+.reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(24px,calc((100% - 1240px)/2)) 18px;scrollbar-width:thin;scrollbar-color:var(--lijn) transparent}
+.reel figure{flex:0 0 auto;width:min(560px,80vw);scroll-snap-align:start}
+.reel figure.staand{width:min(380px,64vw)}
+.reel img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px}
+.reel figure.staand img{aspect-ratio:4/5}
+.reel figcaption{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--rook);margin-top:12px}
+.projecten{margin-top:clamp(60px,7vw,96px);display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,80px)}
+.projecten h3{font-weight:600;font-size:clamp(26px,2.6vw,36px);line-height:1.05;letter-spacing:-.015em;font-variation-settings:"opsz" 48,"wdth" 90}
+.projecten > div p{color:var(--rook);margin-top:14px}
+.projecten > div a{display:inline-block;margin-top:18px;color:var(--water)}
+.projecten ol{list-style:none}
+.projecten li{display:grid;grid-template-columns:1fr 1.1fr;gap:20px;padding:16px 0;border-top:1px solid var(--lijn)}
+.projecten li:last-child{border-bottom:1px solid var(--lijn)}
+.projecten li b{font-weight:600}
+.projecten li span{color:var(--rook)}
+
+/* familie */
+.familie{padding:clamp(60px,8vw,120px) 0 clamp(80px,10vw,140px)}
+.familie .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.familie img{border-radius:6px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.familie p{margin-top:20px;color:#E3DBD2;max-width:34em}
+.namen{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px;border-top:1px solid var(--lijn);padding-top:24px}
+.namen b{display:block;font-size:22px;font-weight:600;font-variation-settings:"opsz" 28,"wdth" 92}
+.namen span{font-size:14.5px;color:var(--rook);line-height:1.4;display:block;margin-top:4px}
+
+/* bezoek */
+.bezoek{background:var(--kalk);color:var(--inkt);padding:clamp(80px,10vw,140px) 0}
+.bezoek .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,90px);align-items:start}
+.bezoek .sectiekop{margin-bottom:22px}
+.bezoek .lead{font-family:var(--serif);font-size:22px;line-height:1.4;color:#4A3F38;max-width:22em}
+.gegevens{margin-top:36px;display:grid;gap:0}
+.gegevens div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:14px 0;border-top:1px solid #D9CEC3}
+.gegevens dt{color:#7A6C62;font-size:15px}
+.gegevens dd{font-weight:500}
+.gegevens a{text-decoration-color:#C3B3A5;text-underline-offset:3px}
+form{background:#FFFCF8;border:1px solid #E2D7CC;border-radius:6px;padding:clamp(24px,3vw,40px)}
+form h3{font-size:24px;font-weight:600;font-variation-settings:"opsz" 32,"wdth" 92;margin-bottom:6px}
+form > p{color:#6E6159;font-size:15.5px;margin-bottom:22px}
+.velden{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.veld{display:grid;gap:6px}
+.veld.breed{grid-column:1/-1}
+label{font-size:14px;font-weight:500}
+input,select,textarea{font:inherit;font-size:16px;color:var(--inkt);background:#fff;border:1px solid #CFC2B6;border-radius:4px;padding:12px 14px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ceder);outline-offset:0;border-color:var(--ceder)}
+textarea{min-height:110px;resize:vertical}
+.keuzes{display:flex;flex-wrap:wrap;gap:8px}
+.keuzes label{display:flex;align-items:center;gap:8px;border:1px solid #CFC2B6;border-radius:30px;padding:9px 16px;cursor:pointer;font-weight:400;background:#fff}
+.keuzes input{width:auto;accent-color:var(--ceder)}
+.keuzes label:has(input:checked){border-color:var(--ceder);background:#F6ECE2}
+form .knop{margin-top:22px;background:var(--inkt);color:var(--kalk);width:100%;padding:16px}
+form .knop:hover{background:#000}
+.noot{font-size:13px;color:#8A7C71;margin-top:12px}
+.ok{display:none;background:#EEF7F2;border:1px solid #B7D9C6;color:#21503A;border-radius:4px;padding:14px 16px;margin-top:16px;font-size:15.5px}
+.ok.zichtbaar{display:block}
+
+/* voet */
+.voet{padding:56px 0 48px;color:var(--rook);font-size:14.5px}
+.voet .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+.voet b{color:var(--kalk);font-weight:600}
+.concept{margin-top:26px;padding-top:20px;border-top:1px solid var(--lijn);font-size:13px;color:#8E8075;width:100%}
+
+@media (max-width:980px){
+  .paar,.werk .citaat,.projecten,.familie .wrap,.bezoek .wrap{grid-template-columns:1fr}
+  .lijnstappen{grid-template-columns:1fr 1fr;row-gap:40px}
+  .lijnstappen::before{display:none}
+  .scenes button{width:84px}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 36px)}
+  .kop .wrap{height:64px}
+  .merk img{height:32px}
+  .nav{position:fixed;inset:64px 0 auto;background:var(--nacht);flex-direction:column;align-items:stretch;gap:0;padding:10px 18px 24px;border-bottom:1px solid var(--lijn);transform:translateY(-130%);transition:transform .35s ease;font-size:18px}
+  .nav.open{transform:none}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--lijn)}
+  .nav .knop{margin-top:16px;border-bottom:0;padding:15px}
+  .menuknop{display:block}
+  .film .onder{margin-top:22px}
+  .film .ctas{width:100%}
+  .film .ctas .knop{flex:1 1 100%}
+  .scenes{width:100%}
+  .scenes button{flex:1;width:auto;font-size:0;padding-top:8px}
+  .paneel .in{padding:24px 22px 28px}
+  .lijnstappen{grid-template-columns:1fr}
+  .reel-kop{align-items:flex-start;flex-direction:column}
+  .pijlen{display:none}
+  .reel{padding-inline:18px}
+  .projecten li{grid-template-columns:1fr;gap:2px}
+  .namen{grid-template-columns:1fr;gap:14px}
+  .velden{grid-template-columns:1fr}
+  .gegevens div{grid-template-columns:96px 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .scene,.scene img{transition:none!important}
+  .scene img{transform:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="kop" id="top">
+  <div class="wrap">
+    <a class="merk" href="#top" aria-label="All Wellness, naar boven">
+      <img src="img/logo.png" alt="" width="279" height="162">
+      <span>All Wellness</span>
+    </a>
+    <button class="menuknop" data-menu aria-expanded="false" aria-controls="nav" aria-label="Menu openen"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#aanbod">Warmte en water</a>
+      <a href="#werkwijze">Werkwijze</a>
+      <a href="#realisaties">Realisaties</a>
+      <a href="#familie">Over ons</a>
+      <a class="knop" href="#bezoek">Bezoek de toonzaal</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="film" aria-label="Sfeerbeelden van realisaties">
+  <div class="scene aan" data-sub="Een sauna op maat, met ledlijn in het hout."><img src="img/tunnel.webp" alt="Langwerpige sauna in licht hout met roze ledlijn en glazen deur" width="1800" height="1200" fetchpriority="high"></div>
+  <div class="scene" data-sub="Een zwemspa bij avond, met verlichting in het water."><img src="img/zwemspa.webp" alt="Verlichte zwemspa in het donker" width="1800" height="1350"></div>
+  <div class="scene" data-sub="Een buitensauna met glazen front, in de tuin."><img src="img/barrel.webp" alt="Ronde buitensauna met glazen voorgevel en warm licht" width="1800" height="1200"></div>
+  <div class="scene" data-sub="Een whirlpool onder een poolhouse, met kunstgras errond."><img src="img/poolhouse.webp" alt="Whirlpool voor een wit poolhouse met loungehoek" width="1800" height="1198"></div>
+  <div class="scene" data-sub="Een privé wellness met sauna en stenen wand."><img src="img/wellness.webp" alt="Privé wellnessruimte met stenen wand, sauna en fotowand met waterval" width="1800" height="1200"></div>
+
+  <div class="tekst">
+    <div class="wrap">
+      <h1><span>Je eigen wellness,</span> <span>van toonzaal tot tuin.</span></h1>
+      <p class="ondertitel" aria-live="polite">Een sauna op maat, met ledlijn in het hout.</p>
+      <div class="onder">
+        <div class="ctas">
+          <a class="knop" href="#bezoek">Plan een bezoek aan de toonzaal</a>
+          <a class="knop licht" href="#realisaties">Bekijk realisaties</a>
+        </div>
+        <ol class="scenes" aria-label="Kies een beeld">
+          <li><button type="button" aria-current="true">Sauna</button></li>
+          <li><button type="button">Zwemspa</button></li>
+          <li><button type="button">Buitensauna</button></li>
+          <li><button type="button">Whirlpool</button></li>
+          <li><button type="button">Privé wellness</button></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="wrap">
+    <p>Sauna's, infraroodcabines en hammams maken we op maat in ons eigen atelier. Whirlpools en zwemspa's plaatsen en werken we af tot in je tuin. <em>Al sinds eind jaren 90, vanuit Kermt.</em></p>
+  </div>
+</section>
+
+<section class="keuze" id="aanbod">
+  <div class="wrap">
+    <h2>Warmte of water. Of allebei.</h2>
+    <div class="paar">
+      <article class="paneel warm">
+        <figure><img src="img/sauna.webp" alt="Sauna-interieur in hout met verlichte zoutstenen wand" width="1200" height="840" loading="lazy"></figure>
+        <div class="in">
+          <h3>Warmte<small>Voor wie tot rust wil komen.</small></h3>
+          <ul>
+            <li><div><b>Sauna's</b><span>Voor binnen en buiten, standaard of volledig op maat van je ruimte.</span></div></li>
+            <li><div><b>Infraroodcabines</b><span>Aangename warmte op lagere temperatuur, ook als combi met sauna.</span></div></li>
+            <li><div><b>Hammam</b><span>Warmte en water in één, op maat ingebouwd.</span></div></li>
+            <li><div><b>Zonnebanken</b><span>Voor thuis en voor professioneel gebruik.</span></div></li>
+          </ul>
+          <a class="knop" href="#bezoek" data-interesse="Sauna, infrarood of hammam">Advies over warmte</a>
+        </div>
+      </article>
+      <article class="paneel nat">
+        <figure><img src="img/tidalfit.webp" alt="Zwemspa met blauwe ledverlichting" width="1200" height="800" loading="lazy"></figure>
+        <div class="in">
+          <h3>Water<small>Voor wie wil ontspannen of trainen.</small></h3>
+          <ul>
+            <li><div><b>Whirlpools</b><span>Artesian Spas, van South Seas en Island tot Elite.</span></div></li>
+            <li><div><b>TidalFit zwemspa's</b><span>Zwemmen tegen de stroom, ook half in de grond of vloer ingebouwd.</span></div></li>
+            <li><div><b>Onderhoud en onderdelen</b><span>Onderhoudsproducten en vervangingsonderdelen voor whirlpools, op voorraad.</span></div></li>
+          </ul>
+          <a class="knop" href="#bezoek" data-interesse="Whirlpool of zwemspa">Advies over water</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="werk" id="werkwijze">
+  <div class="wrap">
+    <div class="citaat">
+      <blockquote>
+        <p>Wij verzorgen je project van begin tot einde. Van keuze in onze toonzaal tot graafwerken in je tuin.</p>
+      </blockquote>
+      <img src="img/terras.webp" alt="Buitensauna in een tuin naast een houten terras" width="1200" height="900" loading="lazy">
+    </div>
+    <ol class="lijnstappen">
+      <li><h3>Kiezen in de toonzaal</h3><p>Kom kijken en voelen in Kermt. We leggen uit wat past bij jouw ruimte en gebruik.</p></li>
+      <li><h3>Op maat in ons atelier</h3><p>Sauna's, infraroodcabines en hammams maken we zelf op maat, zodat elke hoek benut wordt.</p></li>
+      <li><h3>Plaatsing en afwerking</h3><p>Graafwerken, terras, kunstgras, afsluiting of een volledig poolhouse: we werken het af.</p></li>
+      <li><h3>Onderhoud en onderdelen</h3><p>Ook na de plaatsing kan je bij ons terecht voor producten, onderdelen en advies.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="reel-sectie" id="realisaties">
+  <div class="wrap reel-kop">
+    <div>
+      <h2 class="sectiekop">Realisaties</h2>
+      <p>Een greep uit sauna's, whirlpools en privé wellness die we de voorbije jaren plaatsten.</p>
+    </div>
+    <div class="pijlen">
+      <button type="button" data-reel="-1" aria-label="Vorige foto's">&#8592;</button>
+      <button type="button" data-reel="1" aria-label="Volgende foto's">&#8594;</button>
+    </div>
+  </div>
+  <div class="reel" tabindex="0" aria-label="Foto's van realisaties, horizontaal scrollen">
+    <figure><img src="img/barrel.webp" alt="Ronde buitensauna met glazen front" width="1800" height="1200"><figcaption>Buitensauna met glazen front</figcaption></figure>
+    <figure><img src="img/poolhouse.webp" alt="Whirlpool voor een poolhouse" width="1800" height="1198"><figcaption>Whirlpool onder een poolhouse</figcaption></figure>
+    <figure class="staand"><img src="img/tuin.webp" alt="Barrel sauna in een groene tuin" width="1200" height="900"><figcaption>Barrel sauna in de tuin</figcaption></figure>
+    <figure><img src="img/tunnel.webp" alt="Langwerpige sauna in licht hout met ledlijn" width="1800" height="1200"><figcaption>Sauna op maat met ledlijn</figcaption></figure>
+    <figure><img src="img/wellness.webp" alt="Privé wellness met stenen wand" width="1800" height="1200"><figcaption>Privé wellness met stenen wand</figcaption></figure>
+    <figure class="staand"><img src="img/sauna.webp" alt="Sauna met verlichte zoutstenen wand" width="1200" height="840"><figcaption>Sauna met zoutstenen wand</figcaption></figure>
+    <figure><img src="img/zwemspa.webp" alt="Zwemspa bij avond" width="1800" height="1350"><figcaption>Zwemspa bij avond</figcaption></figure>
+  </div>
+  <div class="wrap projecten">
+    <div>
+      <h3>Van een oude schuur tot een volledige privé wellness.</h3>
+      <p>Sommige projecten gaan veel verder dan een toestel plaatsen. Een paar voorbeelden.</p>
+      <a href="https://www.allwellness.be/projecten/" rel="noopener">Alle projecten met foto's</a>
+    </div>
+    <ol>
+      <li><b>Core swim</b><span>Zwemspa in een constructie van cortenstaal.</span></li>
+      <li><b>Privé wellness Perle d'o</b><span>Volledige renovatie, van schuur tot privé wellness.</span></li>
+      <li><b>Privé wellness Sauna Sensations</b><span>Van vloer tot volledige afwerking.</span></li>
+      <li><b>Project poolhouse</b><span>Van ontwerp tot afwerking.</span></li>
+      <li><b>Zwemspa met terras</b><span>Houten terras, kunstgras en afsluiting in Canadese red cedar.</span></li>
+      <li><b>Vakantiehuis Belvoor, 's Gravenvoeren</b><span>Sauna en infrarood.</span></li>
+      <li><b>Wellness Orchidee Exclusive, Dilsen</b><span>Privé wellness.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="familie" id="familie">
+  <div class="wrap">
+    <img src="img/belvoor.webp" alt="Rustruimte met ligbedden voor een sauna" width="1200" height="799" loading="lazy">
+    <div>
+      <h2 class="sectiekop">Een familiezaak uit Kermt.</h2>
+      <p>Het verhaal van All Wellness begon eind jaren 90 in Kermt. Zaakvoerder Jef Timmers zit al meer dan 30 jaar in de wellnessbranche. Zijn zoon Jo stapte mee in de zaak.</p>
+      <p>In de toonzaal vind je sauna's, infraroodcabines, hammams, whirlpools, zwemspa's en zonnebanken. Een groot deel van het assortiment hebben we op voorraad.</p>
+      <div class="namen">
+        <div><b>Jef</b><span>Zaakvoerder en verkoop</span></div>
+        <div><b>Ilse</b><span>Verkoop en administratie</span></div>
+        <div><b>Jo</b><span>Plaatsing en uitvoering</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bezoek" id="bezoek">
+  <div class="wrap">
+    <div>
+      <h2 class="sectiekop">Bezoek de toonzaal.</h2>
+      <p class="lead">Kom langs zonder afspraak, of spreek een moment af en we nemen alle tijd voor je project.</p>
+      <dl class="gegevens">
+        <div><dt>Adres</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Diestersteenweg+11+3510+Kermt" rel="noopener">Diestersteenweg 11<br>3510 Kermt (Hasselt)</a></dd></div>
+        <div><dt>Telefoon</dt><dd><a href="tel:+3211251250">011 25 12 50</a><br><a href="tel:+3211254631">011 25 46 31</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:info@allwellness.be">info@allwellness.be</a></dd></div>
+        <div><dt>Ma tot za</dt><dd>10 tot 18 uur</dd></div>
+        <div><dt>Zondag</dt><dd>Op afspraak</dd></div>
+      </dl>
+    </div>
+    <form id="vraag" novalidate>
+      <h3>Vraag advies of een afspraak</h3>
+      <p>Vertel kort wat je zoekt. We bellen of mailen je terug.</p>
+      <div class="velden">
+        <div class="veld"><label for="naam">Naam</label><input id="naam" name="naam" autocomplete="name" required></div>
+        <div class="veld"><label for="tel">Telefoon</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+        <div class="veld breed"><label for="mail">E-mail</label><input id="mail" name="mail" type="email" autocomplete="email" required></div>
+        <div class="veld breed"><label for="interesse">Waarvoor?</label>
+          <select id="interesse" name="interesse">
+            <option>Sauna, infrarood of hammam</option>
+            <option>Whirlpool of zwemspa</option>
+            <option>Poolhouse of privé wellness</option>
+            <option>Zonnebank</option>
+            <option>Onderhoud of onderdelen</option>
+          </select>
+        </div>
+        <div class="veld breed"><span style="font-size:14px;font-weight:500">Hoe wil je verder?</span>
+          <div class="keuzes" role="radiogroup" aria-label="Hoe wil je verder">
+            <label><input type="radio" name="vorm" value="toonzaal" checked> Bezoek in de toonzaal</label>
+            <label><input type="radio" name="vorm" value="thuis"> Advies bij mij thuis</label>
+            <label><input type="radio" name="vorm" value="bellen"> Eerst even bellen</label>
+          </div>
+        </div>
+        <div class="veld breed"><label for="bericht">Je vraag</label><textarea id="bericht" name="bericht" placeholder="Bijvoorbeeld: buitensauna voor 4 personen, in de tuin naast het terras"></textarea></div>
+      </div>
+      <button class="knop" type="submit">Verstuur je vraag</button>
+      <p class="ok" data-ok role="status"></p>
+      <p class="noot">Dit is een ontwerpvoorstel: in deze versie wordt er nog niets verstuurd.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="voet">
+  <div class="wrap">
+    <div><b>All Wellness bv</b><br>Diestersteenweg 11, 3510 Kermt</div>
+    <div><a href="tel:+3211251250">011 25 12 50</a><br><a href="mailto:info@allwellness.be">info@allwellness.be</a></div>
+    <p class="concept">Ontwerpconcept op maat voor All Wellness, door Sebbe. Alle foto's en teksten komen van All Wellness.</p>
+  </div>
+</footer>
+
+<script>
+(()=>{
+  const kop=document.querySelector('.kop');
+  const zet=()=>kop.classList.toggle('vast',scrollY>40);
+  zet();addEventListener('scroll',zet,{passive:true});
+
+  const knop=document.querySelector('[data-menu]'),nav=document.getElementById('nav');
+  knop.addEventListener('click',()=>{const o=knop.getAttribute('aria-expanded')!=='true';knop.setAttribute('aria-expanded',o);knop.setAttribute('aria-label',o?'Menu sluiten':'Menu openen');nav.classList.toggle('open',o)});
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{knop.setAttribute('aria-expanded','false');nav.classList.remove('open')}));
+
+  const film=document.querySelector('.film'),sc=[...film.querySelectorAll('.scene')],kn=[...film.querySelectorAll('.scenes button')],sub=film.querySelector('.ondertitel');
+  const stil=matchMedia('(prefers-reduced-motion: reduce)').matches,duur=7000;let i=0,t;
+  film.style.setProperty('--duur',duur+'ms');if(stil)film.classList.add('stil');
+  const toon=n=>{i=(n+sc.length)%sc.length;sc.forEach((s,k)=>s.classList.toggle('aan',k===i));
+    kn.forEach((b,k)=>{b.removeAttribute('aria-current');if(k===i){void b.offsetWidth;b.setAttribute('aria-current','true')}});
+    sub.style.opacity=0;setTimeout(()=>{sub.textContent=sc[i].dataset.sub;sub.style.opacity=''},250)};
+  const start=()=>{if(stil)return;clearInterval(t);t=setInterval(()=>toon(i+1),duur)};
+  kn.forEach((b,k)=>b.addEventListener('click',()=>{toon(k);start()}));
+  start();
+
+  const reel=document.querySelector('.reel');
+  document.querySelectorAll('[data-reel]').forEach(b=>b.addEventListener('click',()=>reel.scrollBy({left:+b.dataset.reel*reel.clientWidth*.8,behavior:stil?'auto':'smooth'})));
+
+  const sel=document.getElementById('interesse');
+  document.querySelectorAll('[data-interesse]').forEach(a=>a.addEventListener('click',()=>{sel.value=a.dataset.interesse}));
+
+  const f=document.getElementById('vraag'),ok=f.querySelector('[data-ok]');
+  f.addEventListener('submit',e=>{e.preventDefault();
+    const n=f.naam.value.trim(),m=f.mail.value.trim();
+    if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){ok.textContent='Vul je naam en een geldig e-mailadres in.';ok.classList.add('zichtbaar');(n?f.mail:f.naam).focus();return}
+    ok.textContent='Bedankt, '+n.split(' ')[0]+'. Op de echte site komt je vraag nu rechtstreeks bij All Wellness toe. In dit voorstel wordt niets verstuurd.';
+    ok.classList.add('zichtbaar')});
+})();
+</script>
+</body>
+</html>
