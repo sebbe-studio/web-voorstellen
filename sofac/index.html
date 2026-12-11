@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>SOFAC Les Alambics · Constructeur d'alambics en cuivre à Condom depuis 1973</title>
+<meta name="description" content="Alambics armagnacais, discontinus et à repasse, colonnes à rhum, alambics à huiles essentielles : conçus, chaudronnés et mis en service par SOFAC, à Condom (Gers), depuis 1973.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp" media="(min-width:761px)">
+<style>
+:root{
+  --vdg:#1E3A35; --vdg-2:#264842; --patine:#8DB3A7; --cuivre:#B5653A; --cuivre-f:#9A512B; --cuivre-c:#E6AD82;
+  --faience:#EEF1EC; --blanc:#FAFBF8; --encre:#17201E; --gris:#56625E; --filet:#D2D9D3;
+  --sans:'Archivo',system-ui,sans-serif; --serif:'Newsreader',Georgia,serif;
+  --bord:clamp(20px,4vw,64px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--faience);color:var(--encre);font-family:var(--serif);font-size:19px;line-height:1.62;font-optical-sizing:auto}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,textarea,select{font:inherit}
+:focus-visible{outline:3px solid var(--cuivre);outline-offset:3px}
+.saut{position:absolute;left:-9999px;top:0;background:var(--encre);color:#fff;padding:10px 16px;z-index:100}
+.saut:focus{left:12px;top:12px}
+h1,h2,h3{font-family:var(--sans);font-variation-settings:"wdth" 112;font-weight:650;letter-spacing:-.018em;margin:0;line-height:1.05}
+h2{font-size:clamp(30px,3.3vw,48px)}
+h3{font-size:clamp(24px,2.1vw,30px);font-variation-settings:"wdth" 108}
+p{margin:0 0 1em}
+.mesure{max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:2px;font-family:var(--sans);font-size:16px;font-weight:600;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.btn-cuivre{background:var(--cuivre);color:#fff}
+.btn-cuivre:hover{background:var(--cuivre-f)}
+.btn-ligne{border-color:currentColor;background:transparent}
+.btn-ligne:hover{background:rgba(255,255,255,.08)}
+
+/* ---------- en-tête ---------- */
+.tete{position:sticky;top:0;z-index:50;background:rgba(238,241,236,.96);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--filet)}
+.tete-in{display:flex;align-items:center;gap:28px;padding:10px var(--bord);min-height:72px}
+.logo{display:block;flex:none}
+.logo img{width:88px}
+.nav{display:flex;gap:26px;margin-left:auto;font-family:var(--sans);font-size:15px;font-weight:500}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:1.5px solid transparent}
+.nav a:hover{border-bottom-color:var(--cuivre)}
+.tel{font-family:var(--sans);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tete .btn{min-height:44px;padding:0 18px;font-size:15px}
+.burger{display:none;margin-left:auto;width:48px;height:48px;border:0;background:transparent;cursor:pointer;padding:12px}
+.burger span{display:block;height:2px;background:var(--encre);margin:5px 0;transition:transform .25s,opacity .2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- héros ---------- */
+.heros{background:var(--vdg);color:#fff;display:grid;grid-template-columns:minmax(0,11fr) minmax(0,13fr);min-height:min(84vh,820px)}
+.heros-texte{padding:clamp(44px,5vw,80px) clamp(72px,7vw,120px) 56px var(--bord);display:flex;flex-direction:column;justify-content:center}
+.heros h1{font-size:clamp(40px,4.1vw,64px);font-variation-settings:"wdth" 114;font-weight:640;max-width:14ch}
+.heros .chapo{font-size:clamp(18px,1.5vw,21px);color:#DCE7E2;margin:28px 0 36px;max-width:36ch}
+.heros .actions{display:flex;flex-wrap:wrap;gap:14px}
+.heros-photo{position:relative;min-height:420px}
+.heros-photo picture,.heros-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:52% 60%}
+.heros-photo .credit{position:absolute;right:18px;bottom:14px;font-family:var(--sans);font-size:13px;color:#fff;background:rgba(23,32,30,.62);padding:5px 10px}
+
+/* plaque constructeur */
+.plaque{position:relative;color:#3E2C12;border-radius:5px;padding:26px 30px 24px;
+  background:linear-gradient(128deg,#C49A55 0%,#E9CF94 34%,#C1914C 58%,#DDBA78 80%,#B9884A 100%);
+  box-shadow:inset 0 0 0 1px rgba(255,246,214,.55),inset 0 0 0 7px rgba(96,66,24,.16),0 22px 48px rgba(6,18,15,.42)}
+.plaque::before{content:"";position:absolute;inset:9px;pointer-events:none;
+  background:radial-gradient(circle at 50% 50%,#7A5826 0 2.6px,#F6E4B5 3.2px 4.4px,transparent 5px) left top/12px 12px no-repeat,
+  radial-gradient(circle at 50% 50%,#7A5826 0 2.6px,#F6E4B5 3.2px 4.4px,transparent 5px) right top/12px 12px no-repeat,
+  radial-gradient(circle at 50% 50%,#7A5826 0 2.6px,#F6E4B5 3.2px 4.4px,transparent 5px) left bottom/12px 12px no-repeat,
+  radial-gradient(circle at 50% 50%,#7A5826 0 2.6px,#F6E4B5 3.2px 4.4px,transparent 5px) right bottom/12px 12px no-repeat}
+.plaque .marque{font-family:var(--sans);font-variation-settings:"wdth" 125;font-weight:800;font-size:26px;letter-spacing:.18em;line-height:1;text-shadow:0 1px 0 rgba(255,244,210,.65)}
+.plaque .sous{font-style:italic;font-size:17px;margin:4px 0 14px;text-shadow:0 1px 0 rgba(255,244,210,.5)}
+.plaque dl{margin:0;display:grid;grid-template-columns:auto 1fr;column-gap:18px;row-gap:5px;font-family:var(--sans);font-size:14px;border-top:1px solid rgba(62,44,18,.35);padding-top:12px}
+.plaque dt{font-weight:500;opacity:.82}
+.plaque dd{margin:0;font-weight:650;text-shadow:0 1px 0 rgba(255,244,210,.5)}
+.heros-photo .plaque{position:absolute;left:-64px;bottom:56px;width:340px;animation:frappe .9s cubic-bezier(.2,.7,.2,1) .25s both}
+@keyframes frappe{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+
+/* ---------- clients ---------- */
+.clients{padding:clamp(56px,7vw,96px) var(--bord);background:var(--blanc);border-bottom:1px solid var(--filet)}
+.clients-tete{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 40px;margin-bottom:40px}
+.clients-tete p{margin:0;color:var(--gris);max-width:44ch;font-size:17px}
+.lieux{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 40px;margin:0}
+.lieux div{border-top:2px solid var(--cuivre);padding-top:12px}
+.lieux dt{font-family:var(--sans);font-size:14px;font-weight:600;color:var(--cuivre-f);margin-bottom:6px}
+.lieux dd{margin:0;font-family:var(--sans);font-variation-settings:"wdth" 100;font-size:17px;line-height:1.45;font-weight:500}
+
+/* ---------- planches par eau-de-vie ---------- */
+.section{padding:clamp(64px,8vw,120px) var(--bord)}
+.intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px 64px;align-items:end;margin-bottom:56px}
+.intro p{margin:0;color:var(--gris)}
+.planche{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:20px 48px;padding:44px 0;border-top:1px solid var(--filet);align-items:start}
+.planche:last-child{border-bottom:1px solid var(--filet)}
+.planche h3 .n{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:17px;letter-spacing:0;color:var(--cuivre-f);margin-bottom:10px;font-variation-settings:normal}
+.planche p{font-size:18px}
+.fiche{list-style:none;margin:18px 0 0;padding:0;font-family:var(--sans);font-size:15px}
+.fiche li{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-bottom:1px dotted #B9C3BC}
+.fiche li span:last-child{font-weight:600;text-align:right}
+.planche figure{margin:0}
+.planche figure img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#dfe4df}
+.planche figcaption,.mosaique figcaption{font-family:var(--sans);font-size:14px;color:var(--gris);margin-top:10px;line-height:1.45}
+.lien{font-family:var(--sans);font-weight:600;font-size:16px;color:var(--cuivre-f);text-underline-offset:4px}
+
+/* ---------- réalisations ---------- */
+.realis{background:var(--blanc)}
+.mosaique{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px 24px}
+.mosaique figure{margin:0}
+.mosaique img{width:100%;object-fit:cover;background:#dfe4df}
+.m-a{grid-column:1/8;grid-row:span 2}.m-a img{aspect-ratio:4/3}
+.m-b{grid-column:8/13}.m-b img{aspect-ratio:4/3}
+.m-c{grid-column:8/13}.m-c img{aspect-ratio:4/3}
+.m-d{grid-column:1/7}.m-d img{aspect-ratio:4/3}
+.m-e{grid-column:7/13}.m-e img{aspect-ratio:4/3}
+.m-g{grid-column:1/7}.m-g img{aspect-ratio:2/1}
+.m-h{grid-column:7/13}.m-h img{aspect-ratio:2/1}
+.mosaique figcaption strong{color:var(--encre);font-weight:600}
+
+/* ---------- méthode ---------- */
+.methode{background:var(--vdg);color:#fff}
+.methode .grille{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px 80px;align-items:start}
+.methode .colle{position:sticky;top:110px}
+.methode .colle p{color:#CFDDD7;margin-top:22px}
+.methode .colle figure{margin:34px 0 0;background:#fff;padding:10px}
+.methode .colle figcaption{font-family:var(--sans);font-size:13px;color:var(--gris);padding:8px 2px 0}
+.etapes{list-style:none;margin:0;padding:0;position:relative}
+.etapes::before{content:"";position:absolute;left:23px;top:24px;bottom:24px;width:3px;background:linear-gradient(var(--cuivre-c),var(--cuivre))}
+.etapes li{position:relative;padding:0 0 46px 80px}
+.etapes li:last-child{padding-bottom:0}
+.etapes .num{position:absolute;left:0;top:0;width:49px;height:49px;border-radius:50%;background:var(--vdg);border:3px solid var(--cuivre-c);display:grid;place-items:center;font-family:var(--sans);font-weight:700;font-size:18px;color:var(--cuivre-c)}
+.etapes h3{font-size:24px;margin:8px 0 10px}
+.etapes p{color:#D5E2DC;font-size:18px;margin:0}
+
+/* ---------- atelier ---------- */
+.atelier .grille{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:48px 80px;align-items:center}
+.atelier figure{margin:0}
+.atelier figure img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.atelier figcaption{font-family:var(--sans);font-size:14px;color:var(--gris);margin-top:10px}
+.dates{display:grid;grid-template-columns:auto 1fr;gap:12px 26px;margin:30px 0;padding:24px 0;border-block:1px solid var(--filet)}
+.dates dt{font-family:var(--sans);font-variation-settings:"wdth" 120;font-weight:700;font-size:28px;color:var(--cuivre-f);line-height:1.1}
+.dates dd{margin:0;font-size:18px}
+.citation{margin:0;font-style:italic;font-size:clamp(22px,2vw,28px);line-height:1.4;max-width:34ch}
+.citation footer{font-style:normal;font-family:var(--sans);font-size:14px;color:var(--gris);margin-top:12px}
+.aparte{margin-top:28px;font-size:17px;color:var(--gris)}
+
+/* ---------- avis ---------- */
+.avis{background:var(--vdg-2);color:#fff;padding:clamp(56px,7vw,96px) var(--bord)}
+.avis-tete{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 40px;margin-bottom:40px}
+.avis-tete p{margin:0;font-family:var(--sans);font-size:15px;color:#CFDDD7}
+.avis-liste{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.avis blockquote{margin:0;border-top:2px solid var(--cuivre-c);padding-top:20px}
+.avis blockquote p{font-style:italic;font-size:21px;line-height:1.45}
+.avis blockquote footer{font-family:var(--sans);font-size:14px;color:#CFDDD7}
+.coulee{display:block;width:100%;height:clamp(150px,22vw,330px);object-fit:cover;object-position:50% 55%}
+
+/* ---------- projet ---------- */
+.projet .grille{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:48px 72px;align-items:start}
+.projet .intro{grid-template-columns:1fr;margin-bottom:36px}
+fieldset{border:0;margin:0 0 30px;padding:0}
+legend{font-family:var(--sans);font-weight:650;font-size:18px;padding:0;margin-bottom:12px}
+.puces{display:flex;flex-wrap:wrap;gap:10px}
+.puces label{position:relative}
+.puces input{position:absolute;opacity:0;width:1px;height:1px}
+.puces span{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:1.5px solid #AEB9B2;background:var(--blanc);font-family:var(--sans);font-size:15px;font-weight:500;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.puces label:hover span{border-color:var(--vdg)}
+.puces input:checked+span{background:var(--vdg);border-color:var(--vdg);color:#fff}
+.puces input:focus-visible+span{outline:3px solid var(--cuivre);outline-offset:2px}
+.champs{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.champ{display:flex;flex-direction:column;gap:6px}
+.champ.large{grid-column:1/-1}
+.champ label{font-family:var(--sans);font-size:15px;font-weight:600}
+.champ label small{font-weight:400;color:var(--gris)}
+.champ input,.champ textarea{border:1.5px solid #AEB9B2;background:var(--blanc);padding:13px 14px;font-size:17px;border-radius:2px;color:var(--encre)}
+.champ textarea{min-height:140px;resize:vertical;font-family:var(--serif)}
+.champ input:focus,.champ textarea:focus{border-color:var(--vdg);outline:none;box-shadow:0 0 0 3px rgba(181,101,58,.35)}
+.champ .err{display:none;font-family:var(--sans);font-size:14px;color:#A3361B}
+.champ.ko input{border-color:#A3361B}
+.champ.ko .err{display:block}
+.envoi{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:26px}
+.envoi p{margin:0;font-family:var(--sans);font-size:14px;color:var(--gris);max-width:40ch}
+.resume{position:sticky;top:104px}
+.resume .plaque dl{grid-template-columns:auto 1fr;row-gap:8px}
+.resume .plaque dd{transition:background .4s}
+.resume .plaque dd.flash{background:rgba(255,248,222,.65)}
+.resume .note{font-family:var(--sans);font-size:14px;color:var(--gris);margin-top:16px}
+.merci{display:none;border:1.5px solid var(--cuivre);background:var(--blanc);padding:26px;font-size:18px}
+.merci strong{display:block;font-family:var(--sans);font-size:24px;font-weight:650;margin-bottom:8px}
+
+/* ---------- contact & pied ---------- */
+.contact{background:var(--blanc);border-top:1px solid var(--filet)}
+.contact .grille{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 40px}
+.contact h3{font-size:16px;font-family:var(--sans);font-variation-settings:"wdth" 100;font-weight:650;color:var(--cuivre-f);margin-bottom:8px;letter-spacing:0}
+.contact p{font-size:18px;margin:0}
+.contact a{text-underline-offset:4px}
+.pied{background:var(--vdg);color:#CFDDD7;padding:48px var(--bord) 40px;font-family:var(--sans);font-size:14px}
+.pied-in{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
+.pied img{width:96px}
+.pied p{margin:0;max-width:70ch;line-height:1.55}
+.barre-mobile{display:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1180px){
+  .nav{gap:18px}.tete .tel{display:none}
+  .lieux{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:980px){
+  .nav,.tete .btn{display:none}
+  .burger{display:block}
+  .nav.ouvert{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:100%;background:var(--faience);border-bottom:1px solid var(--filet);padding:8px var(--bord) 20px}
+  .nav.ouvert a{padding:14px 0;border-bottom:1px solid var(--filet);font-size:17px}
+  .heros{grid-template-columns:1fr;min-height:0}
+  .heros-photo{order:-1;min-height:0;aspect-ratio:4/3}
+  .heros-photo .plaque{display:none}
+  .heros-texte{padding:36px var(--bord) 44px}
+  .plaque-mobile{display:block!important;margin-top:34px}
+  .intro,.methode .grille,.atelier .grille,.projet .grille{grid-template-columns:1fr}
+  .planche{grid-template-columns:1fr 1fr}
+  .planche figure{grid-column:1/-1;grid-row:1}
+  .methode .colle,.resume{position:static}
+  .avis-liste{grid-template-columns:1fr}
+  .contact .grille{grid-template-columns:1fr 1fr}
+  .mosaique{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mosaique figure{grid-column:auto;grid-row:auto}
+  .m-a{grid-column:1/-1!important}
+  .m-g,.m-h{grid-column:1/-1!important}
+}
+@media (max-width:760px){
+  body{font-size:18px}
+  .tete-in{min-height:64px;padding-block:8px}
+  .logo img{width:74px}
+  .heros h1{font-size:clamp(34px,9.4vw,44px)}
+  .heros .actions .btn{flex:1 1 100%}
+  .lieux{grid-template-columns:1fr;gap:24px}
+  .dates{grid-template-columns:1fr;row-gap:4px}
+  .dates dd{margin-bottom:14px}
+  .dates dt{font-size:24px}
+  .planche{grid-template-columns:1fr;padding:34px 0}
+  .planche figure{grid-row:auto}
+  .mosaique{grid-template-columns:1fr;gap:26px}
+  .mosaique img{aspect-ratio:4/3!important}
+  .champs{grid-template-columns:1fr}
+  .contact .grille{grid-template-columns:1fr}
+  .envoi .btn{width:100%}
+  .pied{padding-bottom:110px}
+  .barre-mobile{display:grid;grid-template-columns:1fr 1.5fr;position:fixed;left:0;right:0;bottom:0;z-index:40;border-top:1px solid var(--filet)}
+  .barre-mobile a{display:flex;align-items:center;justify-content:center;min-height:58px;text-decoration:none;font-family:var(--sans);font-weight:600;font-size:16px}
+  .barre-mobile a:first-child{background:var(--blanc);color:var(--vdg)}
+  .barre-mobile a:last-child{background:var(--cuivre);color:#fff}
+}
+.plaque-mobile{display:none}
+</style>
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<header class="tete">
+  <div class="tete-in">
+    <a class="logo" href="#contenu" aria-label="SOFAC Les Alambics, accueil"><img src="img/logo.png" alt="Sofac les alambics" width="165" height="105"></a>
+    <nav class="nav" id="menu" aria-label="Navigation principale">
+      <a href="#alambics">Alambics</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#methode">Méthode</a>
+      <a href="#atelier">L'atelier</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="tel" href="tel:+33562280013">05 62 28 00 13</a>
+    <a class="btn btn-cuivre" href="#projet">Décrire mon projet</a>
+    <button class="burger" data-menu aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="contenu">
+
+<section class="heros" aria-labelledby="titre">
+  <div class="heros-texte">
+    <h1 id="titre">Des alambics en cuivre, chaudronnés à&nbsp;Condom depuis&nbsp;1973</h1>
+    <p class="chapo">Armagnac, whisky, rhum, calvados, huiles essentielles&nbsp;: nous concevons chaque appareil selon vos besoins, nous le construisons dans notre atelier du Gers, puis nous le montons, le mettons en service et formons votre équipe sur place.</p>
+    <div class="actions">
+      <a class="btn btn-cuivre" href="#projet">Décrire mon projet</a>
+      <a class="btn btn-ligne" href="tel:+33562280013">Appeler l'atelier</a>
+    </div>
+    <div class="plaque plaque-mobile" aria-hidden="true">
+      <div class="marque">S.O.F.A.C</div>
+      <div class="sous">Constructeur d'alambics</div>
+      <dl><dt>Fondée en</dt><dd>1973</dd><dt>Atelier</dt><dd>Condom, Gers</dd><dt>Matières</dt><dd>Cuivre et inox</dd><dt>Expédie vers</dt><dd>Outre-mer, Europe, Asie, États-Unis</dd></dl>
+    </div>
+  </div>
+  <div class="heros-photo">
+    <picture>
+      <source media="(max-width:760px)" srcset="img/hero-m.webp">
+      <img src="img/hero.webp" alt="Alambic armagnacais ambulant AM 15 en cuivre, sur sa remorque devant l'atelier SOFAC" width="2000" height="1468" fetchpriority="high">
+    </picture>
+    <div class="plaque" role="img" aria-label="Plaque SOFAC : fondée en 1973, atelier à Condom dans le Gers, cuivre et inox, expédie vers l'Outre-mer, l'Europe, l'Asie et les États-Unis">
+      <div class="marque">S.O.F.A.C</div>
+      <div class="sous">Constructeur d'alambics</div>
+      <dl><dt>Fondée en</dt><dd>1973</dd><dt>Atelier</dt><dd>Condom, Gers</dd><dt>Matières</dt><dd>Cuivre et inox</dd><dt>Expédie vers</dt><dd>Outre-mer, Europe, Asie, États-Unis</dd></dl>
+    </div>
+    <span class="credit">AM 15 ambulant, chauffe au bois</span>
+  </div>
+</section>
+
+<section class="clients" id="clients" aria-labelledby="t-clients">
+  <div class="clients-tete">
+    <h2 id="t-clients">Parmi nos clients en distillation</h2>
+    <p>Des chais d'Armagnac aux rhumeries des Antilles, quelques-uns des noms qui travaillent avec SOFAC.</p>
+  </div>
+  <dl class="lieux">
+    <div><dt>Gers et Sud-Ouest</dt><dd>Janneau, Château du Tariquet, Château de Lacaze, Distillerie Saint Martin</dd></div>
+    <div><dt>Martinique</dt><dd>Distillerie Neisson, Distillerie Dillon, La Favorite, Rhums JM</dd></div>
+    <div><dt>Guadeloupe</dt><dd>Distillerie Bielle, Distillerie Damoiseau, Distillerie Montebello, Rhumerie agricole de Bellevue</dd></div>
+    <div><dt>La Réunion et Guyane</dt><dd>Distillerie Isautier, Distillerie Rivière du Mât, Rhums Saint-Maurice</dd></div>
+    <div><dt>Corse</dt><dd>Distillerie Listincu, Distillerie Nicolaï</dd></div>
+    <div><dt>Autres régions</dt><dd>Calvados Préaux, Cidres Lebrun, Celtic Whisky, Distillerie Moutard Diligent</dd></div>
+    <div><dt>Irlande et Grèce</dt><dd>Crafted Spirits, B.G. Spiliopoulos à Patras</dd></div>
+    <div><dt>Thaïlande et Maroc</dt><dd>Premium Thai Brands à Phuket, Chai Andrieu à Casablanca</dd></div>
+  </dl>
+</section>
+
+<section class="section" id="alambics" aria-labelledby="t-alambics">
+  <div class="intro">
+    <h2 id="t-alambics">Un alambic pour chaque eau-de-vie</h2>
+    <p class="mesure">Chaque appareil part de votre production&nbsp;: ce que vous distillez, en quelle quantité et avec quelle énergie. Voici ce que l'atelier construit le plus souvent.</p>
+  </div>
+
+  <article class="planche">
+    <h3><span class="n">Continu</span>Armagnac et brandy</h3>
+    <div>
+      <p>L'alambic armagnacais est notre premier métier&nbsp;: une seule distillation, en continu, pour traiter de grands volumes en peu de temps. Fixe ou ambulant sur remorque, chauffé au bois ou au gaz.</p>
+      <ul class="fiche">
+        <li><span>Modèles</span><span>AM&nbsp;8, AM&nbsp;15, AM&nbsp;20, AM&nbsp;25, AM&nbsp;50</span></li>
+        <li><span>AM&nbsp;8, alcool pur en 24&nbsp;h</span><span>800&nbsp;litres</span></li>
+        <li><span>AM&nbsp;25, alcool pur en 24&nbsp;h</span><span>2&nbsp;500&nbsp;litres</span></li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/am20.webp" alt="Alambic armagnacais AM 20 avec foyer habillé d'inox, prêt à partir de l'atelier" width="900" height="1351" loading="lazy">
+      <figcaption>AM&nbsp;20 pour une future production de brandy, foyer habillé d'inox et chauffe au gaz. Le dernier-né de l'année 2025.</figcaption>
+    </figure>
+  </article>
+
+  <article class="planche">
+    <h3><span class="n">Discontinu et repasse</span>Whisky et gin</h3>
+    <div>
+      <p>Alambics discontinus et à repasse pour les eaux-de-vie de haut de gamme&nbsp;: chaudière en cuivre, chapiteau ou oignon façonné et martelé à la main, col de cygne, colonne de rectification et réfrigérant.</p>
+      <ul class="fiche">
+        <li><span>Capacités déjà construites</span><span>400, 500, 600 et 1&nbsp;000&nbsp;litres</span></li>
+        <li><span>Façonnés à la main</span><span>Chapiteaux et oignons martelés</span></li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/repasse.webp" alt="Alambic à repasse de 600 litres avec oignon en cuivre martelé à la main" width="1400" height="1338" loading="lazy">
+      <figcaption>Alambic à repasse de 600&nbsp;litres, oignon martelé à la main et chauffe au bois, pour un whisky de la région nantaise.</figcaption>
+    </figure>
+  </article>
+
+  <article class="planche">
+    <h3><span class="n">Haut degré</span>Rhum</h3>
+    <div>
+      <p>Colonnes de distillation en cuivre ou en inox pour la production d'alcool à haut degré, installées dans les distilleries des Antilles, de la Guyane, de La Réunion et à l'étranger. L'alambic armagnacais AM&nbsp;8 existe aussi en version rhum.</p>
+      <ul class="fiche">
+        <li><span>Colonnes</span><span>Cuivre ou inox</span></li>
+        <li><span>Installées en</span><span>Martinique, Guadeloupe, Guyane, La Réunion</span></li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/am8.webp" alt="Alambic AM 8 avec sa colonne en cuivre dans l'atelier" width="1400" height="1241" loading="lazy">
+      <figcaption>AM&nbsp;8 d'occasion, pour l'armagnac, le brandy ou le rhum.</figcaption>
+    </figure>
+  </article>
+
+  <article class="planche">
+    <h3><span class="n">Fruits et cidre</span>Calvados et eaux-de-vie de fruits</h3>
+    <div>
+      <p>Chaudières et colonnes de concentration confectionnées dans nos ateliers, de l'appareil de petite production à l'installation de plusieurs milliers de litres.</p>
+      <ul class="fiche">
+        <li><span>Chaudières</span><span>100, 500, 1&nbsp;200 et 4&nbsp;500&nbsp;litres</span></li>
+        <li><span>Colonne de concentration</span><span>10&nbsp;plateaux</span></li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/eaudevie.webp" alt="Alambic pour eaux-de-vie avec colonne en cuivre et chaudière en inox" width="1400" height="1050" loading="lazy">
+      <figcaption>Alambic à eaux-de-vie de fruits.</figcaption>
+    </figure>
+  </article>
+
+  <article class="planche">
+    <h3><span class="n">Plantes et fleurs</span>Huiles essentielles</h3>
+    <div>
+      <p>Appareils de distillation à la vapeur pour les plantes et les fleurs, avec un panier à vidange par le fond pour vider la charge sans effort.</p>
+      <ul class="fiche">
+        <li><span>Contenances</span><span>200, 300, 2&nbsp;000 et 5&nbsp;000&nbsp;litres</span></li>
+        <li><span>Chauffe</span><span>Vapeur directe ou gaz</span></li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/huiles.webp" alt="Deux alambics en inox pour la distillation d'huiles essentielles" width="1400" height="937" loading="lazy">
+      <figcaption>Alambics à huiles essentielles en inox.</figcaption>
+    </figure>
+  </article>
+
+  <article class="planche">
+    <h3><span class="n">Seconde vie</span>Rénovation et occasion</h3>
+    <div>
+      <p>Nous révisons, transformons et remettons en état de marche tout appareil de distillation, même centenaire. Nous pouvons aussi augmenter la capacité d'une installation ou adapter un alambic à une eau-de-vie plus affinée.</p>
+      <ul class="fiche">
+        <li><span>Restaurations</span><span>Pour les chais, les musées et les passionnés</span></li>
+        <li><span>Occasion</span><span>Matériel disponible à l'atelier</span></li>
+      </ul>
+      <p style="margin-top:20px"><a class="lien" href="https://www.alambic-sofac.fr/materiel-doccasion/">Voir le matériel d'occasion</a></p>
+    </div>
+    <figure>
+      <img src="img/restauration.webp" alt="Partie d'un alambic pot-still à whisky restaurée à neuf dans l'atelier" width="1000" height="1333" loading="lazy" style="object-position:50% 40%">
+      <figcaption>Partie d'un alambic pot-still à whisky, restaurée à neuf dans nos ateliers.</figcaption>
+    </figure>
+  </article>
+</section>
+
+<section class="section realis" id="realisations" aria-labelledby="t-realis">
+  <div class="intro">
+    <h2 id="t-realis">Sortis de l'atelier</h2>
+    <p class="mesure">Quelques appareils récents, construits ou restaurés à Condom avant de partir chez leur distillateur.</p>
+  </div>
+  <div class="mosaique">
+    <figure class="m-a"><img src="img/irlande.webp" alt="Alambic discontinu de 600 litres en cuivre, avec oignon et col de cygne, installé en Irlande" width="1400" height="1050" loading="lazy"><figcaption><strong>Irlande, 600&nbsp;litres.</strong> Le premier alambic SOFAC sur les terres irlandaises&nbsp;: chaudière et dôme en cuivre coiffé d'un oignon, colonne de rectification, pour Crafted Spirits.</figcaption></figure>
+    <figure class="m-b"><img src="img/bearn.webp" alt="Alambic discontinu de 500 litres pour la production de whisky en Béarn" width="1400" height="1050" loading="lazy"><figcaption><strong>Béarn, 500&nbsp;litres.</strong> Un whisky agricole à Saint-Médard.</figcaption></figure>
+    <figure class="m-c"><img src="img/discontinu1000.webp" alt="Alambic discontinu de 1 000 litres avec colonne de concentration" width="1400" height="1050" loading="lazy"><figcaption><strong>Discontinu, 1&nbsp;000&nbsp;litres.</strong> Chapiteau façonné et martelé à la main, trappe de remplissage en bronze.</figcaption></figure>
+    <figure class="m-d"><img src="img/ambulant.webp" alt="Alambic armagnacais ambulant de 6 hectolitres sur remorque, restauré" width="1400" height="1050" loading="lazy"><figcaption><strong>Ambulant 6&nbsp;hl.</strong> Entièrement restauré à l'atelier, destiné aux États-Unis.</figcaption></figure>
+    <figure class="m-e"><img src="img/occasion.webp" alt="Alambic d'occasion avec colonne en cuivre et chaudière en inox" width="1400" height="1050" loading="lazy"><figcaption><strong>Occasion.</strong> Alambic d'occasion, colonne en cuivre.</figcaption></figure>
+    <figure class="m-g"><img src="img/dome.webp" alt="Chapiteau en cuivre d'un alambic, vu de près" width="1100" height="550" loading="lazy"><figcaption>Chapiteau en cuivre.</figcaption></figure>
+    <figure class="m-h"><img src="img/tubes.webp" alt="Faisceau de tubes en cuivre, vu de près" width="1100" height="550" loading="lazy"><figcaption>Faisceau de tubes en cuivre.</figcaption></figure>
+  </div>
+</section>
+
+<section class="section methode" id="methode" aria-labelledby="t-methode">
+  <div class="grille">
+    <div class="colle">
+      <h2 id="t-methode">Du plan à la première chauffe</h2>
+      <p class="mesure">Un seul interlocuteur du premier croquis jusqu'à la formation de votre distillateur.</p>
+      <figure><img src="img/plan.webp" alt="Plan en trois dimensions d'un alambic avec sa colonne, au bureau d'étude" width="1100" height="844" loading="lazy"><figcaption>Un alambic au bureau d'étude, avant la chaudronnerie.</figcaption></figure>
+    </div>
+    <ol class="etapes">
+      <li><span class="num" aria-hidden="true">1</span><h3>Étude et plans</h3><p>Notre bureau d'étude dessine l'appareil selon vos exigences de rentabilité, d'économie et de qualité du produit fini, puis réalise l'implantation sur plan et toute la documentation du projet.</p></li>
+      <li><span class="num" aria-hidden="true">2</span><h3>Chaudronnerie à Condom</h3><p>Nos chaudronniers, formés par d'anciens compagnons, façonnent le cuivre et l'inox. Chapiteaux et oignons peuvent être façonnés et martelés à la main.</p></li>
+      <li><span class="num" aria-hidden="true">3</span><h3>Montage et mise en service</h3><p>Nous montons et mettons l'appareil en service dans votre chai ou votre distillerie, en France comme à l'étranger.</p></li>
+      <li><span class="num" aria-hidden="true">4</span><h3>Formation sur site</h3><p>Nous formons votre équipe sur place à la conduite de l'appareil.</p></li>
+      <li><span class="num" aria-hidden="true">5</span><h3>Révisions et évolutions</h3><p>Réparations, révisions et transformations pour augmenter la capacité de production ou affiner votre eau-de-vie.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section atelier" id="atelier" aria-labelledby="t-atelier">
+  <div class="grille">
+    <figure><img src="img/plaque.webp" alt="Plaque de constructeur SOFAC, Condom, France" width="720" height="960" loading="lazy"><figcaption>La plaque SOFAC, 32100 Condom.</figcaption></figure>
+    <div>
+      <h2 id="t-atelier">Une famille de distillateurs devenue constructeur</h2>
+      <dl class="dates">
+        <dt>1927</dt><dd>Arthur Chiaradia fonde sa distillerie à Condom, au cœur de la Gascogne, pour produire l'eau-de-vie d'Armagnac.</dd>
+        <dt>1973</dt><dd>Arthur et Michel Chiaradia créent SOFAC pour construire eux-mêmes des alambics armagnacais, avec une équipe de chaudronniers.</dd>
+        <dt>Aujourd'hui</dt><dd>Whisky, gin, rhum, calvados, eaux-de-vie de fruits et huiles essentielles, en France, en Outre-mer et à l'export.</dd>
+      </dl>
+      <blockquote class="citation"><p>«&nbsp;Distiller reste un art que l'on cultive, nuance, améliore, improvise parfois et corrige s'il le faut.&nbsp;»</p><footer>Notre histoire, SOFAC</footer></blockquote>
+      <p class="aparte mesure">L'atelier réalise aussi des travaux de chaudronnerie et de tuyauterie en acier noir, inox et aluminium.</p>
+    </div>
+  </div>
+</section>
+
+<section class="avis" aria-labelledby="t-avis">
+  <div class="avis-tete">
+    <h2 id="t-avis">Ce qu'en disent les distillateurs</h2>
+    <p>5,0 sur 5 selon les 5 avis publiés sur alambic-sofac.fr</p>
+  </div>
+  <div class="avis-liste">
+    <blockquote><p>«&nbsp;Je viens de terminer la distillation pour l'année et je suis assez impressionné par l'alambic.&nbsp;»</p><footer>M. Farber, Californie</footer></blockquote>
+    <blockquote><p>«&nbsp;Pour l'instant tout va bien avec l'alambic, aucun problème à signaler et j'en suis tout à fait content.&nbsp;»</p><footer>M. Caen, Taïwan</footer></blockquote>
+    <blockquote><p>«&nbsp;Une entreprise sérieuse et surtout des conseils de passionnés, merci à vous&nbsp;!&nbsp;»</p><footer>Karine</footer></blockquote>
+  </div>
+</section>
+
+<img class="coulee" src="img/coulee.webp" alt="Eau-de-vie qui coule du bec en cuivre d'un alambic" width="1920" height="512" loading="lazy">
+
+<section class="section projet" id="projet" aria-labelledby="t-projet">
+  <div class="grille">
+    <div>
+      <div class="intro">
+        <h2 id="t-projet">Décrivez votre projet de distillation</h2>
+        <p class="mesure">Quelques choix suffisent pour que l'atelier vous rappelle avec une première orientation. Si vous ne savez pas encore, laissez «&nbsp;à définir&nbsp;».</p>
+      </div>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>Que voulez-vous distiller&nbsp;?</legend>
+          <div class="puces">
+            <label><input type="radio" name="eau" value="Armagnac ou brandy"><span>Armagnac ou brandy</span></label>
+            <label><input type="radio" name="eau" value="Whisky ou gin"><span>Whisky ou gin</span></label>
+            <label><input type="radio" name="eau" value="Rhum"><span>Rhum</span></label>
+            <label><input type="radio" name="eau" value="Calvados ou fruits"><span>Calvados ou fruits</span></label>
+            <label><input type="radio" name="eau" value="Huiles essentielles"><span>Huiles essentielles</span></label>
+            <label><input type="radio" name="eau" value="À définir" checked><span>À définir</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Votre besoin</legend>
+          <div class="puces">
+            <label><input type="radio" name="besoin" value="Alambic neuf" checked><span>Alambic neuf</span></label>
+            <label><input type="radio" name="besoin" value="Matériel d'occasion"><span>Matériel d'occasion</span></label>
+            <label><input type="radio" name="besoin" value="Rénovation ou réparation"><span>Rénovation ou réparation</span></label>
+            <label><input type="radio" name="besoin" value="Augmenter la capacité"><span>Augmenter la capacité</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Capacité envisagée</legend>
+          <div class="puces">
+            <label><input type="radio" name="capacite" value="Moins de 300 litres"><span>Moins de 300&nbsp;L</span></label>
+            <label><input type="radio" name="capacite" value="300 à 1 000 litres"><span>300 à 1&nbsp;000&nbsp;L</span></label>
+            <label><input type="radio" name="capacite" value="1 000 à 3 000 litres"><span>1&nbsp;000 à 3&nbsp;000&nbsp;L</span></label>
+            <label><input type="radio" name="capacite" value="Plus de 3 000 litres"><span>Plus de 3&nbsp;000&nbsp;L</span></label>
+            <label><input type="radio" name="capacite" value="À définir" checked><span>À définir</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Chauffe</legend>
+          <div class="puces">
+            <label><input type="radio" name="chauffe" value="Bois"><span>Bois</span></label>
+            <label><input type="radio" name="chauffe" value="Gaz"><span>Gaz</span></label>
+            <label><input type="radio" name="chauffe" value="Vapeur"><span>Vapeur</span></label>
+            <label><input type="radio" name="chauffe" value="À définir" checked><span>À définir</span></label>
+          </div>
+        </fieldset>
+        <div class="champs">
+          <div class="champ" id="c-nom"><label for="nom">Nom</label><input id="nom" name="nom" autocomplete="name" required><span class="err">Indiquez votre nom.</span></div>
+          <div class="champ"><label for="societe">Distillerie ou société <small>(facultatif)</small></label><input id="societe" name="societe" autocomplete="organization"></div>
+          <div class="champ" id="c-mail"><label for="mail">E-mail</label><input id="mail" name="mail" type="email" autocomplete="email" required><span class="err">Indiquez une adresse e-mail valide.</span></div>
+          <div class="champ"><label for="tel">Téléphone <small>(facultatif)</small></label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+          <div class="champ large"><label for="lieu">Lieu d'installation <small>(pays ou région)</small></label><input id="lieu" name="lieu" autocomplete="country-name"></div>
+          <div class="champ large"><label for="msg">Votre projet <small>(volumes, calendrier, contraintes du chai : autant que vous voulez)</small></label><textarea id="msg" name="msg"></textarea></div>
+        </div>
+        <div class="envoi">
+          <button class="btn btn-cuivre" type="submit">Envoyer ma demande d'étude</button>
+          <p>L'atelier répond du lundi au jeudi. Pour une urgence, appelez le 05&nbsp;62&nbsp;28&nbsp;00&nbsp;13.</p>
+        </div>
+      </form>
+      <div class="merci" id="merci" data-ok role="status" tabindex="-1"></div>
+    </div>
+    <aside class="resume" aria-label="Résumé de votre projet">
+      <div class="plaque">
+        <div class="marque">Votre projet</div>
+        <div class="sous">Fiche pour l'atelier SOFAC</div>
+        <dl aria-live="polite">
+          <dt>Eau-de-vie</dt><dd data-r="eau">À définir</dd>
+          <dt>Besoin</dt><dd data-r="besoin">Alambic neuf</dd>
+          <dt>Capacité</dt><dd data-r="capacite">À définir</dd>
+          <dt>Chauffe</dt><dd data-r="chauffe">À définir</dd>
+          <dt>Lieu</dt><dd data-r="lieu">À préciser</dd>
+        </dl>
+      </div>
+      <p class="note">La fiche se remplit avec vos choix et part avec votre message.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section contact" id="contact" aria-labelledby="t-contact">
+  <h2 id="t-contact" style="margin-bottom:40px">Venir à l'atelier</h2>
+  <div class="grille">
+    <div><h3>Adresse</h3><p>148 chemin de Larrouze<br>32100 Condom, Gers<br><a href="https://www.google.com/maps/search/?api=1&amp;query=148+Chemin+de+Larrouze+32100+Condom">Itinéraire</a></p></div>
+    <div><h3>Téléphone</h3><p><a href="tel:+33562280013">05 62 28 00 13</a></p></div>
+    <div><h3>E-mail</h3><p><a href="mailto:contact@alambic-sofac.fr">contact@alambic-sofac.fr</a></p></div>
+    <div><h3>Horaires</h3><p>Du lundi au jeudi<br>7&nbsp;h&nbsp;45 à 12&nbsp;h&nbsp;15<br>13&nbsp;h&nbsp;30 à 18&nbsp;h</p></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pied">
+  <div class="pied-in">
+    <img src="img/logo-clair.png" alt="Sofac les alambics" width="165" height="105" loading="lazy">
+    <p>Concept de site sur mesure pour SOFAC Les Alambics, par Sebbe. Toutes les photos et les informations viennent du site actuel de SOFAC (alambic-sofac.fr).</p>
+  </div>
+</footer>
+
+<div class="barre-mobile">
+  <a href="tel:+33562280013">Appeler</a>
+  <a href="#projet">Décrire mon projet</a>
+</div>
+
+<script>
+(function(){
+  var b=document.querySelector('.burger'),m=document.getElementById('menu');
+  function ferme(){m.classList.remove('ouvert');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Ouvrir le menu');}
+  b.addEventListener('click',function(){var o=m.classList.toggle('ouvert');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');});
+  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',ferme);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')ferme();});
+
+  var f=document.getElementById('form'),ok=document.getElementById('merci');
+  function r(n){return document.querySelector('[data-r="'+n+'"]');}
+  function pose(n,v){var d=r(n);if(!d||d.textContent===v)return;d.textContent=v;d.classList.add('flash');setTimeout(function(){d.classList.remove('flash');},450);}
+  f.addEventListener('change',function(e){var t=e.target;if(t.type==='radio')pose(t.name,t.value);});
+  f.lieu.addEventListener('input',function(){pose('lieu',f.lieu.value.trim()||'À préciser');});
+
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=f.nom.value.trim(),ml=f.mail.value.trim(),bon=true;
+    document.getElementById('c-nom').classList.toggle('ko',!n);if(!n)bon=false;
+    var vm=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ml);document.getElementById('c-mail').classList.toggle('ko',!vm);if(!vm)bon=false;
+    if(!bon){(n?f.mail:f.nom).focus();return;}
+    var c=f.querySelector('input[name=eau]:checked'),eau=c?c.value:'À définir';
+    ok.innerHTML='<strong>Merci, '+n.replace(/[<>&"]/g,'')+'.</strong>Sur le vrai site, votre fiche («&nbsp;'+eau.replace(/[<>&"]/g,'')+'&nbsp;») et votre message arriveraient directement à l\'atelier de Condom. Dans cette maquette, rien n\'est envoyé.';
+    f.style.display='none';ok.style.display='block';ok.focus();
+  });
+})();
+</script>
+</body>
+</html>
