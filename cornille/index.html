@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Fonderie Cornille Havard, cloches et bronzes d'art à Villedieu-les-Poêles</title>
+<meta name="description" content="Fonderie de cloches Cornille Havard : cloches d'église, carillons, campanisme et fonderie d'art, dans l'atelier de 1865 à Villedieu-les-Poêles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@400;500;600;700&family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --chaux:#F1F2EE;--pierre:#E3E5DF;--filet:#C8CBC3;--ardoise:#25303A;--ardoise-2:#2E3A45;--suie:#14171A;
+  --gris:#59616A;--argile:#76603F;--argile-c:#C4A982;--tilleul:#D0DF00;--bronze:#CFC8B6;--chene:#5A4531;
+  --serif:'Spectral',Georgia,serif;--sans:'Sofia Sans Condensed','Arial Narrow',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--chaux);color:var(--suie);font-family:var(--serif);font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-weight:300;margin:0;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.bord{width:min(1240px,100% - 56px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--suie);outline-offset:3px}
+.sombre :focus-visible,.entete :focus-visible{outline-color:var(--tilleul)}
+.saut{position:absolute;left:-9999px;top:8px;background:var(--tilleul);color:var(--suie);padding:10px 16px;z-index:100;font-family:var(--sans);font-weight:600}
+.saut:focus{left:8px}
+
+/* boutons */
+.bouton{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;font-family:var(--sans);font-weight:600;font-size:19px;letter-spacing:.01em;text-decoration:none;border:0;border-radius:2px;cursor:pointer;background:var(--suie);color:var(--chaux);transition:background .2s,color .2s}
+.bouton:hover{background:var(--tilleul);color:var(--suie)}
+.bouton.vif{background:var(--tilleul);color:var(--suie)}
+.bouton.vif:hover{background:var(--chaux)}
+.lien{font-family:var(--sans);font-weight:600;font-size:19px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.lien:hover{text-decoration-thickness:2px}
+
+/* en-tête */
+.entete{position:sticky;top:0;z-index:50;background:var(--ardoise);color:var(--chaux);border-bottom:1px solid #3A4651}
+.entete .bord{display:flex;align-items:center;gap:28px;height:72px;position:relative}
+.fanion{position:relative;align-self:flex-start;width:64px;flex:none;margin-right:6px}
+.fanion img{width:64px;height:auto;position:absolute;top:0;left:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.28))}
+.fanion span{position:absolute;left:-9999px}
+.nav{display:flex;gap:26px;margin-left:auto;font-family:var(--sans);font-size:18px;font-weight:500}
+.nav a{text-decoration:none;opacity:.88;padding:6px 0;border-bottom:1px solid transparent}
+.nav a:hover{opacity:1;border-bottom-color:var(--tilleul)}
+.tel{font-family:var(--sans);font-weight:600;font-size:18px;text-decoration:none;white-space:nowrap}
+.entete .bouton{min-height:44px;padding:8px 18px;font-size:18px}
+.burger{display:none;margin-left:auto;background:none;border:0;width:48px;height:48px;padding:12px;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--chaux);margin:6px 0;transition:transform .25s,opacity .2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* héros : la sonnerie */
+.sombre{background:var(--ardoise);color:var(--chaux)}
+.heros{padding:clamp(40px,3.4vw,52px) 0 clamp(36px,4vw,56px);background:linear-gradient(180deg,var(--ardoise) 0%,#1E2730 100%);overflow:hidden}
+.heros-haut{display:grid;grid-template-columns:8fr 4fr;gap:clamp(32px,5vw,80px);align-items:end}
+.heros h1{font-size:clamp(40px,4.1vw,60px);line-height:1.04;max-width:22ch;padding-left:84px}
+.heros .sous{font-size:clamp(18px,1.35vw,21px);color:#D6DADD;max-width:52ch;margin:24px 0 28px;padding-left:84px}
+.heros .actions{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;padding-left:84px}
+.heros .actions .lien{color:var(--chaux)}
+.nd{border-left:1px solid #4A5764;padding:6px 0 6px 28px;max-width:36ch}
+.nd p{font-size:18px;color:#D6DADD;margin:0}
+.nd strong{display:block;font-weight:400;font-size:clamp(22px,1.7vw,26px);line-height:1.22;color:var(--chaux);margin-bottom:10px}
+.nd .petit{font-family:var(--sans);font-size:15px;color:var(--argile-c);margin:0}
+
+.sonnerie{margin-top:clamp(36px,3vw,44px);--u:clamp(2.35px,.45vw,6px);--g:clamp(5px,1.4vw,18px)}
+.tours{display:flex;justify-content:center;gap:calc(var(--g) * 3.2);align-items:flex-start}
+.tour{display:flex;flex-direction:column}
+.tour-nom{font-family:var(--sans);font-size:15px;color:var(--argile-c);margin:0 0 8px;padding-left:2px}
+.poutre{height:12px;background:linear-gradient(180deg,#76604A 0%,var(--chene) 45%,#3C2E21 100%);border-radius:1px;box-shadow:0 3px 0 rgba(0,0,0,.25)}
+.rang{display:flex;gap:var(--g);align-items:flex-start;padding:0 calc(var(--g) * .6)}
+.cl{appearance:none;background:none;border:0;padding:0 0 4px;margin:0;color:var(--bronze);cursor:pointer;display:flex;flex-direction:column;align-items:center;width:calc(var(--t) * var(--u));font:inherit;-webkit-tap-highlight-color:transparent}
+.cl .joug{display:block;width:34%;height:calc(var(--t) * var(--u) * .14);min-height:5px;background:var(--chene);border-radius:0 0 2px 2px}
+.cl svg{width:100%;height:auto;overflow:visible;transform-origin:50% 0;transition:color .25s}
+.cl:hover svg,.cl:focus-visible svg{color:#E6E0CF}
+.cl.sonne svg{animation:balance 2.2s cubic-bezier(.3,.1,.3,1),eclat 2.2s ease-out}
+@keyframes balance{0%{transform:rotate(0)}10%{transform:rotate(6deg)}28%{transform:rotate(-4.5deg)}46%{transform:rotate(3deg)}64%{transform:rotate(-1.8deg)}82%{transform:rotate(.8deg)}100%{transform:rotate(0)}}
+@keyframes eclat{0%,30%{color:var(--tilleul)}100%{color:var(--bronze)}}
+.cl .et{display:flex;flex-direction:column;align-items:center;margin-top:8px;min-width:84px;text-align:center;line-height:1.25}
+.cl .n{font-style:italic;font-size:16px;color:var(--chaux)}
+.cl .p{font-family:var(--sans);font-size:15px;color:#AEB6BD}
+.cl .no{font-family:var(--sans);font-weight:600;font-size:16px;color:var(--argile-c)}
+.lecture{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:6px 18px;margin:18px auto 0;min-height:44px;text-align:center}
+.lecture .l-n{font-style:italic;font-size:26px}
+.lecture .l-i,.lecture .l-no{font-family:var(--sans);font-size:18px;color:#C3C9CE}
+.lecture .l-no{font-weight:600;color:var(--tilleul)}
+.synthese{font-family:var(--sans);font-size:14px;color:#8F99A2;text-align:center;margin:10px 0 0}
+
+/* sections claires */
+.sec{padding:clamp(72px,9vw,128px) 0}
+.sec-tete{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(40px,5vw,72px)}
+.sec h2{font-size:clamp(34px,3.6vw,54px);line-height:1.08;max-width:18ch}
+.sec-tete p{max-width:58ch;color:var(--gris);margin:0}
+
+/* métiers */
+.metier{display:grid;grid-template-columns:4fr 8fr;gap:clamp(24px,4vw,64px);padding:clamp(36px,4vw,56px) 0;border-top:1px solid var(--filet)}
+.metier:last-child{border-bottom:1px solid var(--filet)}
+.metier h3{font-size:clamp(30px,2.8vw,42px);line-height:1.1;margin-bottom:16px}
+.metier .court{color:var(--gris);max-width:34ch}
+.metier-corps{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.liste{list-style:none;margin:0;padding:0;font-family:var(--sans);font-size:19px;font-weight:500}
+.liste li{padding:9px 0 9px 26px;border-bottom:1px solid var(--filet);position:relative}
+.liste li::before{content:"";position:absolute;left:2px;top:17px;width:12px;height:12px;background:var(--argile);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 106'%3E%3Cpath d='M50 13C66 13 72 15 73 22C75 34 75 52 79 66C83 82 90 92 99 98L99 104C80 101 20 101 1 104L1 98C10 92 17 82 21 66C25 52 25 34 27 22C28 15 34 13 50 13Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 106'%3E%3Cpath d='M50 13C66 13 72 15 73 22C75 34 75 52 79 66C83 82 90 92 99 98L99 104C80 101 20 101 1 104L1 98C10 92 17 82 21 66C25 52 25 34 27 22C28 15 34 13 50 13Z'/%3E%3C/svg%3E") center/contain no-repeat}
+figure{margin:0}
+figcaption{font-family:var(--sans);font-size:15px;color:var(--gris);margin-top:10px;line-height:1.35}
+.art-photos{grid-column:1/-1;display:grid;grid-template-columns:1.5fr 1fr 1.5fr 1fr;gap:16px;align-items:end}
+.art-photos img{width:100%;aspect-ratio:auto;object-fit:cover}
+
+/* fabrication */
+.fab{background:var(--pierre)}
+.fab-grille{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,5vw,88px)}
+.coupe-boite{position:sticky;top:108px;height:min(640px,calc(100vh - 150px));display:flex;flex-direction:column;justify-content:center}
+.coupe{width:100%;height:100%;max-height:560px;overflow:visible}
+.coupe .c{opacity:0;transition:opacity .6s ease}
+.coupe .moule{transform-box:view-box;transform-origin:160px 174px;transition:transform 1.2s cubic-bezier(.55,.05,.25,1)}
+.coupe.tourne .moule{transform:rotate(180deg)}
+.coupe.profil .c-profil,.coupe.noyau .c-noyau,.coupe.fausse .c-fausse,.coupe.decor .c-decor,.coupe.chape .c-chape,.coupe.cmoule .c-cmoule,.coupe.ccire .c-ccire,.coupe.metal .c-metal,.coupe.jet .c-jet,.coupe.ondes .c-ondes{opacity:1}
+.coupe .c-metal path{fill:url(#bronze);transition:fill .6s}
+.coupe.fonte .c-metal path{fill:url(#fonte)}
+.coupe .sol{stroke:var(--suie);stroke-width:1.5}
+.coupe-leg{font-family:var(--sans);font-size:18px;margin:14px 0 0;text-align:center}
+.coupe-leg b{font-weight:700;color:var(--argile)}
+.etapes{list-style:none;margin:0;padding:0;counter-reset:e}
+.etape{counter-increment:e;min-height:62vh;padding:24px 0 24px 64px;position:relative;display:flex;flex-direction:column;justify-content:center;opacity:.42;transition:opacity .4s}
+.etape.active{opacity:1}
+.etape h3{font-size:clamp(28px,2.4vw,36px);margin-bottom:12px;position:relative}
+.etape h3::before{content:counter(e);position:absolute;left:-64px;top:.08em;font-family:var(--sans);font-weight:700;font-size:40px;line-height:1;color:var(--argile);width:44px;text-align:right}
+.etape p{max-width:46ch}
+.etape figure{max-width:420px;margin-top:8px}
+.etape:first-child{min-height:48vh}
+.etape:last-child{min-height:56vh}
+.ecouter{appearance:none;display:inline-flex;align-items:center;gap:10px;align-self:flex-start;background:none;border:1.5px solid var(--suie);border-radius:2px;padding:10px 18px;font-family:var(--sans);font-weight:600;font-size:18px;cursor:pointer;color:var(--suie)}
+.ecouter:hover{background:var(--suie);color:var(--chaux)}
+.ecouter::before,.note::before{content:"";width:0;height:0;border-left:9px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.fab-fin{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:12px}
+
+/* réalisations */
+.real-grille{display:grid;grid-template-columns:8fr 4fr;gap:clamp(32px,4vw,64px);align-items:start}
+.registre{list-style:none;margin:0;padding:0;border-top:2px solid var(--suie)}
+.registre li{display:grid;grid-template-columns:82px 1fr auto;gap:8px 24px;padding:20px 0;border-bottom:1px solid var(--filet);align-items:baseline}
+.registre .an{font-family:var(--sans);font-weight:700;font-size:22px;color:var(--argile)}
+.registre h3{font-size:23px;font-weight:400;line-height:1.25;margin-bottom:4px}
+.registre p{margin:0;color:var(--gris);font-size:17px;max-width:56ch}
+.notes{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.note{appearance:none;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;border:1px solid var(--filet);background:#fff;border-radius:2px;font-family:var(--sans);font-weight:600;font-size:17px;cursor:pointer;color:var(--suie);white-space:nowrap;text-decoration:none}
+.note:hover{border-color:var(--suie)}
+.note.joue{background:var(--tilleul);border-color:var(--tilleul)}
+a.note::before{display:none}
+.real-photos{display:grid;gap:28px;position:sticky;top:104px}
+
+/* histoire */
+.hist-grille{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,5vw,88px);align-items:start}
+.hist-photos{position:sticky;top:104px;display:grid;gap:28px}
+.frise{list-style:none;margin:0;padding:0}
+.frise li{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:18px 0;border-top:1px solid var(--filet)}
+.frise .d{font-family:var(--sans);font-weight:700;font-size:26px;line-height:1.2;color:var(--argile)}
+.frise p{margin:0}
+.distinctions{margin-top:48px;padding:28px 32px;background:var(--pierre)}
+.distinctions h3{font-size:26px;margin-bottom:12px}
+.distinctions ul{margin:0;padding:0;list-style:none;font-size:17px}
+.distinctions li{padding:6px 0;display:grid;grid-template-columns:64px 1fr;gap:12px}
+.distinctions b{font-family:var(--sans);font-weight:700;color:var(--argile);font-size:18px}
+
+/* visiter */
+.visite{background:var(--ardoise);color:var(--chaux)}
+.visite .sec-tete p{color:#C9CFD4}
+.vis-grille{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,80px);align-items:start}
+.vis-photos{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
+.vis-photos figure:first-child{grid-row:span 2}
+.vis-photos figure:first-child img{height:100%;object-fit:cover}
+.visite figcaption{color:#AEB6BD}
+.horaires{width:100%;border-collapse:collapse;font-size:17px;margin-bottom:28px}
+.horaires caption{text-align:left;font-size:26px;font-weight:300;padding-bottom:10px}
+.horaires th,.horaires td{text-align:left;vertical-align:top;padding:12px 12px 12px 0;border-top:1px solid #45525E;font-weight:400}
+.horaires th{font-family:var(--sans);font-weight:600;font-size:18px;width:46%}
+.infos{list-style:none;margin:0 0 32px;padding:0;font-size:17px;color:#D6DADD}
+.infos li{padding:7px 0}
+.infos b{font-family:var(--sans);font-weight:600;color:var(--argile-c);font-size:18px;margin-right:6px}
+
+/* devis */
+.devis{background:var(--pierre)}
+.dev-grille{display:grid;grid-template-columns:7fr 4fr;gap:clamp(32px,5vw,88px);align-items:start}
+form{display:grid;gap:22px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,label{font-family:var(--sans);font-weight:600;font-size:18px;display:block;margin-bottom:8px;padding:0}
+.puces{display:flex;flex-wrap:wrap;gap:8px}
+.puces label{margin:0;font-weight:500;font-size:17px;cursor:pointer}
+.puces input{position:absolute;opacity:0;width:1px;height:1px}
+.puces span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;background:#fff;border:1px solid var(--filet);border-radius:2px}
+.puces input:checked+span{background:var(--suie);color:var(--chaux);border-color:var(--suie)}
+.puces input:focus-visible+span{outline:3px solid var(--suie);outline-offset:2px}
+.deux{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+input[type=text],input[type=email],input[type=tel],textarea{width:100%;font:inherit;font-size:18px;padding:12px 14px;border:1px solid #AEB3AA;border-radius:2px;background:#fff;color:var(--suie)}
+textarea{min-height:140px;resize:vertical}
+input:focus,textarea:focus{outline:3px solid var(--suie);outline-offset:1px}
+.aide{font-family:var(--sans);font-size:15px;color:var(--gris);margin-top:6px;display:block}
+.champ.ko input{border-color:#A3261B;outline:2px solid #A3261B}
+.champ .err{display:none;color:#A3261B;font-family:var(--sans);font-size:15px;margin-top:6px}
+.champ.ko .err{display:block}
+.merci{display:none;border-left:4px solid var(--tilleul);background:#fff;padding:26px 28px;font-size:18px}
+.merci strong{display:block;font-weight:400;font-size:28px;margin-bottom:8px}
+.dev-aside h3{font-size:26px;margin-bottom:14px}
+.dev-aside ul{padding-left:20px;margin:0 0 32px;color:var(--gris);font-size:17px}
+.dev-aside li{margin-bottom:8px}
+.coord{font-size:18px}
+.coord a{text-decoration:none;font-family:var(--sans);font-weight:600;font-size:22px}
+.coord p{margin-bottom:14px}
+
+/* pied */
+.pied{background:var(--suie);color:#C4C9CD;padding:64px 0 48px;font-size:16px}
+.pied-grille{display:grid;grid-template-columns:auto 1fr 1fr;gap:48px;align-items:start}
+.pied img{width:56px}
+.pied h3{font-family:var(--sans);font-weight:600;font-size:18px;color:var(--chaux);margin-bottom:10px;letter-spacing:0}
+.pied a{text-decoration:none}
+.pied a:hover{text-decoration:underline}
+.mention{border-top:1px solid #30363B;margin-top:40px;padding-top:24px;font-size:15px;color:#9AA2A9}
+.mention p{margin:0 0 6px}
+.barre-mobile{display:none}
+
+@media (max-width:1180px){
+  .nav{gap:18px;font-size:17px}
+  .entete .tel{display:none}
+}
+@media (max-width:980px){
+  .nav,.entete .bouton.ent{display:none}
+  .burger{display:block}
+  .nav.ouvert{display:flex;flex-direction:column;gap:0;position:absolute;top:72px;left:-28px;right:-28px;background:var(--ardoise);padding:12px 28px 24px;border-bottom:1px solid #3A4651}
+  .nav.ouvert a{padding:14px 0;font-size:20px;border-bottom:1px solid #3A4651}
+  .heros-haut,.sec-tete,.metier,.fab-grille,.real-grille,.hist-grille,.vis-grille,.dev-grille{grid-template-columns:1fr}
+  .heros h1,.heros .sous,.heros .actions{padding-left:0}
+  .heros h1{padding-top:56px}
+  .cl .et{display:none}
+  .real-photos,.hist-photos{position:static;grid-template-columns:1fr 1fr}
+  .coupe-boite{top:64px;height:auto;z-index:5;background:var(--pierre);padding:6px 0 4px;margin:0 -28px;border-bottom:1px solid var(--filet)}
+  .coupe{height:200px;max-height:none}
+  .coupe-leg{margin:4px 0 0;font-size:16px}
+  .etape{min-height:58vh;padding-left:52px}
+  .etape h3::before{left:-52px;width:36px;font-size:34px}
+  .etape:first-child,.etape:last-child{min-height:46vh}
+  .pied-grille{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  .bord{width:calc(100% - 40px)}
+  .entete .bord{height:64px}
+  .fanion,.fanion img{width:46px}
+  .nav.ouvert{top:64px;left:-20px;right:-20px;padding-inline:20px}
+  .heros h1{font-size:40px;padding-top:44px}
+  .nd{border-left:0;border-top:1px solid #4A5764;padding:22px 0 0}
+  .metier-corps,.deux,.real-photos,.hist-photos{grid-template-columns:1fr}
+  .art-photos{grid-template-columns:1fr 1fr}
+  .registre li{grid-template-columns:64px 1fr}
+  .registre .notes{grid-column:2;justify-content:flex-start}
+  .frise li{grid-template-columns:1fr;gap:4px}
+  .vis-photos{grid-template-columns:1fr}
+  .vis-photos figure:first-child{grid-row:auto}
+  .coupe-boite{margin:0 -20px}
+  .distinctions{padding:22px 20px}
+  .distinctions li{grid-template-columns:52px 1fr}
+  .pied-grille{grid-template-columns:1fr}
+  .pied{padding-bottom:110px}
+  .barre-mobile{display:grid;grid-template-columns:1fr 1.5fr;position:fixed;left:0;right:0;bottom:0;z-index:40;border-top:1px solid #3A4651}
+  .barre-mobile a{display:flex;align-items:center;justify-content:center;min-height:58px;text-decoration:none;font-family:var(--sans);font-weight:600;font-size:18px}
+  .barre-mobile a:first-child{background:var(--ardoise);color:var(--chaux)}
+  .barre-mobile a:last-child{background:var(--tilleul);color:var(--suie)}
+}
+</style>
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cloche" viewBox="0 0 100 106">
+    <path fill="currentColor" d="M43 2h14a3 3 0 0 1 3 3v9H40V5a3 3 0 0 1 3-3z"/>
+    <path fill="currentColor" d="M50 13C66 13 72 15 73 22C75 34 75 52 79 66C83 82 90 92 99 98L99 104C80 101 20 101 1 104L1 98C10 92 17 82 21 66C25 52 25 34 27 22C28 15 34 13 50 13Z"/>
+    <path fill="#fff" opacity=".26" d="M27 22C25 34 25 52 21 66C17 82 10 92 1 98L1 104C8 103 14 102 20 102C24 90 30 75 33 60C36 45 36 30 38 15C32 16 28 19 27 22Z"/>
+    <path fill="none" stroke="#000" stroke-opacity=".22" stroke-width="1.2" d="M23 60C41 57.5 59 57.5 77 60M10 93C36 89 64 89 90 93"/>
+  </symbol>
+</svg>
+
+<header class="entete">
+  <div class="bord">
+    <a class="fanion" href="#haut"><img src="img/logo.png" width="112" height="178" alt=""><span>Cornille Havard, fondeur depuis 1865, accueil</span></a>
+    <nav class="nav" id="menu" aria-label="Menu principal">
+      <a href="#cloches">Cloches</a>
+      <a href="#campaniste">Campaniste</a>
+      <a href="#art">Fonderie d'art</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#visiter">Visiter</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="tel" href="tel:+33233610056">02 33 61 00 56</a>
+    <a class="bouton vif ent" href="#devis">Demander un devis</a>
+    <button class="burger" data-menu aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="heros sombre" id="haut" aria-labelledby="titre">
+  <div class="bord">
+    <div class="heros-haut">
+      <div>
+        <h1 id="titre">Cloches, carillons et bronzes d'art, coulés à Villedieu-les-Poêles depuis&nbsp;1865.</h1>
+        <p class="sous">Une centaine de cloches monumentales naissent chaque année dans notre atelier normand. Nos campanistes les posent, les motorisent et les entretiennent.</p>
+        <div class="actions">
+          <a class="bouton vif" href="#devis">Demander un devis</a>
+          <a class="lien" href="#visiter">Visiter la fonderie</a>
+        </div>
+      </div>
+      <div class="nd">
+        <strong>Les neuf cloches de Notre-Dame de Paris sont sorties de cet atelier.</strong>
+        <p>Arrivées le 31&nbsp;janvier 2013 pour les 850&nbsp;ans de la cathédrale, elles ont sonné pour la première fois le 23&nbsp;mars. Touchez-en une.</p>
+      </div>
+    </div>
+
+    <div class="sonnerie" id="sonnerie">
+      <div class="tours">
+        <div class="tour">
+          <p class="tour-nom">Tour sud</p>
+          <div class="poutre"></div>
+          <div class="rang">
+            <button class="cl" style="--t:18.17" data-hz="207.65" data-n="Marie" data-i="petit bourdon, 6 tonnes" data-no="Sol♯2" aria-label="Marie, petit bourdon, 6 tonnes, sol dièse 2 : écouter"><span class="joug"></span><svg viewBox="0 0 100 106" aria-hidden="true"><use href="#cloche"/></svg><span class="et"><span class="n">Marie</span><span class="p">6 t</span><span class="no">Sol♯2</span></span></button>
+          </div>
+        </div>
+        <div class="tour">
+          <p class="tour-nom">Tour nord</p>
+          <div class="poutre"></div>
+          <div class="rang">
+            <button class="cl" style="--t:15.87" data-hz="233.08" data-n="Gabriel" data-i="4 tonnes" data-no="La♯" aria-label="Gabriel, 4 tonnes, la dièse : écouter"><span class="joug"></span><svg viewBox="0 0 100 106" aria-hidden="true"><use href="#cloche"/></svg><span class="et"><span class="n">Gabriel</span><span class="p">4 t</span><span class="no">La♯</span></span></button>
+            <button class="cl" style="--t:15.04" data-hz="246.94" data-n="Anne-Geneviève" data-i="3,4 tonnes" data-no="Si" aria-label="Anne-Geneviève, 3,4 tonnes, si : écouter"><span class="joug"></span><svg viewBox="0 0 100 106" aria-hidden="true"><use href="#cloche"/></svg><span class="et"><span class="n">Anne-Geneviève</span><span class="p">3,4 t</span><span class="no">Si</span></span></button>
+            <button class="cl" style="--t:13.57" data-hz="277.18" data-n="Denis" data-i="2,5 tonnes" data-no="Do♯" aria-label="Denis, 2,5 tonnes, do dièse : écouter"><span class="joug"></span><svg viewBox="0 0 100 106" aria-hidden="true"><use href="#cloche"/></svg><span class="et"><span class="n">Denis</span><span class="p">2,5 t</span><span class="no">Do♯</span></span></button>
+            <button class="cl" style="--t:12.39" data-hz="311.13" data-n="Marcel" data-i="1,9 tonne" data-no="Ré♯" aria-label="Marcel, 1,9 tonne, ré dièse : écouter"><span class="joug"></span><svg viewBox="0 0 100 106" aria-hidden="true"><use href="#cloche"/></svg><span class="et"><span class="n">Marcel</span><span class="p">1,9 t</span><span class="no">Ré♯</span></span></button>
+            <button class="cl" style="--t:11.45" data-hz="349.23" data-n="Étienne" data-i="1,5 tonne" data-no="Fa" aria-label="Étienne, 1,5 tonne, fa : écouter"><span class="joug"></span><svg viewBox="0 0 100 106" aria-hidden="true"><use href="#cloche"/></svg><span class="et"><span class="n">Étienne</span><span class="p">1,5 t</span><span class="no">Fa</span></span></button>
+            <button class="cl" style="--t:10.91" data-hz="369.99" data-n="Benoît-Joseph" data-i="1,3 tonne" data-no="Fa♯" aria-label="Benoît-Joseph, 1,3 tonne, fa dièse : écouter"><span class="joug"></span><svg viewBox="0 0 100 106" aria-hidden="true"><use href="#cloche"/></svg><span class="et"><span class="n">Benoît-Joseph</span><span class="p">1,3 t</span><span class="no">Fa♯</span></span></button>
+            <button class="cl" style="--t:10" data-hz="415.30" data-n="Maurice" data-i="1 tonne" data-no="Sol♯" aria-label="Maurice, 1 tonne, sol dièse : écouter"><span class="joug"></span><svg viewBox="0 0 100 106" aria-hidden="true"><use href="#cloche"/></svg><span class="et"><span class="n">Maurice</span><span class="p">1 t</span><span class="no">Sol♯</span></span></button>
+            <button class="cl" style="--t:9.21" data-hz="466.16" data-n="Jean-Marie" data-i="782 kg" data-no="La♯" aria-label="Jean-Marie, 782 kilos, la dièse : écouter"><span class="joug"></span><svg viewBox="0 0 100 106" aria-hidden="true"><use href="#cloche"/></svg><span class="et"><span class="n">Jean-Marie</span><span class="p">782 kg</span><span class="no">La♯</span></span></button>
+          </div>
+        </div>
+      </div>
+      <p class="lecture" id="lecture" aria-live="polite"><span class="l-i">Touchez une cloche pour l'entendre.</span></p>
+      <p class="synthese">Son de synthèse, calculé sur la note de chaque cloche&nbsp;: une évocation, pas un enregistrement.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="metiers" aria-labelledby="t-metiers">
+  <div class="bord">
+    <div class="sec-tete">
+      <h2 id="t-metiers">Ce que fait la fonderie</h2>
+      <p>Héritière des fondeurs de cloches installés à Villedieu depuis le Moyen Âge, la fonderie associe les gestes des compagnons d'autrefois aux outils les plus modernes&nbsp;: profils calculés en CAO, gabarits découpés au laser, contrôle de la sonorité à l'analyseur de spectre.</p>
+    </div>
+
+    <article class="metier" id="cloches">
+      <div>
+        <h3>Cloches et carillons</h3>
+        <p class="court">Cloches d'église et de propriétés privées, carillons, refontes de cloches anciennes. Chaque cloche est accordée sur une note précise.</p>
+      </div>
+      <div class="metier-corps">
+        <figure><img src="img/accord.webp" width="740" height="494" alt="Mesure d'une cloche au pied à coulisse dans l'atelier" loading="lazy"><figcaption>Le contrôle se fait aussi au pied à coulisse.</figcaption></figure>
+        <figure><img src="img/gabarits.webp" width="640" height="427" alt="Un fondeur devant le mur des gabarits de profils de cloches" loading="lazy"><figcaption>Les gabarits&nbsp;: chaque profil de cloche découpé dans une plaque.</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="metier" id="campaniste">
+      <div>
+        <h3>Campaniste</h3>
+        <p class="court">Le campaniste conçoit, installe, restaure et entretient les cloches et les horloges d'édifices. Nos compagnons le font aussi.</p>
+      </div>
+      <div class="metier-corps">
+        <ul class="liste">
+          <li>Cloche monumentale</li>
+          <li>Carillon</li>
+          <li>Horlogerie monumentale</li>
+          <li>Beffroi et abat-sons</li>
+          <li>Équipements mécaniques</li>
+          <li>Motorisation</li>
+          <li>Automates</li>
+          <li>Entretien et dépannage</li>
+          <li>Protection contre la foudre</li>
+        </ul>
+        <figure><img src="img/clocher.webp" width="900" height="1200" alt="Deux campanistes de la fonderie au travail dans un clocher, avec palan et sangles" loading="lazy"><figcaption>Campanistes de la fonderie, en clocher.</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="metier" id="art">
+      <div>
+        <h3>Fonderie d'art</h3>
+        <p class="court">Statuaire monumentale en bronze, mobilier urbain, bas-reliefs, plaques commémoratives.</p>
+      </div>
+      <div class="metier-corps">
+        <div class="art-photos">
+          <figure><img src="img/statues.webp" width="640" height="428" alt="Statues en bronze dans l'atelier" loading="lazy"></figure>
+          <figure><img src="img/cerfs.webp" width="428" height="640" alt="Sculpture en bronze de cerfs" loading="lazy"></figure>
+          <figure><img src="img/waterford.webp" width="718" height="482" alt="Plan-relief en bronze d'une ville" loading="lazy"></figure>
+          <figure><img src="img/soldat.webp" width="411" height="640" alt="Statue en bronze d'un soldat, installée en bord de mer" loading="lazy"></figure>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec fab" id="fabrication" aria-labelledby="t-fab">
+  <div class="bord">
+    <div class="sec-tete">
+      <h2 id="t-fab">Une cloche, de A à&nbsp;Z</h2>
+      <p>Le moule est construit «&nbsp;au trousseau&nbsp;», comme autrefois, avec un mélange d'argile, de crottin de cheval et de poils de chèvre. Faites défiler&nbsp;: la coupe du moule suit chaque étape.</p>
+    </div>
+    <div class="fab-grille">
+      <div class="coupe-boite">
+        <svg class="coupe profil" id="coupe" viewBox="0 0 320 360" role="img" aria-label="Coupe du moule d'une cloche, qui change à chaque étape">
+          <defs>
+            <pattern id="briques" width="24" height="12" patternUnits="userSpaceOnUse"><rect width="24" height="12" fill="#A9714D"/><path d="M0 .5H24M0 6.5H24M6 .5V6.5M18 6.5V12" stroke="#7A4B30" stroke-width="1.2"/></pattern>
+            <linearGradient id="fonte" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD27A"/><stop offset=".55" stop-color="#F08A2C"/><stop offset="1" stop-color="#B8431C"/></linearGradient>
+            <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8C836D"/><stop offset=".33" stop-color="#E6DFCD"/><stop offset=".7" stop-color="#B3AA92"/><stop offset="1" stop-color="#7A725F"/></linearGradient>
+          </defs>
+          <line class="sol" x1="4" y1="334" x2="316" y2="334"/>
+          <g class="moule">
+            <path class="c c-chape" fill="#6E5C46" d="M160,42 C204,42 230,48 236,70 C246,100 244,150 252,198 C260,246 278,284 308,304 L310,332 L10,332 L12,304 C42,284 60,246 68,198 C76,150 74,100 84,70 C90,48 116,42 160,42 Z"/>
+            <rect class="c c-cmoule" fill="#6E5C46" x="132" y="16" width="56" height="30"/>
+            <path class="c c-ccire" fill="#E8D6A2" fill-rule="evenodd" d="M144,70V52C144,36 176,36 176,52V70ZM152,70V54C152,46 168,46 168,54V70Z"/>
+            <path class="c c-fausse" fill="#A08867" stroke="#E8D6A2" stroke-width="3" d="M160,70 C190,70 205,72 210,84 C218,104 218,150 226,200 C234,250 252,290 280,312 L282,320 L270,320 C246,300 232,262 222,214 C214,168 214,120 204,98 C198,88 186,86 160,86 C134,86 122,88 116,98 C106,120 106,168 98,214 C88,262 74,300 50,320 L38,320 L40,312 C68,290 86,250 94,200 C102,150 102,104 110,84 C115,72 130,70 160,70 Z"/>
+            <g class="c c-decor" fill="#E8D6A2"><rect x="216" y="150" width="5" height="16" rx="1" transform="rotate(-8 218 158)"/><rect x="221" y="176" width="5" height="12" rx="1" transform="rotate(-10 223 182)"/><rect x="99" y="150" width="5" height="16" rx="1" transform="rotate(8 101 158)"/><rect x="94" y="176" width="5" height="12" rx="1" transform="rotate(10 96 182)"/><circle cx="160" cy="78" r="3"/></g>
+            <g class="c c-metal">
+              <path d="M160,70 C190,70 205,72 210,84 C218,104 218,150 226,200 C234,250 252,290 280,312 L282,320 L270,320 C246,300 232,262 222,214 C214,168 214,120 204,98 C198,88 186,86 160,86 C134,86 122,88 116,98 C106,120 106,168 98,214 C88,262 74,300 50,320 L38,320 L40,312 C68,290 86,250 94,200 C102,150 102,104 110,84 C115,72 130,70 160,70 Z"/>
+              <path fill-rule="evenodd" d="M144,70V52C144,36 176,36 176,52V70ZM152,70V54C152,46 168,46 168,54V70Z"/>
+            </g>
+            <path class="c c-noyau" fill="url(#briques)" stroke="#8E7352" stroke-width="7" stroke-linejoin="round" d="M160,90 C184,90 195,92 201,101 C210,122 210,168 218,214 C228,262 241,298 264,318 L264,332 L56,332 L56,318 C79,298 92,262 102,214 C110,168 110,122 119,101 C125,92 136,90 160,90 Z"/>
+          </g>
+          <g class="c c-profil" fill="none" stroke="#14171A">
+            <line x1="160" y1="8" x2="160" y2="334" stroke-dasharray="6 6" stroke-width="1.2"/>
+            <path stroke-width="2.2" d="M160,70 C190,70 205,72 210,84 C218,104 218,150 226,200 C234,250 252,290 280,312 L282,320 L270,320 C246,300 232,262 222,214 C214,168 214,120 204,98 C198,88 186,86 160,86"/>
+            <path stroke-width="1.2" stroke-dasharray="4 4" d="M160,70 C130,70 115,72 110,84 C102,104 102,150 94,200 C86,250 68,290 40,312 L38,320 L50,320 C74,300 88,262 98,214 C106,168 106,120 116,98 C122,88 134,86 160,86"/>
+            <path fill="#D0DF00" fill-opacity=".55" stroke-width="1.5" d="M160,58 L208,58 C222,64 228,100 232,150 C238,220 262,290 296,312 L296,326 L282,326 L282,320 L280,312 C252,290 234,250 226,200 C218,150 218,104 210,84 C205,72 190,70 160,70 Z"/>
+          </g>
+          <path class="c c-jet" stroke="#F08A2C" stroke-width="7" stroke-linecap="round" d="M160,2V26"/>
+          <g class="c c-ondes" fill="none" stroke="#76603F" stroke-width="2" stroke-linecap="round">
+            <path d="M292,170 C306,200 306,240 292,270"/><path d="M304,150 C324,195 324,245 304,290"/>
+            <path d="M28,170 C14,200 14,240 28,270"/><path d="M16,150 C-4,195 -4,245 16,290"/>
+          </g>
+        </svg>
+        <p class="coupe-leg" id="coupe-leg" aria-hidden="true"><b>1</b> sur 8, le profil</p>
+      </div>
+
+      <ol class="etapes">
+        <li class="etape active" data-e="0" data-t="le profil">
+          <h3>Le profil</h3>
+          <p>La note d'une cloche dépend de son diamètre et du rapport entre son diamètre et son épaisseur. Depuis trente ans, la fonderie calcule ses profils sur ordinateur, puis les découpe au laser dans des plaques&nbsp;: les gabarits. Montés sur un axe, ils guident la construction du moule.</p>
+        </li>
+        <li class="etape" data-e="1" data-t="le noyau">
+          <h3>Le noyau</h3>
+          <p>Une maçonnerie de briques réfractaires sert d'armature. Recouverte du mélange d'argile, de crottin de cheval et de poils de chèvre, elle donne la forme intérieure de la cloche.</p>
+        </li>
+        <li class="etape" data-e="2" data-t="la fausse cloche">
+          <h3>La fausse cloche</h3>
+          <p>Avec un second gabarit, on monte en argile une cloche de la forme exacte de la future cloche en bronze. Lissée à la cire, elle reçoit les filets, puis les décors et les inscriptions préparés en cire.</p>
+          <figure><img src="img/moules.webp" width="720" height="482" alt="Moules de cloches en argile alignés dans l'atelier" loading="lazy"><figcaption>Moules en argile dans l'atelier.</figcaption></figure>
+        </li>
+        <li class="etape" data-e="3" data-t="la chape">
+          <h3>La chape</h3>
+          <p>Au pinceau fin, puis en couches de plus en plus épaisses, on forme une carapace autour de la fausse cloche. Un feu de charbon de bois sèche le moule&nbsp;; la cire fond et laisse l'empreinte des décors. On soulève la chape, on casse la fausse cloche, on repose la chape&nbsp;: le vide laissé recevra le métal.</p>
+        </li>
+        <li class="etape" data-e="4" data-t="la couronne">
+          <h3>La couronne</h3>
+          <p>Un modèle en cire, enduit d'argile, passe à l'étuve à 200&nbsp;°C&nbsp;: c'est la cire perdue. Son moule est ajusté sur celui de la cloche, et le tout sera coulé en une seule fois.</p>
+        </li>
+        <li class="etape" data-e="5" data-t="la coulée">
+          <h3>La coulée</h3>
+          <p>Le bronze, 78&nbsp;% de cuivre et 22&nbsp;% d'étain, fond à 1&nbsp;200&nbsp;°C. Depuis 2003, toutes les cloches, même les plus grosses, sont coulées tête en bas. Au-delà de 500&nbsp;kg, le métal vient du four réverbère de 13&nbsp;tonnes construit en 1865, et le moule est enterré dans une fosse.</p>
+          <figure><img src="img/coulee.webp" width="740" height="495" alt="Coulée du bronze en fusion dans l'atelier" loading="lazy"><figcaption>Une coulée dans l'atelier.</figcaption></figure>
+        </li>
+        <li class="etape" data-e="6" data-t="le décochage">
+          <h3>Le décochage</h3>
+          <p>Le moule refroidit une semaine, parfois plus selon la taille, puis on le casse. La cloche brute est sablée, polie et ciselée.</p>
+        </li>
+        <li class="etape" data-e="7" data-t="l'accordage">
+          <h3>L'accordage</h3>
+          <p>On accorde la cloche sur ses cinq premières harmoniques&nbsp;: le bourdon, le fondamental, la tierce mineure, la quinte et la nominale. L'analyseur de spectre mesure chaque note&nbsp;; l'accordeur choisit où et sur quelle profondeur enlever du métal, par meulage intérieur.</p>
+          <button class="ecouter" type="button" id="partiels">Écouter les cinq harmoniques</button>
+          <div class="fab-fin">
+            <a class="bouton" href="#devis">Décrire votre projet de cloche</a>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="realisations" aria-labelledby="t-real">
+  <div class="bord">
+    <div class="sec-tete">
+      <h2 id="t-real">Quelques cloches coulées à Villedieu</h2>
+      <p>Cathédrales, églises et sonneries complètes, en France et à l'étranger. Les notes indiquées sont celles des cloches&nbsp;; touchez-les pour une évocation du son.</p>
+    </div>
+    <div class="real-grille">
+      <ol class="registre" reversed>
+        <li><span class="an">2025</span><div><h3>La Rochelle, église Saint-Sauveur</h3><p>Trois cloches neuves et deux cloches historiques restaurées, pour un projet mené avec la municipalité et l'association Salvare Campani. La nouvelle sonnerie a été installée par nos campanistes.</p></div><div class="notes"></div></li>
+        <li><span class="an">2014</span><div><h3>Bayeux, cathédrale Notre-Dame</h3><p>Thérèse-Bénédicte (1,1&nbsp;t) et Rose-Françoise (518&nbsp;kg), arrivées le 23&nbsp;avril 2014 pour le 70<sup>e</sup>&nbsp;anniversaire de la paix en Europe, installées dans la tour sud.</p></div><div class="notes"><button class="note" type="button" data-hz="329.63">Mi3</button><button class="note" type="button" data-hz="440">La3</button></div></li>
+        <li><span class="an">2013</span><div><h3>Paris, cathédrale Notre-Dame</h3><p>Neuf cloches, de 6&nbsp;tonnes à 782&nbsp;kg, pour les 850&nbsp;ans de la cathédrale.</p></div><div class="notes"><a class="note" href="#sonnerie">Les entendre</a></div></li>
+        <li><span class="an">2011</span><div><h3>Mulhouse, église Saint-Étienne</h3><p>Étienne, le grand bourdon&nbsp;: 6,3&nbsp;tonnes, béni le 8&nbsp;mai 2011.</p></div><div class="notes"><button class="note" type="button" data-hz="196">Sol2</button></div></li>
+        <li><span class="an">2011</span><div><h3>Beyrouth, cathédrale Saint-Georges</h3><p>Saint-Georges, un bourdon de 2,6&nbsp;tonnes, livré en octobre 2011.</p></div><div class="notes"><button class="note" type="button" data-hz="261.63">Do3</button></div></li>
+        <li><span class="an">2011</span><div><h3>Ghajnsielem (Gozo, Malte), église Notre-Dame de Lorette</h3><p>Huit cloches neuves, bénies le 14&nbsp;août 2011.</p></div><div class="notes"></div></li>
+        <li><span class="an">2005</span><div><h3>Sare, église Saint-Martin</h3><p>Un bourdon de 2,5&nbsp;tonnes, «&nbsp;la cloche la plus décorée de France&nbsp;».</p></div><div class="notes"></div></li>
+        <li><span class="an">2004</span><div><h3>Saint-Lô, église Notre-Dame</h3><p>Laud (3,4&nbsp;t, 1,72&nbsp;m de diamètre) et Marie-Elisabeth (1,7&nbsp;t, 1,47&nbsp;m), bénies le 7&nbsp;juin 2004.</p></div><div class="notes"><button class="note" type="button" data-hz="246.94">Si2</button><button class="note" type="button" data-hz="277.18">Do♯3</button></div></li>
+        <li><span class="an">2003</span><div><h3>Bayonne, cathédrale</h3><p>Jacques, premier bourdon du Millénaire&nbsp;: 3,6&nbsp;tonnes.</p></div><div class="notes"><button class="note" type="button" data-hz="220">La2</button></div></li>
+        <li><span class="an">1988</span><div><h3>Caen, église Saint-Étienne</h3><p>Refonte de la cloche C1, fondue en 1863.</p></div><div class="notes"><button class="note" type="button" data-hz="233.08">Si♭2</button></div></li>
+        <li><span class="an">1967</span><div><h3>Évreux, cathédrale</h3><p>Marie, bourdon de 6&nbsp;tonnes.</p></div><div class="notes"><button class="note" type="button" data-hz="196">Sol2</button></div></li>
+        <li><span class="an" aria-label="Année non précisée">–</span><div><h3>Rennes, Notre-Dame de Saint-Melaine</h3><p>Un bourdon de 4,1&nbsp;tonnes et 1,89&nbsp;m de diamètre.</p></div><div class="notes"><button class="note" type="button" data-hz="207.65">La♭2</button></div></li>
+      </ol>
+      <div class="real-photos">
+        <figure><img src="img/notredame.webp" width="640" height="427" alt="L'équipe de la fonderie devant les cloches de Notre-Dame de Paris, avant leur départ" loading="lazy"><figcaption>Départ des cloches de Notre-Dame de Paris, 2013.</figcaption></figure>
+        <figure><img src="img/larochelle.webp" width="788" height="658" alt="Trois cloches neuves pour Saint-Sauveur de La Rochelle, dans l'atelier" loading="lazy"><figcaption>Les cloches de Saint-Sauveur de La Rochelle, avant le départ.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="histoire" aria-labelledby="t-hist" style="padding-top:0">
+  <div class="bord">
+    <div class="sec-tete">
+      <h2 id="t-hist">Une famille de fondeurs, un atelier de&nbsp;1865</h2>
+      <p>Avant 1865, les fondeurs étaient itinérants&nbsp;: ils coulaient les cloches au pied des églises et des cathédrales. Adolphe Havard les a fixés à Villedieu.</p>
+    </div>
+    <div class="hist-grille">
+      <div class="hist-photos">
+        <figure><img src="img/stmalo.webp" width="660" height="440" alt="Photographie ancienne : départ des cloches de Saint-Malo devant la fonderie en 1894" loading="lazy"><figcaption>Départ des cloches de Saint-Malo, 1894.</figcaption></figure>
+        <figure><img src="img/vintage.webp" width="750" height="478" alt="Carte postale ancienne de la place de la République à Villedieu-les-Poêles" loading="lazy"><figcaption>Villedieu-les-Poêles, place de la République, carte postale ancienne.</figcaption></figure>
+      </div>
+      <div>
+        <ol class="frise">
+          <li><span class="d">Moyen Âge</span><p>Des fondeurs de cloches s'installent à Villedieu, étape sur les chemins de pèlerinage vers le Mont-Saint-Michel.</p></li>
+          <li><span class="d">1836</span><p>Paul Havard succède à son beau-frère César Béatrix et donne son nom à la fonderie.</p></li>
+          <li><span class="d">1865</span><p>Adolphe Havard, ingénieur polytechnicien, fait construire l'atelier, toujours en activité, et sédentarise le métier.</p></li>
+          <li><span class="d">1874</span><p>L'activité se développe&nbsp;: les cloches partent dans le monde entier.</p></li>
+          <li><span class="d">1904</span><p>Léon Cornille, gendre et associé d'Adolphe Havard, prend la direction. La fonderie devient Cornille Havard.</p></li>
+          <li><span class="d">1946</span><p>Après l'arrêt de 1944, Marguerite Cornille, fille de Léon, relance la fonderie.</p></li>
+          <li><span class="d">1981</span><p>Françoise et Luigi Bergamo reprennent l'atelier. Luigi, ingénieur de Centrale, est le premier au monde à modéliser les profils de cloches en CAO&nbsp;; Françoise ouvre l'atelier au public.</p></li>
+          <li><span class="d">2001</span><p>Paul Bergamo rejoint l'entreprise familiale. En 2012, il en rachète l'intégralité des parts.</p></li>
+          <li><span class="d">2003</span><p>Toutes les cloches sont désormais coulées tête en bas, pour une meilleure qualité métallurgique et musicale.</p></li>
+          <li><span class="d">2013</span><p>Fabrication et pose des neuf nouvelles cloches de Notre-Dame de Paris.</p></li>
+        </ol>
+        <div class="distinctions">
+          <h3>Distinctions</h3>
+          <ul>
+            <li><b>2014</b><span>Stars et Métiers&nbsp;: prix national «&nbsp;Coup de cœur du public&nbsp;» et prix national de la «&nbsp;Stratégie globale d'innovation&nbsp;». Trophée Artisans Mag', catégorie «&nbsp;Stratégie de développement&nbsp;».</span></li>
+            <li><b>2013</b><span>Prix du bâtiment, catégorie Métiers d'art, de l'Académie d'architecture.</span></li>
+            <li><b>2011</b><span>Prix du rayonnement du Trophée Force 50.</span></li>
+            <li><b>1998</b><span>Titre de Maître d'Art pour Luigi Bergamo.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec visite sombre" id="visiter" aria-labelledby="t-vis">
+  <div class="bord">
+    <div class="sec-tete">
+      <h2 id="t-vis">Visiter la fonderie</h2>
+      <p>Entre les plages du Débarquement et le Mont-Saint-Michel, l'atelier du XIX<sup>e</sup>&nbsp;siècle reste en pleine activité pendant la visite. Plus de 50&nbsp;000&nbsp;visiteurs y passent chaque année.</p>
+    </div>
+    <div class="vis-grille">
+      <div class="vis-photos">
+        <figure><img src="img/visite.webp" width="709" height="473" alt="L'atelier de la fonderie traversé de rayons de lumière" loading="lazy"><figcaption>L'atelier, ouvert à la visite.</figcaption></figure>
+        <figure><img src="img/cour.webp" width="760" height="423" alt="La cour de la fonderie, bâtiments en pierre et cheminée en brique" loading="lazy"><figcaption>La cour de la fonderie.</figcaption></figure>
+        <figure><img src="img/boutique.webp" width="680" height="453" alt="La boutique de la fonderie" loading="lazy"><figcaption>La boutique.</figcaption></figure>
+      </div>
+      <div>
+        <table class="horaires">
+          <caption>Saison 2026</caption>
+          <tr><th scope="row">Du 17&nbsp;février au 7&nbsp;novembre, du mardi au samedi</th><td>10&nbsp;h&nbsp;–&nbsp;12&nbsp;h&nbsp;30 et 14&nbsp;h&nbsp;–&nbsp;17&nbsp;h&nbsp;30</td></tr>
+          <tr><th scope="row">Du 13&nbsp;juillet au 22&nbsp;août, le lundi</th><td>14&nbsp;h&nbsp;–&nbsp;18&nbsp;h&nbsp;30</td></tr>
+          <tr><th scope="row">Du 13&nbsp;juillet au 22&nbsp;août, du mardi au samedi</th><td>9&nbsp;h&nbsp;30&nbsp;–&nbsp;18&nbsp;h&nbsp;30</td></tr>
+        </table>
+        <ul class="infos">
+          <li><b>Durée</b>Une heure sur place, dont 30&nbsp;minutes de visite guidée.</li>
+          <li><b>Langues</b>Guides en français, en anglais et en allemand.</li>
+          <li><b>Accessibilité</b>Visites adaptées aux personnes déficientes visuelles, motrices et mentales.</li>
+          <li><b>Groupes</b>Toute l'année, du mardi au samedi, sur réservation, à partir de 20&nbsp;personnes.</li>
+          <li><b>Scolaires</b>Dossiers pédagogiques sur demande.</li>
+          <li><b>Boutique</b>Cloches de l'atelier, bronzes d'art, cuivres culinaires, souvenirs et produits du terroir.</li>
+        </ul>
+        <div class="actions" style="display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center">
+          <a class="bouton vif" href="#devis" data-projet="Visite de groupe">Réserver pour un groupe</a>
+          <a class="lien" href="tel:+33233610056">02 33 61 00 56</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec devis" id="devis" aria-labelledby="t-devis">
+  <div class="bord">
+    <div class="sec-tete">
+      <h2 id="t-devis">Décrire votre projet</h2>
+      <p>Paroisse, commune, diocèse, particulier ou architecte&nbsp;: quelques lignes suffisent pour un premier échange avec la fonderie.</p>
+    </div>
+    <div class="dev-grille">
+      <div>
+        <form id="form" novalidate>
+          <fieldset>
+            <legend>Votre projet</legend>
+            <div class="puces">
+              <label><input type="radio" name="projet" value="Cloche neuve" checked><span>Cloche neuve</span></label>
+              <label><input type="radio" name="projet" value="Refonte ou restauration"><span>Refonte ou restauration</span></label>
+              <label><input type="radio" name="projet" value="Campanisme"><span>Installation, entretien</span></label>
+              <label><input type="radio" name="projet" value="Fonderie d'art"><span>Fonderie d'art</span></label>
+              <label><input type="radio" name="projet" value="Visite de groupe"><span>Visite de groupe</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Vous êtes</legend>
+            <div class="puces">
+              <label><input type="radio" name="qui" value="Paroisse ou diocèse" checked><span>Paroisse ou diocèse</span></label>
+              <label><input type="radio" name="qui" value="Commune"><span>Commune</span></label>
+              <label><input type="radio" name="qui" value="Particulier"><span>Particulier</span></label>
+              <label><input type="radio" name="qui" value="Architecte ou entreprise"><span>Architecte ou entreprise</span></label>
+              <label><input type="radio" name="qui" value="Association ou autre"><span>Association ou autre</span></label>
+            </div>
+          </fieldset>
+          <div class="deux">
+            <div class="champ"><label for="lieu">Édifice et commune</label><input type="text" id="lieu" name="lieu" autocomplete="off"></div>
+            <div class="champ"><label for="note">Note, poids ou diamètre envisagé</label><input type="text" id="note" name="note" autocomplete="off"><span class="aide">Facultatif, si vous le savez déjà.</span></div>
+          </div>
+          <div class="deux">
+            <div class="champ" id="c-nom"><label for="nom">Nom</label><input type="text" id="nom" name="nom" autocomplete="name" required><span class="err">Indiquez votre nom.</span></div>
+            <div class="champ"><label for="tel">Téléphone</label><input type="tel" id="tel" name="tel" autocomplete="tel"></div>
+          </div>
+          <div class="champ" id="c-mail"><label for="mail">E-mail</label><input type="email" id="mail" name="mail" autocomplete="email" required><span class="err">Indiquez une adresse e-mail valide.</span></div>
+          <div class="champ"><label for="msg">Votre message</label><textarea id="msg" name="msg"></textarea></div>
+          <div><button class="bouton" type="submit">Envoyer la demande</button></div>
+        </form>
+        <div class="merci" id="merci" data-ok role="status" tabindex="-1"></div>
+      </div>
+      <aside class="dev-aside" id="contact">
+        <h3>Ce qui aide pour une cloche</h3>
+        <ul>
+          <li>l'édifice et le beffroi qui l'accueilleront&nbsp;;</li>
+          <li>la note ou le poids envisagé, ou l'accord avec les cloches déjà en place&nbsp;;</li>
+          <li>l'inscription et les décors souhaités&nbsp;;</li>
+          <li>pour une refonte, ce que vous savez de la cloche ancienne.</li>
+        </ul>
+        <div class="coord">
+          <p><a href="tel:+33233610056">02 33 61 00 56</a></p>
+          <p><a href="mailto:info@cornille-havard.com">info@cornille-havard.com</a></p>
+          <p>Fonderie de cloches Cornille Havard<br>10 rue du Pont Chignon<br>50800 Villedieu-les-Poêles</p>
+          <p style="color:var(--gris);font-size:16px">À 45&nbsp;km du Mont-Saint-Michel, au cœur du bocage normand.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="bord">
+    <div class="pied-grille">
+      <img src="img/logo.png" width="112" height="178" alt="Cornille Havard, fondeur depuis 1865">
+      <div>
+        <h3>Fonderie de cloches Cornille Havard</h3>
+        <p>10 rue du Pont Chignon<br>50800 Villedieu-les-Poêles<br><a href="tel:+33233610056">02 33 61 00 56</a><br><a href="mailto:info@cornille-havard.com">info@cornille-havard.com</a></p>
+      </div>
+      <div>
+        <h3>La fonderie</h3>
+        <p><a href="#cloches">Cloches et carillons</a><br><a href="#campaniste">Campaniste</a><br><a href="#art">Fonderie d'art</a><br><a href="#fabrication">Une cloche de A à Z</a><br><a href="#visiter">Visiter la fonderie</a></p>
+      </div>
+    </div>
+    <div class="mention">
+      <p>Concept de site sur mesure pour la Fonderie Cornille Havard, par Sebbe.</p>
+      <p>Photos, textes et chiffres repris du site actuel cornille-havard.com. Le son des cloches est une synthèse numérique, pas un enregistrement.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="barre-mobile">
+  <a href="tel:+33233610056">Appeler</a>
+  <a href="#devis">Demander un devis</a>
+</div>
+
+<script>
+(function(){
+  var b=document.querySelector('.burger'),m=document.getElementById('menu');
+  function ferme(){m.classList.remove('ouvert');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Ouvrir le menu');}
+  b.addEventListener('click',function(){var o=m.classList.toggle('ouvert');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');});
+  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',ferme);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')ferme();});
+
+  /* son de cloche : synthèse additive sur les partiels d'une cloche accordée */
+  var AC=null;
+  function ctx(){if(!AC){var C=window.AudioContext||window.webkitAudioContext;if(!C)return null;AC=new C();}if(AC.state==='suspended')AC.resume();return AC;}
+  var P=[[.5,.5,7],[1,.42,4.6],[1.19,.3,3.3],[1.5,.17,2.5],[2,.3,2.9],[2.51,.1,1.7],[2.66,.07,1.4],[3.01,.06,1.1],[4.1,.035,.6]];
+  function sonne(f,vol,parts,quand){
+    var a=ctx();if(!a)return;var t=a.currentTime+(quand||0),m=a.createGain();m.gain.value=vol||.22;m.connect(a.destination);
+    (parts||P).forEach(function(p){var o=a.createOscillator(),g=a.createGain(),d=p[2]*Math.min(1.6,Math.max(.6,260/f));
+      o.type='sine';o.frequency.value=f*p[0];g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(p[1],t+.006);g.gain.exponentialRampToValueAtTime(.0001,t+d);
+      o.connect(g);g.connect(m);o.start(t);o.stop(t+d+.05);});
+  }
+  var lec=document.getElementById('lecture');
+  document.querySelectorAll('.cl').forEach(function(c){
+    c.addEventListener('click',function(){
+      sonne(parseFloat(c.dataset.hz));
+      c.classList.remove('sonne');void c.offsetWidth;c.classList.add('sonne');
+      lec.innerHTML='<span class="l-n"></span><span class="l-i"></span><span class="l-no"></span>';
+      lec.children[0].textContent=c.dataset.n;lec.children[1].textContent=c.dataset.i;lec.children[2].textContent=c.dataset.no;
+    });
+  });
+  document.querySelectorAll('button.note').forEach(function(n){
+    n.addEventListener('click',function(){sonne(parseFloat(n.dataset.hz));n.classList.add('joue');setTimeout(function(){n.classList.remove('joue');},900);});
+  });
+  var bp=document.getElementById('partiels');
+  bp.addEventListener('click',function(){var f=277.18;[.5,1,1.19,1.5,2].forEach(function(r,i){sonne(f,.3,[[r,.5,1.3]],i*.75);});sonne(f,.22,null,4);});
+
+  /* coupe du moule */
+  var V={0:'profil',1:'noyau',2:'noyau fausse decor',3:'noyau fausse chape',4:'noyau fausse chape cmoule ccire',5:'noyau chape cmoule metal fonte tourne jet',6:'metal',7:'metal ondes'};
+  var svg=document.getElementById('coupe'),leg=document.getElementById('coupe-leg'),et=[].slice.call(document.querySelectorAll('.etape')),cur=-1;
+  function pose(i){if(i===cur)return;cur=i;svg.setAttribute('class','coupe '+V[i]);et.forEach(function(x,k){x.classList.toggle('active',k===i);});
+    leg.innerHTML='<b>'+(i+1)+'</b> sur 8, '+et[i].dataset.t;}
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)pose(+e.target.dataset.e);});},{rootMargin:'-48% 0px -48% 0px'});
+    et.forEach(function(x){io.observe(x);});
+  } else { et.forEach(function(x){x.classList.add('active');}); }
+
+  /* formulaire */
+  var f=document.getElementById('form'),ok=document.getElementById('merci');
+  document.querySelectorAll('[data-projet]').forEach(function(a){a.addEventListener('click',function(){var r=f.querySelector('input[name=projet][value="'+a.dataset.projet+'"]');if(r)r.checked=true;});});
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=f.nom.value.trim(),ml=f.mail.value.trim(),bon=true;
+    document.getElementById('c-nom').classList.toggle('ko',!n);if(!n)bon=false;
+    var vm=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ml);document.getElementById('c-mail').classList.toggle('ko',!vm);if(!vm)bon=false;
+    if(!bon){(n?f.mail:f.nom).focus();return;}
+    var c=f.querySelector('input[name=projet]:checked'),p=c?c.value:'Projet';
+    var s=function(x){return x.replace(/[<>&"]/g,'');};
+    ok.innerHTML='<strong>Merci, '+s(n)+'.</strong>Sur le vrai site, votre demande («&nbsp;'+s(p)+'&nbsp;») arriverait directement à la fonderie, à Villedieu. Dans cette maquette, rien n\'est envoyé.';
+    f.style.display='none';ok.style.display='block';ok.focus();
+  });
+})();
+</script>
+</body>
+</html>
