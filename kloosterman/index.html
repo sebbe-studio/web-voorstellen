@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="nl-NL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rietdekkersbedrijf Gebr. Kloosterman en Zn. BV, Genemuiden | Rieten daken sinds 1890</title>
+<meta name="description" content="Rietdekkersbedrijf Kloosterman uit Genemuiden dekt sinds 1890 woningen, villa's en monumentale boerderijen met Hollands riet. Nieuwe rieten kappen, van pannen naar riet, onderhoud en restauratie.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700;800&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--kalk:#F3EFE5;--papier:#FBF9F3;--veen:#22211B;--veen2:#2E2C24;--grijs:#5F5C52;--riet:#C3A15A;--riet-l:#E4D2A6;--blauw:#1C5DA6;--blauw-d:#164A86;--lijn:#DDD6C6;
+--kop:"Alegreya",Georgia,serif;--tekst:"Archivo",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--kalk);color:var(--veen);font-family:var(--tekst);font-size:17px;line-height:1.62;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--blauw);outline-offset:3px}
+.wrap{width:min(1220px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--kop);font-weight:800;line-height:1.06;letter-spacing:-.005em}
+.knop{display:inline-flex;align-items:center;justify-content:center;padding:14px 24px;background:var(--blauw);color:#fff;text-decoration:none;font-weight:600;font-size:15.5px;border:0;cursor:pointer;font-family:inherit;border-radius:3px;transition:background .2s}
+.knop:hover{background:var(--blauw-d);color:#fff}
+.knop.licht{background:transparent;color:var(--kalk);box-shadow:inset 0 0 0 1px rgba(243,239,229,.5)}
+.knop.licht:hover{background:var(--kalk);color:var(--veen)}
+
+.kop{position:sticky;top:0;z-index:20;background:var(--veen);color:var(--kalk);border-bottom:1px solid #3A382F}
+.kop .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.merk{display:flex;align-items:center;gap:14px;text-decoration:none}
+.merk img{height:44px;width:auto;filter:brightness(1.35)}
+.merk b{font-family:var(--kop);font-size:19px;font-weight:700;display:block;line-height:1.1}
+.merk span{font-size:13px;color:#B5AE9C}
+.nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
+.nav a{text-decoration:none}
+.nav a:not(.knop):hover{color:var(--riet-l)}
+.menuknop{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:var(--kalk)}
+.menuknop span{display:block;width:24px;height:2px;background:currentColor;margin:6px auto;transition:transform .3s,opacity .3s}
+.menuknop[aria-expanded="true"] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.menuknop[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menuknop[aria-expanded="true"] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+.hero{background:var(--veen);color:var(--kalk);padding:clamp(48px,6vw,90px) 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:end}
+.hero .tekst{padding-bottom:clamp(48px,6vw,96px)}
+.hero h1{font-size:clamp(42px,5.2vw,78px)}
+.hero .lead{color:#CFC8B6;font-size:clamp(17px,1.35vw,19.5px);margin-top:24px;max-width:31em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.kap{position:relative}
+.kap svg{position:absolute;left:0;top:0;width:100%;height:auto;overflow:visible;z-index:2;pointer-events:none}
+.kap svg path{fill:none;stroke:var(--riet);stroke-width:2.2;stroke-linejoin:round;stroke-dasharray:1300;stroke-dashoffset:1300;animation:nok 1.8s cubic-bezier(.6,.1,.2,1) .3s forwards}
+@keyframes nok{to{stroke-dashoffset:0}}
+.kap img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 40%;clip-path:polygon(50% 0,100% 58%,100% 100%,0 100%,0 58%)}
+.kap figcaption{position:absolute;right:0;bottom:16px;background:var(--veen);color:#CFC8B6;font-size:13px;padding:6px 12px;z-index:3}
+
+.sectie{padding:clamp(80px,9vw,130px) 0}
+.sectiekop{font-size:clamp(34px,4vw,58px);max-width:15em}
+.intro{color:var(--grijs);font-size:18.5px;max-width:36em;margin-top:16px}
+
+.werk-drie{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:54px}
+.werk-drie article{background:var(--papier);border:1px solid var(--lijn);display:flex;flex-direction:column}
+.werk-drie img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.werk-drie div{padding:24px 24px 28px}
+.werk-drie h3{font-size:27px}
+.werk-drie p{color:var(--grijs);margin-top:10px;font-size:16px}
+
+.kennis{background:var(--papier);border-block:1px solid var(--lijn)}
+.kennis .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,90px);align-items:start}
+.schakel{display:inline-flex;border:1px solid var(--veen);border-radius:3px;margin-top:30px;padding:3px;gap:3px}
+.schakel button{font:inherit;font-weight:600;font-size:15px;padding:10px 18px;border:0;background:transparent;color:var(--veen);cursor:pointer;border-radius:2px}
+.schakel button[aria-selected="true"]{background:var(--veen);color:var(--kalk)}
+.paneel{margin-top:26px}
+.paneel[hidden]{display:none}
+.paneel .doorsnede{width:100%;max-width:520px;height:auto;margin-bottom:22px}
+.doorsnede .lat{fill:#8C7A55}.doorsnede .plaat{fill:#B9B2A2}.doorsnede .riet{stroke:var(--riet);stroke-width:2.2;stroke-linecap:round}
+.doorsnede .spant{fill:#5B4A30}.doorsnede .schroef{stroke:var(--veen);stroke-width:2}
+.doorsnede text{font-family:var(--tekst);font-size:13px;fill:var(--grijs)}
+.eig{list-style:none;border-top:1px solid var(--lijn)}
+.eig li{display:grid;grid-template-columns:24px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--lijn);font-size:16px}
+.eig li::before{content:"";width:10px;height:10px;margin-top:8px;border-radius:50%;background:var(--riet)}
+.eig li.min::before{background:transparent;box-shadow:inset 0 0 0 2px var(--grijs)}
+.duur{margin-top:12px}
+.duur h3{font-size:30px}
+.duur > p{color:var(--grijs);margin-top:10px}
+.balk{position:relative;margin-top:34px;height:46px;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),var(--lijn) calc(25% - 1px) 25%);border-bottom:1px solid var(--veen)}
+.balk .min25{position:absolute;left:0;bottom:0;height:22px;width:62.5%;background:var(--riet)}
+.balk .tot40{position:absolute;left:62.5%;bottom:0;height:22px;width:37.5%;background:repeating-linear-gradient(135deg,var(--riet) 0 6px,var(--riet-l) 6px 12px)}
+.schaal{display:flex;justify-content:space-between;font-size:13px;color:var(--grijs);margin-top:6px}
+.legenda{display:grid;gap:8px;margin-top:20px;font-size:15.5px}
+.legenda span{display:inline-block;width:22px;height:12px;margin-right:10px;vertical-align:-1px}
+.factoren{margin-top:26px;color:var(--grijs);font-size:16px}
+.factoren b{color:var(--veen)}
+
+.galerij{background:var(--veen);color:var(--kalk)}
+.galerij .intro{color:#B5AE9C}
+.rooster{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:52px}
+.rooster figure{grid-column:span 2}
+.rooster .breed{grid-column:span 4;grid-row:span 2}
+.rooster .half{grid-column:span 3}
+.rooster img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.rooster .breed img{aspect-ratio:auto}
+.rooster figure{position:relative;margin:0}
+.rooster figcaption{position:absolute;left:10px;bottom:10px;background:rgba(34,33,27,.85);font-size:13px;padding:5px 10px}
+.details{margin-top:70px}
+.details h3{font-size:30px}
+.details .rij{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
+.details figcaption{font-size:14.5px;color:#CFC8B6;margin-top:8px}
+.details img{aspect-ratio:1/1;object-fit:cover;width:100%}
+
+.onderhoud .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,90px);align-items:start}
+.onderhoud .beeld img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.lijst{list-style:none;margin-top:34px;border-top:1px solid var(--lijn)}
+.lijst li{padding:20px 0;border-bottom:1px solid var(--lijn)}
+.lijst b{font-family:var(--kop);font-size:23px;font-weight:700;display:block}
+.lijst p{color:var(--grijs);margin-top:4px;font-size:16px}
+
+.familie{background:var(--kalk);border-top:1px solid var(--lijn)}
+.familie .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,90px);align-items:center}
+.jaartal{font-family:var(--kop);font-weight:800;font-size:clamp(96px,14vw,210px);line-height:.85;color:var(--riet);letter-spacing:-.03em}
+.familie p{color:var(--grijs);margin-top:16px;max-width:34em}
+.keurmerk{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px solid var(--lijn)}
+.keurmerk div{max-width:16em;font-size:15.5px;color:var(--grijs)}
+.keurmerk b{display:block;color:var(--veen);font-weight:600}
+
+.prijs{background:var(--blauw);color:#fff}
+.prijs .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,90px);align-items:start}
+.prijs .sectiekop{color:#fff}
+.prijs .intro{color:#D6E2F1}
+.stappen{list-style:none;margin-top:34px;counter-reset:s}
+.stappen li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px 0;border-top:1px solid rgba(255,255,255,.25)}
+.stappen li::before{content:counter(s);font-family:var(--kop);font-weight:800;font-size:30px;line-height:1;color:var(--riet-l)}
+.stappen b{display:block;font-size:17px}
+.stappen span{color:#D6E2F1;font-size:15.5px}
+.contact{margin-top:30px;line-height:1.8;color:#D6E2F1}
+.contact a{color:#fff;text-underline-offset:3px}
+form{background:var(--papier);color:var(--veen);padding:clamp(24px,3vw,40px);border-radius:3px}
+form h3{font-size:28px}
+form > p{color:var(--grijs);font-size:15.5px;margin:6px 0 22px}
+.velden{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.veld{display:grid;gap:6px}.veld.breed{grid-column:1/-1}
+label,.lbl{font-size:14px;font-weight:600}
+input,textarea{font:inherit;font-size:16px;color:var(--veen);border:1px solid #C9C1AE;background:#fff;padding:12px 14px;width:100%;border-radius:2px}
+input:focus,textarea:focus{outline:2px solid var(--blauw);outline-offset:0}
+textarea{min-height:110px;resize:vertical}
+.keuze{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.keuze label{display:flex;align-items:center;gap:8px;border:1px solid #C9C1AE;padding:11px 12px;font-weight:500;cursor:pointer;background:#fff;font-size:15px;line-height:1.25}
+.keuze input{width:auto;accent-color:var(--blauw)}
+.keuze label:has(input:checked){border-color:var(--blauw);background:#EEF3FA}
+form .knop{width:100%;margin-top:22px;padding:16px}
+.ok{display:none;margin-top:16px;padding:14px 16px;background:#EEF4EE;border:1px solid #BFD3BF;color:#24452A;font-size:15.5px}
+.ok.zichtbaar{display:block}
+.noot{font-size:13px;color:var(--grijs);margin-top:12px}
+.voet{background:var(--veen);color:#B5AE9C;padding:50px 0 44px;font-size:14.5px}
+.voet .wrap{display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between}
+.voet b{color:var(--kalk)}
+.concept{width:100%;border-top:1px solid #3A382F;padding-top:18px;font-size:13px;color:#8E8877}
+
+@media (max-width:1000px){
+  .hero .wrap,.kennis .wrap,.onderhoud .wrap,.familie .wrap,.prijs .wrap{grid-template-columns:1fr}
+  .hero .tekst{padding-bottom:10px}
+  .kap{max-width:560px}
+  .werk-drie{grid-template-columns:1fr 1fr}
+  .werk-drie article:last-child{grid-column:1/-1}
+  .details .rij{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 36px)}
+  .kop .wrap{height:66px}
+  .merk img{height:36px}
+  .merk b{font-size:17px}
+  .nav{position:fixed;inset:66px 0 auto;background:var(--veen);flex-direction:column;align-items:stretch;gap:0;padding:8px 18px 22px;border-bottom:1px solid #3A382F;transform:translateY(-130%);transition:transform .3s;font-size:18px}
+  .nav.open{transform:none}
+  .nav a{padding:14px 0;border-bottom:1px solid #3A382F}
+  .nav .knop{margin-top:16px;border-bottom:0}
+  .menuknop{display:block}
+  .hero .ctas .knop{flex:1 1 100%}
+  .werk-drie{grid-template-columns:1fr}
+  .rooster{grid-template-columns:1fr 1fr;gap:10px}
+  .rooster figure,.rooster .half{grid-column:span 1}
+  .rooster .breed{grid-column:1/-1;grid-row:auto}
+  .rooster .breed img{aspect-ratio:4/3}
+  .rooster figcaption{position:static;background:none;padding:6px 0 0;color:#CFC8B6}
+  .schakel{display:flex}
+  .schakel button{flex:1;padding:10px 8px}
+  .velden,.keuze{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .kap svg path{animation:none;stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+<header class="kop" id="top">
+  <div class="wrap">
+    <a class="merk" href="#top" aria-label="Rietdekkersbedrijf Kloosterman, naar boven"><img src="img/embleem.png" alt="" width="136" height="120"><span><b>Gebr. Kloosterman en Zn.</b><span>Rietdekkers sinds 1890</span></span></a>
+    <button class="menuknop" data-menu aria-expanded="false" aria-controls="nav" aria-label="Menu openen"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#werk">Rieten daken</a>
+      <a href="#constructie">Constructie</a>
+      <a href="#onderhoud">Onderhoud</a>
+      <a href="#familie">Familie</a>
+      <a class="knop" href="#prijsopgave">Vrijblijvende prijsopgave</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="tekst">
+      <h1>Rieten daken, van generatie op generatie sinds 1890.</h1>
+      <p class="lead">Bertus en Arjan Kloosterman dekken vanuit Genemuiden woningen, villa's en monumentale boerderijen, vrijwel altijd met Hollands riet. Kloosterman is een van de oudste rietdekkersbedrijven van ons land.</p>
+      <div class="ctas">
+        <a class="knop" href="#prijsopgave">Nodig ons vrijblijvend uit</a>
+        <a class="knop licht" href="#daken">Bekijk onze daken</a>
+      </div>
+    </div>
+    <figure class="kap">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 58 L50 0 L100 58" vector-effect="non-scaling-stroke"/></svg>
+      <img src="img/op-het-dak.webp" alt="Twee rietdekkers aan het werk op een rieten dak" width="1000" height="703" fetchpriority="high">
+      <figcaption>Aan het werk op een rieten kap</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sectie" id="werk">
+  <div class="wrap">
+    <h2 class="sectiekop">Een nieuw dak, een ander dak, of uw dak weer als nieuw.</h2>
+    <p class="intro">Bent u een trotse bezitter van een rietgedekte woning of monumentale boerderij, of bouwt u een nieuwe woning of villa? Wij kennen de kneepjes van het vak, ook in het voortraject.</p>
+    <div class="werk-drie">
+      <article>
+        <img src="img/nieuwbouw.webp" alt="Nieuwe villa met een rieten kap, nog in aanbouw" width="1000" height="750" loading="lazy">
+        <div><h3>Nieuwe rieten kap</h3><p>Voor een nieuw te bouwen woning of villa. Bij nieuwe woningen wordt vrijwel altijd een gesloten constructie toegepast: het schroefdak.</p></div>
+      </article>
+      <article>
+        <img src="img/boerderij.webp" alt="Boerderij met rieten dak en groene luiken" width="1000" height="750" loading="lazy">
+        <div><h3>Van pannen naar riet</h3><p>Een oudere woning die toe is aan renovatie? Een warme deken van riet doet het goed, en isoleert veel beter dan een pannendak.</p></div>
+      </article>
+      <article>
+        <img src="img/vakman.webp" alt="Rietdekker aan het werk op een lang dakvlak" width="1000" height="750" loading="lazy">
+        <div><h3>Onderhoud en restauratie</h3><p>Repareren, doordekken, mos en algen verwijderen, of het dak preventief sprayen met onze speciale apparatuur.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sectie kennis" id="constructie">
+  <div class="wrap">
+    <div>
+      <h2 class="sectiekop">Open of gesloten?</h2>
+      <p class="intro">Rietdekken gebeurt vrijwel altijd volgens hetzelfde systeem. Het verschil zit in de constructie eronder.</p>
+      <div class="schakel" role="tablist" aria-label="Kies een constructie">
+        <button role="tab" id="tab-gesloten" aria-controls="p-gesloten" aria-selected="true">Gesloten (schroefdak)</button>
+        <button role="tab" id="tab-open" aria-controls="p-open" aria-selected="false" tabindex="-1">Open (traditioneel)</button>
+      </div>
+      <div class="paneel" id="p-gesloten" role="tabpanel" aria-labelledby="tab-gesloten">
+        <svg class="doorsnede" viewBox="0 0 520 170" role="img" aria-label="Doorsnede van een schroefdak: riet geschroefd op plaatmateriaal">
+          <rect class="spant" x="20" y="132" width="480" height="16"/>
+          <rect class="plaat" x="20" y="112" width="480" height="20"/>
+          <g class="riet"><path d="M30 108 L120 30 M60 108 L150 30 M90 108 L180 30 M120 108 L210 30 M150 108 L240 30 M180 108 L270 30 M210 108 L300 30 M240 108 L330 30 M270 108 L360 30 M300 108 L390 30 M330 108 L420 30 M360 108 L450 30 M390 108 L480 30"/></g>
+          <g class="schroef"><path d="M140 58 L140 128 M300 58 L300 128 M460 58 L460 128"/></g>
+          <text x="20" y="166">plaatmateriaal</text><text x="380" y="22">riet, erop geschroefd</text>
+        </svg>
+        <ul class="eig">
+          <li>Het dak krijgt plaatmateriaal, waar het riet op geschroefd wordt.</li>
+          <li>Bij nieuwe woningen wordt deze constructie vrijwel altijd toegepast.</li>
+          <li>Het riet werkt mee aan de isolatiewaarde (Rc=1,25 en hoger).</li>
+          <li>Hogere brandveiligheid dan een open constructie.</li>
+        </ul>
+      </div>
+      <div class="paneel" id="p-open" role="tabpanel" aria-labelledby="tab-open" hidden>
+        <svg class="doorsnede" viewBox="0 0 520 170" role="img" aria-label="Doorsnede van een open constructie: riet gebonden op latten">
+          <rect class="spant" x="20" y="132" width="480" height="16"/>
+          <g><rect class="lat" x="60" y="118" width="26" height="14"/><rect class="lat" x="190" y="118" width="26" height="14"/><rect class="lat" x="320" y="118" width="26" height="14"/><rect class="lat" x="450" y="118" width="26" height="14"/></g>
+          <g class="riet"><path d="M30 112 L120 34 M60 112 L150 34 M90 112 L180 34 M120 112 L210 34 M150 112 L240 34 M180 112 L270 34 M210 112 L300 34 M240 112 L330 34 M270 112 L360 34 M300 112 L390 34 M330 112 L420 34 M360 112 L450 34 M390 112 L480 34"/></g>
+          <text x="20" y="166">latten, van binnen zichtbaar</text><text x="380" y="26">riet, op latten gebonden</text>
+        </svg>
+        <ul class="eig">
+          <li>Het riet wordt op latten gebonden: een zeer beproefde en lichte methode.</li>
+          <li>Optimale ventilatie zonder condensvorming, en van binnenuit zichtbaar.</li>
+          <li class="min">Groot energieverlies boven verwarmde ruimtes.</li>
+          <li class="min">Relatief brandgevaarlijk. Tot begin jaren '90 werd deze constructie vrijwel altijd toegepast.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="duur">
+      <h3>Hoe lang gaat een rieten dak mee?</h3>
+      <p>Doorgaans minimaal 25 jaar. Zijn de omstandigheden goed, dan loopt dat al snel op tot 40 jaar.</p>
+      <div class="balk" role="img" aria-label="Levensduur: minimaal 25 jaar, tot 40 jaar onder goede omstandigheden">
+        <span class="min25"></span><span class="tot40"></span>
+      </div>
+      <div class="schaal" aria-hidden="true"><span>0</span><span>10</span><span>20</span><span>30</span><span>40 jaar</span></div>
+      <div class="legenda">
+        <div><span style="background:var(--riet)"></span>Minimaal 25 jaar</div>
+        <div><span style="background:repeating-linear-gradient(135deg,var(--riet) 0 4px,var(--riet-l) 4px 8px)"></span>Tot 40 jaar, als alles meezit</div>
+      </div>
+      <p class="factoren"><b>Wat bepaalt het?</b> De onderconstructie, de kwaliteit van het riet, het vakmanschap van de rietdekker, het onderhoud en de ligging van het pand ten opzichte van schaduw en wind. Doordekken verlengt de levensduur met tien tot vijftien jaar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sectie galerij" id="daken">
+  <div class="wrap">
+    <h2 class="sectiekop">Daken van Kloosterman.</h2>
+    <p class="intro">Door de jaren heen hebben wij tal van woon- en verblijfsobjecten voorzien van een stijlvol en keurig afgewerkt rieten dak.</p>
+    <div class="rooster">
+      <figure class="breed"><img src="img/villa-wit.webp" alt="Witte villa met rieten dak en tuin" width="1000" height="750" loading="lazy"><figcaption>Villa met rieten kap</figcaption></figure>
+      <figure><img src="img/aan-het-water.webp" alt="Boerderij met rieten dak aan het water" width="1000" height="750" loading="lazy"><figcaption>Boerderij aan het water</figcaption></figure>
+      <figure><img src="img/woning-bomen.webp" alt="Woning met rieten dak tussen hoge bomen" width="1000" height="750" loading="lazy"><figcaption>Woning tussen de bomen</figcaption></figure>
+      <figure class="half"><img src="img/modern.webp" alt="Moderne woning met steil rieten dak en hoge ramen" width="1000" height="839" loading="lazy"><figcaption>Modern en steil</figcaption></figure>
+      <figure class="half"><img src="img/erker.webp" alt="Rieten dak dat over een erker met witte ramen loopt" width="1000" height="750" loading="lazy"><figcaption>Riet rond een erker</figcaption></figure>
+    </div>
+    <div class="details">
+      <h3>Het verschil zit in de afwerking.</h3>
+      <div class="rij">
+        <figure><img src="img/koper-nok.webp" alt="Koperen nokafwerking op een rieten dak bij de schoorsteen" width="1000" height="750" loading="lazy"><figcaption>Koperen nok</figcaption></figure>
+        <figure><img src="img/oog.webp" alt="Rond dakraam in het riet" width="1000" height="750" loading="lazy"><figcaption>Rond dakraam in het riet</figcaption></figure>
+        <figure><img src="img/dakkapellen.webp" alt="Twee dakkapellen in een rieten dakvlak" width="1000" height="750" loading="lazy"><figcaption>Dakkapellen</figcaption></figure>
+        <figure><img src="img/dakraam.webp" alt="Groot dakraam met glas in een rieten dak" width="1000" height="750" loading="lazy"><figcaption>Glas in het dakvlak</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sectie onderhoud" id="onderhoud">
+  <div class="wrap">
+    <div class="beeld"><img src="img/dekken.webp" alt="Rietdekkers met ladders aan het werk op een dak" width="1000" height="773" loading="lazy"></div>
+    <div>
+      <h2 class="sectiekop">Een rieten dak heeft onderhoud nodig.</h2>
+      <p class="intro">Afhankelijk van de staat van het dak repareren of restaureren we het. En voorkomen is beter dan genezen.</p>
+      <ul class="lijst">
+        <li><b>Reparatie</b><p>Waar mos en algen het dak hebben laten inslijten, stoppen we bij met nieuw riet en kloppen we alle randen glad en strak.</p></li>
+        <li><b>Restauratie</b><p>Wordt het bindmateriaal zichtbaar? Dan is het dak nog niet versleten. Door doordekken restaureren we het geheel, voor tien tot vijftien jaar extra.</p></li>
+        <li><b>Mos en algen verwijderen</b><p>We kammen het laagje mos en algen van het dak en kloppen het schone riet strak met de dekspaan, zodat het weer beter droogt.</p></li>
+        <li><b>Sprayen</b><p>Het wordt steeds gebruikelijker om een rieten dak periodiek te sprayen tegen mos en algen. Met onze speciale apparatuur doen we dat graag voor u.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sectie familie" id="familie">
+  <div class="wrap">
+    <div class="jaartal" aria-hidden="true">1890</div>
+    <div>
+      <h2 class="sectiekop">Een ambacht dat van vader op zoon gaat.</h2>
+      <p>Sinds 1890 wordt het vak in de familie Kloosterman van generatie op generatie doorgegeven. De technieken zijn door de jaren verbeterd, het eindresultaat is bij het oude vertrouwde gebleven: degelijke rieten daken van ambachtelijke kwaliteit.</p>
+      <p>Vandaag werken Bertus en Arjan Kloosterman dagelijks met alle zorg en aandacht aan uiteenlopende rietprojecten.</p>
+      <div class="keurmerk">
+        <div><b>Lid van de Vakfederatie Rietdekkers</b>Getoetst op vakbekwaamheid en op de kwaliteit van het geheel.</div>
+        <div><b>Hollands riet</b>Natuurlijk gedroogd en van eersteklas kwaliteit. Desgewenst ook buitenlands kwaliteitsriet.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sectie prijs" id="prijsopgave">
+  <div class="wrap">
+    <div>
+      <h2 class="sectiekop">Nodig ons vrijblijvend uit.</h2>
+      <p class="intro">De kosten van een rieten dak hangen af van de moeilijkheidsgraad, de oppervlakte en de afwerking. Daarom maken we de prijsopgave persoonlijk.</p>
+      <ol class="stappen">
+        <li><div><b>U nodigt ons uit</b><span>Via het formulier, per mail of telefoon.</span></div></li>
+        <li><div><b>We bespreken de mogelijkheden</b><span>Met uw wensen en het pand als uitgangspunt.</span></div></li>
+        <li><div><b>U krijgt een vrijblijvende prijsopgave</b><span>In een persoonlijk gesprek.</span></div></li>
+      </ol>
+      <p class="contact">Kamperzeedijk 45, 8281 PB Genemuiden<br><a href="tel:+31383446426">038 344 64 26</a> of <a href="tel:+31627228155">06 272 28 155</a> (Bertus)<br><a href="mailto:info@kloostermanrietdekkers.nl">info@kloostermanrietdekkers.nl</a></p>
+    </div>
+    <form id="aanvraag" novalidate>
+      <h3>Vraag een prijsopgave aan</h3>
+      <p>Vertel kort over uw dak, dan nemen we contact met u op.</p>
+      <div class="velden">
+        <div class="veld breed"><span class="lbl">Waarover gaat het?</span>
+          <div class="keuze" role="radiogroup" aria-label="Soort werk">
+            <label><input type="radio" name="soort" value="nieuw" checked> Nieuwe rieten kap</label>
+            <label><input type="radio" name="soort" value="pannen"> Van pannen naar riet</label>
+            <label><input type="radio" name="soort" value="onderhoud"> Onderhoud of restauratie</label>
+          </div>
+        </div>
+        <div class="veld"><label for="naam">Naam</label><input id="naam" name="naam" autocomplete="name" required></div>
+        <div class="veld"><label for="tel">Telefoon</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+        <div class="veld"><label for="mail">E-mail</label><input id="mail" name="mail" type="email" autocomplete="email" required></div>
+        <div class="veld"><label for="plaats">Plaats van het pand</label><input id="plaats" name="plaats" autocomplete="address-level2"></div>
+        <div class="veld breed"><label for="vraag">Uw vraag</label><textarea id="vraag" name="vraag" placeholder="Bijvoorbeeld: nieuwbouwvilla, ongeveer 250 m² dak, start bouw najaar"></textarea></div>
+      </div>
+      <button class="knop" type="submit">Verstuur mijn aanvraag</button>
+      <p class="ok" data-ok role="status"></p>
+      <p class="noot">Dit is een ontwerpvoorstel: in deze versie wordt er nog niets verstuurd.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="voet">
+  <div class="wrap">
+    <div><b>Rietdekkersbedrijf Gebr. Kloosterman en Zn. BV</b><br>Kamperzeedijk 45, 8281 PB Genemuiden</div>
+    <div><a href="tel:+31383446426">038 344 64 26</a><br><a href="mailto:info@kloostermanrietdekkers.nl">info@kloostermanrietdekkers.nl</a></div>
+    <p class="concept">Ontwerpconcept op maat voor Rietdekkersbedrijf Kloosterman, door Sebbe. Alle foto's en teksten komen van Kloosterman.</p>
+  </div>
+</footer>
+
+<script>
+(()=>{
+  const knop=document.querySelector('[data-menu]'),nav=document.getElementById('nav');
+  knop.addEventListener('click',()=>{const o=knop.getAttribute('aria-expanded')!=='true';knop.setAttribute('aria-expanded',o);knop.setAttribute('aria-label',o?'Menu sluiten':'Menu openen');nav.classList.toggle('open',o)});
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{knop.setAttribute('aria-expanded','false');nav.classList.remove('open')}));
+  const tabs=[...document.querySelectorAll('[role=tab]')];
+  const kies=t=>{tabs.forEach(x=>{const ja=x===t;x.setAttribute('aria-selected',ja);x.tabIndex=ja?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!ja})};
+  tabs.forEach((t,i)=>{t.addEventListener('click',()=>kies(t));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];kies(n);n.focus()}})});
+  const f=document.getElementById('aanvraag'),ok=f.querySelector('[data-ok]');
+  f.addEventListener('submit',e=>{e.preventDefault();
+    const n=f.naam.value.trim(),m=f.mail.value.trim();
+    if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){ok.textContent='Vul uw naam en een geldig e-mailadres in.';ok.classList.add('zichtbaar');(n?f.mail:f.naam).focus();return}
+    ok.textContent='Bedankt, '+n.split(' ')[0]+'. Op de echte site komt uw aanvraag nu rechtstreeks bij Kloosterman toe. In dit voorstel wordt niets verstuurd.';
+    ok.classList.add('zichtbaar')});
+})();
+</script>
+</body>
+</html>
