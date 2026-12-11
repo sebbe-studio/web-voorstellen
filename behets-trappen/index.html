@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Behets Trappen · Trappen op maat in Leuven, sinds 1897</title>
+<meta name="description" content="Familiebedrijf Behets Trappen in Leuven: trappen op maat in hout, metaal, inox en glas. Advies, opmeting, ontwerp, productie en plaatsing in eigen beheer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..800;1,100,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --kalk:#F2F2EF; --wit:#FBFBFA; --grafiet:#1F2326; --leisteen:#3A444C; --staal:#8A949B; --lijn:#D5D6D2; --eik:#A87A4C; --eik-donker:#7E5732;
+  --w-wide:"wdth" 118; --w-norm:"wdth" 100; --w-smal:"wdth" 78;
+  --max:1320px; --pad:clamp(20px,4vw,56px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--kalk);color:var(--grafiet);font:400 17px/1.6 "Archivo",system-ui,sans-serif;font-variation-settings:var(--w-norm)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--eik);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.01em;line-height:1.02;font-variation-settings:var(--w-wide)}
+h2{font-size:clamp(34px,4.6vw,64px)}
+h3{font-size:21px;line-height:1.2;font-variation-settings:var(--w-norm)}
+p{margin:0 0 1em}
+.lead{font-size:clamp(18px,1.5vw,21px);line-height:1.55;color:var(--leisteen);max-width:36em}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(242,242,239,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--lijn)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
+.merk{display:flex;align-items:baseline;gap:12px;text-decoration:none}
+.merk b{font-weight:800;font-size:20px;letter-spacing:.01em;font-variation-settings:var(--w-wide)}
+.merk span{font-size:13px;color:var(--staal);font-variation-settings:var(--w-smal);font-weight:500}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:30px;align-items:center}
+nav a{text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{color:var(--eik-donker)}
+.knop{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border:0;background:var(--grafiet);color:var(--wit);font:600 15px/1 "Archivo",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s}
+.knop:hover{background:var(--eik-donker)}
+.knop.licht{background:transparent;color:var(--grafiet);box-shadow:inset 0 0 0 1.5px var(--grafiet)}
+.knop.licht:hover{background:var(--grafiet);color:var(--wit)}
+nav .knop{min-height:42px;padding:0 18px;color:var(--wit)}
+.menuknop{display:none;background:none;border:0;width:48px;height:48px;margin-right:-12px;cursor:pointer}
+.menuknop i{display:block;width:24px;height:2px;background:var(--grafiet);margin:5px auto;transition:transform .25s,opacity .2s}
+.menuknop[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menuknop[aria-expanded="true"] i:nth-child(2){opacity:0}
+.menuknop[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero: de kop loopt als een trap */
+.hero{padding:clamp(40px,7vw,96px) 0 clamp(56px,8vw,110px)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(32px,5vw,80px);align-items:end}
+.trapkop{font-size:clamp(40px,6.6vw,98px);white-space:nowrap;line-height:.98;letter-spacing:-.025em}
+.trapkop span{display:block;padding-bottom:.08em;border-bottom:2px solid var(--grafiet);animation:trede .7s cubic-bezier(.2,.7,.2,1) both}
+.trapkop span:nth-child(1){margin-left:0}
+.trapkop span:nth-child(2){margin-left:1.1em;animation-delay:.12s}
+.trapkop span:nth-child(3){margin-left:2.2em;animation-delay:.24s;color:var(--eik-donker);border-color:var(--eik)}
+@keyframes trede{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+.hero .intro{margin-top:clamp(28px,3vw,44px);display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start}
+.jaar{font-size:15px;font-weight:600;font-variation-settings:var(--w-smal);color:var(--staal);line-height:1.35;border-left:2px solid var(--eik);padding-left:14px}
+.jaar strong{display:block;font-size:44px;line-height:1;color:var(--grafiet);font-variation-settings:var(--w-wide);font-weight:800;margin-bottom:6px}
+.acties{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.heroimg{position:relative}
+.heroimg img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.heroimg figcaption{font-size:13px;color:var(--staal);margin-top:10px}
+
+/* realisaties */
+.sectie{padding:clamp(64px,9vw,128px) 0}
+.donker{background:var(--grafiet);color:var(--kalk)}
+.donker .lead{color:#B9C0C5}
+.kop2{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;margin-bottom:40px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filters button{font:500 15px/1 "Archivo",sans-serif;padding:12px 16px;min-height:44px;background:transparent;color:var(--kalk);border:1px solid #4A545B;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--kalk);color:var(--grafiet);border-color:var(--kalk)}
+.filters button:hover{border-color:var(--kalk)}
+.raster{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;grid-auto-flow:dense;gap:10px}
+.raster button{all:unset;cursor:zoom-in;position:relative;overflow:hidden;background:#2B3135}
+.raster button:focus-visible{outline:2px solid var(--eik);outline-offset:2px}
+.raster img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.raster button:hover img{transform:scale(1.035)}
+.raster .hoog{grid-row:span 2}
+.raster .breed{grid-column:span 2}
+.raster [hidden]{display:none}
+.meer{display:none;margin-top:14px;width:100%;min-height:48px;background:transparent;color:var(--kalk);border:1px solid #5A646B;font:600 15px/1 "Archivo",sans-serif;cursor:pointer}
+.album{margin-top:26px;font-size:15px;color:#B9C0C5}
+.album a{color:var(--kalk)}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,1100px);max-height:92vh}
+dialog::backdrop{background:rgba(15,17,19,.92)}
+dialog img{max-height:84vh;width:auto;margin:0 auto}
+dialog p{color:#CBD1D5;text-align:center;font-size:14px;margin:12px 0 0}
+dialog .sluit{position:fixed;top:14px;right:18px;width:48px;height:48px;border:0;background:transparent;color:#fff;font-size:34px;cursor:pointer}
+dialog .vorige,dialog .volgende{position:fixed;top:50%;width:52px;height:52px;margin-top:-26px;border:0;background:rgba(255,255,255,.08);color:#fff;font-size:26px;cursor:pointer}
+dialog .vorige{left:14px}dialog .volgende{right:14px}
+
+/* werkwijze */
+.stappen{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s}
+.stappen li{counter-increment:s;padding:0 22px 0 0;position:relative}
+.stappen li::before{content:counter(s);display:block;font-weight:800;font-size:15px;font-variation-settings:var(--w-smal);color:var(--eik-donker);margin-bottom:14px}
+.stappen li{border-top:2px solid var(--grafiet);padding-top:18px}
+.stappen li:nth-child(2){margin-top:28px}.stappen li:nth-child(3){margin-top:56px}.stappen li:nth-child(4){margin-top:84px}.stappen li:nth-child(5){margin-top:112px}
+.stappen h3{margin-bottom:10px}
+.stappen p{font-size:15.5px;color:var(--leisteen)}
+
+/* atelier */
+.atelier{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.atelier figure{margin:0}
+.atelier figcaption{font-size:13px;color:var(--staal);margin-top:10px}
+.namen{display:flex;flex-wrap:wrap;gap:8px 22px;margin:22px 0 26px;padding:16px 0;border-top:1px solid var(--lijn);border-bottom:1px solid var(--lijn);font-weight:600;font-variation-settings:var(--w-wide)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.duo img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ook */
+.ook{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--lijn);border:1px solid var(--lijn);margin-top:44px}
+.ook div{background:var(--wit);padding:26px 24px 30px}
+.ook h3{margin-bottom:8px}
+.ook p{margin:0;font-size:15.5px;color:var(--leisteen)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px)}
+.gegevens dl{display:grid;grid-template-columns:auto 1fr;gap:10px 22px;margin:28px 0 0;font-size:16px}
+.gegevens dt{color:var(--staal);font-weight:500}
+.gegevens dd{margin:0}
+.gegevens a{text-decoration:none;border-bottom:1px solid var(--eik)}
+form{background:var(--wit);padding:clamp(24px,3vw,40px);border:1px solid var(--lijn)}
+.velden{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+.vol{grid-column:1/-1}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+input,select,textarea{width:100%;font:400 16px/1.4 "Archivo",sans-serif;padding:12px 14px;border:1px solid #C2C5C1;background:#fff;color:var(--grafiet);border-radius:0}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--eik);outline-offset:0;border-color:var(--eik)}
+form .knop{margin-top:22px;width:100%}
+.ok{margin-top:18px;padding:16px 18px;background:#EEF1EC;border-left:3px solid #4E7A52;font-size:15.5px}
+.klein{font-size:13px;color:var(--staal);margin-top:12px}
+
+footer{background:var(--grafiet);color:#B9C0C5;padding:48px 0 40px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+footer b{color:var(--kalk);font-variation-settings:var(--w-wide)}
+.concept{width:100%;margin-top:22px;padding-top:18px;border-top:1px solid #3A4248;font-size:13px;color:#8D979D}
+
+@media (max-width:1080px){
+  .stappen{grid-template-columns:1fr 1fr;gap:28px 24px}
+  .stappen li:nth-child(n){margin-top:0}
+  .ook{grid-template-columns:1fr 1fr}
+  .raster{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:860px){
+  body{font-size:16.5px}
+  nav{position:fixed;inset:72px 0 auto 0;background:var(--kalk);border-bottom:1px solid var(--lijn);padding:12px var(--pad) 26px;display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;align-items:stretch;gap:0}
+  nav li a{display:block;padding:15px 0;border-bottom:1px solid var(--lijn);font-size:18px}
+  nav li:last-child a{border:0;margin-top:16px;padding:0 18px}
+  .menuknop{display:block}
+  .merk span{display:none}
+  .hero .wrap,.kop2,.atelier,.contact{grid-template-columns:1fr}
+  .heroimg img{aspect-ratio:4/3}
+  .trapkop span:nth-child(2){margin-left:.7em}.trapkop span:nth-child(3){margin-left:1.4em}
+  .hero .intro{grid-template-columns:1fr;gap:18px}
+  .raster{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+  .raster .breed{grid-column:span 2}
+  .raster.kort button:nth-child(n+9){display:none}
+  .meer{display:block}
+  .raster:not(.kort)+.meer{display:none}
+  .velden{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .stappen,.ook{grid-template-columns:1fr}
+  .acties .knop{flex:1 1 100%}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="merk" href="#start"><b>Behets Trappen</b><span>Leuven, sinds 1897</span></a>
+    <button class="menuknop" data-menu aria-expanded="false" aria-controls="hoofdmenu" aria-label="Menu openen"><i></i><i></i><i></i></button>
+    <nav id="hoofdmenu" aria-label="Hoofdmenu">
+      <ul>
+        <li><a href="#realisaties">Realisaties</a></li>
+        <li><a href="#werkwijze">Werkwijze</a></li>
+        <li><a href="#atelier">Atelier</a></li>
+        <li><a href="#contact" class="knop">Plaatsbezoek aanvragen</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="start">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1 class="trapkop" aria-label="Trappen op maat, sinds 1897"><span>Trappen</span><span>op maat,</span><span>sinds 1897.</span></h1>
+        <div class="intro">
+          <p class="jaar"><strong>5</strong>generaties<br>Behets</p>
+          <div>
+            <p class="lead">Een familiebedrijf uit Leuven dat uw trap van a tot z verzorgt: advies, opmeting, ontwerp, productie en plaatsing. In hout, of in combinatie met metaal, inox, aluminium en glas.</p>
+            <div class="acties">
+              <a class="knop" href="#contact">Vraag een plaatsbezoek aan</a>
+              <a class="knop licht" href="#realisaties">Bekijk realisaties</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="heroimg" style="margin:0">
+        <img src="img/hero.webp" width="1200" height="1600" alt="Eiken trap rond een betonnen kern, met inox leuning, geplaatst door Behets Trappen" fetchpriority="high">
+        <figcaption>Bekleding in eik met inox leuning.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sectie donker" id="realisaties">
+    <div class="wrap">
+      <div class="kop2">
+        <h2>Gemaakt in Leuven, geplaatst bij u thuis.</h2>
+        <p class="lead">Elke trap op deze pagina is er een van ons eigen team. Kies een stijl en klik op een foto om ze groot te bekijken.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter realisaties">
+        <button type="button" aria-pressed="true" data-f="alle">Alles</button>
+        <button type="button" aria-pressed="false" data-f="modern">Modern</button>
+        <button type="button" aria-pressed="false" data-f="landelijk">Landelijk en klassiek</button>
+        <button type="button" aria-pressed="false" data-f="beton">Betontrappen bekleden</button>
+        <button type="button" aria-pressed="false" data-f="metaal">Metaal en inox</button>
+        <button type="button" aria-pressed="false" data-f="leuning">Leuningen en balustraden</button>
+        <button type="button" aria-pressed="false" data-f="buiten">Buiten</button>
+      </div>
+      <div class="raster kort" id="raster">
+        <button class="hoog" data-c="modern" data-t="Zwevende eiken treden langs de wand"><img src="img/zwevend.webp" alt="Zwevende eiken treden langs een witte wand" loading="lazy"></button>
+        <button class="breed" data-c="modern" data-t="Wenteltrap in eik, van bovenaf gezien"><img src="img/m21.webp" alt="Wenteltrap in eik van bovenaf" loading="lazy"></button>
+        <button class="hoog" data-c="landelijk" data-t="Gebogen trap met witte spijlen en donkere treden"><img src="img/l14.webp" alt="Gebogen trap met witte spijlen en donkere treden" loading="lazy"></button>
+        <button class="hoog" data-c="metaal" data-t="Witte metalen structuur met eiken treden"><img src="img/metaal-wit.webp" alt="Witte metalen trap met eiken treden" loading="lazy"></button>
+        <button class="hoog" data-c="landelijk" data-t="Klassieke trap met gedraaide spijlen"><img src="img/klassiek.webp" alt="Klassieke witte trap met gedraaide spijlen en eiken treden" loading="lazy"></button>
+        <button class="breed" data-c="beton" data-t="Betontrap bekleed in eik, met verlichting in de wand"><img src="img/b29.webp" alt="Betontrap bekleed met eik en wandverlichting" loading="lazy"></button>
+        <button data-c="modern" data-t="Kwartdraai in eik"><img src="img/m13.webp" alt="Eiken trap met kwartdraai" loading="lazy"></button>
+        <button class="hoog" data-c="leuning" data-t="Inox balustrade rond het trapgat"><img src="img/inox.webp" alt="Inox balustrade rond een trapgat" loading="lazy"></button>
+        <button class="breed" data-c="landelijk" data-t="Trapgat met donkere leuning, van bovenaf"><img src="img/l18.webp" alt="Trapgat met donkere leuning van bovenaf" loading="lazy"></button>
+        <button data-c="metaal" data-t="Metalen wenteltrap met houten treden"><img src="img/t10.webp" alt="Metalen wenteltrap met houten treden" loading="lazy"></button>
+        <button class="hoog" data-c="buiten" data-t="Buitentrap in hout naar het terras"><img src="img/buiten.webp" alt="Houten buitentrap tegen een bakstenen gevel" loading="lazy"></button>
+        <button class="breed" data-c="modern" data-t="Trap met ingebouwde kasten en haard"><img src="img/m37.webp" alt="Trap met ingebouwde kasten en haard" loading="lazy"></button>
+        <button data-c="beton" data-t="Bekleding in donkere eik"><img src="img/b01.webp" alt="Betontrap bekleed met donkere eik" loading="lazy"></button>
+        <button data-c="leuning" data-t="Glazen balustrade en eiken trap"><img src="img/g03.webp" alt="Glazen balustrade naast een eiken trap" loading="lazy"></button>
+        <button data-c="landelijk" data-t="Eiken trap met eiken spijlen"><img src="img/l26.webp" alt="Eiken trap met eiken spijlen" loading="lazy"></button>
+        <button data-c="metaal" data-t="Stalen structuur met eiken treden"><img src="img/t11.webp" alt="Stalen trapstructuur met eiken treden" loading="lazy"></button>
+        <button data-c="beton" data-t="Lichte eiken bekleding"><img src="img/b05.webp" alt="Lichte eiken bekleding op een betontrap" loading="lazy"></button>
+        <button data-c="leuning" data-t="Handgreep in eik"><img src="img/g05.webp" alt="Eiken handgreep langs een trap onder een kroonluchter" loading="lazy"></button>
+        <button class="breed" data-c="buiten" data-t="Balkon en balustrade aan de gevel"><img src="img/o02.webp" alt="Houten balkon en balustrade aan een gevel" loading="lazy"></button>
+        <button data-c="modern" data-t="Open eiken trap"><img src="img/m20.webp" alt="Open eiken trap met dunne spijlen" loading="lazy"></button>
+        <button data-c="landelijk" data-t="Gebogen landelijke trap"><img src="img/l10.webp" alt="Gebogen landelijke trap met witte spijlen" loading="lazy"></button>
+        <button data-c="leuning" data-t="Inox handgreep"><img src="img/g17.webp" alt="Inox handgreep detail" loading="lazy"></button>
+        <button data-c="metaal" data-t="Stalen trap met eiken treden"><img src="img/t02.webp" alt="Stalen trap met eiken treden" loading="lazy"></button>
+        <button data-c="buiten" data-t="Gevel met nieuwe balustrade"><img src="img/o01.webp" alt="Gevel met houten balustrade" loading="lazy"></button>
+      </div>
+      <button type="button" class="meer" id="meer">Toon alle foto's</button>
+      <p class="album">Nog veel meer realisaties staan in het <a href="https://behetstrappen.jalbum.net/Modern%20-%20Hedendaags/" target="_blank" rel="noopener">volledige fotoalbum</a>.</p>
+    </div>
+  </section>
+
+  <section class="sectie" id="werkwijze">
+    <div class="wrap">
+      <div class="kop2">
+        <h2>Van eerste schets tot laatste trede.</h2>
+        <p class="lead">Wij maken gratis en vrijblijvend een prijs op plan, of komen ter plaatse kijken. Daarna nemen wij alles van a tot z voor onze rekening.</p>
+      </div>
+      <ol class="stappen">
+        <li><h3>Advies</h3><p>In onze toonzaal in Leuven, bij voorkeur op afspraak, zodat de juiste mensen voor u klaarstaan.</p></li>
+        <li><h3>Opmeting</h3><p>We meten op bij u thuis of werken op basis van uw plan. De prijs is gratis en vrijblijvend.</p></li>
+        <li><h3>Ontwerp in 3D</h3><p>U ziet uw trap in 3D voor hij in productie gaat, zodat elk detail klopt met uw interieur.</p></li>
+        <li><h3>Productie</h3><p>In ons eigen atelier, door gediplomeerd personeel.</p></li>
+        <li><h3>Plaatsing</h3><p>Ons eigen plaatsingsteam komt uw trap met de grootste zorg plaatsen.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sectie" id="atelier" style="padding-top:0">
+    <div class="wrap atelier">
+      <figure>
+        <img src="img/atelier.webp" width="2000" height="1500" alt="Luchtfoto van het atelier van Behets Trappen in Leuven" loading="lazy">
+        <figcaption>Het atelier van Behets Trappen, van bovenaf.</figcaption>
+        <div class="duo">
+          <img src="img/cnc.webp" alt="Werkbank in het atelier met CNC-gefreesde onderdelen" loading="lazy">
+          <img src="img/plaatsing.webp" alt="Plaatser van Behets Trappen aan het werk" loading="lazy">
+        </div>
+      </figure>
+      <div>
+        <h2>Vijf generaties, één werkplaats.</h2>
+        <p class="lead" style="margin-top:22px">Behets Trappen is een familiebedrijf sinds 1897. Vandaag helpt de vijfde generatie u verder.</p>
+        <div class="namen"><span>Stefan Behets</span><span>Devid Behets</span><span>Hilde Behets</span></div>
+        <p>We werken uitsluitend met gediplomeerd personeel, voor de fabricage en voor de plaatsing. Zo weet u wie uw trap tekent, wie hem maakt en wie hem bij u komt plaatsen.</p>
+        <a class="knop licht" href="#contact" style="margin-top:12px">Maak een afspraak in de toonzaal</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sectie" style="padding-top:0">
+    <div class="wrap">
+      <h2>Ook bij ons op maat.</h2>
+      <div class="ook">
+        <div><h3>Binnendeuren</h3><p>Deuren die passen bij uw trap en uw interieur.</p></div>
+        <div><h3>Zoldertrappen</h3><p>Opvouwbare zoldertrappen die uw zolder makkelijk bereikbaar maken.</p></div>
+        <div><h3>Balustraden en leuningen</h3><p>In hout, inox, metaal, aluminium of glas, ook los van een nieuwe trap.</p></div>
+        <div><h3>Werk op de CNC</h3><p>Tuintafels, werkbladen, keukentabletten, tafelbladen en snijplanken op maat.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sectie donker" id="contact">
+    <div class="wrap contact">
+      <div class="gegevens">
+        <h2>Plan een plaatsbezoek.</h2>
+        <p class="lead" style="margin-top:22px">Vertel ons kort wat u zoekt. We nemen contact op om een afspraak te maken, bij u thuis of in de toonzaal.</p>
+        <dl>
+          <dt>Adres</dt><dd>Geldenaaksebaan 338<br>3001 Leuven</dd>
+          <dt>Telefoon</dt><dd><a href="tel:+3216404299">016 40 42 99</a></dd>
+          <dt>E-mail</dt><dd><a href="mailto:trappen@behets.be">trappen@behets.be</a></dd>
+          <dt>Bureel</dt><dd>Ma tot do 8 tot 12 u en 13 tot 17 u<br>Vr 8 tot 12 u en 13 tot 16 u</dd>
+          <dt>Toonzaal</dt><dd>Bij voorkeur op afspraak<br>Zon- en feestdagen gesloten</dd>
+        </dl>
+      </div>
+      <form id="aanvraag" novalidate style="color:var(--grafiet)">
+        <div class="velden">
+          <div><label for="naam">Naam</label><input id="naam" name="naam" autocomplete="name" required></div>
+          <div><label for="tel">Telefoon</label><input id="tel" name="tel" type="tel" autocomplete="tel" required></div>
+          <div class="vol"><label for="mail">E-mail</label><input id="mail" name="mail" type="email" autocomplete="email" required></div>
+          <div class="vol"><label for="werf">Werfadres</label><input id="werf" name="werf" autocomplete="street-address" placeholder="Straat, nummer, gemeente"></div>
+          <div class="vol"><label for="aard">Aard van de werken</label>
+            <select id="aard" name="aard">
+              <option>Nieuwe trap</option><option>Betontrap bekleden</option><option>Leuning of balustrade</option><option>Binnendeuren</option><option>Zoldertrap</option><option>Iets anders</option>
+            </select></div>
+          <div class="vol"><label for="vraag">Uw vraag</label><textarea id="vraag" name="vraag" placeholder="Bijvoorbeeld: nieuwbouw, rechte trap in eik, met glazen balustrade"></textarea></div>
+        </div>
+        <button class="knop" type="submit">Aanvraag versturen</button>
+        <div class="ok" data-ok hidden role="status"></div>
+        <p class="klein">Dit is een ontwerpvoorstel: in deze versie wordt er nog niets verstuurd.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Behets Trappen</b><br>Geldenaaksebaan 338, 3001 Leuven</div>
+    <div><a href="tel:+3216404299" style="text-decoration:none">016 40 42 99</a><br><a href="mailto:trappen@behets.be" style="text-decoration:none">trappen@behets.be</a></div>
+    <p class="concept">Ontwerpconcept op maat voor Behets Trappen, door Sebbe. Alle foto's en teksten komen van Behets Trappen.</p>
+  </div>
+</footer>
+
+<dialog id="groot" aria-label="Foto vergroot">
+  <button class="sluit" aria-label="Sluiten">&times;</button>
+  <button class="vorige" aria-label="Vorige foto">&#8249;</button>
+  <button class="volgende" aria-label="Volgende foto">&#8250;</button>
+  <img src="img/hero.webp" alt="">
+  <p></p>
+</dialog>
+
+<script>
+(() => {
+  const knop = document.querySelector('[data-menu]'), nav = document.getElementById('hoofdmenu');
+  const zet = open => { knop.setAttribute('aria-expanded', open); nav.classList.toggle('open', open); knop.setAttribute('aria-label', open ? 'Menu sluiten' : 'Menu openen'); };
+  knop.addEventListener('click', () => zet(knop.getAttribute('aria-expanded') !== 'true'));
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => zet(false)));
+
+  const tegels = [...document.querySelectorAll('#raster button')];
+  document.getElementById('meer').addEventListener('click', () => document.getElementById('raster').classList.remove('kort'));
+  document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.filters button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    tegels.forEach(t => t.hidden = !(b.dataset.f === 'alle' || t.dataset.c === b.dataset.f));
+    if (b.dataset.f !== 'alle') document.getElementById('raster').classList.remove('kort');
+  }));
+
+  const d = document.getElementById('groot'), di = d.querySelector('img'), dp = d.querySelector('p'); let i = 0;
+  const zichtbaar = () => tegels.filter(t => !t.hidden && t.offsetParent !== null);
+  const toon = n => { const z = zichtbaar(); i = (n + z.length) % z.length; const im = z[i].querySelector('img'); di.src = im.src; di.alt = im.alt; dp.textContent = z[i].dataset.t; };
+  tegels.forEach(t => t.addEventListener('click', () => { toon(zichtbaar().indexOf(t)); d.showModal(); }));
+  d.querySelector('.sluit').onclick = () => d.close();
+  d.querySelector('.vorige').onclick = () => toon(i - 1);
+  d.querySelector('.volgende').onclick = () => toon(i + 1);
+  d.addEventListener('click', e => { if (e.target === d) d.close(); });
+  d.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') toon(i - 1); if (e.key === 'ArrowRight') toon(i + 1); });
+
+  const f = document.getElementById('aanvraag'), ok = f.querySelector('[data-ok]');
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const leeg = [...f.querySelectorAll('[required]')].filter(x => !x.value.trim());
+    f.querySelectorAll('[required]').forEach(x => x.setAttribute('aria-invalid', !x.value.trim()));
+    if (leeg.length) { ok.hidden = false; ok.style.borderColor = '#A0522D'; ok.textContent = 'Vul nog je naam, telefoon en e-mail in, dan kunnen we je terugbellen.'; leeg[0].focus(); return; }
+    ok.hidden = false; ok.style.borderColor = ''; ok.textContent = 'Bedankt, ' + f.naam.value.trim().split(' ')[0] + '. Op de echte site komt je aanvraag nu rechtstreeks bij Behets Trappen toe. In dit voorstel wordt niets verstuurd.';
+  });
+})();
+</script>
+</body>
+</html>
