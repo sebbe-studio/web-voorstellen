@@ -166,6 +166,23 @@ footer b{color:var(--kalk);font-variation-settings:var(--w-wide)}
   .stappen,.ook{grid-template-columns:1fr}
   .acties .knop{flex:1 1 100%}
 }
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:0}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:0}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
+.merk span,#atelier figcaption,#aanvraag p.klein{color:#5C656C}
 </style>
 </head>
 <body>
@@ -293,6 +310,22 @@ footer b{color:var(--kalk);font-variation-settings:var(--w-wide)}
     </div>
   </section>
 
+<!-- vragen -->
+<section class="vragen" id="vragen" aria-labelledby="vragen-kop">
+  <div class="wrap">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop">Wat klanten ons vragen voor ze een trap bestellen</h2>
+      <div class="vragen-lijst">
+        <details><summary>Is de prijsofferte gratis?</summary><p>Ja. We maken gratis en vrijblijvend een prijs op basis van uw plan, of we komen bij u thuis opmeten.</p></details>
+        <details><summary>Kan ik zomaar langskomen in de toonzaal?</summary><p>De toonzaal aan de Geldenaaksebaan 338 in Leuven bezoekt u best op afspraak. Dan staan de juiste mensen voor u klaar. Op zon- en feestdagen zijn we gesloten.</p></details>
+        <details><summary>Zie ik mijn trap voor hij gemaakt wordt?</summary><p>Ja. U krijgt eerst een ontwerp in 3D te zien, zodat elk detail klopt met uw interieur. Pas daarna gaat de trap in productie in ons atelier.</p></details>
+        <details><summary>Kunnen jullie een bestaande betontrap bekleden?</summary><p>Ja. Voorbeelden ziet u bij de realisaties hierboven, onder Betontrappen bekleden.</p></details>
+        <details><summary>Plaatsen jullie ook alleen een nieuwe leuning?</summary><p>Ja. Balustraden en leuningen maken we in hout, inox, metaal, aluminium of glas, ook los van een nieuwe trap.</p></details>
+        <details><summary>Wie komt de trap plaatsen?</summary><p>Ons eigen plaatsingsteam, met gediplomeerd personeel. U weet dus wie uw trap tekent, wie hem maakt en wie hem bij u komt plaatsen.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
   <section class="sectie donker" id="contact">
     <div class="wrap contact">
       <div class="gegevens">
