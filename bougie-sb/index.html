@@ -50,7 +50,7 @@ p{margin:0 0 1em;max-width:62ch}
 .nav a:hover{border-color:var(--or)}
 .tete .tel{font-weight:700;text-decoration:none;font-size:15px;white-space:nowrap}
 .tete .btn{min-height:42px;padding:0 16px;font-size:15px}
-.compte{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:var(--nef);color:var(--or);font-size:13px}
+.compte{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:3px;background:var(--nef);color:var(--or);font-size:13px}
 .burger{display:none;margin-left:auto;width:46px;height:46px;border:1px solid #3A3546;border-radius:50%;background:transparent;cursor:pointer;align-items:center;justify-content:center}
 .burger span{display:block;width:18px;height:2px;background:#fff;box-shadow:0 6px 0 #fff,0 -6px 0 #fff}
 #menu-m{display:none;position:fixed;inset:72px 0 auto 0;z-index:29;background:var(--nef);color:#fff;padding:8px 28px 26px;border-bottom:1px solid #2E2A38}
@@ -61,7 +61,7 @@ p{margin:0 0 1em;max-width:62ch}
 /* hero */
 .hero{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - 72px);min-height:calc(100svh - 72px)}
 .hero-t{display:flex;flex-direction:column;justify-content:center;padding:64px clamp(28px,5vw,80px) 64px max(28px,calc((100vw - 1240px)/2 + 28px))}
-.hero h1{font-size:clamp(44px,4.6vw,72px);color:#fff;max-width:14ch;font-weight:600}
+.hero h1{font-size:clamp(36px,3.6vw,56px);color:#fff;max-width:16ch;text-wrap:balance;font-weight:600}
 .hero .lead{font-size:20px;color:#CFC9D6;margin:26px 0 32px;max-width:38ch}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
 .repere{display:flex;flex-wrap:wrap;gap:12px 32px;list-style:none;margin:44px 0 0;padding:24px 0 0;border-top:1px solid #3A3546;font-size:15px;color:#A9A3B3}
@@ -196,7 +196,7 @@ form{background:var(--blanc);border-radius:6px;padding:clamp(22px,3vw,36px);colo
  .wrap{padding:0 20px}
  .tete .tel,.tete .btn,.marque small{display:none}
  .hero-t{padding:36px 20px 48px}
- .hero h1{font-size:46px}
+ .hero h1{font-size:34px}
  .hero .lead{font-size:18px}
  .hero-f{height:46vh}
  .cierge img{height:170px}
@@ -210,6 +210,9 @@ form{background:var(--blanc);border-radius:6px;padding:clamp(22px,3vw,36px);colo
  .barre-m{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(24,22,31,.97);border-top:1px solid #2E2A38}
  .barre-m .btn{min-height:48px;padding:0 12px;font-size:15px}
 }
+.actions{align-items:center}
+.bel{font-size:16px}
+.bel a{color:inherit;font-weight:600;text-underline-offset:4px}
 </style>
 </head>
 <body>
@@ -243,18 +246,12 @@ form{background:var(--blanc);border-radius:6px;padding:clamp(22px,3vw,36px);colo
 <main id="haut">
 <section class="hero sombre">
  <div class="hero-t">
-  <p class="paques">Pâques 2027 : dimanche 28 mars</p>
-  <h1>Les cierges de vos églises, faits en Bourgogne depuis 1827.</h1>
-  <p class="lead">Cierges pascals, cierges de dévotion, veilleuses et mobilier liturgique pour les paroisses, les sanctuaires et les communautés.</p>
+  <h1>Bougie SB fabrique les cierges de vos églises en Bourgogne depuis 1827</h1>
+  <p class="lead">Cierges pascals, cierges de dévotion, veilleuses et mobilier liturgique pour les paroisses, les sanctuaires et les communautés. Pâques tombe le dimanche 28&nbsp;mars en 2027.</p>
   <div class="actions">
    <a class="btn" href="#pascal">Choisir un cierge pascal</a>
-   <a class="btn creux" href="tel:+33385434659">03 85 43 46 59</a>
+   <span class="bel">ou appelez le <a href="tel:+33385434659">03&nbsp;85&nbsp;43&nbsp;46&nbsp;59</a></span>
   </div>
-  <ul class="repere">
-   <li><b>1827</b>création de la ciergerie</li>
-   <li><b>EPV</b>Entreprise du Patrimoine Vivant</li>
-   <li><b>Élysée</b>Grande Exposition du Fabriqué en France</li>
-  </ul>
  </div>
  <figure class="hero-f">
   <img src="img/nef.webp" width="1240" height="1754" alt="Nef d'une église gothique vue vers le chœur, vitraux et autel éclairés" fetchpriority="high">
@@ -264,7 +261,7 @@ form{background:var(--blanc);border-radius:6px;padding:clamp(22px,3vw,36px);colo
 <section class="pascal sec sombre" id="pascal" style="background:var(--nef2);padding-top:clamp(64px,8vw,104px)">
  <div class="wrap">
   <div class="tetiere">
-   <h2>Choisissez votre cierge pascal.</h2>
+   <h2>Choisissez votre cierge pascal</h2>
    <p class="intro">Vingt et un décors du catalogue 2026, en cire surfine. Touchez un cierge, choisissez sa taille : la référence et le tarif s'affichent, et la ligne rejoint votre demande.</p>
   </div>
   <div class="atelier-p">
@@ -304,7 +301,7 @@ form{background:var(--blanc);border-radius:6px;padding:clamp(22px,3vw,36px);colo
 
 <section class="devotion sec clair" id="devotion">
  <div class="wrap">
-  <h2>Dévotion, veilleuses, implantation.</h2>
+  <h2>Ce que les fidèles allument chaque jour</h2>
   <p class="intro">Ce que les fidèles allument chaque jour, et le mobilier qui les accueille.</p>
   <div class="devotion-g">
    <article class="carte">
@@ -341,7 +338,7 @@ form{background:var(--blanc);border-radius:6px;padding:clamp(22px,3vw,36px);colo
 
 <section class="mobilier sec sombre" id="mobilier">
  <div class="wrap">
-  <h2>Mobilier liturgique et orfèvrerie.</h2>
+  <h2>Nous fournissons aussi le mobilier liturgique et l'orfèvrerie</h2>
   <p class="intro">Présentoirs, pieds pascals, chandeliers, croix d'autel, ostensoirs. Les présentoirs existent en trois dimensions et peuvent être fabriqués sur mesure, selon les contraintes de votre église.</p>
   <div class="mobilier-g">
    <figure><img src="img/presentoir.webp" width="584" height="841" alt="Présentoir brûloir contemporain en métal noir garni de cierges et de veilleuses" loading="lazy"><figcaption>Présentoir brûloir contemporain</figcaption></figure>
@@ -358,7 +355,7 @@ form{background:var(--blanc);border-radius:6px;padding:clamp(22px,3vw,36px);colo
 
 <section class="ciergerie sec clair" id="ciergerie">
  <div class="wrap">
-  <h2>Le geste du cirier.</h2>
+  <h2>Nos ciriers travaillent à Châtenoy-le-Royal</h2>
   <div class="ciergerie-g">
    <div>
     <figure><img src="img/equipe.webp" width="1241" height="757" alt="L'équipe de la ciergerie réunie dans l'atelier, au milieu des cartons" loading="lazy"><figcaption>L'équipe, dans l'atelier de Châtenoy-le-Royal.</figcaption></figure>
@@ -379,7 +376,7 @@ form{background:var(--blanc);border-radius:6px;padding:clamp(22px,3vw,36px);colo
 
 <section class="demande sec sombre" id="demande">
  <div class="wrap">
-  <h2>Votre demande.</h2>
+  <h2>Envoyez votre demande à la ciergerie</h2>
   <p class="intro">Fini le bon de commande à imprimer : vos lignes se rassemblent ici, la ciergerie vous confirme les quantités, les délais et la livraison.</p>
   <div class="demande-g">
    <form id="form" novalidate>
