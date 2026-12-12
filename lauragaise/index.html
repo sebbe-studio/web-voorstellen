@@ -51,7 +51,7 @@ p{margin:0 0 1em}
 .ouv .w{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:64px;padding-top:64px;padding-bottom:0;align-items:end}
 .ouv .lieu{display:flex;align-items:center;gap:14px;font-size:15px;color:#CDBFAE;margin-bottom:26px}
 .ouv .lieu img{width:76px;background:#fff;padding:4px 6px;border-radius:2px}
-.ouv h1{font-size:clamp(46px,6.4vw,88px);line-height:.98;max-width:12ch}
+.ouv h1{font-size:clamp(36px,4vw,62px);line-height:1.02;max-width:17ch;text-wrap:balance}
 .ouv .chap{font-size:20px;line-height:1.5;color:#DDD2C4;max-width:52ch;margin:28px 0 32px}
 .ouv .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:56px}
 .ouv .ctas .btn:not(.btn-p){color:#F3EEE8}
@@ -249,7 +249,7 @@ form{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
  .tete .w{height:66px}
  .marque img{width:104px}
  #menu-m.ouvert{top:66px}
- .ouv h1{font-size:44px}
+ .ouv h1{font-size:34px}
  .ouv .chap{font-size:18px}
  .portes{grid-template-columns:1fr}
  .portes a{border-right:0;margin-right:0;border-bottom:1px solid #5A4430;padding:18px 0 20px}
@@ -281,6 +281,9 @@ form{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
  .panier.vu{transform:translateY(0)}
  .panier p{font-size:14px}
 }
+.ctas{align-items:center}
+.bel{font-size:16px;color:#CDBFAE}
+.bel a{color:#F3EEE8;font-weight:600;text-underline-offset:4px}
 </style>
 </head>
 <body>
@@ -314,17 +317,11 @@ form{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
 <section class="ouv">
  <div class="w">
   <div>
-   <p class="lieu"><img src="img/logo-epv.png" alt="Entreprise du Patrimoine Vivant" width="170" height="79">Fonderie d'art à Blan, dans le Tarn, près de Revel</p>
-   <h1>Fondeurs d'art à la cire perdue, depuis 1979.</h1>
-   <p class="chap">Huit personnes mènent chaque bronze de l'empreinte à la patine : sculptures et éditions d'artistes, plus de 300 modèles anciens, monuments jusqu'à 5 mètres, trophées et médailles.</p>
+   <h1>La Fonderie de Bronze Lauragaise coule des bronzes d'art à la cire perdue depuis 1979</h1>
+   <p class="chap">À Blan, dans le Tarn, huit personnes mènent chaque bronze de l'empreinte à la patine : sculptures et éditions d'artistes, plus de 300 modèles anciens, monuments jusqu'à 5 mètres, trophées et médailles.</p>
    <div class="ctas">
     <a class="btn btn-p" href="#contact">Parler de votre projet</a>
-    <a class="btn" href="#collection">Voir la collection</a>
-   </div>
-   <div class="portes">
-    <a href="#sculpteurs"><b>Vous êtes sculpteur</b><span>Fonte de vos œuvres en pièce unique ou en édition numérotée, avec un atelier pour reprendre vos cires.</span></a>
-    <a href="#collection"><b>Vous cherchez un bronze</b><span>242 modèles d'après Mène, Barye, Moreau ou Moigniez, avec les prix atelier 2026.</span></a>
-    <a href="#commandes"><b>Ville, armée, entreprise</b><span>Monuments jusqu'à 5 mètres, restaurations, trophées et médailles sur mesure.</span></a>
+    <span class="bel">ou appelez le <a href="tel:+33563752286">05&nbsp;63&nbsp;75&nbsp;22&nbsp;86</a></span>
    </div>
   </div>
   <figure class="coulee">
@@ -338,7 +335,7 @@ form{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
  <div class="w">
   <div class="haut">
    <div>
-    <h2>Cinq métiers sous un même toit</h2>
+    <h2>La fonderie est l'une des dernières en France à travailler à la cire perdue</h2>
     <p class="lead">Fondée en 1979, la Fonderie de Bronze Lauragaise est l'une des dernières en France à perpétuer la tradition des fondeurs d'art à la cire perdue « haut de gamme ». Installée dans le Tarn pour fournir des ornements aux fabricants de meubles, elle reproduit depuis les années 80 les bronzes des XVIIIe et XIXe siècles, puis s'est ouverte aux artistes contemporains.</p>
     <p class="lead">Elle détient le label Entreprise du Patrimoine Vivant, la marque de l'État pour les savoir-faire d'excellence.</p>
    </div>
@@ -365,7 +362,7 @@ form{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
 <section class="sculpteurs" id="sculpteurs">
  <div class="w">
   <div class="haut">
-   <h2>Votre œuvre, fondue avec vous</h2>
+   <h2>Nous fondons votre œuvre avec vous, de la cire à la patine</h2>
    <div>
     <p class="lead">Un atelier est mis à la disposition des artistes pour retravailler leurs cires. La ciselure et la patine sont des moments d'écoute avec l'équipe : c'est là que vous finalisez la pièce, au niveau de qualité que vous exigez.</p>
     <div class="tirages">
@@ -394,7 +391,7 @@ form{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
 <section class="collection" id="collection">
  <div class="w">
   <div class="col-tete">
-   <h2>242 bronzes d'après Mène, Barye, Moreau et soixante autres</h2>
+   <h2>Notre collection compte 242 bronzes d'après Mène, Barye, Moreau et d'autres</h2>
    <p class="lead">Des reproductions tirées de bronzes anciens des XVIIIe et XIXe siècles, obtenus auprès de clients et de marchands d'art pour prendre l'empreinte. Ajoutez les modèles qui vous intéressent à votre demande&nbsp;: la fonderie vous répond avec les délais et la patine.</p>
   </div>
   <div class="familles" role="group" aria-label="Familles">
@@ -424,7 +421,7 @@ form{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
 <section class="commandes" id="commandes">
  <div class="w">
   <div class="haut">
-   <h2>Monuments, commandes publiques et restaurations</h2>
+   <h2>Nous réalisons des monuments jusqu'à 5 mètres et restaurons les bronzes publics</h2>
    <p class="lead">Depuis plus de vingt ans, la fonderie étudie avec vous des sculptures jusqu'à 5 mètres de haut. L'impression 3D permet de partir d'une œuvre initiale de 30 à 70 cm. Elle restaure aussi des monuments publics ou privés.</p>
   </div>
   <div class="mosaique">
@@ -446,7 +443,7 @@ form{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
 <section class="trophees" id="trophees">
  <div class="w">
   <div class="haut">
-   <h2>Trophées et médailles sur mesure</h2>
+   <h2>Nous réalisons des trophées et des médailles sur mesure</h2>
    <p class="lead">Quel que soit votre domaine, la fonderie réalise la sculpture ou le trophée que vous souhaitez, et vous met en contact avec des artistes pour le créer.</p>
   </div>
   <div class="tr-corps">
@@ -479,7 +476,7 @@ form{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
 <section class="contact" id="contact">
  <div class="w grid">
   <div>
-   <h2>Parlons de votre bronze</h2>
+   <h2>Parlez-nous de votre projet de bronze</h2>
    <p class="lead">Une œuvre à fondre, un modèle de la collection, un monument ou une série de trophées : décrivez le projet, la fonderie vous rappelle.</p>
    <form id="form" novalidate>
     <div class="f"><label for="f-qui">Vous êtes</label>
