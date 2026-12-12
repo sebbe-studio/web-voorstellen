@@ -53,7 +53,7 @@ p{margin:0}
 .ouverture{padding:64px 0 0}
 .ouverture .cadre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:end}
 .ouv-texte{padding-bottom:74px}
-h1{font-size:clamp(2.5rem,4.4vw,4.05rem);line-height:1.04;letter-spacing:-.012em;max-width:15ch}
+h1{font-size:clamp(2.1rem,3.5vw,3.3rem);line-height:1.06;letter-spacing:-.012em;max-width:17ch;text-wrap:balance}
 .chapo{font-family:var(--serif);font-size:1.3rem;line-height:1.5;margin-top:26px;max-width:36ch;color:#3a332d}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:34px}
 .epv{margin-top:34px;font-size:14.5px;color:var(--plomb);max-width:40ch}
@@ -300,6 +300,8 @@ dialog#fiche::backdrop{background:rgba(20,16,13,.74)}
   .divisions{grid-template-columns:1fr 1fr}
   .m-champs{grid-template-columns:1fr}
 }
+.actions{align-items:center}
+.bel{font-size:16px}
 </style>
 </head>
 <body>
@@ -323,11 +325,11 @@ dialog#fiche::backdrop{background:rgba(20,16,13,.74)}
 <section class="ouverture" id="haut">
   <div class="cadre">
     <div class="ouv-texte">
-      <h1>Facteurs d'orgues à Bernin depuis 1976</h1>
+      <h1>Orgues Giroud construit et restaure des orgues à Bernin depuis 1976</h1>
       <p class="chapo">Construction, reconstruction, restauration et relevage de grandes orgues. De l'orgue de Lancelot Pascal (1518) au Monastier jusqu'aux grandes orgues de Notre-Dame de Paris, cinquante instruments sont présentés ici, chacun avec sa composition.</p>
       <div class="actions">
-        <a class="btn" href="#registre">Parcourir les instruments</a>
-        <a class="lien" href="#contact">Décrire votre orgue</a>
+        <a class="btn" href="#contact">Décrire votre orgue</a>
+        <span class="bel">ou appelez le <a class="lien" href="tel:+33476081497">04&nbsp;76&nbsp;08&nbsp;14&nbsp;97</a></span>
       </div>
       <p class="epv">Entreprise du Patrimoine Vivant depuis 2006. Membre du Groupement professionnel des facteurs d'orgues.</p>
     </div>
@@ -353,7 +355,7 @@ dialog#fiche::backdrop{background:rgba(20,16,13,.74)}
 <section class="console" id="registre" aria-labelledby="t-registre">
   <div class="cadre">
     <div class="c-tete">
-      <h2 id="t-registre">Cinquante instruments, jeu par jeu</h2>
+      <h2 id="t-registre">Cinquante orgues construits ou restaurés par l'atelier</h2>
       <p>Tirez un ou plusieurs registres pour filtrer la liste. Chaque fiche donne l'histoire de l'instrument, ses claviers et sa composition complète.</p>
     </div>
     <div class="jambage" role="group" aria-label="Filtrer les instruments">
@@ -382,7 +384,7 @@ dialog#fiche::backdrop{background:rgba(20,16,13,.74)}
 <section class="sec" id="notre-dame" aria-labelledby="t-nd">
   <div class="cadre">
     <div class="nd-tete">
-      <h2 id="t-nd">Notre-Dame de Paris, 1990–1992</h2>
+      <h2 id="t-nd">Notre part de la restauration des grandes orgues de Notre-Dame, de 1990 à 1992</h2>
       <div class="txt">
         <p>Les grandes orgues de Notre-Dame (5 claviers, 112 jeux) ont été restaurées pour le compte des Monuments historiques par un groupement de trois maisons : Boisseau-Cattiaux, Émeriau et Giroud. Voici, photo par photo, la part confiée à notre atelier.</p>
         <p>L'instrument a été inauguré du 6 au 13 décembre 1992 par ses titulaires, Olivier Latry, Philippe Lefebvre et Jean-Pierre Leguay.</p>
@@ -408,7 +410,7 @@ dialog#fiche::backdrop{background:rgba(20,16,13,.74)}
 <section class="sec metier" id="metier" aria-labelledby="t-metier">
   <div class="cadre">
     <div class="m-tete">
-      <h2 id="t-metier">Un métier qui en réunit quinze</h2>
+      <h2 id="t-metier">Chaque orgue passe par les mains de toute l'équipe</h2>
       <p>De la planche à dessin à l'accord des anches, chaque orgue passe par les mains de toute l'équipe. Ces photos ont été prises à l'atelier et sur nos chantiers.</p>
     </div>
     <div class="mur">
@@ -454,7 +456,7 @@ dialog#fiche::backdrop{background:rgba(20,16,13,.74)}
 
 <section class="sec salon" id="salon" aria-labelledby="t-salon">
   <div class="cadre">
-    <h2 id="t-salon">Un orgue d'étude ou de salon</h2>
+    <h2 id="t-salon">Nous construisons aussi un orgue d'étude ou de salon</h2>
     <div class="s-grille">
       <div>
         <div class="s-photos">
