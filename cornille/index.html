@@ -269,6 +269,23 @@ input:focus,textarea:focus{outline:3px solid var(--suie);outline-offset:1px}
   .barre-mobile a:first-child{background:var(--ardoise);color:var(--chaux)}
   .barre-mobile a:last-child{background:var(--tilleul);color:var(--suie)}
 }
+
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:2px}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:2px}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
 </style>
 </head>
 <body>
@@ -592,6 +609,21 @@ input:focus,textarea:focus{outline:3px solid var(--suie);outline-offset:1px}
   </div>
 </section>
 
+<!-- vragen -->
+<section class="vragen sec" id="vragen" aria-labelledby="vragen-kop">
+  <div class="bord">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop">Ce que les paroisses et les communes nous demandent</h2>
+      <div class="vragen-lijst">
+        <details><summary>Pouvez-vous refondre ou restaurer une cloche ancienne ?</summary><p>Oui. La fonderie refond les cloches anciennes et restaure les cloches historiques, comme à La Rochelle en 2025 : deux cloches historiques restaurées et trois cloches neuves.</p></details>
+        <details><summary>Qui installe la cloche ?</summary><p>Nos campanistes posent les cloches, les motorisent et les entretiennent. Ils installent et restaurent aussi les horloges d&#x27;édifices.</p></details>
+        <details><summary>Coulez-vous des cloches pour des particuliers ?</summary><p>Oui. La fonderie coule des cloches d&#x27;église et de propriétés privées, et des carillons.</p></details>
+        <details><summary>Comment la note de la cloche est-elle garantie ?</summary><p>Chaque cloche est accordée sur une note précise. Son profil est calculé sur ordinateur, et sa sonorité contrôlée à l&#x27;analyseur de spectre.</p></details>
+        <details><summary>Peut-on visiter la fonderie ?</summary><p>Oui, du 17 février au 7 novembre 2026, du mardi au samedi. La visite dure une heure sur place, dont 30 minutes guidées, en français, en anglais ou en allemand.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="sec devis" id="devis" aria-labelledby="t-devis">
   <div class="bord">
     <div class="sec-tete">
