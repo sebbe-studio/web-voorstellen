@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ferronnerie Picard Duboscq, ferronniers d’art à Gouville-sur-Mer (concept)</title>
+<meta name="description" content="Ferronnerie d’art, restauration de grilles et portails, sablage et métallisation, depuis 1968 à Gouville-sur-Mer dans la Manche. Particuliers et monuments historiques.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --zinc:#E8EBEA; --zinc2:#DCE1DF; --blanc:#FFFFFF; --fer:#1C2326; --ardoise:#545F64; --filet:rgba(28,35,38,.14);
+  --bordeaux:#6B1D2B; --bordeaux2:#53151F; --vert:#3B6863; --or:#C9A048;
+  --nuit:#1C2326; --nuit2:#263034; --nuit-txt:#E5E9E8; --nuit-gris:#A7B1B3;
+  --serif:'Bodoni Moda',Didot,'Bodoni 72',Georgia,serif; --sans:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --pad:clamp(20px,4vw,48px); --cadre:min(1240px,100% - 2*var(--pad));
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--zinc);color:var(--fer);font:400 17px/1.6 var(--sans);text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;text-wrap:balance;font-optical-sizing:auto}
+p{margin:0 0 1em} p:last-child{margin-bottom:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--vert);outline-offset:3px}
+.cadre{width:var(--cadre);margin-inline:auto}
+.saut{position:absolute;left:-9999px;top:0;background:var(--fer);color:#fff;padding:10px 16px;z-index:20}
+.saut:focus{left:12px;top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--bordeaux);color:#fff;
+  font:600 16px/1.2 var(--sans);text-decoration:none;border:0;border-radius:3px;cursor:pointer}
+.btn:hover{background:var(--bordeaux2)}
+h2{font-size:clamp(34px,4.2vw,58px);line-height:1.04;letter-spacing:-.01em}
+
+/* kop */
+.tete{background:var(--blanc)}
+.tete-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:78px}
+.logo img{height:52px;width:auto}
+.nav{display:flex;gap:clamp(16px,2.2vw,30px);font-weight:500;font-size:15.5px}
+.nav a{text-decoration:none;padding-block:10px}
+.nav a:hover{color:var(--bordeaux)}
+.tete-tel{font-weight:600;text-decoration:none;white-space:nowrap;padding-block:10px}
+.tete-tel:hover{color:var(--bordeaux)}
+@media (max-width:1000px){.nav{display:none}}
+@media (max-width:420px){.logo img{height:42px}}
+
+/* hero: tekst links, foto tot de rand rechts */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);align-items:stretch;
+  padding-left:max(var(--pad),(100% - 1240px)/2);min-height:min(80vh,720px)}
+.hero-txt{align-self:center;padding:clamp(40px,6vw,88px) clamp(28px,4.5vw,72px) clamp(40px,6vw,88px) 0}
+.hero h1{font-size:clamp(40px,4.6vw,70px);line-height:1.02;letter-spacing:-.015em;margin-bottom:24px}
+.hero-txt p{font-size:18.5px;max-width:31em}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:28px}
+.hero-actions .tel{font-weight:600;font-size:18px;text-decoration:none;padding-block:12px}
+.hero-actions .tel:hover{color:var(--bordeaux)}
+.hero-fig{margin:0;position:relative;min-height:100%}
+.hero-fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 50%}
+.hero-fig figcaption{position:absolute;left:0;bottom:0;font-size:14px;color:#fff;background:rgba(28,35,38,.72);padding:8px 14px}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;padding-left:0;min-height:0}
+  .hero-txt{padding:clamp(32px,8vw,56px) var(--pad) 36px}
+  .hero-fig img{position:static;aspect-ratio:4/3;height:auto}
+  .hero-fig figcaption{position:static;background:none;color:var(--ardoise);padding:10px var(--pad) 0}
+}
+
+/* chantiers */
+.chantiers{padding-block:clamp(72px,9vw,128px)}
+.ch-kop{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.ch-kop p{color:var(--ardoise);max-width:34em}
+.refs{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(14px,1.6vw,24px)}
+.ref{margin:0;min-width:0}
+.ref img{width:100%;object-fit:cover}
+.ref figcaption,.jacob figcaption{font-size:15.5px;color:var(--ardoise);padding-top:12px;max-width:40em}
+.ref figcaption strong,.jacob figcaption strong{display:block;font:500 21px/1.2 var(--serif);color:var(--fer);margin-bottom:4px}
+.ref-rouen{grid-column:span 7} .ref-rouen img{aspect-ratio:3/2}
+.ref-george{grid-column:span 5} .ref-george img{aspect-ratio:3/2;object-position:50% 40%}
+.ref-mereville{grid-column:span 5} .ref-mereville img{aspect-ratio:4/3}
+.ref-jacobins{grid-column:span 7} .ref-jacobins img{aspect-ratio:3/2;height:auto}
+.ref-stpaul{grid-column:span 6} .ref-stpaul img{aspect-ratio:3/2}
+.ref-dior{grid-column:span 3} .ref-dior img{aspect-ratio:3/4}
+.ref-guingamp{grid-column:span 3} .ref-guingamp img{aspect-ratio:3/4}
+.jacob{grid-column:1/-1;margin:0}
+.jacob-duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,1.6vw,24px)}
+.jacob-duo div{position:relative}
+.jacob-duo img{width:100%;aspect-ratio:1285/450;object-fit:cover}
+.jacob .tag{position:absolute;left:10px;top:10px;font-size:13.5px;font-weight:600;color:#fff;background:rgba(28,35,38,.78);padding:4px 9px;border-radius:3px}
+.aussi{margin-top:clamp(44px,5vw,64px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,64px)}
+.aussi h3{font-size:clamp(24px,2.2vw,30px);line-height:1.15}
+.aussi ul{margin:0;padding:0;list-style:none;columns:2;column-gap:clamp(24px,3vw,48px)}
+.aussi li{break-inside:avoid;margin-bottom:14px;color:var(--ardoise);font-size:16px}
+.aussi li strong{color:var(--fer);font-weight:600}
+@media (max-width:900px){
+  .ch-kop,.aussi{grid-template-columns:1fr}
+  .ref-rouen,.ref-george,.ref-mereville,.ref-jacobins,.ref-stpaul{grid-column:1/-1}
+  .ref-dior,.ref-guingamp{grid-column:span 6}
+}
+@media (max-width:620px){.aussi ul{columns:1} .jacob-duo{grid-template-columns:1fr}}
+
+/* méthode: foto blijft staan, stappen schuiven */
+.methode{background:var(--blanc);padding-block:clamp(72px,9vw,128px)}
+.meth-kop{max-width:46em;margin-bottom:clamp(32px,4vw,56px)}
+.meth-kop h2{margin-bottom:18px}
+.meth-kop p{color:var(--ardoise);font-size:18px}
+.meth-raster{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,88px);align-items:start}
+.scene{position:sticky;top:clamp(24px,8vh,80px);margin:0}
+.scene-cadre{position:relative;height:min(68vh,620px)}
+.scene img{position:absolute;left:0;top:0;max-width:100%;max-height:100%;width:auto;height:auto;opacity:0}
+.scene img.aan{opacity:1;transition:opacity .4s ease}
+.scene figcaption{font-size:14.5px;color:var(--ardoise);padding-top:12px;min-height:3em}
+.etapes{list-style:none;margin:0;padding:0}
+.etape{position:relative;padding:0 0 0 64px;min-height:52vh}
+.etape:last-child{min-height:64vh}
+.e-num{position:absolute;left:0;top:-6px;font:500 46px/1 var(--serif);color:var(--vert)}
+.etape h3{font-size:clamp(26px,2.4vw,32px);line-height:1.12;margin-bottom:12px}
+.etape p{color:var(--ardoise)}
+.e-foto{display:none;margin:18px 0 0}
+.e-foto figcaption{font-size:14px;color:var(--ardoise);padding-top:8px}
+.js .etape{opacity:.38;transition:opacity .35s ease}
+.js .etape.aan{opacity:1}
+@media (prefers-reduced-motion:reduce){.scene img,.js .etape{transition:none}}
+@media (max-width:900px){
+  .meth-raster{grid-template-columns:1fr}
+  .scene{display:none}
+  .etape,.js .etape{min-height:0;opacity:1;padding-bottom:40px}
+  .e-foto{display:block}
+}
+@media (max-width:480px){.etape{padding-left:46px} .e-num{font-size:38px}}
+
+/* métiers */
+.metiers{padding-block:clamp(72px,9vw,128px)}
+.metiers>.cadre>h2{max-width:14em;margin-bottom:clamp(32px,4vw,56px)}
+.met-duo{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,6vw,96px);align-items:start}
+.met-duo h3{font-size:clamp(26px,2.4vw,32px);line-height:1.12;margin-bottom:14px}
+.part>p{max-width:36em}
+.crea{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:12px;margin:26px 0 0}
+.crea figure{margin:0}
+.crea img{width:100%;height:clamp(220px,21vw,300px);object-fit:cover}
+.nw{white-space:nowrap}
+.crea figure:first-child img{object-position:30% 50%}
+.crea figcaption{font-size:14px;color:var(--ardoise);padding-top:8px}
+.pro{display:grid;gap:26px;margin-top:6px}
+.pro h4{font:600 17px/1.3 var(--sans);margin:0 0 6px}
+.pro p{color:var(--ardoise);font-size:16px}
+.pro-intro{margin-bottom:26px}
+@media (max-width:900px){.met-duo{grid-template-columns:1fr}}
+@media (max-width:520px){.crea{grid-template-columns:1fr 1fr} .crea figure:first-child{grid-column:1/-1} .crea img{height:auto;aspect-ratio:4/5} .crea figure:first-child img{aspect-ratio:4/3}}
+
+/* famille */
+.famille{background:var(--nuit);color:var(--nuit-txt);padding-block:clamp(72px,9vw,128px)}
+.fam-raster{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,6vw,96px);align-items:start}
+.famille h2{margin-bottom:24px}
+.fam-txt>p{max-width:35em}
+.dates{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px 32px}
+.dates li{display:grid;gap:4px;font-size:15.5px;color:var(--nuit-gris)}
+.dates .an{font:500 34px/1 var(--serif);color:var(--or)}
+.fam-fig{margin:0}
+.fam-fig img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.fam-fig figcaption{font-size:14px;color:var(--nuit-gris);padding-top:10px}
+.visite{margin-top:28px;padding:20px 22px;background:var(--nuit2);border-radius:3px}
+.visite a{color:#fff;font-weight:600}
+@media (max-width:900px){.fam-raster{grid-template-columns:1fr} .fam-fig img{aspect-ratio:4/3}}
+
+/* contact */
+.contact{padding-block:clamp(72px,9vw,128px)}
+.ct-raster{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,6vw,96px)}
+.contact h2{margin-bottom:14px}
+.ct-intro{color:var(--ardoise);max-width:34em;margin-bottom:28px}
+form{display:grid;gap:18px}
+fieldset{border:0;margin:0;padding:0}
+legend,label{font-weight:600;font-size:15px;display:block;margin-bottom:6px}
+.radios{display:flex;flex-wrap:wrap;gap:8px 22px}
+.radios label{font-weight:400;font-size:16.5px;display:flex;align-items:center;gap:8px;margin:0;min-height:44px;cursor:pointer}
+.radios input{width:20px;height:20px;accent-color:var(--bordeaux);margin:0}
+input[type=text],input[type=tel],input[type=email],select,textarea{width:100%;font:400 16.5px/1.4 var(--sans);color:var(--fer);
+  background:var(--blanc);border:1px solid #B9C1C0;border-radius:3px;padding:12px 14px;min-height:50px}
+textarea{min-height:130px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--vert);outline-offset:1px;border-color:var(--fer)}
+[aria-invalid="true"]{border-color:var(--bordeaux)!important}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.erreur{color:var(--bordeaux);font-weight:600;margin:0}
+.merci{font:500 24px/1.35 var(--serif);max-width:28em;padding:28px;background:var(--blanc)}
+.ct-aside h3{font-family:var(--sans);font-size:14px;font-weight:600;color:var(--ardoise);margin:0 0 4px}
+.ct-aside p{margin:0 0 24px}
+.ct-aside .gros{font:500 30px/1.2 var(--serif);text-decoration:none}
+.ct-aside .gros:hover{color:var(--bordeaux)}
+.ct-aside a{word-break:break-word}
+@media (max-width:860px){.ct-raster{grid-template-columns:1fr}}
+@media (max-width:520px){.duo{grid-template-columns:1fr}}
+
+.pied{background:var(--fer);color:var(--nuit-gris);font-size:14.5px;padding-block:34px}
+.pied-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px}
+.pied strong{color:var(--nuit-txt);font-weight:600}
+.pied p{margin:0}
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:3px}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:3px}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
+</style>
+</head>
+<body>
+<a class="saut" href="#main">Aller au contenu</a>
+<header class="tete">
+  <div class="cadre tete-in">
+    <a class="logo" href="#main" aria-label="Ferronnerie Picard Duboscq, accueil"><img src="img/logo.webp" width="441" height="113" alt="Ferronnerie Picard Duboscq" fetchpriority="high"></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#chantiers">Chantiers</a>
+      <a href="#methode">Restauration</a>
+      <a href="#metiers">Nos métiers</a>
+      <a href="#famille">L’entreprise</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="tete-tel" href="tel:+33233170225">02 33 17 02 25</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h-titre">
+  <div class="hero-txt">
+    <h1 id="h-titre">Ferronniers d’art à <span class="nw">Gouville-sur-Mer</span>, dans la Manche</h1>
+    <p>Grilles, portails, garde-corps et mains courantes, créés sur mesure, restaurés ou copiés à l’ancien. Depuis 1968, nos compagnons travaillent pour les particuliers comme sur des monuments historiques, dans la Manche, le Grand Ouest et en Île-de-France.</p>
+    <p class="hero-actions"><a class="btn" href="#contact">Demander un devis</a><a class="tel" href="tel:+33233170225">02 33 17 02 25</a></p>
+  </div>
+  <figure class="hero-fig">
+    <img src="img/hero-1250.webp" srcset="img/hero-800.webp 800w, img/hero-1250.webp 1250w" sizes="(max-width:900px) 100vw, 60vw" width="1250" height="654" alt="Grilles d’honneur du parc de Bagatelle, vert d’eau et dorées, devant un pavillon à dôme" fetchpriority="high">
+    <figcaption>Les grilles d’honneur du parc de Bagatelle, à Paris, restaurées par nos équipes.</figcaption>
+  </figure>
+</section>
+
+<section class="chantiers" id="chantiers" aria-labelledby="ch-titre">
+  <div class="cadre">
+    <div class="ch-kop">
+      <h2 id="ch-titre">Quelques chantiers, de Rouen à Paris</h2>
+      <p>Cathédrales, églises, immeubles haussmanniens, monuments classés : voici une partie des ouvrages que nos ferronniers ont restaurés ou créés.</p>
+    </div>
+    <div class="refs">
+      <figure class="ref ref-rouen">
+        <img src="img/r-rouen.webp" width="845" height="583" alt="Barrière de communion en fer forgé et main courante en laiton devant l’autel de la cathédrale de Rouen" loading="lazy" decoding="async">
+        <figcaption><strong>Cathédrale de Rouen</strong> Aménagement du chœur liturgique : barrières de communion créées à l’identique des existantes, grilles restaurées et main courante en laiton.</figcaption>
+      </figure>
+      <figure class="ref ref-george">
+        <img src="img/r-george.webp" width="1000" height="624" alt="Façade haussmannienne avenue George V avec ses garde-corps en fer forgé" loading="lazy" decoding="async">
+        <figcaption><strong>16-18 avenue George V, Paris</strong> Réhabilitation d’un immeuble de bureaux : révision et création de garde-corps.</figcaption>
+      </figure>
+      <figure class="ref ref-mereville">
+        <img src="img/r-mereville.webp" width="932" height="582" alt="Le pont aux boules d’or soulevé par une grue au-dessus de l’eau, dans le domaine de Méréville" loading="lazy" decoding="async">
+        <figcaption><strong>Pont aux boules d’or, Méréville</strong> Pont métallique du XIXe siècle classé monument historique, 6,5 tonnes, soulevé à la grue en 2019 puis restauré dans nos ateliers.</figcaption>
+      </figure>
+      <figure class="ref ref-jacobins">
+        <img src="img/r-jacobins.webp" width="1000" height="626" alt="Cloître du couvent des Jacobins à Rennes pendant les travaux" loading="lazy" decoding="async">
+        <figcaption><strong>Couvent des Jacobins, Rennes</strong> Restauration du couvent : création de baies métalliques.</figcaption>
+      </figure>
+      <figure class="ref ref-stpaul">
+        <img src="img/r-stpaul.webp" width="940" height="460" alt="Main courante en fer forgé le long des marches en pierre de l’église Saint-Paul-Saint-Louis" loading="lazy" decoding="async">
+        <figcaption><strong>Église Saint-Paul-Saint-Louis, Paris</strong> Travaux de ferronnerie pour la restauration de l’église.</figcaption>
+      </figure>
+      <figure class="ref ref-dior">
+        <img src="img/r-dior.webp" width="877" height="1000" alt="Façade de l’ensemble immobilier Dior, avenue Montaigne, avec ses balcons en fer forgé" loading="lazy" decoding="async">
+        <figcaption><strong>30-32 avenue Montaigne, Paris</strong> Restructuration de l’ensemble immobilier Dior : révision et création de garde-corps, sablage et finition peinture.</figcaption>
+      </figure>
+      <figure class="ref ref-guingamp">
+        <img src="img/r-guingamp.webp" width="561" height="775" alt="Garde-corps en maille métallique dans l’ancienne prison de Guingamp" loading="lazy" decoding="async">
+        <figcaption><strong>Ancienne prison, Guingamp</strong> Réhabilitation de l’ancienne prison : pose de garde-corps en maille.</figcaption>
+      </figure>
+      <figure class="jacob">
+        <div class="jacob-duo">
+          <div><img src="img/r-jacob-av.webp" width="1000" height="348" alt="Façade sur cour au 45 rue Jacob avant travaux, appuis de croisées anciens" loading="lazy" decoding="async"><span class="tag" aria-hidden="true">Avant</span></div>
+          <div><img src="img/r-jacob-ap.webp" width="1000" height="356" alt="Façade sur cour au 45 rue Jacob après travaux, appuis de croisées et grilles refaits" loading="lazy" decoding="async"><span class="tag" aria-hidden="true">Après</span></div>
+        </div>
+        <figcaption><strong>45 rue Jacob, Paris</strong> Ravalement des façades sur cour : révision et création des appuis de croisées et des grilles de défense.</figcaption>
+      </figure>
+    </div>
+    <div class="aussi">
+      <h3>Et aussi</h3>
+      <ul><li><strong>Château de Maisons-Laffitte</strong>, restauration et création des grilles et du portail en fer forgé, pour le réaménagement du parc</li><li><strong>Théâtre à l’italienne de Cherbourg-en-Cotentin</strong>, restauration et création de garde-corps et d’un balcon en fer forgé</li><li><strong>Hôtel de Rohan, Paris</strong>, création de garde-corps en fer forgé</li><li><strong>Domaine national de la Malmaison</strong>, entretien des grilles de défense et des portails des murs de clôture</li><li><strong>Bâtiment Meulières, Roland-Garros</strong>, réhabilitation du bâtiment</li><li><strong>Aigle-lutrin du XVIIIe siècle</strong>, restauration d’un objet classé monument historique</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="methode" id="methode" aria-labelledby="meth-titre">
+  <div class="cadre">
+    <div class="meth-kop">
+      <h2 id="meth-titre">Restaurer une grille ancienne, étape par étape</h2>
+      <p>L’exemple des grilles et des portails du parc de Bagatelle, à Paris : nous les avons restaurés et nous avons refait les pièces manquantes dans nos ateliers de Gouville-sur-Mer.</p>
+    </div>
+    <div class="meth-raster">
+      <figure class="scene" aria-hidden="true">
+        <div class="scene-cadre"><img src="img/p1-etat.webp" width="750" height="635" alt="Grilles anciennes rouillées stockées à l’atelier avant restauration" class="aan" loading="lazy" decoding="async" data-i="0"><img src="img/p2-cabine.webp" width="736" height="542" alt="Sableur en tenue de protection dans la cabine de sablage" loading="lazy" decoding="async" data-i="1"><img src="img/p3-nu.webp" width="585" height="777" alt="Grille en fer forgé mise à nu après micro-sablage" loading="lazy" decoding="async" data-i="2"><img src="img/p4-feuilles.webp" width="900" height="644" alt="Feuilles d’acanthe en métal recréées, posées à côté de la grille" loading="lazy" decoding="async" data-i="3"><img src="img/p5-portail.webp" width="679" height="751" alt="Portail d’honneur du parc de Bagatelle, vert d’eau et doré, après restauration" loading="lazy" decoding="async" data-i="4"></div>
+        <figcaption id="scene-leg">Bagatelle : stockage et état sanitaire des grilles.</figcaption>
+      </figure>
+      <ol class="etapes">
+        <li class="etape" data-i="0">
+          <span class="e-num" aria-hidden="true">1</span>
+          <h3>Dépose et état sanitaire</h3>
+          <p>Les éléments arrivent à l’atelier. Nous les stockons et relevons leur état, pièce par pièce : ce qui se restaure, ce qui manque, ce qui doit être refait.</p>
+          <figure class="e-foto"><img src="img/p1-etat.webp" width="750" height="635" alt="Grilles anciennes rouillées stockées à l’atelier avant restauration" loading="lazy" decoding="async"><figcaption>Bagatelle : stockage et état sanitaire des grilles.</figcaption></figure>
+        </li>
+        <li class="etape" data-i="1">
+          <span class="e-num" aria-hidden="true">2</span>
+          <h3>Sablage en cabine</h3>
+          <p>Dans notre cabine de Gouville-sur-Mer, du sable de quartz ou des microbilles projetés à haute pression retirent rouille, oxydation, écailles et pollution. Le métal retrouve son état pur.</p>
+          <figure class="e-foto"><img src="img/p2-cabine.webp" width="736" height="542" alt="Sableur en tenue de protection dans la cabine de sablage" loading="lazy" decoding="async"><figcaption>Confinement dans la cabine et protections individuelles.</figcaption></figure>
+        </li>
+        <li class="etape" data-i="2">
+          <span class="e-num" aria-hidden="true">3</span>
+          <h3>Métallisation</h3>
+          <p>Sur le métal mis à nu, nous projetons du zinc fondu ou un alliage zinc-aluminium, à l’arc électrique ou au pistolet à flamme. Cette couche protège l’acier et la fonte de la corrosion, et reçoit ensuite la peinture.</p>
+          <figure class="e-foto"><img src="img/p3-nu.webp" width="585" height="777" alt="Grille en fer forgé mise à nu après micro-sablage" loading="lazy" decoding="async"><figcaption>Bagatelle : une grille après micro-sablage.</figcaption></figure>
+        </li>
+        <li class="etape" data-i="3">
+          <span class="e-num" aria-hidden="true">4</span>
+          <h3>Pièces manquantes</h3>
+          <p>Feuilles, épis, volutes : ce qui a disparu est forgé à nouveau dans nos ateliers, d’après les éléments d’origine.</p>
+          <figure class="e-foto"><img src="img/p4-feuilles.webp" width="900" height="644" alt="Feuilles d’acanthe en métal recréées, posées à côté de la grille" loading="lazy" decoding="async"><figcaption>Bagatelle : détails et feuilles recréés pour les grilles d’honneur.</figcaption></figure>
+        </li>
+        <li class="etape" data-i="4">
+          <span class="e-num" aria-hidden="true">5</span>
+          <h3>Finition, dorure et repose</h3>
+          <p>Peinture de finition, dorure quand l’ouvrage en porte, puis repose sur le site.</p>
+          <figure class="e-foto"><img src="img/p5-portail.webp" width="679" height="751" alt="Portail d’honneur du parc de Bagatelle, vert d’eau et doré, après restauration" loading="lazy" decoding="async"><figcaption>Le portail d’honneur du parc de Bagatelle, restauré.</figcaption></figure>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="metiers" id="metiers" aria-labelledby="met-titre">
+  <div class="cadre">
+    <h2 id="met-titre">Pour votre maison comme pour un monument</h2>
+    <div class="met-duo">
+      <div class="part">
+        <h3>Chez les particuliers</h3>
+        <p>Grilles, portails, garde-corps, rampes et mains courantes, mais aussi menuiseries et structures métalliques : nous dessinons chaque pièce selon le style de votre maison et la nature de l’ouvrage, puis nous la forgeons dans nos ateliers. De l’esquisse à la fabrication, vous gardez un seul interlocuteur.</p>
+        <div class="crea"><figure><img src="img/c-veranda.webp" width="1000" height="750" alt="Véranda vitrée à structure métallique surmontée d’un balcon en fer forgé, sur une maison en pierre" loading="lazy" decoding="async"><figcaption>Véranda et balcon en fer forgé</figcaption></figure><figure><img src="img/c-kiosque.webp" width="968" height="782" alt="Kiosque de jardin en fer forgé couvert de végétation" loading="lazy" decoding="async"><figcaption>Kiosque de jardin</figcaption></figure><figure><img src="img/c-fenetre.webp" width="641" height="855" alt="Grille de fenêtre en fer forgé aux motifs de feuillages, ouverte sur un jardin" loading="lazy" decoding="async"><figcaption>Grille de fenêtre</figcaption></figure></div>
+      </div>
+      <div>
+        <h3>Pour les architectes, les entreprises et les collectivités</h3>
+        <p class="pro-intro">Nous travaillons dans les règles de l’art, sur le chantier comme dans nos ateliers.</p>
+        <div class="pro"><div><h4>Restauration et copies d’ancien</h4><p>Nos ferronniers et soudeurs travaillent sur des ouvrages classés monuments historiques, avec les techniques anciennes : restauration, pièces manquantes forgées à l’identique, copies.</p></div><div><h4>Sablage</h4><p>Rouille, oxydation, écailles, pollution : le sablage en cabine décape chaque pièce, en métal ou dans une autre matière, des grilles aux meubles.</p></div><div><h4>Métallisation</h4><p>Zinc ou zinc-aluminium projeté après sablage : une protection durable de l’acier et de la fonte contre la corrosion, qui reçoit ensuite la peinture.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="famille" id="famille" aria-labelledby="fam-titre">
+  <div class="cadre fam-raster">
+    <div class="fam-txt">
+      <h2 id="fam-titre">Une ferronnerie familiale depuis 1968</h2>
+      <p>Pierre Picard a transmis son savoir-faire à son gendre, Thierry Duboscq, ferronnier lui aussi. Les enfants de Thierry, Mathilde Duboscq, chargée d’affaires, et David Duboscq, chef d’atelier et ferronnier, forment aujourd’hui la troisième génération.</p>
+      <p>Notre équipe de 23 personnes dessine, forge, répare et cisèle chaque ouvrage de ses propres mains, et forme chaque année de nouveaux apprentis.</p>
+      <ol class="dates"><li><span class="an">1968</span><span>Pierre Picard débute comme artisan ferronnier d’art, à Gouville-sur-Mer.</span></li><li><span class="an">1969</span><span>Il fonde son entreprise.</span></li><li><span class="an">1988</span><span>La société américaine Ironware fait connaître ses créations aux États-Unis.</span></li><li><span class="an">1989</span><span>L’entreprise devient une SARL.</span></li><li><span class="an">2009</span><span>Elle prend le nom de Ferronnerie Picard Duboscq.</span></li><li><span class="an">2015</span><span>1er prix régional Stars &amp; Métiers.</span></li><li><span class="an">2021</span><span>Label Entreprise du Patrimoine Vivant.</span></li></ol>
+    </div>
+    <div>
+      <figure class="fam-fig">
+        <img src="img/a-pont.webp" width="722" height="900" alt="Structure du pont aux boules d’or posée sur des tréteaux dans l’atelier" loading="lazy" decoding="async">
+        <figcaption>Le pont aux boules d’or de Méréville, en restauration dans nos ateliers.</figcaption>
+      </figure>
+      <p class="visite">La visite de nos ateliers est possible sur rendez-vous. <a href="tel:+33233170225">02 33 17 02 25</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- vragen -->
+<section class="vragen" id="vragen" aria-labelledby="vragen-kop">
+  <div class="cadre">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop">Les questions qu’on nous pose avant un devis</h2>
+      <div class="vragen-lijst">
+        <details><summary>Vous déplacez-vous jusque chez moi ?</summary><p>Nous travaillons depuis nos ateliers de Gouville-sur-Mer et nous nous déplaçons chez nos clients de la Manche, du Grand Ouest et d’Île-de-France.</p></details>
+        <details><summary>Travaillez-vous pour les particuliers ?</summary><p>Oui. Nous travaillons et nous nous déplaçons chez les particuliers comme chez les professionnels : grilles, portails, garde-corps, rampes, mains courantes, menuiseries et structures métalliques sur mesure.</p></details>
+        <details><summary>Pouvez-vous refaire une pièce ancienne à l’identique ?</summary><p>Oui. Restauration et copies d’ancien font partie de notre métier : nos compagnons ferronniers et soudeurs maîtrisent les techniques anciennes et refont les pièces manquantes d’après les éléments d’origine, comme pour les grilles du parc de Bagatelle.</p></details>
+        <details><summary>À quoi sert la métallisation ?</summary><p>Après le sablage, nous projetons du zinc fondu ou un alliage zinc-aluminium sur le métal. Cette couche protège durablement l’acier et la fonte de la corrosion, et elle n’empêche pas de peindre ensuite.</p></details>
+        <details><summary>Puis-je vous apporter une pièce à sabler ?</summary><p>Oui. Nous prenons en charge dans nos ateliers de Gouville-sur-Mer vos pièces en métal ou dans une autre matière, pour les nettoyer et les décaper dans notre cabine de sablage.</p></details>
+        <details><summary>Peut-on visiter vos ateliers ?</summary><p>Oui, sur rendez-vous. Appelez-nous au 02 33 17 02 25 pour convenir d’un moment.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="contact" id="contact" aria-labelledby="ct-titre">
+  <div class="cadre ct-raster">
+    <div>
+      <h2 id="ct-titre">Demander un devis</h2>
+      <p class="ct-intro">Décrivez votre projet : une création, une restauration, du sablage ou de la métallisation. Nous vous recontactons pour en parler.</p>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>Vous êtes</legend>
+          <div class="radios">
+            <label><input type="radio" name="qui" value="particulier"> un particulier</label>
+            <label><input type="radio" name="qui" value="professionnel"> un architecte ou une entreprise</label>
+            <label><input type="radio" name="qui" value="collectivite"> une collectivité</label>
+          </div>
+        </fieldset>
+        <div class="duo">
+          <div><label for="c-lieu">Commune du chantier</label><input type="text" id="c-lieu" name="lieu" autocomplete="address-level2"></div>
+          <div><label for="c-proj">Type de projet</label>
+            <select id="c-proj" name="projet"><option value="">Je ne sais pas encore</option><option>Création sur mesure</option><option>Restauration</option><option>Sablage</option><option>Métallisation</option></select></div>
+        </div>
+        <div><label for="c-msg">Votre projet</label><textarea id="c-msg" name="msg"></textarea></div>
+        <div class="duo">
+          <div><label for="c-nom">Votre nom</label><input type="text" id="c-nom" name="nom" autocomplete="name"></div>
+          <div><label for="c-tel">Téléphone</label><input type="tel" id="c-tel" name="tel" autocomplete="tel"></div>
+        </div>
+        <div><label for="c-mail">E-mail</label><input type="email" id="c-mail" name="mail" autocomplete="email"></div>
+        <p class="erreur" id="erreur" role="alert" hidden></p>
+        <div><button class="btn" type="submit">Envoyer la demande</button></div>
+      </form>
+      <p class="merci" id="merci" tabindex="-1" hidden></p>
+    </div>
+    <aside class="ct-aside" aria-label="Coordonnées">
+      <h3>Par téléphone</h3>
+      <p><a class="gros" href="tel:+33233170225">02 33 17 02 25</a><br>Du lundi au jeudi, de 8 h 30 à 12 h 30 et de 13 h 30 à 17 h ; le vendredi jusqu’à 16 h</p>
+      <h3>Par e-mail</h3>
+      <p><a href="mailto:contact@ferronneriepicardduboscq.fr">contact@ferronneriepicardduboscq.fr</a></p>
+      <h3>À l’atelier</h3>
+      <p>ZA du Pallis, route de Coutances<br>1 rue Pierre Hacquebecq<br>50560 Gouville-sur-Mer</p>
+      <h3>Où nous intervenons</h3>
+      <p>La Manche, le Grand Ouest et l’Île-de-France.</p>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="cadre pied-in">
+    <p><strong>Ferronnerie Picard Duboscq</strong>, ferronnerie d’art, sablage et métallisation à Gouville-sur-Mer (Manche). Photos : Ferronnerie Picard Duboscq.</p>
+    <p>Concept de site sur mesure pour Ferronnerie Picard Duboscq, par Sebbe.</p>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+
+/* méthode: de foto volgt de stap die in het midden van het scherm staat */
+const LEG = ["Bagatelle : stockage et état sanitaire des grilles.", "Confinement dans la cabine et protections individuelles.", "Bagatelle : une grille après micro-sablage.", "Bagatelle : détails et feuilles recréés pour les grilles d’honneur.", "Le portail d’honneur du parc de Bagatelle, restauré."];
+const stappen = $$('.etape'), fotos = $$('.scene img'), leg = $('#scene-leg');
+let actief = 0;
+function zetStap(i) {
+  if (i === actief) return; actief = i;
+  stappen.forEach((s, j) => s.classList.toggle('aan', j === i));
+  fotos.forEach((f, j) => { f.classList.toggle('aan', j === i); if (Math.abs(j - i) <= 1) f.loading = 'eager'; });
+  leg.textContent = LEG[i];
+}
+stappen[0].classList.add('aan');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) zetStap(+x.target.dataset.i); }),
+    { rootMargin: '-45% 0px -50% 0px' });
+  stappen.forEach(s => io.observe(s));
+}
+
+/* formulier */
+const form = $('#form'), err = $('#erreur');
+form.addEventListener('submit', ev => {
+  ev.preventDefault();
+  const manque = [], qui = form.querySelector('input[name=qui]:checked');
+  $$('#form [aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
+  if (!qui) manque.push('qui vous êtes');
+  [['#c-msg', 'votre projet'], ['#c-nom', 'votre nom'], ['#c-mail', 'votre e-mail']].forEach(([s, n]) => {
+    const el = $(s); const ok = s === '#c-mail' ? /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()) : el.value.trim();
+    if (!ok) { manque.push(n); el.setAttribute('aria-invalid', 'true'); }
+  });
+  if (manque.length) {
+    err.hidden = false; err.textContent = 'Il manque : ' + manque.join(', ') + '.';
+    (qui ? form.querySelector('[aria-invalid="true"]') : form.querySelector('input[name=qui]')).focus(); return;
+  }
+  err.hidden = true;
+  const m = $('#merci');
+  m.textContent = 'Merci, ' + $('#c-nom').value.trim() + '. Votre demande est prête. Sur le vrai site, elle arrive directement chez Ferronnerie Picard Duboscq, qui vous recontacte.';
+  form.hidden = true; m.hidden = false; m.focus();
+});
+</script>
+</body>
+</html>
