@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Orgues Giroud Successeurs, facteurs d'orgues à Bernin (concept)</title>
+<meta name="description" content="Construction, reconstruction, restauration et relevage de grandes orgues à Bernin (Isère) depuis 1976. Cinquante instruments présentés avec leur composition.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,600;0,700;1,400&family=Spectral+SC:wght@500&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --etain:#E3E4DE; --etain2:#D6D8D0; --porcelaine:#F8F7F2; --ebene:#211C18; --ebene2:#2D2520; --jambage:#3B2E24;
+  --chene:#8A6640; --laiton:#C29A5B; --anche:#B2302A; --plomb:#575B58; --filet:rgba(33,28,24,.17);
+  --serif:'Spectral',Georgia,'Times New Roman',serif; --sc:'Spectral SC','Spectral',Georgia,serif;
+  --sans:'Libre Franklin',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--etain);color:var(--ebene);font-family:var(--sans);font-size:17px;line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+sup{font-size:.7em;line-height:0}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;margin:0}
+p{margin:0}
+.cadre{max-width:1240px;margin:0 auto;padding:0 32px}
+.saut{position:absolute;left:-9999px;top:0;background:var(--ebene);color:var(--porcelaine);padding:10px 16px;z-index:50}
+.saut:focus{left:12px;top:12px}
+:focus-visible{outline:3px solid var(--chene);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ebene);color:var(--porcelaine);text-decoration:none;font:700 16px/1.2 var(--sans);padding:14px 22px;border-radius:3px;border:0;cursor:pointer}
+.btn:hover{background:#3a2f27}
+.btn.clair{background:var(--porcelaine);color:var(--ebene)}
+.btn.clair:hover{background:#fff}
+.lien{font-weight:700;text-underline-offset:4px;text-decoration-thickness:1px}
+.lien:hover{text-decoration-thickness:2px}
+
+/* en-tête */
+.bandeau{position:sticky;top:0;z-index:20;background:rgba(227,228,222,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--filet)}
+.bandeau .cadre{display:flex;align-items:center;gap:28px;min-height:72px}
+.marque{display:flex;flex-direction:column;text-decoration:none;line-height:1.05;margin-right:auto}
+.marque b{font:600 23px/1 var(--serif);letter-spacing:.01em}
+.marque i{font:italic 400 15px/1.2 var(--serif);color:var(--plomb);margin-top:3px}
+.nav{display:flex;gap:24px;align-items:center}
+.nav a{text-decoration:none;font-size:15.5px}
+.nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.nav .btn{padding:11px 18px;font-size:15px}
+.nav .btn:hover{text-decoration:none}
+.menu-btn{display:none;background:none;border:1px solid var(--ebene);border-radius:3px;font:700 15px var(--sans);padding:9px 14px;cursor:pointer;color:var(--ebene)}
+
+/* ouverture */
+.ouverture{padding:64px 0 0}
+.ouverture .cadre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:end}
+.ouv-texte{padding-bottom:74px}
+h1{font-size:clamp(2.5rem,4.4vw,4.05rem);line-height:1.04;letter-spacing:-.012em;max-width:15ch}
+.chapo{font-family:var(--serif);font-size:1.3rem;line-height:1.5;margin-top:26px;max-width:36ch;color:#3a332d}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:34px}
+.epv{margin-top:34px;font-size:14.5px;color:var(--plomb);max-width:40ch}
+.facade{margin:0;position:relative}
+.tuyaux{display:flex;align-items:flex-end;justify-content:center;gap:12px;padding:0 10px;border-bottom:12px solid var(--chene);position:relative}
+.tuyaux::after{content:"";position:absolute;left:0;right:0;bottom:-16px;height:4px;background:var(--ebene)}
+.tour{display:block;position:relative;flex:0 0 auto;width:var(--w);height:var(--h);background:var(--ebene);border-top:9px solid var(--ebene);box-shadow:0 -1px 0 0 var(--ebene)}
+.tour img{width:100%;height:100%;object-fit:cover;transition:filter .2s}
+.tour:hover img{filter:brightness(1.08)}
+.tour .leg{position:absolute;top:calc(100% + 30px);left:-6px;right:-6px;font-size:13.5px;line-height:1.3;color:var(--plomb);text-align:center}
+.tour .leg b{display:block;font:500 16px/1.2 var(--serif);color:var(--ebene)}
+.t1,.t5{--w:116px;--h:300px}.t2,.t4{--w:138px;--h:388px}.t3{--w:166px;--h:472px}
+.facade-leg{display:none}
+.inaugures{padding:116px 0 64px}
+.inaugures p{font:italic 400 clamp(1.35rem,2.2vw,1.75rem)/1.45 var(--serif);max-width:52ch;color:#3a332d}
+
+/* console / registre */
+.console{background:var(--ebene);color:var(--porcelaine);padding:84px 0 96px}
+.console h2{font-size:clamp(2.1rem,3.4vw,3.1rem);line-height:1.08;max-width:18ch}
+.c-tete{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end}
+.c-tete p{color:#d9d3c6;max-width:46ch}
+.jambage{margin-top:44px;background:var(--jambage);border-radius:6px;padding:26px 26px 20px;box-shadow:inset 0 2px 0 rgba(255,255,255,.06),inset 0 -3px 0 rgba(0,0,0,.35);display:flex;flex-wrap:wrap;gap:18px 14px;align-items:flex-start}
+.jambage .sep{width:1px;align-self:stretch;background:rgba(248,247,242,.16);margin:0 10px}
+.tirant{appearance:none;background:none;border:0;padding:8px 6px 4px;color:inherit;display:grid;justify-items:center;gap:14px;cursor:pointer;font:inherit;width:126px}
+.pommeau{width:104px;height:104px;border-radius:50%;display:grid;place-items:center;text-align:center;padding:10px;
+  background:radial-gradient(circle at 36% 30%,#fff 0,var(--porcelaine) 42%,#e2dfd3 100%);color:var(--ebene);
+  font:500 12.5px/1.12 var(--sc);box-shadow:0 0 0 6px #5a4636,0 0 0 8px #17120e,0 5px 0 8px #120e0b;transition:transform .18s ease,box-shadow .18s ease}
+.tirant:hover .pommeau{box-shadow:0 0 0 6px #6e5743,0 0 0 8px #17120e,0 5px 0 8px #120e0b}
+.tirant[aria-pressed="true"] .pommeau{transform:translateY(-3px) scale(1.07);box-shadow:0 0 0 6px var(--laiton),0 0 0 8px #17120e,0 16px 20px 6px rgba(0,0,0,.55)}
+.tirant .nb{font-size:14px;color:#b9b1a2}
+.tirant[aria-pressed="true"] .nb{color:var(--porcelaine);font-weight:700}
+.tirant:focus-visible{outline:none}
+.tirant:focus-visible .pommeau{outline:3px solid var(--laiton);outline-offset:10px}
+.outils{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:end;margin-top:30px}
+.champ{display:grid;gap:6px;font-size:14.5px}
+.console .champ{color:#d9d3c6}
+.champ input,.champ select,.champ textarea{font:16px/1.4 var(--sans);padding:11px 13px;border-radius:3px;border:1px solid rgba(33,28,24,.35);background:var(--porcelaine);color:var(--ebene);width:100%}
+.recherche{flex:1 1 320px}
+.tri{flex:0 0 230px}
+.compte{margin-left:auto;font-family:var(--serif);font-size:1.15rem;color:#d9d3c6;padding-bottom:9px}
+.liste{list-style:none;margin:26px 0 0;padding:0;border-bottom:1px solid rgba(248,247,242,.14)}
+.ligne{display:grid;grid-template-columns:64px 104px minmax(0,1.25fr) minmax(0,1.45fr) 170px;grid-template-areas:"vign annee lieu orgue jeux";gap:22px;align-items:center;width:100%;text-align:left;padding:12px 10px;border:0;border-top:1px solid rgba(248,247,242,.14);background:none;color:inherit;font:inherit;cursor:pointer}
+.ligne:hover{background:rgba(248,247,242,.06)}
+.ligne:focus-visible{outline:3px solid var(--laiton);outline-offset:-3px}
+.l-vign{grid-area:vign;width:64px;height:80px;background:var(--ebene2);overflow:hidden}
+.l-vign img{width:100%;height:100%;object-fit:cover}
+.l-vign:empty{display:grid;place-items:center}
+.l-vign:empty::after{content:"";width:22px;height:22px;border-radius:50%;background:var(--porcelaine);box-shadow:0 0 0 4px #5a4636}
+.plus{margin-top:22px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.plus[hidden]{display:none}
+.l-annee{grid-area:annee;font:400 1.55rem/1 var(--serif);font-variant-numeric:lining-nums tabular-nums}
+.l-annee.chantier{font-style:italic;font-size:1.15rem;color:var(--laiton)}
+.l-lieu{grid-area:lieu;display:grid;gap:2px}
+.l-lieu b{font:500 1.28rem/1.2 var(--serif)}
+.l-lieu small{font-size:14.5px;color:#cfc8ba}
+.l-orgue{grid-area:orgue;font-size:15.5px;color:#e4ded2}
+.l-jeux{grid-area:jeux;display:grid;gap:2px;font-size:15.5px}
+.l-jeux small{font-size:14px;color:#b9b1a2}
+.vide{margin-top:26px;padding:28px;border:1px dashed rgba(248,247,242,.3);border-radius:4px;display:none}
+.vide.vu{display:block}
+.vide p{margin-bottom:16px;color:#e4ded2}
+
+/* fiche */
+dialog#fiche{width:min(1100px,94vw);max-height:92vh;padding:0;border:0;border-radius:4px;background:var(--porcelaine);color:var(--ebene);overflow:auto}
+dialog#fiche::backdrop{background:rgba(20,16,13,.74)}
+.f-barre{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:10px;padding:12px 18px;background:var(--porcelaine);border-bottom:1px solid var(--filet)}
+.f-barre .pos{margin-right:auto;font-size:14.5px;color:var(--plomb)}
+.f-barre button{font:700 15px var(--sans);padding:9px 14px;border-radius:3px;border:1px solid rgba(33,28,24,.3);background:var(--porcelaine);color:var(--ebene);cursor:pointer}
+.f-barre button:hover{background:#fff}
+.f-barre #f-fermer{background:var(--ebene);color:var(--porcelaine);border-color:var(--ebene)}
+.f-haut{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:40px;padding:32px 34px}
+.f-photo{margin:0;background:var(--etain2)}
+.f-photo img{width:100%;max-height:560px;object-fit:contain;background:var(--etain2)}
+.f-photo .sans{aspect-ratio:3/4;display:grid;place-items:center;color:var(--plomb);font-style:italic;font-family:var(--serif);padding:20px;text-align:center}
+#f-titre{font-size:clamp(1.9rem,3vw,2.6rem);line-height:1.08}
+#f-edifice{font:italic 400 1.25rem/1.4 var(--serif);margin-top:8px;color:#3a332d}
+.f-dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px 18px;margin:26px 0 0;font-size:16px}
+.f-dl dt{color:var(--plomb)}
+.f-dl dd{margin:0}
+.f-console{margin:26px 0 0;max-width:380px}
+.f-console img{border:1px solid var(--filet)}
+.f-console figcaption{font-size:14px;color:var(--plomb);margin-top:6px}
+.f-compo{background:var(--ebene);color:var(--porcelaine);padding:30px 34px 36px}
+.f-compo h4{font-size:1.65rem}
+.f-compo .f-leg{font-size:14.5px;color:#cfc8ba;margin-top:6px}
+.f-compo .f-leg span{font-variant-numeric:lining-nums;display:inline-block;background:var(--porcelaine);color:var(--anche);font:500 13px/1 var(--sc);padding:4px 9px;border-radius:99px;margin:0 2px}
+.divisions{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:26px 22px;margin-top:22px}
+.division h5{font:italic 400 1.15rem/1.2 var(--serif);margin:0}
+.division .det{font-size:13.5px;color:#b9b1a2;margin-top:2px;min-height:1em}
+.jeux-l{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+.jeux-l li{background:var(--porcelaine);color:var(--ebene);font:500 14.5px/1.15 var(--sc);font-variant-numeric:lining-nums;padding:5px 12px 6px;border-radius:99px;box-shadow:0 0 0 2px #5a4636}
+.jeux-l li.anche{color:var(--anche)}
+.acc{margin:26px 0 0;padding:16px 0 0;border-top:1px solid rgba(248,247,242,.16);list-style:none;display:grid;gap:4px;font-size:15px;color:#d9d3c6}
+.f-pas-compo{color:#d9d3c6;margin-top:12px}
+
+/* Notre-Dame */
+.sec{padding:96px 0}
+.nd-tete{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.sec h2{font-size:clamp(2.1rem,3.4vw,3.1rem);line-height:1.08}
+.nd-tete p+p{margin-top:14px}
+.nd-tete .txt{font-size:17.5px;max-width:52ch}
+.bande-ctrl{display:flex;gap:10px;margin-top:36px}
+.bande-ctrl button{font:700 15px var(--sans);padding:10px 16px;border-radius:3px;border:1px solid var(--ebene);background:none;color:var(--ebene);cursor:pointer}
+.bande-ctrl button:hover{background:var(--ebene);color:var(--porcelaine)}
+.bande{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 0 18px;margin-top:4px;scrollbar-color:var(--chene) transparent}
+.bande figure{margin:0;flex:0 0 auto;scroll-snap-align:start;width:min-content}
+.bande img{height:360px;width:auto;max-width:none;background:var(--etain2)}
+.bande figcaption{margin-top:12px;min-width:240px;font-size:15px;color:#3a332d}
+.bande figcaption b{display:block;font:500 1.15rem/1.25 var(--serif);color:var(--ebene)}
+.bande figcaption small{display:block;color:var(--plomb);font-size:13px;margin-top:4px}
+
+/* métier */
+.metier{background:var(--porcelaine)}
+.m-tete{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:46px}
+.m-tete p{max-width:50ch}
+.mur{columns:4 240px;column-gap:22px}
+.mur figure{break-inside:avoid;margin:0 0 30px}
+.mur img{width:100%;background:var(--etain2)}
+.mur figcaption{margin-top:10px;font-size:14.5px;color:#3a332d}
+.mur figcaption b{display:block;font:500 1.3rem/1.2 var(--serif);color:var(--ebene)}
+.mur figcaption small{display:block;color:var(--plomb);font-size:12.5px;margin-top:3px}
+.prix{margin-top:14px;padding:26px 28px;background:var(--etain);border-left:6px solid var(--chene);max-width:760px}
+.prix b{font:500 1.3rem/1.3 var(--serif);display:block;margin-bottom:6px}
+
+/* atelier */
+.atelier .cadre{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px;align-items:start}
+.citation{margin:28px 0 0;font:italic 400 1.4rem/1.45 var(--serif);color:#3a332d;max-width:28ch}
+.citation footer{font:400 14.5px var(--sans);color:var(--plomb);margin-top:10px;font-style:normal}
+.dates{list-style:none;margin:0;padding:0;border-top:1px solid var(--filet)}
+.dates li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--filet)}
+.dates .an{font:400 1.6rem/1.1 var(--serif);font-variant-numeric:lining-nums}
+.dates p{max-width:56ch}
+
+/* salon */
+.salon{background:var(--etain2)}
+.s-grille{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:start;margin-top:40px}
+.s-photos{display:grid;grid-template-columns:0.72fr 1fr;gap:16px;align-items:end}
+.s-photos figure{margin:0}
+.s-photos figcaption{font-size:13px;color:var(--plomb);margin-top:6px}
+.s-dl{display:grid;grid-template-columns:170px minmax(0,1fr);gap:10px 18px;margin:28px 0 0;font-size:16px}
+.s-dl dt{color:var(--plomb)}
+.s-dl dd{margin:0}
+.mesure{background:var(--porcelaine);border-radius:4px;padding:30px 30px 26px}
+.mesure h3{font-size:1.75rem;line-height:1.15}
+.mesure>p{margin-top:8px;color:#3a332d}
+.m-champs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.m-champs .champ span{color:var(--plomb)}
+#plan{width:100%;height:auto;margin-top:22px;background:var(--etain);border-radius:3px}
+.verdicts{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px;font-size:16px}
+.verdicts li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:baseline}
+.verdicts .v{font:700 13px/1 var(--sans);padding:5px 0;border-radius:3px;text-align:center}
+.verdicts .oui{background:#dfe6d6;color:#2f4a22}
+.verdicts .non{background:#f1dcd6;color:#7a2219}
+.mesure .btn{margin-top:22px}
+
+/* contact */
+.contact{background:var(--porcelaine)}
+.contact .cadre{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:64px;align-items:start}
+.contact .intro{margin-top:16px;max-width:54ch;color:#3a332d}
+#form{margin-top:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#form .large{grid-column:1/-1}
+#form .champ span{font-weight:700;font-size:15px}
+#form .champ em{font-style:normal;font-weight:400;color:var(--plomb)}
+#form textarea{min-height:130px;resize:vertical}
+#form [aria-invalid="true"]{border-color:var(--anche);box-shadow:0 0 0 1px var(--anche)}
+#erreur{grid-column:1/-1;display:none;color:#7a2219;background:#f6e6e1;padding:12px 16px;border-radius:3px}
+#erreur.vu{display:block}
+#merci{display:none;margin-top:28px;background:var(--ebene);color:var(--porcelaine);padding:22px 24px;border-radius:3px;font-size:1.05rem}
+#merci.vu{display:block}
+.coord{background:var(--etain);border-radius:4px;padding:28px 28px 26px;font-size:16px}
+.coord h3{font-size:1.5rem;margin-bottom:14px}
+.coord p+p{margin-top:12px}
+.coord .tel a{text-decoration:none;font-variant-numeric:tabular-nums}
+.coord .tel a:hover{text-decoration:underline}
+.coord small{display:block;color:var(--plomb)}
+
+/* pied */
+.pied{background:var(--ebene);color:#d9d3c6;padding:48px 0 54px;font-size:15px}
+.pied .cadre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.pied b{color:var(--porcelaine);font:600 1.25rem var(--serif)}
+.pied p+p{margin-top:8px}
+.pied .concept{color:var(--porcelaine)}
+
+@media (max-width:1100px){
+  .ligne{grid-template-columns:60px 92px minmax(0,1fr) 150px;grid-template-areas:"vign annee lieu jeux" "vign annee orgue jeux"}
+  .t1,.t5{--w:96px;--h:250px}.t2,.t4{--w:116px;--h:330px}.t3{--w:140px;--h:400px}
+}
+@media (max-width:900px){
+  .cadre{padding:0 20px}
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--etain);border-bottom:1px solid var(--filet);flex-direction:column;align-items:stretch;gap:0;padding:6px 20px 18px}
+  .nav.ouvert{display:flex}
+  .nav a{padding:13px 0;border-bottom:1px solid var(--filet);font-size:17px}
+  .nav .btn{margin-top:14px;border-bottom:0;padding:14px 18px}
+  .menu-btn{display:inline-block}
+  .bandeau .cadre{min-height:64px}
+  .ouverture{padding:34px 0 0}
+  .ouverture .cadre{grid-template-columns:1fr;gap:30px}
+  .facade{order:-1}
+  .ouv-texte{padding-bottom:0}
+  .chapo{font-size:1.16rem}
+  .tuyaux{gap:6px;padding:0 4px;border-bottom-width:9px}
+  .t1,.t5{--w:54px;--h:150px}.t2,.t4{--w:66px;--h:192px}.t3{--w:84px;--h:236px}
+  .tour{border-top-width:6px}
+  .tour .leg{display:none}
+  .facade-leg{display:block;margin-top:26px;font-size:14px;color:var(--plomb)}
+  .mesure .btn{width:100%}
+  .inaugures{padding:42px 0 46px}
+  .console{padding:60px 0 64px}
+  .c-tete,.nd-tete,.m-tete{grid-template-columns:1fr;gap:16px}
+  .jambage{padding:18px 8px 14px;gap:10px 0;justify-content:center}
+  .jambage .sep{display:none}
+  .tirant{width:33.33%;padding:8px 2px 4px}
+  .pommeau{width:88px;height:88px;font-size:12.5px;padding:8px}
+  .tri{flex:1 1 100%}
+  .compte{margin-left:0}
+  .ligne{grid-template-columns:56px auto minmax(0,1fr);grid-template-areas:"vign lieu lieu" "vign annee jeux" "vign orgue orgue";gap:4px 12px;padding:14px 4px;align-items:start}
+  .l-vign{width:56px;height:72px}
+  .l-annee{font-size:1.05rem}
+  .l-annee.chantier{font-size:1rem}
+  .l-jeux{display:flex;gap:8px;font-size:14.5px;align-items:baseline;flex-wrap:wrap}
+  .l-orgue{font-size:14px;color:#cfc8ba}
+  dialog#fiche{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0}
+  .f-barre{padding:10px 12px;gap:6px}
+  .f-barre button{padding:9px 11px;font-size:14px}
+  .f-haut{grid-template-columns:1fr;gap:22px;padding:20px}
+  .f-photo img{max-height:46vh}
+  .f-dl,.s-dl{grid-template-columns:1fr;gap:2px}
+  .f-dl dd,.s-dl dd{margin-bottom:10px}
+  .f-compo{padding:24px 20px 30px}
+  .divisions{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
+  .jeux-l li{font-size:13.5px;padding:5px 10px}
+  .sec{padding:64px 0}
+  .bande img{height:250px}
+  .mur{columns:2;column-gap:14px}
+  .mur figcaption b{font-size:1.1rem}
+  .atelier .cadre,.s-grille,.contact .cadre,.pied .cadre{grid-template-columns:1fr;gap:34px}
+  .dates li{grid-template-columns:1fr;gap:4px}
+  .mesure{padding:22px 18px}
+  .m-champs{grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .m-champs .champ{font-size:13px}
+  #form{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .divisions{grid-template-columns:1fr 1fr}
+  .m-champs{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<a class="saut" href="#principal">Aller au contenu</a>
+<header class="bandeau">
+  <div class="cadre">
+    <a class="marque" href="#haut"><b>Orgues Giroud</b><i>Successeurs, Bernin</i></a>
+    <button class="menu-btn" type="button" data-menu aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#registre">Instruments</a>
+      <a href="#notre-dame">Notre-Dame</a>
+      <a href="#metier">Le métier</a>
+      <a href="#atelier">L'atelier</a>
+      <a href="#salon">Orgue de salon</a>
+      <a class="btn" href="#contact">Parler de votre orgue</a>
+    </nav>
+  </div>
+</header>
+
+<main id="principal">
+<section class="ouverture" id="haut">
+  <div class="cadre">
+    <div class="ouv-texte">
+      <h1>Facteurs d'orgues à Bernin depuis 1976</h1>
+      <p class="chapo">Construction, reconstruction, restauration et relevage de grandes orgues. De l'orgue de Lancelot Pascal (1518) au Monastier jusqu'aux grandes orgues de Notre-Dame de Paris, cinquante instruments sont présentés ici, chacun avec sa composition.</p>
+      <div class="actions">
+        <a class="btn" href="#registre">Parcourir les instruments</a>
+        <a class="lien" href="#contact">Décrire votre orgue</a>
+      </div>
+      <p class="epv">Entreprise du Patrimoine Vivant depuis 2006. Membre du Groupement professionnel des facteurs d'orgues.</p>
+    </div>
+    <figure class="facade">
+      <div class="tuyaux">
+        <a class="tour t1" href="#registre" data-ouvrir="monastier"><img src="img/o-monastier.webp" width="332" height="507" alt="Orgue de l'abbatiale Saint-Chaffre du Monastier-sur-Gazeille"><span class="leg"><b>Le Monastier</b>orgue de 1518, restauré en 1986</span></a>
+        <a class="tour t2" href="#registre" data-ouvrir="paris-notre-dame"><img src="img/o-paris-notre-dame.webp" width="414" height="494" alt="Grandes orgues de la cathédrale Notre-Dame de Paris"><span class="leg"><b>Notre-Dame de Paris</b>restauration 1990–1992</span></a>
+        <a class="tour t3" href="#registre" data-ouvrir="quimper"><img src="img/o-quimper.webp" width="342" height="457" alt="Grandes orgues de la cathédrale Saint-Corentin de Quimper"><span class="leg"><b>Quimper</b>57 jeux neufs dans le buffet de 1643, 2003</span></a>
+        <a class="tour t4" href="#registre" data-ouvrir="le-mans"><img src="img/o-le-mans.webp" width="414" height="490" alt="Grandes orgues de la cathédrale Saint-Julien du Mans"><span class="leg"><b>Le Mans</b>orgue de 1535, restauré en 2018</span></a>
+        <a class="tour t5" href="#registre" data-ouvrir="vizille"><img src="img/o-vizille.webp" width="414" height="552" alt="Orgue de l'église Sainte-Marie de Vizille"><span class="leg"><b>Vizille</b>inauguré en 2025</span></a>
+      </div>
+      <figcaption class="facade-leg">De gauche à droite : Le Monastier (orgue de 1518), Notre-Dame de Paris, Quimper, Le Mans et Vizille (2025). Touchez une photo pour ouvrir sa fiche.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="inaugures">
+  <div class="cadre">
+    <p>Nos instruments ont été inaugurés, entre autres, par Marie-Claire Alain, Michel Chapuis, Gustav Leonhardt, Olivier Latry, Daniel Roth et Louis Robillard.</p>
+  </div>
+</div>
+
+<section class="console" id="registre" aria-labelledby="t-registre">
+  <div class="cadre">
+    <div class="c-tete">
+      <h2 id="t-registre">Cinquante instruments, jeu par jeu</h2>
+      <p>Tirez un ou plusieurs registres pour filtrer la liste. Chaque fiche donne l'histoire de l'instrument, ses claviers et sa composition complète.</p>
+    </div>
+    <div class="jambage" role="group" aria-label="Filtrer les instruments">
+      <button class="tirant" type="button" data-f="neuf" aria-pressed="false"><span class="pommeau">Instru&shy;ments neufs</span><span class="nb" data-nb="neuf"></span></button>
+      <button class="tirant" type="button" data-f="reconstruction" aria-pressed="false"><span class="pommeau">Recons&shy;tructions</span><span class="nb" data-nb="reconstruction"></span></button>
+      <button class="tirant" type="button" data-f="restauration" aria-pressed="false"><span class="pommeau">Restau&shy;rations</span><span class="nb" data-nb="restauration"></span></button>
+      <button class="tirant" type="button" data-f="relevage" aria-pressed="false"><span class="pommeau">Relevages</span><span class="nb" data-nb="relevage"></span></button>
+      <button class="tirant" type="button" data-f="en-cours" aria-pressed="false"><span class="pommeau">En chantier</span><span class="nb" data-nb="en-cours"></span></button>
+      <span class="sep" aria-hidden="true"></span>
+      <button class="tirant" type="button" data-mh aria-pressed="false"><span class="pommeau">Monuments historiques</span><span class="nb" data-nb="mh"></span></button>
+    </div>
+    <div class="outils">
+      <label class="champ recherche"><span>Chercher une ville, un édifice ou un facteur</span><input type="search" id="q" placeholder="Cavaillé-Coll, Lyon, cathédrale…" autocomplete="off"></label>
+      <label class="champ tri"><span>Trier</span><select id="tri"><option value="recent">Les plus récents</option><option value="grand">Les plus grands</option><option value="ville">Par ville</option></select></label>
+      <p class="compte" id="compte" aria-live="polite"></p>
+    </div>
+    <ol class="liste" id="liste"></ol>
+    <div class="plus" id="plus" hidden><button class="btn clair" type="button" id="plus-btn"></button></div>
+    <div class="vide" id="vide">
+      <p>Aucun instrument ne correspond à ces registres. Repoussez un registre ou effacez la recherche.</p>
+      <button class="btn clair" type="button" id="tout">Afficher les cinquante instruments</button>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="notre-dame" aria-labelledby="t-nd">
+  <div class="cadre">
+    <div class="nd-tete">
+      <h2 id="t-nd">Notre-Dame de Paris, 1990–1992</h2>
+      <div class="txt">
+        <p>Les grandes orgues de Notre-Dame (5 claviers, 112 jeux) ont été restaurées pour le compte des Monuments historiques par un groupement de trois maisons : Boisseau-Cattiaux, Émeriau et Giroud. Voici, photo par photo, la part confiée à notre atelier.</p>
+        <p>L'instrument a été inauguré du 6 au 13 décembre 1992 par ses titulaires, Olivier Latry, Philippe Lefebvre et Jean-Pierre Leguay.</p>
+      </div>
+    </div>
+    <div class="bande-ctrl"><button type="button" data-bande="-1" aria-controls="bande">Photo précédente</button><button type="button" data-bande="1" aria-controls="bande">Photo suivante</button></div>
+    <div class="bande" id="bande" tabindex="0" aria-label="Photos de la restauration de Notre-Dame de Paris">
+      <figure><img src="img/nd-nd1.webp" width="340" height="474" alt="Les grandes orgues de Notre-Dame de Paris pendant les travaux"><figcaption><b>Le chantier</b>Travaux réalisés de 1990 à 1992 pour le compte des Monuments historiques.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/nd-nd2.webp" width="505" height="337" alt="Soufflerie des grandes orgues de Notre-Dame"><figcaption><b>Soufflerie</b>Remise en peau des régulateurs et des antisecousses.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/nd-nd3.webp" width="505" height="378" alt="Machines de tirage de jeux de Cavaillé-Coll"><figcaption><b>Tirage des jeux</b>Restauration des machines de tirage de jeux de Cavaillé-Coll.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/nd-nd4.webp" width="505" height="345" alt="Détail d'une machine de tirage de jeux"><figcaption><b>Tirage des jeux, détail</b>Les machines de Cavaillé-Coll après restauration.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/nd-nd5.webp" width="505" height="393" alt="Sommier d'écho en fabrication"><figcaption><b>Sommier d'écho</b>Fabrication des sommiers d'écho et de petite pédale.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/nd-nd7.webp" width="340" height="510" alt="Suspensions de chamades réalisées en atelier"><figcaption><b>Chamades</b>Réalisation en atelier des suspensions de chamades (5 jeux).<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/nd-nd8.webp" width="505" height="336" alt="Alimentation et câblage des chamades"><figcaption><b>Chamades</b>Alimentation et câblage.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/nd-nd9.webp" width="346" height="505" alt="Mise en place des chamades dans la cathédrale"><figcaption><b>Chamades</b>Mise en place sur site.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/nd-nd10.webp" width="340" height="501" alt="Les chamades en place"><figcaption><b>Chamades en place</b>Les cinq jeux de chamade sur la façade.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/nd-nd11.webp" width="423" height="505" alt="Les chamades en place, vues depuis la nef"><figcaption><b>Chamades en place</b>Vue depuis la nef.<small>Photo Gérard Boullay</small></figcaption></figure>
+      <figure><img src="img/nd-nd12.webp" width="340" height="464" alt="Inauguration des grandes orgues de Notre-Dame en 1992"><figcaption><b>Inauguration</b>Du 6 au 13 décembre 1992.<small>Photo Cécile Nonnet</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec metier" id="metier" aria-labelledby="t-metier">
+  <div class="cadre">
+    <div class="m-tete">
+      <h2 id="t-metier">Un métier qui en réunit quinze</h2>
+      <p>De la planche à dessin à l'accord des anches, chaque orgue passe par les mains de toute l'équipe. Ces photos ont été prises à l'atelier et sur nos chantiers.</p>
+    </div>
+    <div class="mur">
+      <figure><img src="img/m-plan.webp" width="432" height="323" loading="lazy" alt="Plan d'un orgue sur la table de l'atelier"><figcaption><b>Créateur</b><small>Image du film sur l'orgue d'Arques-la-Bataille, Patrice Veneau</small></figcaption></figure>
+      <figure><img src="img/m-dessin.webp" width="432" height="324" loading="lazy" alt="Dessin d'un buffet d'orgue"><figcaption><b>Dessinateur</b><small>Image du film sur l'orgue d'Arques-la-Bataille, Patrice Veneau</small></figcaption></figure>
+      <figure><img src="img/m-menuisier.webp" width="432" height="297" loading="lazy" alt="Fabrication d'éléments de charpente"><figcaption><b>Menuisier</b>Éléments de charpente, par Emmanuel Mouchard.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/m-soufflerie.webp" width="432" height="288" loading="lazy" alt="Remise en peau d'un soufflet"><figcaption><b>Peaussier</b>Remise en peau de soufflets du XIX<sup>e</sup> siècle.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/m-tour.webp" width="320" height="427" loading="lazy" alt="Fabrication d'abrégés au tour"><figcaption><b>Tourneur</b>Fabrication d'abrégés.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/m-electricite.webp" width="432" height="281" loading="lazy" alt="Installation de moteurs de tirage de jeux"><figcaption><b>Électricien</b>Installation de moteurs de tirage de jeux.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/m-fonderie.webp" width="432" height="354" loading="lazy" alt="Coulée d'étain en fusion"><figcaption><b>Fondeur</b>Fonte d'étain pour la fabrication des tuyaux.<small>Image du film sur l'orgue d'Arques-la-Bataille, Patrice Veneau</small></figcaption></figure>
+      <figure><img src="img/m-tuyauterie.webp" width="432" height="295" loading="lazy" alt="Tuyaux de chamade en fabrication"><figcaption><b>Tuyautier</b>Tuyaux de chamade des orgues de la cathédrale de Quimper.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/m-ebeniste.webp" width="350" height="468" loading="lazy" alt="Fabrication de boiseries"><figcaption><b>Ébéniste</b>Compléments de boiseries pour l'orgue du temple de Grenoble, par Vincent Micoud.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/m-montage.webp" width="294" height="432" loading="lazy" alt="Montage du buffet d'un orgue"><figcaption><b>Monteur</b>Montage du buffet de l'orgue d'Arques-la-Bataille.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/m-mecanique.webp" width="432" height="353" loading="lazy" alt="Montage d'une mécanique"><figcaption><b>Mécanicien</b>Montage d'une mécanique de récit.<small>Image du film sur l'orgue d'Arques-la-Bataille, Patrice Veneau</small></figcaption></figure>
+      <figure><img src="img/m-sculpture.webp" width="320" height="429" loading="lazy" alt="Sculpture d'une tourelle"><figcaption><b>Sculpteur</b>Tourelles de l'orgue d'Arques-la-Bataille.<small>Photo Jacques Nonnet</small></figcaption></figure>
+      <figure><img src="img/m-harmonie.webp" width="350" height="525" loading="lazy" alt="Préharmonie de tuyaux en atelier"><figcaption><b>Harmoniste</b>Préharmonie de tuyaux en atelier.<small>Photo Cécile Nonnet</small></figcaption></figure>
+      <figure><img src="img/m-anches.webp" width="350" height="520" loading="lazy" alt="Accord des anches d'un orgue"><figcaption><b>Accordeur</b>Accord des anches de l'orgue de la cathédrale de Saint-Claude.<small>Photo Michel Perrier-Cornet</small></figcaption></figure>
+      <figure><img src="img/m-clavier.webp" width="350" height="525" loading="lazy" alt="Jacques Nonnet à la console des orgues de Quimper"><figcaption><b>Musicien</b>Jacques Nonnet aux orgues de la cathédrale de Quimper.<small>Photo Cécile Nonnet</small></figcaption></figure>
+    </div>
+    <div class="prix">
+      <b>Un métier d'art</b>
+      <p>Le grand prix départemental des métiers d'art (prix SEMA Isère) a été décerné en 2004 à Jacques Nonnet et à son équipe pour la restauration du grand orgue Daublaine-Callinet de Saint-Nicolas de Toulouse, classé Monument historique.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec atelier" id="atelier" aria-labelledby="t-atelier">
+  <div class="cadre">
+    <div>
+      <h2 id="t-atelier">L'atelier de Bernin</h2>
+      <blockquote class="citation">« Un orgue est avant tout le fruit d'une équipe dans laquelle chacun apporte tout son savoir-faire. »<footer>Orgues Giroud Successeurs</footer></blockquote>
+    </div>
+    <ol class="dates">
+      <li><span class="an">1956–1972</span><p>Michel Giroud, fils de l'organiste Jean Giroud et diplômé de l'École nationale des arts appliqués, apprend le métier auprès du maître strasbourgeois Curt Schwenkedel.</p></li>
+      <li><span class="an">1976</span><p>Il fonde à Bernin, au pied de la chaîne de Belledonne, la manufacture d'orgues qui porte son nom.</p></li>
+      <li><span class="an">1982</span><p>Jacques Nonnet, formé chez Barthélémy Formentelli à Vérone, entre à l'atelier comme tuyautier. Il devient rapidement contremaître et suit de près les constructions et les restaurations.</p></li>
+      <li><span class="an">2000</span><p>Michel Giroud, officier des Arts et Lettres, confie son œuvre à ses compagnons. Orgues Giroud Successeurs est dirigée par Jacques Nonnet, avec son associé Bruno Sabathé.</p></li>
+      <li><span class="an">2006</span><p>L'entreprise reçoit le label Entreprise du Patrimoine Vivant, le 8 septembre.</p></li>
+      <li><span class="an">2025</span><p>Inauguration de l'orgue de Vizille le 14 septembre, et relevage de l'orgue de la basilique Saint-Nazaire de Carcassonne.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec salon" id="salon" aria-labelledby="t-salon">
+  <div class="cadre">
+    <h2 id="t-salon">Un orgue d'étude ou de salon</h2>
+    <div class="s-grille">
+      <div>
+        <div class="s-photos">
+          <figure><img src="img/s-salon1.webp" width="263" height="400" loading="lazy" alt="Orgue de salon en chêne, sans tourelles"><figcaption>Modèle de base</figcaption></figure>
+          <figure><img src="img/s-salon2.webp" width="400" height="364" loading="lazy" alt="Orgue de salon en chêne avec deux tourelles de pédale"><figcaption>Avec les deux tourelles de pédale</figcaption></figure>
+        </div>
+        <p style="margin-top:24px;max-width:52ch">Plus qu'un orgue d'étude, un instrument soigné qui trouve sa place dans un salon, une bibliothèque, une chapelle, ou comme orgue de chœur. Des volets permettent de jouer en sourdine.</p>
+        <dl class="s-dl">
+          <dt>Claviers</dt><dd>Deux claviers et un pédalier complets, avec accouplement et tirasses</dd>
+          <dt>Jeux</dt><dd>Jusqu'à 6 dans le buffet de base, davantage avec un buffet plus profond</dd>
+          <dt>Exemple</dt><dd>1<sup>er</sup> clavier : Flûte à cheminée 8', Doublette 2', Régale 8'. 2<sup>e</sup> clavier : Bourdon 8', Flûte 4', Sesquialtera II. Tremblant général.</dd>
+          <dt>En option</dt><dd>Deux tourelles de pédale avec un jeu de 16' en extension 8'</dd>
+          <dt>Sur mesure</dt><dd>Étude personnalisée sur demande, et d'autres modèles de petits instruments</dd>
+        </dl>
+      </div>
+      <div class="mesure" id="mesure">
+        <h3>Votre pièce peut-elle l'accueillir ?</h3>
+        <p>Indiquez les dimensions disponibles, en mètres. Le dessin compare votre mur au modèle de base.</p>
+        <div class="m-champs">
+          <label class="champ"><span>Hauteur sous plafond</span><input id="s-h" type="text" inputmode="decimal" value="2,60"></label>
+          <label class="champ"><span>Largeur du mur</span><input id="s-l" type="text" inputmode="decimal" value="3,00"></label>
+          <label class="champ"><span>Profondeur libre</span><input id="s-p" type="text" inputmode="decimal" value="1,80"></label>
+        </div>
+        <svg id="plan" viewBox="0 0 400 300" role="img" aria-labelledby="plan-t"><title id="plan-t">Élévation : votre mur et l'orgue de salon à l'échelle</title></svg>
+        <ul class="verdicts" id="verdicts" aria-live="polite"></ul>
+        <button class="btn" type="button" id="s-demande">Demander une étude pour cette pièce</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact" aria-labelledby="t-contact">
+  <div class="cadre">
+    <div>
+      <h2 id="t-contact">Parlez-nous de votre orgue</h2>
+      <p class="intro">Commune, paroisse, association, organiste ou particulier : quelques lignes suffisent pour un premier échange. Si vous connaissez le facteur, la date ou le nombre de jeux, indiquez-les.</p>
+      <form id="form" novalidate>
+        <label class="champ"><span>Vous êtes</span><select id="f-qui" name="qui" required><option value="">Choisir…</option><option>Une commune</option><option>Une paroisse ou un diocèse</option><option>Une association</option><option>Un organiste</option><option>Un particulier</option><option>Autre</option></select></label>
+        <label class="champ"><span>Votre demande</span><select id="f-demande" name="demande" required><option value="">Choisir…</option><option>Restauration</option><option>Relevage</option><option>Instrument neuf</option><option>Orgue d'étude ou de salon</option><option>Autre question</option></select></label>
+        <label class="champ large"><span>Lieu de l'instrument <em>(facultatif)</em></span><input name="lieu" type="text" placeholder="Église Saint-…, commune"></label>
+        <label class="champ large"><span>Ce que vous savez de l'orgue <em>(facultatif)</em></span><textarea id="f-msg" name="message" placeholder="Facteur, date, nombre de claviers et de jeux, protection Monument historique, état actuel…"></textarea></label>
+        <label class="champ"><span>Nom</span><input id="f-nom" name="nom" type="text" autocomplete="name" required></label>
+        <label class="champ"><span>E-mail</span><input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+        <label class="champ"><span>Téléphone <em>(facultatif)</em></span><input name="tel" type="tel" autocomplete="tel"></label>
+        <p id="erreur" role="alert"></p>
+        <div class="large"><button class="btn" type="submit">Envoyer la demande</button></div>
+      </form>
+      <p id="merci" data-ok role="status"></p>
+    </div>
+    <aside class="coord" aria-labelledby="t-coord">
+      <h3 id="t-coord">Orgues Giroud Successeurs</h3>
+      <p>101 impasse du Teura<br>ZA des Fontaines, Cidex 8D<br>38190 Bernin, France</p>
+      <p class="tel"><small>Ateliers</small><a href="tel:+33476081497">04 76 08 14 97</a></p>
+      <p class="tel"><small>Portable</small><a href="tel:+33623191455">06 23 19 14 55</a></p>
+      <p><a class="lien" href="mailto:jacques.nonnet@wanadoo.fr">jacques.nonnet@wanadoo.fr</a></p>
+      <p>Jacques Nonnet, gérant<br>Bruno Sabathé, associé</p>
+      <p><a class="lien" href="https://www.openstreetmap.org/search?query=101%20impasse%20du%20Teura%2038190%20Bernin" target="_blank" rel="noopener">Voir le plan d'accès</a></p>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="cadre">
+    <div>
+      <p><b>Orgues Giroud Successeurs</b></p>
+      <p>Construction et restauration de grandes orgues à Bernin (Isère) depuis 1976. Entreprise du Patrimoine Vivant.</p>
+    </div>
+    <div>
+      <p>Photographies : Jacques Nonnet, Cécile Nonnet et les auteurs cités, reprises du site orgues-giroud.com.</p>
+      <p class="concept">Concept de site sur mesure pour Orgues Giroud, par Sebbe.</p>
+    </div>
+  </div>
+</footer>
+
+<dialog id="fiche" aria-labelledby="f-titre">
+  <div class="f-barre">
+    <span class="pos" id="f-pos"></span>
+    <button type="button" id="f-prec">Précédent</button>
+    <button type="button" id="f-suiv">Suivant</button>
+    <button type="button" id="f-fermer">Fermer</button>
+  </div>
+  <div class="f-haut">
+    <figure class="f-photo" id="f-photo"></figure>
+    <div>
+      <h3 id="f-titre"></h3>
+      <p id="f-edifice"></p>
+      <dl class="f-dl" id="f-dl"></dl>
+      <figure class="f-console" id="f-console" hidden><img alt="" id="f-console-img"><figcaption>La console</figcaption></figure>
+    </div>
+  </div>
+  <section class="f-compo" aria-labelledby="f-compo-t">
+    <h4 id="f-compo-t">Composition</h4>
+    <p class="f-leg" id="f-leg">Les jeux d'anches sont marqués en rouge, par exemple <span>Trompette 8'</span>.</p>
+    <div class="divisions" id="f-div"></div>
+    <ul class="acc" id="f-acc"></ul>
+  </section>
+</dialog>
+
+<script>
+(function(){
+  var D = [{"id":"grenoble-st-jean","v":"Grenoble","e":"Église Saint-Jean-l'Évangéliste","t":"neuf","a":1991,"o":"Orgue Giroud","j":36,"c":3,"i":"Inauguré en 1991 par Jean Boyer","mh":false,"no":"Enregistré par Olivier Latry (Bach, vol. 7)","f":"img/o-grenoble-st-jean.webp","fw":307,"fh":404,"d":[{"n":"Grand orgue","dt":"","s":["Bourdon 16'","Montre 8'","Flûte à cheminée 8'","Prestant 4'","Flûte ouverte 4'","Quinte 2'2/3","Doublette 2'","Plein jeu V","Trompette 8'","Cornet IV","Accouplements I/II, III/II","Tirasses I/P, II/P, III/P","Expression récit"]},{"n":"Positif","dt":"","s":["Bourdon 8'","Flûte 4'","Principal 2'","Sifflet 1'","Sesquialtera II","Plein jeu IV","Dulciane 8'","Tremblant doux"]},{"n":"Récit (expressif)","dt":"","s":["Principal 8'","Gambe conique 8'","Bourdon 8'","Flûte conique 4'","Flûte 2'","Nasard 2'2/3","Tierce 1'3/5","Sifflet 1'","Grande mixture V","Tiercelette III","Régale 16'","Trompette 8'","Voix humaine 8'","Tremblant doux"]},{"n":"Pédale","dt":"","s":["Soubasse 16'","Principal 8'","Quinte 5'1/3","Octave 4'","Basson 16'","Trompette 8'","Clairon 4'"]}],"x":[]},{"id":"seignelay","v":"Seignelay","e":"Église Saint-Martial","t":"neuf","a":1987,"o":"Orgue Giroud","j":17,"c":2,"i":"Inauguré le 27 septembre 1987 par Maurice Clerc","mh":false,"no":"Tempérament Werckmeister III","f":"img/o-seignelay.webp","fw":307,"fh":436,"d":[{"n":"Grand orgue","dt":"","s":["Montre 8'","Flûte à cheminée 8'","Prestant 4'","Doublette 2'","Nasard 2'2/3","Tierce 1'3/5","Plein jeu V","Trompette 8'","Tremblant","Accouplements II/I, I/II","Tirasses I/P, II/P"]},{"n":"Positif","dt":"","s":["Bourdon 8'","Flûte à cheminée 4'","Flûte conique 2'","Quinte 1'1/3","Dulciane 8'","Tremblant"]},{"n":"Pédale","dt":"","s":["Soubasse 16'","Flûte 8'","Flûte 4'","Fagott 16'"]}],"x":[]},{"id":"grand-bornand","v":"Le Grand-Bornand","e":"Église Notre-Dame-de-l'Assomption","t":"neuf","a":1988,"o":"Orgue Giroud","j":36,"c":3,"i":"Inauguré le 22 novembre 1988 par Michel Chapuis","mh":false,"no":"Enregistré par Olivier Latry (Bach, vol. 6)","f":"img/o-grand-bornand.webp","fw":307,"fh":400,"d":[{"n":"Grand orgue","dt":"","s":["Bourdon 16'","Montre 8'","Flûte à cheminée 8'","Prestant 4'","Flûte ouverte 4'","Doublette 2'","Fourniture IV (résult. 16')","Cymbale IV (résult. 16')","Plein jeu IV rgs (XVII°)","Cornet V","Trompette 8'","Clairon 4'","Accouplements I/II, III/II","Tirasses I/P, II/P, III/P","Expression récit"]},{"n":"Positif","dt":"","s":["Bourdon 8'","Principal 4'","Flûte à cheminée 4'","Doublette 2'","Nasard 2'2/3","Tierce 1'3/5","Larigot 1'1/3","Plein jeu IV","Cromorne 8'","Tremblant"]},{"n":"Récit (expressif)","dt":"","s":["Salicional 8'","Unda Maris 8'","Bourdon 8'","Flûte à fuseau 4'","Flûte 2'","Piccolo 1'","Cornet II","Trompette 8'","Voix humaine 8'","Tremblant"]},{"n":"Pédale","dt":"","s":["Soubasse 16'","Bourdon 8'","Principal 8'","Octave 4'","Gros Nasard 5'1/3","Grosse Tierce 3'1/5","Basson 16'","Trompette 8'","Clairon 4'"]}],"x":[]},{"id":"chamonix","v":"Chamonix-Mont-Blanc","e":"Église Saint-Michel","t":"neuf","a":1992,"o":"Orgue Giroud","j":23,"c":2,"i":"Inauguré le 12 juillet 1992 par Marie-Claire Alain","mh":false,"no":"","f":"img/o-chamonix.webp","fw":410,"fh":266,"d":[{"n":"Grand orgue","dt":"","s":["Montre 8'","Flûte à cheminée 8'","Prestant 4'","Flûte ouverte 4'","Doublette 2'","Cornet V","Plein jeu V","Trompette 8'","Tremblant doux","Accouplements II/I","Tirasses I/P, II/P","Expression récit"]},{"n":"Récit expressif","dt":"","s":["Bourdon conique 8'","Unda Maris 8'","Flûte à cheminée 4'","Nasard 2'2/3","Tierce 1'3/5","Larigot 1'1/3","Cymbale III","Basson-Hautbois 8'","Voix humaine 8'","Tremblant doux"]},{"n":"Pédale","dt":"","s":["Soubasse 16'","Flûte 8'","Flûte 4'","Basson 16'","Trompette 8'","Clairon 4'"]}],"x":[]},{"id":"saint-ismier","v":"Saint-Ismier","e":"Église de Saint-Ismier","t":"neuf","a":1993,"o":"Orgue Giroud","j":17,"c":2,"i":"Inauguré le 4 juin 1993 par Pierre Perdigon","mh":false,"no":"","f":"img/o-saint-ismier.webp","fw":299,"fh":400,"d":[{"n":"Grand orgue","dt":"","s":["Montre 8'","Flûte à cheminées 8'","Prestant 4'","Flûte conique 2'","Nasard 2'2/3","Tierce 1'3/5","Plein jeu III","Tirasses I/P, II/P","Accouplement II/I"]},{"n":"Positif","dt":"","s":["Bourdon 8'","Bourdon 4'","Doublette 2'","Larigot 1'1/3","Sifflet 1'","Dulciane 8'","Tremblant"]},{"n":"Pédale","dt":"","s":["Soubasse 16'","Flûte 8'","Octave 4'","Basson 8'"]}],"x":[]},{"id":"arques","v":"Arques-la-Bataille","e":"Église Notre-Dame-de-l'Assomption","t":"neuf","a":1998,"o":"Orgue Giroud","j":21,"c":3,"i":"Inauguré à l'Ascension 1998 par Michel Chapuis","mh":false,"no":"La 415 Hz, tempérament Werckmeister III. Académie Bach.","f":"img/o-arques.webp","fw":307,"fh":455,"d":[{"n":"Grand orgue","dt":"","s":["Montre 8'","Flûte à cheminée 8'","Prestant 4'","Flûte à cheminée 4'","Quinte 2'2/3","Flûte conique 2'","Plein jeu IV","Trompette 8'","Tremblant doux","Accouplements I/II, II/I","Tirasses I/P, II/P"]},{"n":"Positif","dt":"","s":["Bourdon 8'","Flûte conique 4'","Doublette 2'","Nasard 2'2/3","Tierce 1'3/5","Plein jeu III","Voix humaine 8'","Tremblant doux"]},{"n":"Récit (32 notes)","dt":"","s":["Dessus 8'-4'","Cornet III","Trompette 8'"]},{"n":"Pédale","dt":"","s":["Soubasse 16'","Flûte 8'","Posaune 16'"]}],"x":[]},{"id":"nd-du-laus","v":"Notre-Dame-du-Laus","e":"Sanctuaire","t":"reconstruction","a":2001,"o":"Partie instrumentale neuve, buffet ancien restauré","j":14,"c":2,"i":"Inauguré le 22 avril 2001 par Pierre Perdigon","mh":false,"no":"","f":"img/o-nd-du-laus.webp","fw":410,"fh":307,"d":[{"n":"Grand orgue","dt":"","s":["Montre 8'","Flûte à cheminée 8'","Prestant 4'","Flûte conique 2'","Plein jeu III","Trompette 8'","Accouplement II/I","Tirasses I/P, II/P"]},{"n":"Positif","dt":"","s":["Bourdon 8'","Flûte à cheminée 4'","Nasard 2'2/3","Doublette 2'","Tierce 1'3/5","Larigot 1'1/3","Régale 8'","Tremblant doux"]},{"n":"Pédale","dt":"","s":["Soubasse 16'"]}],"x":[]},{"id":"quimper","v":"Quimper","e":"Cathédrale Saint-Corentin","t":"reconstruction","a":2003,"o":"Partie instrumentale neuve, buffet de Dallam (1643) restauré","j":57,"c":4,"i":"Inauguré le 20 juin 2003 par Olivier Struillou, Pascale Mélis et François-Henri Houbart","mh":false,"no":"Tuyaux de chamade fabriqués à Bernin","f":"img/o-quimper.webp","fw":342,"fh":457,"d":[{"n":"Grand orgue","dt":"","s":["Montre 16'","Bourdon 16'","Montre 8'","Bourdon 8'","Flûte harmonique 8'","Viole de Gambe 8'","Prestant 4'","Flûte 4'","Grande Tierce 3'1/5","Nasard 2'2/3","Doublette 2'","Quarte 2'","Tierce 1'3/5","Fourniture V","Cymbale IV","Chamade 8'"]},{"n":"Positif","dt":"","s":["Montre 8'","Flûte 8' (dessus)","Bourdon 8'","Prestant 4'","Flûte à cheminée 4'","Nasard 2'2/3","Doublette 2'","Tierce 1'3/5","Larigot 1'1/3","Fourniture III","Cymbale III","Trompette 8'","Cromorne 8'","Tremblant"]},{"n":"Récit (expressif)","dt":"","s":["Flûte harmonique 8'","Gambe 8'","Voix céleste 8'","Bourdon 8'","Flûte octaviante 4'","Octavin 2'","Flageolet 1'","Cornet IV","Basson 16'","Trompette 8'","Clairon 4'","Basson-Hautbois 8'","Voix humaine 8'","Tremblant"]},{"n":"Bombarde","dt":"","s":["Cornet V","Bombarde 16'","1° Trompette 8'","2° Trompette 8'","Clairon 4'","Voix humaine 8'"]},{"n":"Grande pédale","dt":"","s":["Bourdon 32'","Flûte 16'","Soubasse 16'","Basson 16'"]},{"n":"Petite pédale","dt":"","s":["Flûte 8'","Flûte 4'","Bombarde 16'","Trompette 8'","Clairon 4'"]}],"x":["Ordre des claviers: Positif - GO - Bombarde - Récit","Accouplements I/II, III/II, IV/II, IV/III","Tirasses I/P, II/P, III/P, IV/P","Appels d'Anches Positif, Récit, Pédale et Chamade","Expression Récit"]},{"id":"grenoble-temple","v":"Grenoble","e":"Temple de l'Église réformée","t":"reconstruction","a":2007,"o":"Partie instrumentale neuve, buffet de Goll (1870) restauré et agrandi","j":23,"c":3,"i":"Inauguré le 9 décembre 2007 par Lisbeth Schlumberger","mh":false,"no":"Quatre jeux anciens de Goll réintégrés","f":"img/o-grenoble-temple.webp","fw":330,"fh":441,"d":[{"n":"Grand orgue","dt":"","s":["Bourdon 16'","Montre 8'","Salicional 8'","Prestant 4'","Doublette 2'","Plein jeu III/IV","Régale 8'","Tremblant (GO-Pos)"]},{"n":"Positif","dt":"","s":["Bourdon 8' (bois)","Flûte traversière 4' (bois)","Flageolet 2'","Nasard 2'2/3","Tierce 1'3/5","Quinte 1'1/3"]},{"n":"Récit (expressif)","dt":"","s":["Bourdon à ch. 8'","Gambe 8'","Voix céleste 8'","Flûte à cheminée 4'","Flûte 2'","Trompette 8'","Basson-Hautbois 8'","Trémolo"]},{"n":"Pédale","dt":"","s":["Soubasse 16'","Flûte 8'","Posaune 16'"]}],"x":["Copula II/I, III/I","Tirasses I/P, II/P, III/P, III/P en 4","Expression"]},{"id":"loctudy","v":"Loctudy","e":"Église Saint-Tudy","t":"neuf","a":2014,"o":"Orgue Giroud","j":25,"c":2,"i":"Inauguré le 2 mars 2014 par Olivier Struillou, Éric Lebrun et Marie-Ange Leurent","mh":false,"no":"","f":"img/o-loctudy.webp","fw":414,"fh":340,"d":[{"n":"Hauptwerk (56 notes)","dt":"","s":["Gedackt 16'","Prinzipal 8'","Rohrflöt 8'","Octav 4'","Spitzflöt 4'","Quinta 2'2/3","Octav 2'","Tertia 1'3/5","Mixtur V","Posaun 16'","Trommet 8'","Cornet V"]},{"n":"Rückpositiv (56 notes)","dt":"","s":["Gemshorn 8'","Gedackt 8'","Prinzipal 4'","Rohrflöt 4'","Waldflöt 2'","Sesquialtera II","Nassat 1'1/3","Scharff III","Dulcian 8'","Tremulant"]},{"n":"Pedal (30 notes)","dt":"","s":["Subbass 16'","Prinzipal 8'","Posaun 16'","Trommet 8'"]}],"x":["Accouplement II/I","Tirasses I/P, II/P, II/P en 4"]},{"id":"bourg-d-oisans","v":"Le Bourg-d'Oisans","e":"Église Saint-Laurent","t":"neuf","a":2015,"o":"Orgue Giroud, projet architectural de Martin Bacot","j":27,"c":3,"i":"Inauguré le 18 octobre 2015 par Martin Bacot et Octavian Saunier","mh":false,"no":"Tempérament Neidhardt II","f":"img/o-bourg-d-oisans.webp","fw":500,"fh":666,"cs":"img/c-bourg-d-oisans.webp","cw":600,"ch":450,"d":[{"n":"Grand orgue","dt":"(56 notes)","s":["Bourdon 16'","Montre 8'","Flûte à ch. 8'","Prestant 4'","Flûte conique 2'","Plein jeu IV","Schalmei 8'"]},{"n":"Positif","dt":"(56 notes)","s":["Bourdon 8'","Flûte à ch. 4'","Quinte 2'2/3","Doublette 2'","Tierce 1'3/5","Larigot 1'1/3","Dulcian 8'","Tremblant doux"]},{"n":"Récit expressif","dt":"(56 notes)","s":["Gambe 8'","Voix Céleste 8'","Bourdon 8'","Gemshorn 4'","Flûte 2'","Piccolo 1'","Cymbale II","Trompette 8'","Basson-Hautbois 8'","Trémolo"]},{"n":"Pédale","dt":"(30 notes)","s":["Soubasse 16'","Flûte 8'","Flûte 4'","Posaune 16'","Schalmei 8' *","Schalmei 4' *"]}],"x":["Traction mécanique des notes, traction électrique des jeux","Accouplement II/I , III/I et III/II","Tirasses I/P, II/P, III/P et III/P en 4","Expression Récit + Posaune 16'","Partition numérique","Transpositeur","Combinateur"]},{"id":"vizille","v":"Vizille","e":"Église Sainte-Marie","t":"reconstruction","a":2025,"o":"Partie instrumentale neuve, buffet restauré","j":18,"c":2,"i":"Inauguré le 14 septembre 2025 par Kaori Sakaï","mh":false,"no":"","f":"img/o-vizille.webp","fw":414,"fh":552,"d":[{"n":"Positif","dt":"Clavier I (56 notes)","s":["Bourdon 8'","Prestant 4'","Flûte à ch. 4'","Nasard 2'2/3","Doublette 2'","Tierce 1'3/5","Cymbale III","Cromorne 8'","Tremblant"]},{"n":"Grand orgue","dt":"Clavier II (56 notes)","s":["Montre 8'","Bourdon 8'","Prestant 4'","Quarte 2'","Fourniture IV","Cornet IV","Trompette 8'"]},{"n":"Pédale","dt":"(30 notes)","s":["Soubasse 16'","Flûte 8'","Trompette 8'"]}],"x":["Tirasses I/P, I/P en 4 et II/P","Accouplement I/II"]},{"id":"paris-notre-dame","v":"Paris","e":"Cathédrale Notre-Dame, grandes orgues","t":"restauration","a":1992,"o":"Cavaillé-Coll","j":112,"c":5,"i":"Inauguré du 6 au 13 décembre 1992 avec Olivier Latry, Philippe Lefebvre et Jean-Pierre Leguay","mh":true,"no":"Groupement Boisseau-Cattiaux, Émeriau et Giroud, 1990-1992, pour les Monuments historiques","f":"img/o-paris-notre-dame.webp","fw":414,"fh":494,"d":[{"n":"Grand orgue","dt":"","s":["Violon-basse 16'","Bourdon 16'","Montre 8'","Viole de Gambe 8'","Bourdon 8'","Flûte harmonique 8'","Prestant 4'","Octave 4'","Doublette 2'","Fourniture II/V","Cymbale II/V","Bombarde 16'","Trompette 8'","Clairon 4'","Chamade 8'","Chamade 4'"]},{"n":"Positif","dt":"","s":["Montre 16'","Bourdon 16'","Salicional 8'","Bourdon 8'","Flûte harmonique 8'","Unda Maris 8'","Prestant 4'","Flûte douce 4'","Doublette 2'","Fourniture V","Cymbale V","Nasard 2'2/3","Tierce 1'3/5","Clarinette 16'","Clarinette 8'","Clarinette 4'"]},{"n":"Solo","dt":"","s":["Bourdon 32'","Principal 16'","Montre 8'","Flûte harmonique 8'","Prestant 4'","Grosse fourniture II","Fourniture V","Cymbale IV","Quinte 5'1/3","Tierce 1'3/5","Septième 2'2/7","Quinte 2'2/3","Cromorne 8'","(Chamade GO 8')","(Chamade GO 4')"]},{"n":"Grand chœur","dt":"","s":["Principal 8'","Bourdon 8'","Prestant 4'","Doublette 2'","Piccolo1'","Cymbale IV/VI","Quinte 2'2/3","Tierce 1'3/5","Larigot 1'1/3","Septième 1'1/7","Tuba-magna 16'","Clairon 4'"]},{"n":"Récit (expressif)","dt":"","s":["Quintaton 16'","Diapason 8'","Flûte traversière 8'","Bourdon 8'","Gambe 8'","Voix céleste 8'","Octave 4'","Flûte octaviante 4'","Octavin 2'","Quinte 2'2/3","Clarinette 8'","Cornet V","Bombarde 16'","Trompette 8'","Clairon 4'","Basson-Hautbois 8'","Voix humaine 8'","Chamade 2'-16'","Chamade 8'","Chamade 4'","(Chamade GO 8')","(Chamade GO 4')"]},{"n":"Pédale","dt":"","s":["Prncipal 32'","Contrebasse 16'","Soubasse 16'","Violoncelle 8'","Flûte 8'","Bourdon 8'","Octave 4'","Flûte 4'","Piccolo 1'","Fourniture III","Cymbale IV","Quinte 10'2/3","Tierce 6'2/5","Quinte 5'1/3","Septième 4'4/7","Quinte 2'2/3","Tierce 1'3/5","Larigot 1'1/3","Bombarde 32'","Bombarde 16'","Basson 16'","Sordun 16'","Trompette 8'","Basson 8'","Clairon 4'","Chalumeau 4'","Clairon 2'"]}],"x":[]},{"id":"villefranche","v":"Villefranche-sur-Mer","e":"Église Saint-Michel","t":"restauration","a":1982,"o":"Grinda Frères, 1790","j":12,"c":1,"i":"Inauguré le 3 octobre 1982 par René Saorgin","mh":false,"no":"La 415 Hz","f":"img/o-villefranche.webp","fw":387,"fh":400,"d":[{"n":"À main gauche","dt":"","s":["Cornet V","Montre 8'","Prestant 4'","Nasard 2'2/3","Tierce 1'3/5","Trompette 8'","Cromorne 8'","Vielle (Sol du 4'/Ré du 2')"]},{"n":"À main droite","dt":"","s":["Bourdon 8'","Doublette 2'","Larigot 1'1/3","Plein jeu VI","Clairon 4'","Rossignol (3 tuyaux)"]}],"x":[]},{"id":"nant","v":"Nant","e":"Abbatiale Saint-Pierre","t":"restauration","a":1985,"o":"Thiébaut Maucourt, 1862","j":null,"c":null,"i":"Inauguré le 21 juillet 1985 par Pierre-Paul Lacas","mh":true,"no":"","f":"img/o-nant.webp","fw":387,"fh":349,"x":[]},{"id":"monastier","v":"Le Monastier-sur-Gazeille","e":"Abbatiale Saint-Chaffre","t":"restauration","a":1986,"o":"Lancelot Pascal, 1518","j":13,"c":1,"i":"Inauguré le 12 octobre 1986 par François Clément","mh":false,"no":"Tempérament mésotonique. Buffet en chêne polychrome.","f":"img/o-monastier.webp","fw":332,"fh":507,"d":[{"n":"À main gauche","dt":"","s":["Montre 8'","Prestant 4'","Nasard 2'2/3 (basse)","Flageolet 2' (basse)","Tierce 1'3/5 (basse)","Doublette 2'","Plein jeu IV","Trompette 8' (basse)","Voix humaine 8' (basse)"]},{"n":"À main droite","dt":"","s":["Bourdon à cheminée 8'","Flûte à biberon 4'","Nasard 2'2/3 (dessus)","Flageolet 2' (dessus)","Tierce 1'3/5 (dessus)","Lancelot 1'1/3","CornetV (à mi 3)","Trompette 8' (dessus)","Voix humaine 8' (dessus)","Tremblant doux"]}],"x":["Coupure basse/dessus entre C3 et C#3"]},{"id":"besancon","v":"Besançon","e":"Église Saint-François-Xavier","t":"restauration","a":1991,"o":"François Callinet, 1807","j":24,"c":3,"i":"Inauguré le 9 juin 1991 par Bernard Coudurier","mh":false,"no":"Aujourd’hui en l’église Saint-Louis de Montrapon","f":"img/o-besancon.webp","fw":332,"fh":491,"d":[{"n":"Grand orgue","dt":"","s":["Montre 8'","Bourdon 8'","Prestant 4'","Doublette 2'","Trompette 8' (B et D)","Clairon 4'","Cornet V","Tremblant doux général","Accouplement à tiroir"]},{"n":"Positif","dt":"","s":["Flûte 8' ouverte","Bourdon 8'","Prestant 4'","Flûte à biberon 4'","Doublette 2'","Fourniture-Cymbale VII","Nasard 2'2/3","Tierce 1'3/5","Sifflet 1'","Trompette 8' (basse)","Hautbois 8' (dessus)","Cromorne 8'"]},{"n":"Récit","dt":"","s":["Cornet V"]},{"n":"Pédale","dt":"","s":["Soubasse 16'","Violoncelle 8'","Flûte 8'","Trompette 8'","Clairon 4'"]}],"x":[]},{"id":"la-roche","v":"La Roche-sur-Foron","e":"Église Saint-Jean-Baptiste","t":"restauration","a":1993,"o":"Franzetti e Figli, 1861 (orgue italo-sarde)","j":16,"c":1,"i":"Inauguré le 16 octobre 1993 par Pierre Perdigon","mh":false,"no":"Buffet neuf dessiné par Michel Giroud. Jeu de campanelli.","f":"img/o-la-roche.webp","fw":332,"fh":441,"x":[]},{"id":"lavaur","v":"Lavaur","e":"Cathédrale Saint-Alain","t":"restauration","a":1994,"o":"Cavaillé-Coll, 1876","j":33,"c":3,"i":"Inauguré le 4 juin 1994 par Jean-Claude Raynaud et Jean Boyer","mh":false,"no":"Buffet Renaissance de 1524","f":"img/o-lavaur.webp","fw":414,"fh":336,"d":[{"n":"Grand orgue","dt":"","s":["Bourdon 16'","Montre 16'","Montre 8'","Flûte harmonique 8'","Salicional 8'","Bourdon 8'","Prestant 4'","Doublette 2'","Plein jeu II/V","Basson16'","Trompette 8'","Clairon 4'"]},{"n":"Positif","dt":"","s":["Principal 8'","Unda Maris 8'","Bourdon 8'","Dulciana 4'","Flûte douce 4'","Doublette 2'","Trompette 8'","Clarinette 8'"]},{"n":"Récit (expressif)","dt":"","s":["Flûte traversiaire 8'","Viole de Gambe 8'","Voix Céleste 8'","Flûte octaviante 4'","Octavin 2'","Trompette 8'","Basson-hautbois 8'","Voix humaine 8'","Trémolo"]},{"n":"Pédale","dt":"","s":["Contrebasse 16'","Flûte 8'","Bombarde 16'","Trompette 8'"]}],"x":["Copula II/I, III/I, III/II","Tirasses I/P, II/P, III/P","Appels d'anches GO, Pos., Réc., Péd.","Appel GO (Barker), Octaves graves","Orage, Trémolo récit, Expression récit"]},{"id":"annecy","v":"Annecy","e":"Cathédrale Saint-Pierre","t":"restauration","a":1994,"o":"Nicolas-Antoine Lété, 1842","j":32,"c":3,"i":"Inauguré en novembre 1994 par Louis Robillard","mh":false,"no":"Buffet des frères Giraldi","f":"img/o-annecy.webp","fw":414,"fh":355,"d":[{"n":"Grand orgue","dt":"","s":["Bourdon 16'","Bourdon 8'","Montre 8'","Gambe 8'","Flûte 8'","Prestant 4'","Galoubet II","Plein jeu III/V","Cornet V","Trompette 8'","Clairon 4'","Copula II/I, III/I","Tirasses I/P, II/P, III/P","Expression"]},{"n":"Positif","dt":"","s":["Montre 8'","Gambe 8'","Bourdon 8'","Prestant 4'","Dulciane 4'","Nasard 2'2/3","Quarte 2'","Tierce 1'3/5","Fourniture II/IV","Cromorne 8'","Tremblant"]},{"n":"Récit","dt":"","s":["Flûte douce 8'","Bourdon 4'","Trompette 8'","Basson-hautbois 8'","Voix humaine 8'","Tremblant"]},{"n":"Pédale","dt":"","s":["Montre 16'","Soubasse 16'","Flûte 8'","Flûte 4'","Bombarde 16'","Trompette 8'"]}],"x":[]},{"id":"saint-claude","v":"Saint-Claude","e":"Cathédrale Saint-Pierre","t":"restauration","a":1997,"o":"Daublaine-Callinet, 1843","j":36,"c":3,"i":"Inauguré le 18 mai 1997 par Michel Chapuis","mh":false,"no":"Machine Barker, la deuxième construite au monde","f":"img/o-saint-claude.webp","fw":332,"fh":457,"d":[{"n":"Grand orgue","dt":"","s":["Montre 16'","Flûte 8'","Bourdon 8'","Viole de Gambe 8'","Prestant 4'","Doublette 2'","Plein jeu V","Cornet V","1° Trompette 8'","2° Trompette 8'","Clairon 4'"]},{"n":"Positif","dt":"","s":["Montre 8'","Bourdon 8'","Salicional 8'","Prestant 4'","Gambe 4'","Basson 8'","Trompette 8'","Clairon 4'"]},{"n":"Récit (42 notes)","dt":"","s":["Dulciane 8'","Flûte 8'","Flûte harmonique 8'","Cor anglais 16'","Trompette 8'","Hautbois 8' (g2)","Voix humaine 8'","Trémolo"]},{"n":"Pédale","dt":"","s":["Flûte 16'","Flûte 8'","Flûte 4'","Bombarde 16'","Trompette 8'","Clairon 4'"]}],"x":["Copula Pos./GO en 8 et 16, Réc./GO en 8 et 4","Expression par cuillère"]},{"id":"sainte-elisabeth","v":"Paris","e":"Église Sainte-Élisabeth-du-Temple","t":"restauration","a":1999,"o":"Marie-Antoine Suret, 1853","j":39,"c":3,"i":"Inauguré le 20 octobre 1999 par François-Henri Houbart, Olivier Trachier, Denys Mathieu-Chiquet et Christophe d’Alessandro","mh":false,"no":"Médaille de 1re classe à l’Exposition universelle","f":"img/o-sainte-elisabeth.webp","fw":363,"fh":392,"d":[{"n":"Grand orgue","dt":"","s":["Flûte 16'","Montre 8'","Bourdon 8'","Flûte 8'","Gambe 8'","Prestant 4'","Octavin 2'","Plein jeu V","Cornet V en 16","Bombarde 16'","Trompette 8'","Clairon 4'"]},{"n":"Positif","dt":"","s":["Flûte 8'","Bourdon 8'","Keraulophone 8'","Prestant 4'","Nasard 2'2/3","Basson-Hautbois 8'","Trompette 8'","Clairon 4'"]},{"n":"Récit (expressif)","dt":"","s":["Flûte allemande 8'","Bourdon 8'","Gambe 8'","Voix céleste 8'","Gambe 4'","Flûte octaviante 4'","Cornet V","Cor anglais 16'","Trompette 8'","Clarinette 8'","Hautbois 8'","Voix humaine 8'","Trémolo"]},{"n":"Pédale","dt":"","s":["Flûte 16'","Flûte 8'","Flûte 4'","Bombarde 16'","Trompette 8'","Clairon 4'"]}],"x":["Copula I/II, III/II","Tirasses I/P, II/P, III/P","Appels d'Anches GO, Récit et Pédale","Appel/Renvoi Flûte 16' GO et Bombarde 16' GO","Trémolo récit","Expression récit"]},{"id":"pont-audemer","v":"Pont-Audemer","e":"Église Saint-Ouen","t":"restauration","a":2000,"o":"Orgue du XVIe siècle, reconstitué dans son état du XVIIe","j":18,"c":2,"i":"Inauguré en avril 2000 par Gustav Leonhardt","mh":false,"no":"","f":"img/o-pont-audemer.webp","fw":332,"fh":497,"d":[{"n":"Grand orgue","dt":"","s":["Montre 8'","Prestant 4'","Doublette 2'","Fourniture IV","Cymbale III","Cornet V","Trompette 8'","Clairon 4'","Accouplements à tiroir Pos/GO","Tirasse I/P","Tremblant doux dans le vent"]},{"n":"Positif","dt":"","s":["Bourdon 8'","Flûte à cheminée 4'","Nasard 2'2/3","Flûte 2'","Tierce 1'3/5","Petit Nasard 1'1/3","Flageolet 1'","Cromorne 8'"]},{"n":"Pédale","dt":"","s":["Flûte 8'","Trompette 8'"]}],"x":[]},{"id":"moret","v":"Moret-sur-Loing","e":"Église Notre-Dame","t":"restauration","a":2002,"o":"François Ducastel, 1664, buffet Renaissance","j":16,"c":2,"i":"Inauguré le 26 mai 2002 par Ricardo Miravet","mh":true,"no":"La 392 Hz, tempérament mésotonique","f":"img/o-moret.webp","fw":332,"fh":498,"d":[{"n":"Grand orgue","dt":"","s":["Montre 8'","Bourdon 8'","Prestant 4'","Nasard 2'2/3","Doublette 2'","Tierce 1'3/5","Larigot 1'1/3","Flageolet 1'","Fourniture IV","Cymbale III","Trompette 8' (basse et dessus)","Cromorne 8'","Voix humaine (basse et dessus)","Accouplements à tiroir I/II","Tirasse fixe GO/Pédale","2 tremblants (doux et vif)"]},{"n":"Récit (dessus)","dt":"","s":["Cornet V"]},{"n":"Pédale","dt":"","s":["Trompette 8'","(emprunt du GO)"]}],"x":[]},{"id":"saint-lo","v":"Saint-Lô","e":"Église Sainte-Croix","t":"restauration","a":2003,"o":"Louis Debierre, 1892","j":18,"c":2,"i":"Inauguré le 20 septembre 2003 par Alain Bouvet","mh":true,"no":"","f":"img/o-saint-lo.webp","fw":332,"fh":498,"d":[{"n":"Grand orgue","dt":"","s":["Bourdon 16'","Montre 8'","Flûte 8'","Salicional 8'","Prestant 4'","Basson 16'","Trompette 8'","Copula II/I","Tirasses I/P, II/P","Octaves aigües GO","Appel d'anches GO et Récit","Expression Récit"]},{"n":"Récit (expressif)","dt":"","s":["Cor de nuit 8'","Gambe 8'","Voix céleste 8'","Flûte octaviante 4'","Octavin 2'","Plein jeu III","Cornet harmonique II","Basson-Hautbois 8'","Clairon 4'","Voix humaine 8'","Témolo"]},{"n":"Pédale","dt":"","s":["Soubasse 16'"]}],"x":[]},{"id":"toulouse","v":"Toulouse","e":"Église Saint-Nicolas","t":"restauration","a":2005,"o":"Daublaine-Callinet, 1845","j":30,"c":3,"i":"Inauguré du 11 au 13 mars 2005 par Michel Bouvard, Stéphane Bois et Mickaël Gaborieau","mh":true,"no":"Prix SEMA Isère 2004, grand prix départemental des métiers d’art","f":"img/o-toulouse.webp","fw":332,"fh":500,"d":[{"n":"Grand orgue","dt":"","s":["Bourdon 16'","Flûte 8'","Prestant 4'","Doublette 2'","Fourniture III","Cymbale II","Cornet V","Trompette 8'","Clairon 4'"]},{"n":"Positif","dt":"","s":["Flûte 8'","Bourdon 8'","Salicional 8'","Salicional 4'","Trompette 8'","Euphone 8'","Trémolo"]},{"n":"Récit (42 notes)","dt":"","s":["Flûte 8'","Clarabella 8'","Gambe 8'","Flûte harmonique 4'","Octavin 2'","Trompette 16'","Trompette 8'","Cor anglais 16'","Hautbois 8'","Voix humaine 8'","Trémolo"]},{"n":"Pédale","dt":"","s":["Flûte 16'","Flûte 8'","Bombarde 16'","Trompette 8'","Clairon 4'"]}],"x":["Copula Pos./GO en 8 et 16, Réc./GO en 8 et 4","Tirasse GO/Péd.","Appels d'Anches GO/Pos./Réc./Péd.","Expression Récit"]},{"id":"martigues","v":"Martigues","e":"Église de la Madeleine-en-l'Île","t":"restauration","a":2005,"o":"Prosper-Antoine Moitessier, 1850","j":26,"c":2,"i":"Inauguré le 6 octobre 2005 par Pierre Contat","mh":true,"no":"","f":"img/o-martigues.webp","fw":342,"fh":457,"d":[{"n":"Grand orgue","dt":"","s":["Bourdon 16'","Montre 8'","Salicional 8'","Flûte 8'","Bourdon 8'","Prestant 4'","Quinte 2'2/3","Doublette 2'","Plein jeu V","Cornet V","Bombarde 16'","Euphone 8'","Trompette 8'","Clairon 4'"]},{"n":"Récit (37 notes)","dt":"","s":["Gambe 8'","Voix angélique 8'","Clarabella 8'","Flûte harmonique 4'","Cor anglais 16'","Clarinette 8'","Hautbois 8'","Voix humaine 8'","Trémolo"]},{"n":"Pédale (27 notes)","dt":"","s":["Soubasse 16'","Flûte 8'","Trompette 8'","Clairon 4'"]}],"x":["Copula Réc./GO","Tirasses Fonds GO, Tirasse Anches GO","Appel Anches GO, Appel Anches Pédale","Expression récit par cuillère"]},{"id":"remoulins","v":"Remoulins","e":"Église Saint-Martin","t":"restauration","a":2007,"o":"Prosper-Antoine Moitessier, 1851","j":13,"c":2,"i":"Inauguré le 7 octobre 2007 par Gérard Sablier","mh":true,"no":"","f":"img/o-remoulins.webp","fw":402,"fh":351,"d":[{"n":"Grand orgue","dt":"","s":["Montre 8'","Bourdon 8'","Prestant 4'","Doublette 2'","Fourniture III","Cornet V","Trompette 8'","Copula Réc./GO","Tirasse GO","Tonnerre","Expression Récit"]},{"n":"Récit (42 notes)","dt":"","s":["Flûte 8'","Gambe 8'","Flûte harmonique 4'","Basson-Hautbois 8'","Voix humaine 8'","Trémolo"]},{"n":"Pédale","dt":"","s":["Soubasse 16'"]}],"x":[]},{"id":"lyon-guillotiere","v":"Lyon","e":"Église Notre-Dame-Saint-Louis de la Guillotière","t":"restauration","a":2008,"o":"Merklin et Kuhn, 1947","j":39,"c":3,"i":"Inauguré le 18 janvier 2009","mh":false,"no":"","f":"img/o-lyon-guillotiere.webp","fw":414,"fh":349,"d":[{"n":"Grand orgue","dt":"","s":["Bourdon 16'","Montre 8'","Salicional 8'","Flûte harmonique 8'","Bourdon 8'","Prestant 4'","Bourdon 4'","Doublette 2'","Fourniture IV","Trompette 8'","Clairon 4'"]},{"n":"Positif (expressif)","dt":"","s":["Principal 8'","Cor de nuit 4'","Flûte 4'","Nasard 2'2/3","Quarte 2'","Tierce 1'3/5","Cromorne 8'","Trémolo"]},{"n":"Récit (expressif)","dt":"","s":["Diapason 8'","Flûte creuse 8'","Gambe 8'","Voix céleste 8'","Flûte octaviante 4'","Octavin 2'","Fourniture IV","Basson 16'","Trompette 8'","Soprano 4'","Basson-hautbois 8'","Voix humaine 8'","Trémolo"]},{"n":"Pédale","dt":"","s":["Contrebasse acoustique 32'","Flûte 16'","Soubasse 16'","Flûte 8'","Bourdon 8'","Flûte 4'","Bombarde 16'","Trompette 8'","Clairon 4'"]}],"x":["Tirasses I/P, II/P, III/P","Copula II/I, III/I, III/I en 16, III/I en 4, III en 16 et III en 4","Appels d'anches Pédale, GO, Positif, Récit et Tutti","Expressions Positif et Récit","Crescendo","Combinateur","Replay"]},{"id":"marseille-nd-du-mont","v":"Marseille","e":"Église Notre-Dame-du-Mont","t":"restauration","a":2010,"o":"Ducroquet, 1849","j":30,"c":2,"i":"Inauguré le 27 juin 2010 par Daniel Roth","mh":true,"no":"","f":"img/o-marseille-nd-du-mont.webp","fw":342,"fh":455,"d":[{"n":"Grand orgue","dt":"","s":["Cornet V","Bourdon 16'","Montre 8'","Bourdon 8'","Salicional 8'","Flûte harmonique 8'","Gambe 8'","Prestant 4'","Doublette 2'","Plein jeu IV","Bombarde 16'","Trompette 8'","Clairon 4'","Copula II/I en 8 et 16","Tirasses I/P, II/P","Appel d'anches GO, Récit, Pédale","Expression Récit"]},{"n":"Récit (expressif)","dt":"","s":["Flûte 8'","Flûte octaviante 4'","Bourdon 8'","Gambe 8'","Voix céleste 8'","Prestant 4'","Nasard 2'2/3","Octavin 2'","Trompette 8'","Basson-Hautbois 8'","Clairon 4'","Clarinette 8'","Voix humaine 8'","Témolo"]},{"n":"Pédale","dt":"","s":["Contrebasse 16'","Flûte 8'","Bombarde 16'","Trompette 8'"]}],"x":[]},{"id":"brignais","v":"Brignais","e":"Église Saint-Clair","t":"relevage","a":2011,"o":"Michel Merklin et Kuhn, 1930","j":21,"c":2,"i":"","mh":false,"no":"","d":[{"n":"Grand orgue","dt":"","s":["Bourdon 16'","Montre 8'","Bourdon 8'","Prestant 4'","Nasard 2'2/3","Flageolet 2'","Tierce 1'3/5","Plein jeu IV","Trompette 8'"]},{"n":"Récit (expressif)","dt":"","s":["Flûte cônique 8'","Dulciane 8'","Unda Maris 8'","Flûte à cheminées 4'","Doublette 2'","Larigot 1'1/3","Cromorne 8'","Basson-Hautbois 8'","Tremblant"]},{"n":"Pédale","dt":"","s":["Soubasse 16' (emprunt GO)","Flûte 8'","Flûte 4'","Douçaine 16'"]}],"x":["Accouplement II/I","Tirasses I/P, II/P","Expression GO et Récit","Double registration"]},{"id":"clamecy","v":"Clamecy","e":"Collégiale Saint-Martin","t":"restauration","a":2011,"o":"Cavaillé-Coll, 1864","j":15,"c":2,"i":"Inauguré le 24 juin 2012","mh":true,"no":"","f":"img/o-clamecy.webp","fw":342,"fh":456,"d":[{"n":"Grand orgue","dt":"","s":["Bourdon 16'","Montre 8'","Bourdon 8'","Salicional 8'","Flûte harmonique 8'","Prestant 4'","Copula II/I","Tirasses I/P, II/P","Pédale Orage","Expression Récit à cuillère"]},{"n":"Récit (expressif)","dt":"","s":["Gambe 8'","Voix céleste 8'","Flûte octaviante 4'","Doublette 2'","Trompette 8'","Clairon 4' - Hautbois 8'","Témolo"]},{"n":"Pédale (empruntée)","dt":"","s":["Soubasse 16'","Basse 8'","Trompette 8'"]}],"x":[]},{"id":"moirans","v":"Moirans","e":"Église Saint-Pierre-et-Saint-Paul","t":"restauration","a":2013,"o":"Merklin","j":7,"c":1,"i":"Inauguré le 5 décembre 2014 par Olivier Latry","mh":false,"no":"","f":"img/o-moirans.webp","fw":380,"fh":380,"d":[{"n":"Grand orgue","dt":"Hors boîte expressive:","s":["Montre 8'","Prestant 4'"]},{"n":"En boîte expressive","dt":"","s":["Bourdon 16'","Gambe 8'","Bourdon 8'","Voix Céleste 8'","Trompette 8' (basse et dessus)","Tirasse fixe GO/Pédale","Trémolo"]},{"n":"Pédale","dt":"","s":["Soubasse 16' *"]}],"x":[]},{"id":"montpellier","v":"Montpellier","e":"Cathédrale Saint-Pierre","t":"restauration","a":2013,"o":"Merklin, 1878, buffet de François L’Épine (1778)","j":70,"c":4,"i":"Inauguré le 16 mai 2013 par les organistes de la cathédrale","mh":true,"no":"","f":"img/o-montpellier.webp","fw":342,"fh":456,"cs":"img/c-montpellier.webp","cw":443,"ch":332,"d":[{"n":"Grand orgue","dt":"","s":["Montre 16'","Bourdon 16'","Montre 8'","Bourdon 8'","Flûte harmonique 8'","Prestant 4'","Flûte 4'","Grande Tierce 3'1/5"]},{"n":"Bombarde","dt":"","s":["Doublette 2'","Grande Fournitue II","Petite Fourniture III","Cymbale IV","Cornet V","Bombarde 16'","Trompette 8'","Clairon 4'"]},{"n":"Positif dorsal","dt":"","s":["Montre 8'","Bourdon 8'","Prestant 4'","Flûte à Fuseau 4'","Nasard 2'2/3","Doublette 2'","Quarte 2'","Tierce 1'3/5","Larigot 1'1/3","Fourniture IV","Cymbale III","Cornet V","Trompette 8'","Clairon 4'","Cromorne 8'","Voix Humaine 8'","Tremblant"]},{"n":"Récit (expressif)","dt":"","s":["Quintaton 16'","Principal 8'","Cor de nuit 8'","Voix Céleste 8'","Octave 4'","Flûte 4'","Flageolet 2'","Plein jeu III/V","Voix humaine 8'"]},{"n":"Grand chœur (expr.)","dt":"","s":["Cornet V","Basson 16'","Trompette 8'","Clairon 4'","Basson-Hautbois 8'","Tremblant"]},{"n":"Solo","dt":"","s":["Montre 8'","Gemshorn 8'","Bourdon 8'","Octave 4'","Nasard 2'2/3","Doublette 2'","Tierce 1'3/5","Piccolo 1'","Plein-Jeu IV","Trompette 8'","Clarinette 8'"]},{"n":"Grande pédale","dt":"","s":["Soubasse 32'","Soubasse 16'","Principal 16'","Flûte 16'","Dolce 8'","Octave 8'","Flûte 8'","Quinte 5'1/3","Octave 4'","Flûte 4'","Bombarde 16'","Trompette 8'","Clairon 4'"]}],"x":["7 plans sonores répartis à volonté sur 4 claviers + Pédalier","Tirasses I/P, II/P, III/P et IV/P","Accouplements II/I, III/I, IV/I, III/II, IV/II, IV/III, I/II","Tremblants Positif, Tremblant Récit et Grand-Choeur","Combinateur, Transpositeur, Pédale automatique, Sostenuto, Coupure Pédale, Replay"]},{"id":"hippone","v":"Annaba (Algérie)","e":"Basilique Saint-Augustin d’Hippone","t":"reconstruction","a":2014,"o":"Michel Merklin et Kuhn, buffet neuf","j":21,"c":2,"i":"Inauguré le 3 mai 2014 par Yves Lafargue","mh":false,"no":"","f":"img/o-hippone.webp","fw":380,"fh":353,"d":[{"n":"Grand orgue","dt":"(56 notes)","s":["Bourdon 16'","Montre 8'","Flûte 8'","Prestant 4'","Flûte 4'","Doublette 2'","Plein jeu II/IV","Trompette 8'","Clairon 4'","Cornet II/III","Trémolo I"]},{"n":"Récit (expressif)","dt":"(56 notes)","s":["Gambe 8'","Voix céleste 8'","Flûte Harmonique 8'","Flûte 4'","Nasard 2'2/3","Octavin 2'","Trompette 8'","Clairon 4'","Basson-hautbois 8'","Trémolo II"]},{"n":"Pédale","dt":"(30 notes)","s":["Soubasse 16'","Basse 8'","Octave Basse 4'","Principal 8'","Trompette 8'","Clairon 4'"]}],"x":["Tirasses I/P, II/P","Copula II/I en 16,8 et 4, II en 16 et 4","Appel Anches, Appel Crescendo","Expression Récit","Combinateur, Transpositeur, Pédale Automatique, Crescendo, Replay"]},{"id":"angouleme","v":"Angoulême","e":"Cathédrale Saint-Pierre","t":"restauration","a":2015,"o":"Miocque, 1786, et Beuchet-Debierre, 1965","j":56,"c":3,"i":"Inauguré du 11 au 15 septembre 2015 par Frédéric Ledroit, François-Henri Houbart, Olivier Latry et Shin-Young Lee","mh":true,"no":"En cotraitance avec les maisons Saby et Dalsbaek","f":"img/o-angouleme.webp","fw":414,"fh":414,"cs":"img/c-angouleme.webp","cw":442,"ch":332,"d":[{"n":"Grand plenum","dt":"(61 notes)","s":["Montre 16'","Montre 8'","Principal 8'","Prestant 4'","Doublette 2'","Fourniture IV","Cymbale IV","Cornet V (à C3)"]},{"n":"Grand orgue","dt":"","s":["Bourdon 16'","Bourdon 8'","Flûte Harmonique 8'","Flûte 4'","Nasard 2'2/3","Quarte 2'","Tierce 1'3/5","Bombarde 16'","Trompette 8'","Clairon 4'"]},{"n":"Positif dorsal","dt":"(61 notes)","s":["Montre 8'","Bourdon 8'","Prestant 4'","Flûte 4'","Nasard 2'2/3","Doublette 2'","Tierce 1'3/5","Larigot 1'1/3","Fourniture IV","Cymbale III","Trompette 8'","Cromorne 8'","Clairon 4'"]},{"n":"Récit (expressif)","dt":"(61 notes)","s":["Cor de Nuit 8'","Gambe 8'","Voix Céleste 8'","Flûte Douce 4'","Flageolet 2'","Cornet V (à F2)","Basson-Hautbois 8'","Voix humaine 8'","Trémolo"]},{"n":"Solo (expressif)","dt":"","s":["Bourdon 16'","Principal Italien 8'","Prestant 4'","Plein Jeu IV","Trompette 8'","Clairon 4'","Trémolo"]},{"n":"Pédale","dt":"(32 notes)","s":["Soubasse (acc.) 32'","Flûte 16'","Bourdon 16'","Flûte 8'","Bourdon 8'","Flûte 4'","Flûte 2'","Bombarde 32'","Bombarde 16'","Trompette 8'","Clairon 4'"]}],"x":["Affectation à volonté des 6 plans sonores sur 3 claviers + Pédalier","Tirasses I/P, II/P et III/P","Accouplements II/I, III/I, III/II et I/II","Trémolo Récit et Solo","Combinateur, Transpositeur, Pédale Automatique, Sostenuto, Coupure Pédale, Replay"]},{"id":"brignoud","v":"Brignoud","e":"Église Sainte-Thérèse","t":"restauration","a":2016,"o":"Ruche-Guironnet, 1933, restauré et agrandi","j":25,"c":2,"i":"","mh":false,"no":"","f":"img/o-brignoud.webp","fw":332,"fh":442,"d":[{"n":"Grand orgue","dt":"(61 notes)","s":["Bourdon 16'","Montre 8'","Bourdon 8'","Flûte Harmonique 8'","Prestant 4'","Doublette 2'","Plein jeu III","Trompette 8'"]},{"n":"Récit (expressif)","dt":"(61 notes)","s":["Gambe 8'","Voix Céleste 8'","Flûte Harmonique 8'","Cor de Nuit 8'","Flûte Traversière 4'","Nasard 2'2/3","Doublette 2'","Tierce 1'3/5","Quinte 1'1/3","Trompette 8'","Basson-Hautbois 8'","Trémolo"]},{"n":"Pédale","dt":"(32 notes)","s":["Soubasse 16'","Bourdon 8'","Flûte 8'","Flûte 4'","Trompette 8'","Clairon 4'"]}],"x":["Tirasses I/P, II/P, II/P en 4","Copula II/I en 16,8 et 4, II en 16 et 4","Crescendo, Expression Récit","Combinateur, Transpositeur, Pédale Automatique, Replay"]},{"id":"grenoble-st-andre","v":"Grenoble","e":"Collégiale Saint-André","t":"relevage","a":2017,"o":"Anneessens, 1898, et Ruche, 1943","j":42,"c":3,"i":"Inauguré les 7 et 8 octobre 2017 par Denis Bordage et Bruno Charnay","mh":false,"no":"","f":"img/o-grenoble-st-andre.webp","fw":338,"fh":474,"d":[{"n":"Grand orgue","dt":"(56 notes)","s":["Montre 16'","Bourdon 16'","Montre 8'","Flûte Harmonique 8'","Violon 8'","Bourdon 8'","Prestant 4'","Doublette 2'","Plein-Jeu 4rgs","Cornet 2-5rgs","Bombarde 16'","Trompette 8'","Clairon 4'"]},{"n":"Positif (expressif)","dt":"(56 notes)","s":["Quintaton 16'","Cor de Nuit 8'","Salicional 8'","Flûte Douce 4'","Nasard 2'2/3","Flageolet 2'","Tierce 1'3/5","Piccolo 1'","Trompette 8'","Cromorne 8'"]},{"n":"Récit (expressif)","dt":"(56 notes)","s":["Diapason 8'","Flûte d'Orchestre 8'","Gambe 8'","Voix Céleste 8'","Fugara 4'","Flûte d'Echo 4'","Plein-Jeu 3rgs","Trompette 8'","Clairon 4'","Basson-Hautbois 8'","Voix Humaine 8'","Trémolo"]},{"n":"Pédale","dt":"(32 notes)","s":["Contrebasse Ac. 32'","Contrebasse 16'","Soubasse 16'","Flûte Basse 8'","Bombarde 16'","Tuba 8'","Trompette 8'","Clairon 4'"]}],"x":["Copula II/I en 16/8/4, III/I en 16/8/4, III/II en 16/8/4, II en 16/4, III en 16/4","Tirasses I/P en 8/4, II/P en 8/4, III/P en 8/4","Pédale Automatique, Coupure Pédale, Sostenuti Récit","Expressions Positif et Récit","Combinateur"]},{"id":"le-mans","v":"Le Mans","e":"Cathédrale Saint-Julien","t":"restauration","a":2018,"o":"Pierre Bert, 1535, et Beuchet-Gonzalez, 1974","j":63,"c":4,"i":"Inauguré le 3 juin 2018, récital de Loïc Mallié","mh":true,"no":"Groupement Orgues Plet et Orgues Giroud","f":"img/o-le-mans.webp","fw":414,"fh":490,"cs":"img/c-lemans.webp","cw":443,"ch":332,"d":[{"n":"Grand orgue","dt":"56 notes","s":["Montre 16'","Bourdon 16'","Montre 8'","Bourdon 8'","Flûte ouverte 8'","Prestant 4'","Flûte ouverte 4'","Grosse Tierce 3'1/5","Nasard 2'2/3","Doublette 2'","Tierce 1'3/5","Grosse Fourniture II","Fourniture III","Cymbale IV","Cornet V","Bombarde 16'","Trompette 8'","Clairon 4'"]},{"n":"Positif dorsal","dt":"56 notes","s":["Montre 8'","Bourdon 8'","Prestant 4'","Flûte ouverte 4'","Nasard 2'2/3","Doublette 2'","Tierce 1'3/5","Larigot 1'1/3","Fourniture IV","Cymbale III","Cromorne 8'","Trompette 8'","Clairon 4'","Tremblant"]},{"n":"Récit (expressif)","dt":"56 notes","s":["Quintaton 16'","Gambe 8'","Voix Céleste 8'","Flûte Harmonique 8'","Viola 4'","Flûte Octaviante 4'","Octavin 2'","Cornet V","Basson 16'","Basson-Hautbois 8'","Trompette 8'","Clairon 4'"]},{"n":"Solo","dt":"56 notes","s":["Bourdon 8'","Flûte à ch. 4'","Quarte 2'","Larigot 1'1/3","Piccolo 1'","Septième 1'1/7","Cornet V","Voix Humaine 8'","Tremblant"]},{"n":"Chamades","dt":"","s":["Trompette 8'","Clairon 4'"]},{"n":"Grande pédale","dt":"32 notes","s":["Soubasse 32'","Flûte 16'","Soubasse 16'","Flûte 8'","Bourdon 8'","Quinte 5'1/3","Octave 4'","Bombarde 16'","Trompette 8'","Clairon 4'"]}],"x":["Traction mécanique des notes","Traction électrique des accouplements, tirasses et tirage de jeux","Ordre des claviers: GO, Positif, Récit, Solo","Tirasses I/P, II/P, III/P, IV/P, Chamades/P, II/P en 4, III/P en 4, Chamades/P en 4","Accouplements II/I, III/I, IV/I, III/II, IV/II, IV/III, III/I en 16, III/III en 16, Chamades/I, CH/II et CH/IV","Tremblant Positif, Tremblant Solo","Expressions Voix Humaine, expression Récit","Combinateur, Pédale automatique, Crescendo"]},{"id":"saint-maur","v":"Saint-Maur-des-Fossés","e":"Église Saint-François-de-Sales","t":"reconstruction","a":null,"o":"Orgue de Colette Oudet, transformé et adapté","j":24,"c":3,"i":"","mh":false,"no":"","f":"img/o-saint-maur.webp","fw":414,"fh":276,"d":[{"n":"Grand orgue (61 notes)","dt":"Clavier I","s":["Montre 8'","Flûte à Fuseau 8'","Prestant 4'","Doublette 2'","Plein jeu III","Bombarde 16'","Trompette 8'","Clairon 4'"]},{"n":"Récit expressif (61 notes)","dt":"Clavier II","s":["Dulciane 8'","Voix Céleste 8'","Bourdon à cheminée 8'","Flûte 4'","Flûte 2'","Larigot 1'1/3","Cymbale II","Trompette 8'"]},{"n":"Positif (61 notes)","dt":"Clavier III","s":["Bourdon 8'","Flûte à cheminée 4'","Nasard 2'2/3","Quarte 2'","Tierce 1'3/5","Tremblant"]},{"n":"Pédale (32 notes)","dt":"","s":["Soubasse 16'","Bourdon 8'","Flûte 4'","Bombarde 16'","Trompette 8'","Clairon 4'"]}],"x":["Tirasses I/P, II/P, III/P, II/P en 4, III/P en 4","Accouplements II/I en 16,8 et 4, III/I en 16, 8 et 4, III/II en 16, 8 et 4","Expression Récit"]},{"id":"lyon-st-marc","v":"Lyon","e":"Lycée Saint-Marc","t":"restauration","a":2020,"o":"Cavaillé-Coll, 1877","j":26,"c":2,"i":"","mh":true,"no":"","f":"img/o-lyon-st-marc.webp","fw":413,"fh":466,"d":[{"n":"Grand orgue (expressif)","dt":"","s":["Bourdon 16'","Principal 8'","Salicional 8'","Bourdon 8'","Flûte Harmonique 8'","Prestant 4'","Dulciane 4'","Doublette 2'","Plein jeu III/VI","Basson 16'","Trompette 8'","Clairon 4'"]},{"n":"Récit (expressif)","dt":"","s":["Flûte traversière 8'","Viole de Gambe 8'","Voix Céleste 8'","Flûte Octaviante 4'","Octavin 2'","Trompette 8'","Basson-Hautbois 8'","Voix Humaine 8'","Tremblant"]},{"n":"Pédale","dt":"","s":["Contrebasse 16'","Bombarde 16'","Soubasse 16' (emprunt GO)","Basse 8' (emprunt GO)","Bassonn 16' (emprunt GO)","Trompette 8' (emprunt GO"]}],"x":["Accouplement Récit/GO, Octaves Graves GO","Tirasses GO et Récit","Appel GO","Expression GO et Récit","Trémolo Récit"]},{"id":"nantua","v":"Nantua","e":"Abbatiale Saint-Michel","t":"restauration","a":2022,"o":"Nicolas-Antoine Lété, 1845","j":42,"c":3,"i":"Inauguré le 15 mai 2022 par Philippe Lefebvre","mh":true,"no":"","f":"img/o-nantua.webp","fw":414,"fh":621,"d":[{"n":"Grand orgue (54 notes)","dt":"","s":["Flûte 16'","Bourdon 16'","Flûte Harmonique 8'","Bourdon 8'","Solicional 8'","Gambe 8'","Prestant 4'","Doublette 2'","Plein jeu VIII","Grand Cornet","Euphone 16'","Trompette 8' (B & D)","Clairon 4'"]},{"n":"Positif (54 notes)","dt":"","s":["Flûte 8'","Bourdon 8'","Solicional 8'","Flûte Octaviante 4'","Octavin 2'","Plein Jeu V","Cornet V","Basse de Trompette 8'","Dessus de Hautbois 8'","Euphone 8'","Clairon 4'"]},{"n":"Récit (42 notes)","dt":"","s":["Quintaton 16'","Flûte 8'","Bourdon 8'","Voix Angélique 8'","Gambe 8'","Flûte Octaviante 4'","Galoubet 2'","Cor Anglais 16'","Trompette 8'","Musette 8'","Voix Humaine 8'"]},{"n":"Pédale (30 notes)","dt":"","s":["Flûte ouverte 16'","Contrebasse 16'","Flûte 8'","Violon 8'","Bombarde 16'","Trompette 8'","Clairon 4'"]}],"x":["Tirasse II","Accouplement I/II, III/II","Appel/retrait Anches et Cornet Positif","Appel/retrait Anches (sauf Euphone) et Cornet GO","Pédale d'Orage","Expression à cuiller Récit","Tremblant Récit"]},{"id":"lyon-bon-secours","v":"Lyon","e":"Église Notre-Dame-de-Bon-Secours","t":"reconstruction","a":2022,"o":"Ruche, 1941, Michel-Merklin et Kuhn, 1963","j":37,"c":3,"i":"Inauguré le 7 mai 2022 par Yves Castagnet, avec la maîtrise de Notre-Dame de Paris","mh":false,"no":"Reconstruction de la partie instrumentale","f":"img/o-lyon-bon-secours.webp","fw":414,"fh":367,"d":[{"n":"Grand orgue","dt":"(56 notes)","s":["Bourdon 16'","Montre 8'","Bourdon 8'","Flûte harmonique 8'","Prestant 4'","Flûte Douce 4'","Doublette 2'","Fourniture III-IV","Cornet V (en attente)","Douçaine 16'","Trompette 8'","(56 notes)"]},{"n":"Positif","dt":"(56 notes)","s":["Salicional 8'","Bourdon à ch. 8'","Montre 4'","Cor de nuit 4'","Flûte 4'","Quinte 2'2/3","Gemshorn 2'","Tierce 1'3/5","Septième 1'1/7","Cymbale II","Cromorne 8'","Tremblant"]},{"n":"Récit (expressif)","dt":"(56 notes)","s":["Cor de Nuit 8'","Gambe 8'","Voix céleste 8'","Flûte octaviante 4'","Quarte 2'","Nasard 2'2/3","Tierce 1'3/5","Trompette 8'","Basson-hautbois 8'","Voix humaine 8'","Trémolo"]},{"n":"Pédale","dt":"(30 notes)","s":["Soubasse 32'","Soubasse 16'","Bourdon 8'","Principal 8'","Octave 4'","Basson 16'","Basson 8'"]}],"x":["Tirasses I/P, II/P, III/P, I/P en 4, II/P en 4 et III/P en 4","Accouplements II/I, III/I, III/I en 16, III/I en 4, III en 16 et III en 4","Expression Récit","Crescendo","Combinateur","Pédale Automatique","Coupure Pédale"]},{"id":"fontainebleau","v":"Fontainebleau","e":"Église Saint-Louis","t":"relevage","a":2022,"o":"Mutin, 1825, Benoist et Sarelot, 1992","j":40,"c":3,"i":"Inauguré le 6 novembre 2022 par Éric Lebrun","mh":false,"no":"","f":"img/o-fontainebleau.webp","fw":414,"fh":578,"d":[{"n":"Positif","dt":"(56 notes)","s":["Bourdon 8'","Montre 4'","Nasard 2'2/3","Doublette 2'","Tierce 1'3/5","Larigot 1'1/3","Piccolo 1'","Plein Jeu V rgs","Cromorne 8'"]},{"n":"Grand orgue","dt":"(56 notes)","s":["Bourdon 16'","Montre 8'","Bourdon 8'","Flûte harmonique 8'","Prestant 4'","Flûte 4'","Doublette 2'","Plein Jeu II rgs","Plein Jeu V rgs","Cornet V rgs","Trompette 8'","Clairon 4'"]},{"n":"Récit (expressif)","dt":"(56 notes)","s":["Principal 8'","Bourdon-Flûte 8'","Gambe 8'","Voix céleste 8'","Principal 4'","Flûte octaviante 4'","Octavin 2'","Plein Jeu V rgs","Basson 16'","Trompette 8'","Clairon 4'","Basson-Hautbois 8'","Voix humaine 8'","Trémolo"]},{"n":"Pédale","dt":"(30 notes)","s":["Flûte 16'","Flûte 8'","Flûte 4'","Bombarde 16'","Trompette 8'","Clairon 4'"]}],"x":["Tirasses I/P, II/P, III/P","Accouplements I/II, III/II, III/I","Combinateur","Expression Récit"]},{"id":"senlis","v":"Senlis","e":"Cathédrale Notre-Dame","t":"restauration","a":2022,"o":"Joseph Merklin, 1875, et Roger Lambert, 1974","j":64,"c":4,"i":"Inauguré le 10 décembre 2022 par Marc Sacrispeyre","mh":false,"no":"Groupement Orgues Plet et Orgues Giroud","f":"img/o-senlis.webp","fw":414,"fh":552,"d":[{"n":"Grand orgue","dt":"56 notes","s":["Principal 16’","Bourdon 16’","Montre 8’","Bourdon 8’","Salicional 8’","Flûte Harm. 8’","Prestant 4’","Grosse Tierce 3'1/5","Quinte 2'2/3","Doublette 2’","Fourniture IV","Cymbale III","Cornet (C3)","Bombarde 16’","Trompette 8’","Clairon 4’","Chamade 8’","Chamade 4'"]},{"n":"Positif dorsal","dt":"56 notes","s":["Montre 8’","Bourdon 8’","Prestant 4’","Flûte 4'","Nasard 2'2/3","Doublette 2’","Tierce 1'3/5","Larigot 1'1/3","Septième 1'1/7","Plein-Jeu IV-V","Cromorne 8’","Tremblant Pos"]},{"n":"Récit (expressif)","dt":"56 notes","s":["Flûte traversière 8’","Cor de Nuit 8’","Gambe 8’","Voix Céleste 8’","Flûte 4’","Flûte 2’","Plein Jeu IV","Trompette Harm. 8’","Basson-Hautbois 8’","Voix Humaine 8’","Chamade 8'","Chamade 4'","Tremolo Récit"]},{"n":"Solo","dt":"56 notes","s":["Bourdon 16’","Principal 8’","Flûte creuse 8’","Flûte 4'","Gsse septième 2'2/7","Gsse neuvième 1'7/9","Dessus Cornet III","Trompette 8'","Douçaine 16'","Basse Chamade 4'","Basse Chamade 2'","Dessus Chamade 16'","Dessus Chamade 8'"]},{"n":"Pédale","dt":"32 notes","s":["Soubasse 32’","Contrebasse 16’","Soubasse 16’","Octave Basse 8’","Violoncelle 8’","Bourdon 8’","Octave 4’","Flûte 4’","Flûte 2'","Théorbe III","Bombarde 16’","Trompette 8’","Clairon 4’","Chamade 8'","Chamade 4'"]}],"x":["Tirasses : GO/P, Pos/P en 8 et 4, Réc/P, Solo/P en 8 et 4","Accouplements Pos/GO, Réc/GO, Solo/GO, GO en16, Réc/GO en 16 et 4","Réc/Pos, Solo/Pos, Réc/Pos en 16 et 4, Solo/Réc, Réc en 16 et 4, Annulation Réc 8","Tremblant Positif, Trémolo Récit","Expression Récit","Crescendi","Sostenuti","Pizzicati"]},{"id":"aix-les-bains","v":"Aix-les-Bains","e":"Église Notre-Dame","t":"restauration","a":2024,"o":"Théodore Kuhn, 1908","j":46,"c":3,"i":"Inauguré le 16 juin 2024 par Thibaut Duret","mh":true,"no":"Inscrit à l’inventaire supplémentaire des Monuments historiques","f":"img/o-aix-les-bains.webp","fw":414,"fh":396,"d":[{"n":"Grand orgue","dt":"(56 notes)","s":["Bourdon 16'","Montre 8'","Violoncelle 8'","Bourdon 8'","Flûte harmonique 8'","Prestant 4'","Flûte Douce 4'","Doublette 2'","Plein Jeu IV-V","Cornet V","Basson 16'","Trompette 8'","Clairon 4'"]},{"n":"Positif Dunand","dt":"(56 notes)","s":["Bourdon 8'","Principal 4'","Flûte 4'","Nasard 2'2/3","Doublette 2'","Quarte 2'","Tierce 1'3/5","Larigot 1'1/3","Plein Jeu IV","Cromorne 8'","Tremblant"]},{"n":"Récit (expressif)","dt":"(56 notes + 12)","s":["Gambe 8'","Voix Céleste 8'","Flûte Traversière 8'","Flûte Octaviante 4'","Octavin 2'","Trompette 8'","Basson-Hautbois 8'","Voix-Humaine 8'","Tremolo"]},{"n":"Positif Kuhn","dt":"(56 notes + 12) Clavier fictif (expressif)","s":["Quintaton 16'","Salicional 8'","Unda-Maris 8'","Bourdon 8'","Flûte 4'","Flageolet 2'","Clarinette 8'","Tremolo"]},{"n":"Pédale","dt":"(32 notes)","s":["Soubasse 32'","Soubasse 16'","Bourdon 8'","Contrebasse 16'","Flûte 8'","Flûte 4'","Bombarde 16'","Trompette 8'","Clairon 4'"]}],"x":["Clavier IV fictif, affectable sur l'un ou l'autre des 3 claviers réels","Tirasses I/P, II/P, III/P, IV/P, III/P en 4 et IV/P en 4","Accouplements II/I, III/I, IV/I, III/II, IV/II, IV/III,","III/I en 16 et 4, III/II en 16 et 4, III/III en 16 et 4, IV/I en 16 et 4, IV/II en 16 et 4, IV/III en 16 et 4","Annulation II et III","Accouplements programmables","Combinateur","Transpositeur"]},{"id":"carcassonne","v":"Carcassonne","e":"Basilique Saint-Nazaire-et-Saint-Celse","t":"relevage","a":2025,"o":"Verniole, 1637, et Barthélémy Formentelli, 1985","j":40,"c":4,"i":"","mh":false,"no":"","f":"img/o-carcassonne.webp","fw":480,"fh":494,"d":[{"n":"Grand orgue","dt":"48 notes C1-D1 à C5","s":["Bourdon 16'","Montre 8'","Bourdon 8'","Prestant 4'","Nasard 2'2/3","Doublette 2'","Quarte 2'","Tierce 1'3/5","Fourniture III","Cymbale III","Cornet V (C3)","Trompette 8'","Clairon 4'","Voix Humaine 8'"]},{"n":"Positif dorsal","dt":"48 notes C1-D1 à C5","s":["Montre 8'","Bourdon 8'","Prestant 4'","Nasard 2'2/3","Doublette 2'","Tierce 1'3/5","Larigot 1'1/3","Plein Jeu V","Cromorne 8'"]},{"n":"Positif intérieur","dt":"48 notes C1-D1 à C5","s":["Bourdon 8'","Prestant 4'","Flûte 4'","Nasard 2'2/3","Doublette 2'","Tierce 1'3/5","Flageolet 1'","Plein Jeu IV","Trompette 8'"]},{"n":"Récit","dt":"25 notes C3 à C5","s":["Bourdon 8'","Cornet IV","Hautbois 8'"]},{"n":"Pédale","dt":"28 notes C1-D1 à E3","s":["Flûte 8'","Flûte 4'","Bombarde 16'","Trompette 8'","Clairon 4'"]}],"x":["Tirasses GO et Positif Intérieur","Accouplements à tiroir Positif dorsal/GO et Positif Intérieur/GO","Tremblant doux, tremblant fort"]},{"id":"arras","v":"Arras","e":"Cathédrale Saint-Vaast","t":"en-cours","a":null,"o":"Roethinger, 1962","j":78,"c":4,"i":"","mh":false,"no":"Restauration en cotraitance, Orgues Plet et Orgues Giroud","f":"img/o-arras.webp","fw":480,"fh":404,"d":[{"n":"Grand plenum","dt":"61 notes","s":["Montre 16’","Montre 8’","Flûte harm. 8’","Gambe 8'","Prestant 4’","Doublette 2’","Plein Jeu IV-VI","Cymbale IV"]},{"n":"Grand positif","dt":"61 notes","s":["Montre 8'","Salicional 8'","Prestant 4'","Larigot 1'1/3","Plein Jeu IV","Cymbale IV","Trompette 8'","Clairon 4'","Tremblant"]},{"n":"Récit","dt":"61 notes","s":["Diapason 8'","Prestant 4'","Flûte triang.4'","Doublette 2'","Cornet V","Plein Jeu IV","Cymbale Tierce III","Basson-Hautbois 8'","Voix humaine 8'","Tremolo"]},{"n":"Écho","dt":"61 notes","s":["Principal 8'","Prestant 4'","Doublette 2'","Cornet III-IV","Plein Jeu IV"]},{"n":"1re pédale","dt":"32 notes","s":["Principal 32'","Principal 16'","Grosse Quinte 10'2/3","Grosse Flûte 16'","Soubasse 16'","Principal 8'","Flûte 8'","Bourdon 8'","Principal 4'","Grosse Flûte 4'","Doublette 2'","Grosse Sesqui II","Fourniture IV","Aliquot III"]},{"n":"Bombarde","dt":"61 notes","s":["Bourdon 16’","Bourdon 8’","Flûte à ch. 4'","Nasard 2'2/3","Quarte 2'","Tierce 1'3/5","Cornet V","Bombarde 16'","Trompette 8'","Clairon 4'"]},{"n":"Petit positif","dt":"61 notes","s":["Flûte creuse 8'","Bourdon 8'","Flûte douce 4'","Nasard 2'2/3","Quarte 2'","Tierce 1'3/5","Cromorne 8'","Tremblant"]},{"n":"Grand chœur","dt":"61 notes","s":["Quintaton 16'","Flûte trav.8'","Gambe 8'","Voix céleste 8'","Bombarde 16'","Trompette 8'","Clairon 4'","Tremolo"]},{"n":"Solo","dt":"61 notes","s":["Bourdon 16'","Quintaton 8'","Bombarde 16'","Trompette 8'","Clairon 4'"]},{"n":"2e pédale","dt":"32 notes","s":["Bombarde 32'","Bombarde 16'","Basson 16'","Trompette 8'","Clairon 4'"]}],"x":[]},{"id":"marseille-chartreux","v":"Marseille","e":"Église des Chartreux","t":"en-cours","a":null,"o":"Mutin-Cavaillé-Coll, 1912","j":32,"c":3,"i":"","mh":false,"no":"Restauration","f":"img/o-marseille-chartreux.webp","fw":480,"fh":534,"d":[{"n":"Grand orgue","dt":"","s":["Bourdon 16'","Montre 8'","Flûte harm. 8'","Violoncelle 8'","Bourdon 8'","Prestant 4'","Fourniture V","Bombarde 16'","Trompette harm. 8'","Clairon harm. 4'"]},{"n":"Positif","dt":"","s":["Principal 8'","Cor de Nuit 8'","Flûte douce 4'","Nasard 2'2/3","Flageolet 2'","Basson 8'","Voix humaine 8'"]},{"n":"Récit (expressif)","dt":"","s":["Diapason 8'","Flûte traversière 8'","Viole de Gambe 8'","Voix Céleste 8'","Flûte octaviante 4'","Octavin 2'","Trompette harm. 8'","Basson-hautbois 8'","Clairon harm. 4'"]},{"n":"Pédale","dt":"","s":["Flûte 16'","Soubasse 16' *","Flûte 8' *","Violoncelle 8' * Bourdon 8' *","Tuba Magna 16'"]}],"x":["Tirasses GO, Positif et Récit","Appels GO","Copula Positif/GO, Récit/GO en 8 et 16, et Récit/Positif","Appels d'anches Pédale, GO et Récit","Tremolo Récit","Expressions Positif et Récit"]},{"id":"la-fleche","v":"La Flèche","e":"Église Saint-Thomas","t":"en-cours","a":null,"o":"Joseph Merklin, 1885","j":21,"c":2,"i":"","mh":false,"no":"Restauration","f":"img/o-la-fleche.webp","fw":480,"fh":365,"d":[{"n":"Grand orgue (56 notes)","dt":"","s":["Bourdon 16' *","Montre 8' *","Salicional 8' *","Flûte harmonique 8'","Bourdon 8' *","Prestant 4'","Flûte octaviante 4'","Fourniture IV","Bombarde 16' *","Trompette 8' *","Clairon 4'"]},{"n":"Récit expressif (56 notes)","dt":"","s":["Flûte traversière 8'","Viole de Gambe 8'","Voix céleste 8'","Bourdon 8'","Flûte d'Echo 4'","Flageolet 2'","Trompette harmonique 8'","Basson-Hautbois 8'","Voix humaine 8'","Témolo"]},{"n":"Pédale (56 notes)","dt":"","s":["Contrebasse 16'","Soubasse 16' *","Flûte 8' *","Violoncelle 8' *","Bourdon 8' *","Basson 16' *","Trompette 8' *"]}],"x":["Tonnerre","Tirasse I et II","Introduction GO","Accouplements II/I et II/I en 16","Expression","Forte général","Appels jeux de combinaison I et II"]}];
+  var TYPES = {'neuf':'Instrument neuf','reconstruction':'Reconstruction','restauration':'Restauration','relevage':'Relevage','en-cours':'En chantier'};
+  var douce = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  function norm(s){return String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();}
+  function fr(s){return String(s).replace(/ ([:;?!])/g,' $1');}
+  function anneeTxt(o){return o.t==='en-cours'?'En chantier':(o.a?String(o.a):'Sans date');}
+  function jeuxTxt(o){var p=[];if(o.j)p.push(o.j+' jeux');if(o.c)p.push(o.c+(o.c>1?' claviers':' clavier'));return p.join(', ');}
+  var parId={}; D.forEach(function(o){parId[o.id]=o;});
+
+  /* menu */
+  var mb=document.querySelector('[data-menu]'), nav=document.getElementById('nav');
+  mb.addEventListener('click',function(){var o=mb.getAttribute('aria-expanded')!=='true';mb.setAttribute('aria-expanded',String(o));nav.classList.toggle('ouvert',o);});
+  nav.addEventListener('click',function(e){if(e.target.closest('a')){mb.setAttribute('aria-expanded','false');nav.classList.remove('ouvert');}});
+
+  /* registre */
+  var etat={types:{},mh:false,q:'',tri:'recent',tout:false}, PREMIERS=12;
+  var plus=document.getElementById('plus'), plusBtn=document.getElementById('plus-btn');
+  var liste=document.getElementById('liste'), compte=document.getElementById('compte'), vide=document.getElementById('vide');
+  var vus=D.slice();
+  var nb={mh:0}; D.forEach(function(o){nb[o.t]=(nb[o.t]||0)+1;if(o.mh)nb.mh++;});
+  document.querySelectorAll('[data-nb]').forEach(function(s){var n=nb[s.getAttribute('data-nb')]||0;s.textContent=n+(n>1?' instruments':' instrument');});
+  function actifs(){return Object.keys(etat.types).filter(function(k){return etat.types[k];});}
+  function calc(){
+    var q=norm(etat.q.trim()), ts=actifs();
+    var r=D.filter(function(o){
+      if(ts.length&&ts.indexOf(o.t)<0)return false;
+      if(etat.mh&&!o.mh)return false;
+      if(q&&norm([o.v,o.e,o.o,o.i,o.no].join(' ')).indexOf(q)<0)return false;
+      return true;
+    });
+    if(etat.tri==='recent')r.sort(function(a,b){var ka=a.t==='en-cours'?9999:(a.a||0),kb=b.t==='en-cours'?9999:(b.a||0);return kb-ka||a.v.localeCompare(b.v,'fr');});
+    else if(etat.tri==='grand')r.sort(function(a,b){return (b.j||0)-(a.j||0)||a.v.localeCompare(b.v,'fr');});
+    else r.sort(function(a,b){return a.v.localeCompare(b.v,'fr')||(a.a||0)-(b.a||0);});
+    return r;
+  }
+  function rendre(){
+    vus=calc();
+    var libre=!actifs().length&&!etat.mh&&!etat.q.trim();
+    var montres=(libre&&!etat.tout)?vus.slice(0,PREMIERS):vus;
+    liste.innerHTML=montres.map(function(o){
+      var vign=o.f?'<img src="'+esc(o.f)+'" width="'+o.fw+'" height="'+o.fh+'" loading="lazy" alt="">':'';
+      return '<li><button type="button" class="ligne" data-id="'+esc(o.id)+'">'+
+        '<span class="l-vign">'+vign+'</span>'+
+        '<span class="l-annee'+(o.t==='en-cours'?' chantier':'')+'">'+esc(anneeTxt(o))+'</span>'+
+        '<span class="l-lieu"><b>'+esc(o.v)+'</b><small>'+esc(o.e)+'</small></span>'+
+        '<span class="l-orgue">'+esc(o.o)+'</span>'+
+        '<span class="l-jeux"><span>'+esc(jeuxTxt(o)||'—')+'</span>'+(o.t==='en-cours'?'':'<small>'+esc(TYPES[o.t])+'</small>')+'</span>'+
+        '</button></li>';
+    }).join('');
+    var n=vus.length;
+    compte.textContent=n===D.length?'Les '+n+' instruments':(n+' sur '+D.length+(n>1?' instruments':' instrument'));
+    vide.classList.toggle('vu',n===0);
+    var reste=vus.length-montres.length;
+    plus.hidden=reste<=0;
+    if(reste>0)plusBtn.textContent='Afficher les '+reste+' autres instruments';
+  }
+  plusBtn.addEventListener('click',function(){
+    etat.tout=true;rendre();
+    var b=liste.querySelectorAll('.ligne')[PREMIERS];if(b)b.focus();
+  });
+  document.querySelectorAll('.tirant').forEach(function(b){
+    b.addEventListener('click',function(){
+      var on=b.getAttribute('aria-pressed')!=='true';
+      b.setAttribute('aria-pressed',String(on));
+      if(b.hasAttribute('data-mh'))etat.mh=on;else etat.types[b.getAttribute('data-f')]=on;
+      rendre();
+    });
+  });
+  var q=document.getElementById('q'), tri=document.getElementById('tri');
+  q.addEventListener('input',function(){etat.q=q.value;rendre();});
+  tri.addEventListener('change',function(){etat.tri=tri.value;rendre();});
+  document.getElementById('tout').addEventListener('click',function(){
+    etat={types:{},mh:false,q:'',tri:etat.tri,tout:etat.tout};q.value='';
+    document.querySelectorAll('.tirant').forEach(function(b){b.setAttribute('aria-pressed','false');});
+    rendre();
+  });
+  liste.addEventListener('click',function(e){var b=e.target.closest('.ligne');if(b)ouvrir(b.getAttribute('data-id'),b);});
+  rendre();
+
+  /* fiche */
+  var dlg=document.getElementById('fiche'), courant=null, source=null, ordre=D;
+  var RE_ANCHE=/trompette|clairon|cromorne|voix humaine|bombarde|basson|hautbois|chamade|r[eé]gale|ranquette|dou[cç]aine|cor anglais|clarinette|tuba|posaune|trombone|fagott|tromba|ophicl|baryton|musette|chalumeau|euphone|vox humana/i;
+  function ouvrir(id,declencheur){
+    var o=parId[id]; if(!o)return;
+    ordre=vus.some(function(x){return x.id===id;})?vus:D;
+    courant=o; if(declencheur)source=declencheur;
+    var ph=document.getElementById('f-photo');
+    ph.innerHTML=o.f?'<img src="'+esc(o.f)+'" width="'+o.fw+'" height="'+o.fh+'" alt="'+esc('Orgue, '+o.e+', '+o.v)+'">':'<div class="sans">Pas de photo de cet instrument sur le site actuel.</div>';
+    document.getElementById('f-titre').textContent=o.v;
+    document.getElementById('f-edifice').textContent=o.e;
+    var rows=[];
+    rows.push(['Travaux',TYPES[o.t]+(o.a?', '+o.a:'')]);
+    rows.push(['Instrument',o.o]);
+    if(jeuxTxt(o))rows.push(['Jeux et claviers',jeuxTxt(o)]);
+    if(o.mh)rows.push(['Protection','Monument historique']);
+    if(o.i)rows.push(['Inauguration',o.i]);
+    if(o.no)rows.push(['À noter',o.no]);
+    document.getElementById('f-dl').innerHTML=rows.map(function(r){return '<dt>'+esc(r[0])+'</dt><dd>'+esc(fr(r[1]))+'</dd>';}).join('');
+    var fc=document.getElementById('f-console');
+    if(o.cs){fc.hidden=false;var ci=document.getElementById('f-console-img');ci.src=o.cs;ci.width=o.cw;ci.height=o.ch;ci.alt='Console de l’orgue, '+o.v;}else fc.hidden=true;
+    var dv=document.getElementById('f-div'), leg=document.getElementById('f-leg');
+    if(o.d&&o.d.length){
+      leg.hidden=false;
+      dv.innerHTML=o.d.map(function(d){
+        return '<div class="division"><h5>'+esc(d.n)+'</h5><p class="det">'+esc(d.dt||'')+'</p><ul class="jeux-l">'+
+          d.s.map(function(s){return '<li'+(RE_ANCHE.test(s)?' class="anche"':'')+'>'+esc(s)+'</li>';}).join('')+'</ul></div>';
+      }).join('');
+    } else {
+      leg.hidden=true;
+      dv.innerHTML='<p class="f-pas-compo">La composition détaillée de cet instrument n’est pas encore en ligne.</p>';
+    }
+    document.getElementById('f-acc').innerHTML=(o.x||[]).map(function(a){return '<li>'+esc(a)+'</li>';}).join('');
+    var k=ordre.indexOf(o);
+    document.getElementById('f-pos').textContent=(k+1)+' sur '+ordre.length;
+    if(!dlg.open)dlg.showModal();
+    dlg.scrollTop=0;
+    document.getElementById('f-fermer').focus();
+  }
+  function pas(d){if(!courant)return;var k=ordre.indexOf(courant);var n=ordre[(k+d+ordre.length)%ordre.length];ouvrir(n.id);}
+  document.getElementById('f-prec').addEventListener('click',function(){pas(-1);});
+  document.getElementById('f-suiv').addEventListener('click',function(){pas(1);});
+  document.getElementById('f-fermer').addEventListener('click',function(){dlg.close();});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+  dlg.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){pas(-1);}else if(e.key==='ArrowRight'){pas(1);}});
+  dlg.addEventListener('close',function(){if(source&&document.contains(source))source.focus();});
+  document.querySelectorAll('[data-ouvrir]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();ouvrir(a.getAttribute('data-ouvrir'),a);});});
+
+  /* Notre-Dame */
+  var bande=document.getElementById('bande');
+  document.querySelectorAll('[data-bande]').forEach(function(b){b.addEventListener('click',function(){
+    bande.scrollBy({left:Number(b.getAttribute('data-bande'))*Math.max(280,bande.clientWidth*0.8),behavior:douce?'smooth':'auto'});
+  });});
+
+  /* orgue de salon */
+  var sh=document.getElementById('s-h'), sl=document.getElementById('s-l'), sp=document.getElementById('s-p'), svg=document.getElementById('plan'), ver=document.getElementById('verdicts');
+  function num(i){var v=parseFloat(String(i.value).replace(',','.'));return isFinite(v)&&v>0&&v<30?v:null;}
+  function m(v){return v.toFixed(2).replace('.',',')+' m';}
+  function mesurer(){
+    var h=num(sh), l=num(sl), p=num(sp);
+    var out=[];
+    function ligne(ok,t){out.push('<li><span class="v '+(ok?'oui':'non')+'">'+(ok?'Oui':'Non')+'</span><span>'+esc(fr(t))+'</span></li>');}
+    if(h===null||l===null||p===null){ver.innerHTML='<li><span></span><span>Indiquez les trois mesures en mètres, par exemple 2,60.</span></li>';dessin(h||2.6,l||3,false);return;}
+    ligne(h>=2.48,h>=2.48?'Hauteur : le buffet mesure 2,48 m, il reste '+m(h-2.48)+'.':'Hauteur : le buffet mesure 2,48 m, il manque '+m(2.48-h)+'. Une étude personnalisée est possible.');
+    if(l>=3.30)ligne(true,'Largeur : assez pour le modèle avec les deux tourelles de pédale (3,30 m).');
+    else if(l>=1.70)ligne(true,'Largeur : assez pour le modèle de base (1,70 m), pas pour les tourelles (3,30 m).');
+    else ligne(false,'Largeur : le modèle de base demande 1,70 m, il manque '+m(1.70-l)+'.');
+    ligne(p>=1.40,p>=1.40?'Profondeur : 1,40 m suffisent avec le pédalier, il reste '+m(p-1.40)+'.':'Profondeur : il faut 1,40 m avec le pédalier, il manque '+m(1.40-p)+'.');
+    ver.innerHTML=out.join('');
+    dessin(h,l,true);
+  }
+  function dessin(h,l,ok){
+    var W=Math.max(l,3.30)*100+80, H=Math.max(h,2.48)*100+96, cx=W/2, sol=H-40;
+    var s='<title id="plan-t">Élévation : votre mur et l’orgue de salon à l’échelle</title>';
+    s+='<rect x="'+(cx-l*50)+'" y="'+(sol-h*100)+'" width="'+(l*100)+'" height="'+(h*100)+'" fill="#F8F7F2" stroke="#575B58" stroke-width="2" stroke-dasharray="7 5"/>';
+    s+='<rect x="'+(cx-165)+'" y="'+(sol-12)+'" width="330" height="12" fill="none" stroke="#8A6640" stroke-width="2" stroke-dasharray="4 4"/>';
+    s+='<rect x="'+(cx-85)+'" y="'+(sol-248)+'" width="170" height="248" fill="#8A6640"/>';
+    s+='<rect x="'+(cx-70)+'" y="'+(sol-232)+'" width="140" height="96" fill="#211C18"/>';
+    for(var i=0;i<9;i++){var x=cx-60+i*15, t=sol-224+Math.abs(i-4)*8;s+='<rect x="'+x+'" y="'+t+'" width="8" height="'+(sol-140-t)+'" rx="4" fill="#D6D8D0"/>';}
+    s+='<rect x="'+(cx-62)+'" y="'+(sol-118)+'" width="124" height="10" fill="#211C18"/><rect x="'+(cx-62)+'" y="'+(sol-104)+'" width="124" height="10" fill="#211C18"/>';
+    s+='<line x1="0" y1="'+sol+'" x2="'+W+'" y2="'+sol+'" stroke="#211C18" stroke-width="3"/>';
+    s+='<text x="'+cx+'" y="'+(sol+26)+'" text-anchor="middle" font-size="15" fill="#211C18" font-family="Libre Franklin, sans-serif">orgue 1,70 m, tourelles comprises 3,30 m</text>';
+    s+='<text x="'+cx+'" y="'+(sol-Math.max(h,2.48)*100-14)+'" text-anchor="middle" font-size="16" fill="#575B58" font-family="Libre Franklin, sans-serif">votre mur, '+esc(m(l))+' × '+esc(m(h))+'</text>';
+    svg.setAttribute('viewBox','0 0 '+W+' '+H);
+    svg.innerHTML=s;
+  }
+  [sh,sl,sp].forEach(function(i){i.addEventListener('input',mesurer);});
+  mesurer();
+  document.getElementById('s-demande').addEventListener('click',function(){
+    document.getElementById('f-demande').value="Orgue d'étude ou de salon";
+    var h=num(sh), l=num(sl), p=num(sp);
+    if(h&&l&&p)document.getElementById('f-msg').value='Pièce disponible : '+m(h)+' de hauteur sous plafond, '+m(l)+' de largeur, '+m(p)+' de profondeur libre.';
+    document.getElementById('contact').scrollIntoView({behavior:douce?'smooth':'auto'});
+    setTimeout(function(){document.getElementById('f-nom').focus({preventScroll:true});},douce?500:0);
+  });
+
+  /* formulaire (démonstration) */
+  var form=document.getElementById('form'), err=document.getElementById('erreur'), merci=document.getElementById('merci');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var manque=[], premier=null;
+    [['f-qui','qui vous êtes'],['f-demande','votre demande'],['f-nom','votre nom'],['f-mail','votre e-mail']].forEach(function(c){
+      var el=document.getElementById(c[0]), v=el.value.trim();
+      var bad=!v||(el.type==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));
+      el.setAttribute('aria-invalid',bad?'true':'false');
+      if(bad){manque.push(c[1]);if(!premier)premier=el;}
+    });
+    if(manque.length){err.textContent='Il manque : '+manque.join(', ')+'.';err.classList.add('vu');merci.classList.remove('vu');premier.focus();return;}
+    err.classList.remove('vu');
+    var nom=document.getElementById('f-nom').value.trim();
+    merci.textContent='Merci, '+nom+'. Sur le vrai site, votre demande arrive directement à l’atelier de Bernin.';
+    merci.classList.add('vu');
+    form.reset();
+    form.querySelectorAll('[aria-invalid]').forEach(function(el){el.removeAttribute('aria-invalid');});
+  });
+})();
+</script>
+</body>
+</html>
