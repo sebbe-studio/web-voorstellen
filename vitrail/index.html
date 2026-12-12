@@ -59,7 +59,7 @@ header.tete{position:sticky;top:0;z-index:30;background:var(--plomb);color:var(-
 .hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center}
 .lieu{font-weight:500;color:var(--doux);margin-bottom:22px;display:flex;gap:10px;align-items:center}
 .lieu::before{content:"";width:28px;height:7px;background:var(--plomb);display:inline-block}
-.hero h1{font-size:clamp(2.6rem,5.6vw,4.6rem);margin-bottom:26px;max-width:12ch}
+.hero h1{font-size:clamp(2rem,3.1vw,3rem);margin-bottom:26px;max-width:17ch;text-wrap:balance}
 .hero .chapeau{margin-bottom:30px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .reperes{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--plomb)}
@@ -259,6 +259,9 @@ dialog#vue::backdrop{background:rgba(20,22,26,.86)}
   .niveaux li{grid-template-columns:14px 1fr;row-gap:2px}
   .niveaux strong{grid-column:2}
 }
+.ctas{align-items:center}
+.bel{font-size:16px}
+.bel a{color:inherit;font-weight:600;text-underline-offset:4px}
 </style>
 </head>
 <body>
@@ -289,18 +292,12 @@ dialog#vue::backdrop{background:rgba(20,22,26,.86)}
 <section class="hero">
   <div class="w">
     <div>
-      <p class="lieu">Atelier de vitrail, 69 rue Desnouettes, Paris 15e</p>
-      <h1>Ici, le vitrail se crée, se restaure et s'apprend.</h1>
-      <p class="chapeau">Les maîtres verriers de La Maison du Vitrail créent des vitraux pour des maisons, des hôtels et des églises, restaurent les vitraux anciens et forment des vitraillistes depuis 1973.</p>
+      <h1>La Maison du Vitrail crée, restaure et enseigne le vitrail à Paris depuis 1973</h1>
+      <p class="chapeau">Nos maîtres verriers créent des vitraux pour des maisons, des hôtels et des églises, restaurent les vitraux anciens et forment des vitraillistes, au 69 rue Desnouettes, dans le 15<sup>e</sup>.</p>
       <div class="ctas">
         <a class="btn plein" href="#contact">Parler de votre projet</a>
-        <a class="btn" href="#formations">Voir les formations</a>
+        <span class="bel">ou appelez le <a href="tel:+33142502960">01&nbsp;42&nbsp;50&nbsp;29&nbsp;60</a></span>
       </div>
-      <ul class="reperes">
-        <li><b>Entreprise du Patrimoine Vivant</b>label de l'État</li>
-        <li><b>Titre RNCP 39214</b>vitrailliste de niveau 4</li>
-        <li><b>Du mardi au samedi</b>9 h à 12 h et 13 h à 18 h</li>
-      </ul>
     </div>
     <figure class="fenetre" id="fenetre">
       <svg viewBox="0 0 600 720" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Huit vitraux de l'atelier assemblés en un seul panneau au plomb">
@@ -370,7 +367,7 @@ dialog#vue::backdrop{background:rgba(20,22,26,.86)}
 <section class="bloc" id="creation">
   <div class="w">
     <div class="entete">
-      <h2>Des vitraux de création, signés à l'atelier</h2>
+      <h2>Trois maîtres verriers de la famille Andrieux signent nos vitraux de création</h2>
       <p class="chapeau">Trois maîtres verriers de la famille Andrieux, trois écritures. Choisissez une signature pour voir ses vitraux.</p>
     </div>
     <div class="onglets" role="tablist" aria-label="Signatures de l'atelier">
@@ -444,7 +441,7 @@ dialog#vue::backdrop{background:rgba(20,22,26,.86)}
 <section class="bloc sombre" id="restauration">
   <div class="w">
     <div class="entete">
-      <h2>Restaurer un vitrail, pièce par pièce</h2>
+      <h2>Comment nous restaurons un vitrail ancien</h2>
       <p class="chapeau">L'atelier est formé aux techniques actuelles de nettoyage, de collage de verres, de refixage et de reprise des peintures. Le ministère de la Culture le référence au répertoire des organismes de conservation active des techniques en Europe.</p>
     </div>
     <div class="resto">
@@ -484,7 +481,7 @@ dialog#vue::backdrop{background:rgba(20,22,26,.86)}
 <section class="bloc" id="formations">
   <div class="w">
     <div class="entete">
-      <h2>Devenir vitrailliste, à votre rythme</h2>
+      <h2>Notre formation de vitrailliste se suit à votre rythme</h2>
       <p class="chapeau">La formation professionnelle compte 1 200 heures en trois niveaux. Elle se fait à la carte : vous commencez quand vous voulez entre septembre et juin, après un entretien avec les maîtres verriers. Elle mène au titre de vitrailliste de niveau 4, que l'atelier délivre lui-même.</p>
     </div>
 
@@ -530,7 +527,7 @@ dialog#vue::backdrop{background:rgba(20,22,26,.86)}
 
     <div class="stages-t">
       <div>
-        <h2 style="font-size:clamp(1.8rem,3.4vw,2.5rem)">Ou un stage de 35 heures</h2>
+        <h2 style="font-size:clamp(1.8rem,3.4vw,2.5rem)">Nous proposons aussi un stage de 35 heures pour débutants</h2>
         <p class="chapeau" style="margin-top:18px">Pour les débutants. Dates et horaires modulables, outillage prêté et fournitures comprises. Les stagiaires d'initiation leur donnent 4,82 sur 5 (14 stagiaires, de décembre 2025 à juin 2026).</p>
         <div class="photo-stage">
           <img src="img/f-stagiaire.webp" alt="Une stagiaire trace un panneau sur la table de l'atelier" loading="lazy">
@@ -596,7 +593,7 @@ dialog#vue::backdrop{background:rgba(20,22,26,.86)}
 <section class="bloc" id="contact" style="background:var(--verre-2)">
   <div class="w">
     <div class="entete">
-      <h2>Parlons de votre vitrail</h2>
+      <h2>Parlez-nous de votre vitrail</h2>
       <p class="chapeau">Un projet de création, un vitrail abîmé ou une formation : décrivez-le en quelques lignes, ajoutez une photo si vous en avez une. L'atelier vous rappelle.</p>
     </div>
     <div class="contact">
