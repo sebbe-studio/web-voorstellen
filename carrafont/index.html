@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Carrafont, prototypes et maquettes à Montreuil depuis 1985</title>
+<meta name="description" content="Maquettiste, prototypiste, coloriste : prototypes et maquettes pour la cosmétique, la parfumerie, le luxe, l'architecture et le design. Atelier à Montreuil.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blanc:#F2F3F5;--carte:#FFFFFF;--mousse:#D3D6DC;--trait:#BFC4CC;--encre:#1D2333;--gris:#5A6070;--violet:#5E2B97;--violet-f:#47206F;--laiton:#A8802F}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--blanc);color:var(--encre);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.08;margin:0;letter-spacing:-.012em;font-variation-settings:"opsz" 120}
+h2{font-size:clamp(32px,3.6vw,52px);max-width:18ch}
+h3{font-size:24px;line-height:1.2}
+p{margin:0 0 1em;max-width:62ch}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:600 16px/1 "Schibsted Grotesk",sans-serif;text-decoration:none;border:2px solid var(--violet);background:var(--violet);color:#fff;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--violet-f);border-color:var(--violet-f)}
+.btn.creux{background:transparent;color:var(--violet)}
+.btn.creux:hover{background:var(--violet);color:#fff}
+.sec{padding:clamp(72px,9vw,128px) 0}
+.intro{color:var(--gris);font-size:19px;margin-top:18px}
+
+/* en-tête */
+.tete{position:sticky;top:0;z-index:30;background:rgba(242,243,245,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--trait)}
+.tete .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.marque{display:flex;align-items:center;gap:14px;text-decoration:none}
+.marque img{width:150px;filter:brightness(0);opacity:.88}
+.nav{display:flex;gap:24px;margin-left:auto;font-size:15px;font-weight:500}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--violet)}
+.tete .tel{font-weight:600;text-decoration:none;font-size:15px;white-space:nowrap}
+.tete .btn{min-height:42px;padding:0 18px;font-size:15px}
+.burger{display:none;margin-left:auto;width:46px;height:46px;border:1px solid var(--trait);border-radius:50%;background:var(--carte);cursor:pointer;align-items:center;justify-content:center}
+.burger span{display:block;width:18px;height:2px;background:var(--encre);box-shadow:0 6px 0 var(--encre),0 -6px 0 var(--encre)}
+#menu-m{display:none;position:fixed;inset:72px 0 auto 0;z-index:29;background:var(--blanc);border-bottom:1px solid var(--trait);padding:12px 28px 26px}
+#menu-m.ouvert{display:block}
+#menu-m a{display:block;padding:14px 0;border-bottom:1px solid var(--mousse);text-decoration:none;font-size:19px;font-family:Fraunces,serif}
+#menu-m .btn{margin-top:18px;width:100%;border-bottom:2px solid var(--violet)}
+
+/* hero */
+.hero{padding:clamp(40px,6vw,84px) 0 clamp(56px,7vw,96px)}
+.hero-g{display:grid;grid-template-columns:1fr 1.12fr;gap:clamp(32px,5vw,72px);align-items:center}
+.sig{font-weight:600;color:var(--violet);margin-bottom:22px}
+.hero h1{font-size:clamp(40px,4.9vw,72px);max-width:13ch;font-variation-settings:"opsz" 144}
+.hero .lead{font-size:20px;margin:26px 0 32px;max-width:40ch;color:#2E3445}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.faits{display:flex;flex-wrap:wrap;gap:10px 28px;margin:38px 0 0;padding:22px 0 0;border-top:1px solid var(--trait);list-style:none;font-size:15px;color:var(--gris)}
+.faits b{display:block;font:500 26px/1.1 Fraunces,serif;color:var(--encre);margin-bottom:4px}
+.hero-v{position:relative;padding-bottom:56px}
+.hero-v .grand{border-radius:4px;overflow:hidden;background:var(--mousse)}
+.hero-v .grand img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-v .petit{position:absolute;left:-36px;bottom:0;width:38%;background:var(--carte);padding:10px 10px 8px;box-shadow:0 18px 40px -18px rgba(29,35,51,.45)}
+.hero-v .petit img{aspect-ratio:4/3;object-fit:cover}
+.hero-v figcaption{font-size:13px;color:var(--gris);margin-top:8px;line-height:1.35}
+.hero-v .leg{position:absolute;right:0;bottom:14px;font-size:13px;color:var(--gris);max-width:46%;text-align:right}
+.teintes{display:flex;height:10px;margin-top:0}
+.teintes i{flex:1}
+
+/* domaines */
+.domaines{background:var(--carte);border-top:1px solid var(--trait);border-bottom:1px solid var(--trait)}
+.dom-tete{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:56px}
+.dom-tete p{margin:0;color:var(--gris)}
+.dom{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;align-items:start;padding:44px 0;border-top:1px solid var(--mousse)}
+.dom:first-of-type{border-top:0;padding-top:0}
+.dom .txt{grid-column:span 4}
+.dom .txt h3{margin-bottom:14px;font-size:30px}
+.dom .txt p{color:#3A4050}
+.dom figure{margin:0}
+.dom figure img{width:100%;object-fit:cover;border-radius:3px;background:var(--mousse)}
+.dom figcaption{font-size:13px;color:var(--gris);margin-top:8px}
+.d1 .f1{grid-column:5/span 5}.d1 .f1 img{aspect-ratio:4/3}
+.d1 .f2{grid-column:10/span 3;margin-top:90px}.d1 .f2 img{aspect-ratio:3/4}
+.d2 .txt{grid-column:9/span 4;grid-row:1}
+.d2 .f1{grid-column:1/span 5;grid-row:1}.d2 .f1 img{aspect-ratio:3/2}
+.d2 .f2{grid-column:6/span 3;grid-row:1;margin-top:70px}.d2 .f2 img{aspect-ratio:4/5}
+.d3 .f1{grid-column:5/span 4}.d3 .f1 img{aspect-ratio:1/1}
+.d3 .f2{grid-column:9/span 4}.d3 .f2 img{aspect-ratio:1/1}
+.d3 .f3{grid-column:5/span 8}.d3 .f3 img{aspect-ratio:21/8}
+.d4 .txt{grid-column:9/span 4;grid-row:1}
+.d4 .f1{grid-column:1/span 4;grid-row:1}.d4 .f1 img{aspect-ratio:4/3}
+.d4 .f2{grid-column:5/span 4;grid-row:1;margin-top:60px}.d4 .f2 img{aspect-ratio:4/3}
+
+/* nuancier */
+.nuancier .wrap>p{margin-top:18px}
+.cabine{display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:0;margin-top:48px;background:var(--mousse);border-radius:6px;overflow:hidden}
+.reglages{background:var(--carte);padding:34px 32px 30px;border-right:1px solid var(--trait)}
+fieldset{border:0;margin:0 0 26px;padding:0}
+legend{font-weight:700;font-size:15px;margin-bottom:12px;padding:0}
+.puces{display:flex;flex-wrap:wrap;gap:10px}
+.puce{position:relative}
+.puce input{position:absolute;opacity:0;width:1px;height:1px}
+.puce label{display:block;width:44px;height:44px;border-radius:50%;cursor:pointer;border:3px solid var(--carte);box-shadow:0 0 0 1px var(--trait)}
+.puce input:checked+label{box-shadow:0 0 0 2px var(--encre)}
+.puce input:focus-visible+label{outline:3px solid var(--violet);outline-offset:3px}
+.choix{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.choix label{display:flex;flex-direction:column;gap:2px;padding:11px 14px;border:1px solid var(--trait);border-radius:4px;cursor:pointer;font-weight:600;font-size:15px;line-height:1.3;background:var(--blanc)}
+.choix label small{font-weight:400;color:var(--gris);font-size:13px}
+.choix input{position:absolute;opacity:0;width:1px;height:1px}
+.choix input:checked+label{border-color:var(--encre);background:var(--carte);box-shadow:inset 0 0 0 1px var(--encre)}
+.choix input:focus-visible+label{outline:3px solid var(--violet);outline-offset:2px}
+.choix .opt{position:relative}
+.bascule{display:flex;align-items:center;gap:12px;cursor:pointer;font-weight:600;font-size:15px}
+.bascule input{width:22px;height:22px;accent-color:var(--violet)}
+.scene{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 24px 32px;background:radial-gradient(ellipse at 50% 30%,#F7F8FA 0%,#DADDE2 62%,#C9CDD4 100%)}
+#flacon{width:min(100%,400px);height:auto;overflow:visible}
+.resume{margin:18px 0 0;font:500 20px/1.35 Fraunces,serif;text-align:center;max-width:30ch;min-height:2.7em}
+.scene .note{font-size:13px;color:var(--gris);margin:6px 0 18px;text-align:center}
+#flacon .spec-b,#flacon .spec-s,#flacon .grain,#flacon .paillettes{transition:opacity .35s}
+#flacon .spec-b,#flacon .spec-s,#flacon .grain,#flacon .paillettes{opacity:0}
+#flacon[data-vernis="brillant"] .spec-b{opacity:1}
+#flacon[data-vernis="satin"] .spec-s{opacity:1}
+#flacon[data-vernis="soft"] .grain{opacity:1}
+#flacon[data-paillettes="oui"] .paillettes{opacity:1}
+#flacon .ombre{transition:opacity .35s}
+#flacon[data-vernis="mat"] .ombre,#flacon[data-vernis="soft"] .ombre{opacity:.55}
+.paillettes circle{animation:scint 2.6s ease-in-out infinite}
+@keyframes scint{0%,100%{opacity:.25}50%{opacity:1}}
+
+/* atelier */
+.atelier{background:var(--encre);color:#E9EBF0}
+.atelier h2{color:#fff}
+.atelier .intro{color:#B9BECA}
+.at-g{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,5vw,72px);margin-top:52px;align-items:start}
+.at-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.at-photos figure{margin:0}
+.at-photos .haut{grid-row:span 2}
+.at-photos img{width:100%;height:100%;object-fit:cover;border-radius:3px}
+.at-photos figcaption{font-size:13px;color:#9EA4B2;margin-top:6px}
+.fiche{margin:0;border-top:1px solid #3A4154}
+.fiche>div{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid #3A4154}
+.fiche dt{font:500 21px/1.25 Fraunces,serif;color:#fff}
+.fiche dd{margin:0;color:#C9CDD6}
+.verbes{margin:72px 0 0;font:400 clamp(26px,3.2vw,46px)/1.25 Fraunces,serif;color:#fff;max-width:none}
+.verbes span{color:#8E95A6}
+
+/* présentation */
+.presente-g{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;margin-top:48px;align-items:end}
+.presente-g figure{margin:0}
+.presente-g img{width:100%;object-fit:cover;border-radius:3px;background:var(--mousse)}
+.presente-g figcaption{font-size:13px;color:var(--gris);margin-top:8px}
+.p1{grid-column:1/span 6}.p1 img{aspect-ratio:3/2}
+.p2{grid-column:7/span 3}.p2 img{aspect-ratio:2/3}
+.p3{grid-column:10/span 3}.p3 img{aspect-ratio:3/4}
+
+/* visite */
+.visite{background:var(--carte);border-top:1px solid var(--trait)}
+.vi-g{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.vi-g img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.vi-g figure{margin:0}
+.vi-g figcaption{font-size:13px;color:var(--gris);margin-top:8px}
+
+/* brief */
+.brief-g{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(32px,5vw,64px);margin-top:44px;align-items:start}
+form{background:var(--carte);border:1px solid var(--trait);border-radius:6px;padding:clamp(22px,3vw,38px)}
+.ligne{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.champ{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.champ label{font-weight:600;font-size:15px}
+.champ input,.champ textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--trait);border-radius:4px;background:var(--blanc);color:var(--encre);width:100%}
+.champ textarea{min-height:120px;resize:vertical}
+.champ input[type=file]{padding:10px;background:var(--carte)}
+.aide{font-size:13px;color:var(--gris)}
+form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
+#f-finition.rempli{border-color:var(--violet);box-shadow:0 0 0 3px rgba(94,43,151,.15)}
+#merci{display:none;margin:16px 0 0;padding:14px 16px;background:#EFE8F7;border-left:4px solid var(--violet);font-weight:600}
+#merci.vu{display:block}
+.coord{font-size:16px}
+.coord h3{margin-bottom:14px}
+.coord p{margin-bottom:18px}
+.coord a{font-weight:600}
+.coord .grand-tel{display:block;font:500 30px/1.1 Fraunces,serif;text-decoration:none;margin:4px 0 6px}
+
+/* pied */
+.pied{background:var(--encre);color:#B9BECA;padding:56px 0 110px;font-size:15px}
+.pied .wrap{display:flex;flex-wrap:wrap;gap:28px 56px;align-items:flex-start}
+.pied img.logo{width:170px}
+.pied p{margin:0 0 6px}
+.pied .note{flex-basis:100%;border-top:1px solid #3A4154;padding-top:22px;margin-top:8px;color:#8E95A6;font-size:14px}
+.barre-m{display:none}
+
+@media (max-width:1100px){
+ .nav{display:none}
+ .burger{display:inline-flex}
+ .tete .tel{margin-left:auto}
+}
+@media (max-width:900px){
+ .hero-g,.at-g,.vi-g,.brief-g{grid-template-columns:1fr}
+ .hero-v{padding-bottom:0}
+ .hero-v .petit{position:relative;left:auto;width:58%;margin:-60px 0 0 auto}
+ .hero-v .leg{position:static;max-width:none;text-align:left;margin-top:10px}
+ .cabine{grid-template-columns:1fr}
+ .reglages{border-right:0;border-bottom:1px solid var(--trait)}
+ .dom{display:flex;flex-direction:column;gap:14px}
+ .dom figure{margin-top:0!important;width:100%}
+ .dom .f2,.dom .f3{display:none}
+ .dom .txt{order:-1}
+ .presente-g{grid-template-columns:1fr 1fr}
+ .p1{grid-column:1/-1}.p2,.p3{grid-column:auto}
+ .p2 img,.p3 img{aspect-ratio:3/4}
+}
+@media (max-width:640px){
+ body{font-size:16px}
+ .wrap{padding:0 20px}
+ .tete .tel,.tete .btn{display:none}
+ .marque img{width:128px}
+ .hero h1{font-size:40px}
+ .hero .lead{font-size:18px}
+ .faits b{font-size:22px}
+ .ligne{grid-template-columns:1fr}
+ form .choix,.choix{grid-template-columns:1fr 1fr}
+ .fiche>div{grid-template-columns:1fr;gap:6px}
+ .reglages{padding:26px 20px}
+ .barre-m{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(242,243,245,.97);border-top:1px solid var(--trait)}
+ .barre-m .btn{min-height:48px;padding:0 12px;font-size:15px}
+ .pied{padding-bottom:120px}
+}
+</style>
+</head>
+<body>
+
+<header class="tete">
+ <div class="wrap">
+  <a class="marque" href="#haut" aria-label="Carrafont, retour en haut"><img src="img/logo.webp" alt="Carrafont" width="400" height="118"></a>
+  <nav class="nav" aria-label="Menu principal">
+   <a href="#realisations">Réalisations</a>
+   <a href="#nuancier">Finitions</a>
+   <a href="#atelier">L'atelier</a>
+   <a href="#visite">Visite</a>
+  </nav>
+  <a class="tel" href="tel:+33148517676">01 48 51 76 76</a>
+  <a class="btn" href="#brief">Envoyer un brief</a>
+  <button class="burger" type="button" data-menu aria-expanded="false" aria-controls="menu-m" aria-label="Ouvrir le menu"><span></span></button>
+ </div>
+</header>
+<nav id="menu-m" aria-label="Menu mobile">
+ <a href="#realisations">Réalisations</a>
+ <a href="#nuancier">Finitions</a>
+ <a href="#atelier">L'atelier</a>
+ <a href="#visite">Visite de l'atelier</a>
+ <a href="tel:+33148517676">Appeler le 01 48 51 76 76</a>
+ <a class="btn" href="#brief">Envoyer un brief</a>
+</nav>
+
+<main id="haut">
+<section class="hero">
+ <div class="wrap hero-g">
+  <div>
+   <p class="sig">Maquettiste, prototypiste, coloriste à Montreuil</p>
+   <h1>Prototypes et maquettes, de la pièce unique à la petite série.</h1>
+   <p class="lead">Depuis 1985, pour les grands noms de la cosmétique, des parfums, du luxe, de l'industrie et du design. Usinage, laser, sculpture et peinture réunis dans un même atelier.</p>
+   <div class="actions">
+    <a class="btn" href="#brief">Envoyer un brief</a>
+    <a class="btn creux" href="#nuancier">Composer une finition</a>
+   </div>
+   <ul class="faits">
+    <li><b>1985</b>création de l'atelier</li>
+    <li><b>3 et 5 axes</b>fraisage numérique</li>
+    <li><b>EPV</b>Entreprise du Patrimoine Vivant</li>
+   </ul>
+  </div>
+  <div class="hero-v">
+   <figure class="grand" style="margin:0">
+    <img src="img/flacons-degrade.webp" width="1800" height="1350" alt="Cinq flacons teintés en dégradé, du jaune au bleu, posés devant leurs étuis assortis" fetchpriority="high">
+    <div class="teintes" aria-hidden="true"><i style="background:#E8B321"></i><i style="background:#E5612A"></i><i style="background:#1F8A5B"></i><i style="background:#1AA0B8"></i><i style="background:#2A4FB0"></i><i style="background:#6B2FA0"></i></div>
+   </figure>
+   <figure class="petit" style="margin:0">
+    <img src="img/precision.webp" width="1200" height="900" alt="Un petit prototype posé à côté d'un trombone, d'un crayon et d'un réglet" loading="lazy">
+    <figcaption>Un prototype, à côté d'un trombone.</figcaption>
+   </figure>
+   <p class="leg">Flacons et étuis, teintes en dégradé.</p>
+  </div>
+ </div>
+</section>
+
+<section class="domaines sec" id="realisations">
+ <div class="wrap">
+  <div class="dom-tete">
+   <h2>Quatre métiers, un seul atelier.</h2>
+   <p>Ce que Carrafont réalise, par domaine.</p>
+  </div>
+
+  <article class="dom d1">
+   <div class="txt">
+    <h3>Flaconnage et cosmétique</h3>
+    <p>Notre activité principale répond à une clientèle de luxe exigeante. La minutie des détails et la qualité des rendus vous transportent dans un monde de rêves.</p>
+    <a class="btn creux" href="#brief" data-objet="flacon">Un projet de flacon</a>
+   </div>
+   <figure class="f1"><img src="img/flacons-violet.webp" width="1400" height="1050" alt="Deux flacons violets ronds aux motifs gravés, éclairés par dessous" loading="lazy"><figcaption>Flacons teintés, motif en relief.</figcaption></figure>
+   <figure class="f2"><img src="img/tetes-roses.webp" width="1024" height="768" alt="Une rangée de têtes de flacon roses, de la plus claire à la plus foncée" loading="lazy"><figcaption>Une gamme de teintes, côte à côte.</figcaption></figure>
+  </article>
+
+  <article class="dom d2">
+   <div class="txt">
+    <h3>Architecture</h3>
+    <p>Carrafont répond à des projets d'architecture de grande notoriété, telle la collection de maquettes pour la Cité de l'Architecture.</p>
+    <a class="btn creux" href="#brief" data-objet="architecture">Un projet de maquette</a>
+   </div>
+   <figure class="f1"><img src="img/maquette-dome.webp" width="1229" height="819" alt="Maquette d'architecture blanche avec une grande coupole ajourée au-dessus de l'eau" loading="lazy"><figcaption>Maquette d'architecture, coupole ajourée.</figcaption></figure>
+   <figure class="f2"><img src="img/maquette-blanche.webp" width="1400" height="1050" alt="Maquette d'architecture entièrement blanche, bâtiments et arbres" loading="lazy"><figcaption>Maquette blanche, bâtiments et arbres.</figcaption></figure>
+  </article>
+
+  <article class="dom d3">
+   <div class="txt">
+    <h3>Design</h3>
+    <p>Réputée pour sa capacité d'écoute, Carrafont travaille entre autres pour les plus grands designers. Nous matérialisons vos idées en trois dimensions avec les technologies les plus avancées.</p>
+    <a class="btn creux" href="#brief" data-objet="design">Un projet d'objet</a>
+   </div>
+   <figure class="f1"><img src="img/lampes.webp" width="1400" height="933" alt="Quatre ampoules suspendues, filament en forme d'écriture lumineuse" loading="lazy"></figure>
+   <figure class="f2"><img src="img/serie-or.webp" width="1400" height="1050" alt="Une série de pièces dorées identiques alignées sur une table" loading="lazy"></figure>
+   <figure class="f3"><img src="img/vagues.webp" width="1400" height="933" alt="Panneau noir découpé en vagues régulières" loading="lazy"><figcaption>Petite série dorée, panneau découpé, luminaires.</figcaption></figure>
+  </article>
+
+  <article class="dom d4">
+   <div class="txt">
+    <h3>Sculpture</h3>
+    <p>Notre atelier associe de nombreux talents, dont la sculpture, manuelle ou numérique. Les finitions sont soignées jusqu'à la mise en peinture.</p>
+    <a class="btn creux" href="#brief" data-objet="sculpture">Un projet de sculpture</a>
+   </div>
+   <figure class="f1"><img src="img/masque.webp" width="1200" height="900" alt="Masque sculpté aux traits stylisés, aspect bois" loading="lazy"><figcaption>Masque sculpté.</figcaption></figure>
+   <figure class="f2"><img src="img/sculpture-etabli.webp" width="1400" height="1050" alt="Sculpture en cours sur l'établi, entourée d'outils de modelage" loading="lazy"><figcaption>Sur l'établi, entre les outils.</figcaption></figure>
+  </article>
+ </div>
+</section>
+
+<section class="nuancier sec" id="nuancier">
+ <div class="wrap">
+  <h2>Composez une finition.</h2>
+  <p class="intro">Vernis mat, satin, brillant ou soft touch. Teinte unie ou en dégradé. Scintillement de paillettes. Essayez les combinaisons ici, puis joignez-les à votre brief : la vraie se règle en cabine de peinture.</p>
+
+  <div class="cabine">
+   <div class="reglages">
+    <fieldset>
+     <legend>Couleur</legend>
+     <div class="puces" id="couleurs">
+      <div class="puce"><input type="radio" name="c" id="c1" value="#6B2FA0" data-nom="violet" aria-label="Violet" checked><label for="c1" style="background:#6B2FA0" title="Violet"></label></div>
+      <div class="puce"><input type="radio" name="c" id="c2" value="#E5612A" data-nom="orange" aria-label="Orange"><label for="c2" style="background:#E5612A" title="Orange"></label></div>
+      <div class="puce"><input type="radio" name="c" id="c3" value="#E8B321" data-nom="jaune" aria-label="Jaune"><label for="c3" style="background:#E8B321" title="Jaune"></label></div>
+      <div class="puce"><input type="radio" name="c" id="c4" value="#1F8A5B" data-nom="vert" aria-label="Vert"><label for="c4" style="background:#1F8A5B" title="Vert"></label></div>
+      <div class="puce"><input type="radio" name="c" id="c5" value="#1AA0B8" data-nom="turquoise" aria-label="Turquoise"><label for="c5" style="background:#1AA0B8" title="Turquoise"></label></div>
+      <div class="puce"><input type="radio" name="c" id="c6" value="#2A4FB0" data-nom="bleu" aria-label="Bleu"><label for="c6" style="background:#2A4FB0" title="Bleu"></label></div>
+     </div>
+    </fieldset>
+    <fieldset>
+     <legend>Vernis</legend>
+     <div class="choix">
+      <div class="opt"><input type="radio" name="v" id="v1" value="mat"><label for="v1">Mat<small>aucun reflet</small></label></div>
+      <div class="opt"><input type="radio" name="v" id="v2" value="satin"><label for="v2">Satin<small>reflet adouci</small></label></div>
+      <div class="opt"><input type="radio" name="v" id="v3" value="brillant" checked><label for="v3">Brillant<small>reflet net</small></label></div>
+      <div class="opt"><input type="radio" name="v" id="v4" value="soft"><label for="v4">Soft touch<small>toucher velouté</small></label></div>
+     </div>
+    </fieldset>
+    <fieldset>
+     <legend>Teinte</legend>
+     <div class="choix">
+      <div class="opt"><input type="radio" name="t" id="t1" value="uni"><label for="t1">Unie</label></div>
+      <div class="opt"><input type="radio" name="t" id="t2" value="degrade" checked><label for="t2">Dégradé</label></div>
+     </div>
+    </fieldset>
+    <fieldset style="margin-bottom:0">
+     <legend>Effet</legend>
+     <label class="bascule"><input type="checkbox" id="pail"> Paillettes</label>
+    </fieldset>
+   </div>
+
+   <div class="scene">
+    <svg id="flacon" viewBox="0 0 300 430" role="img" aria-labelledby="resume" data-vernis="brillant" data-paillettes="non" style="--c:#6B2FA0">
+     <defs>
+      <clipPath id="corps-c"><path id="corps-p" d="M78 168 C78 140 100 128 126 128 L174 128 C200 128 222 140 222 168 L226 352 C226 384 206 398 178 398 L122 398 C94 398 74 384 74 352 Z"/></clipPath>
+      <linearGradient id="g-uni" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--c)"/><stop offset="1" style="stop-color:var(--c)"/></linearGradient>
+      <linearGradient id="g-deg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" style="stop-color:var(--c)"/><stop offset=".45" style="stop-color:var(--c);stop-opacity:.7"/><stop offset="1" style="stop-color:var(--c);stop-opacity:.06"/></linearGradient>
+      <linearGradient id="g-volume" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".42"/><stop offset=".22" stop-color="#000" stop-opacity="0"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></linearGradient>
+      <linearGradient id="g-laiton" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6E5220"/><stop offset=".3" stop-color="#E4C77E"/><stop offset=".5" stop-color="#A8802F"/><stop offset=".78" stop-color="#F1DDA4"/><stop offset="1" stop-color="#5E451A"/></linearGradient>
+      <filter id="flou-s" x="-50%" y="-20%" width="200%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
+      <filter id="bruit" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0"/></filter>
+      <radialGradient id="g-sol" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#1D2333" stop-opacity=".32"/><stop offset="1" stop-color="#1D2333" stop-opacity="0"/></radialGradient>
+     </defs>
+     <ellipse cx="150" cy="404" rx="104" ry="12" fill="url(#g-sol)"/>
+     <!-- verre -->
+     <path d="M78 168 C78 140 100 128 126 128 L174 128 C200 128 222 140 222 168 L226 352 C226 384 206 398 178 398 L122 398 C94 398 74 384 74 352 Z" fill="#fff" fill-opacity=".55" stroke="#1D2333" stroke-opacity=".12"/>
+     <g clip-path="url(#corps-c)">
+      <rect id="teinte" x="60" y="120" width="180" height="290" fill="url(#g-deg)"/>
+      <rect class="ombre" x="60" y="120" width="180" height="290" fill="url(#g-volume)"/>
+      <rect class="grain" x="60" y="120" width="180" height="290" filter="url(#bruit)" opacity="0" style="mix-blend-mode:soft-light"/>
+      <g class="spec-s"><rect x="96" y="140" width="34" height="240" rx="17" fill="#fff" fill-opacity=".5" filter="url(#flou-s)"/></g>
+      <g class="spec-b"><rect x="98" y="146" width="11" height="228" rx="5.5" fill="#fff" fill-opacity=".9"/><rect x="117" y="150" width="4" height="200" rx="2" fill="#fff" fill-opacity=".55"/><rect x="200" y="160" width="6" height="190" rx="3" fill="#fff" fill-opacity=".35"/></g>
+      <g class="paillettes" id="paillettes"></g>
+     </g>
+     <!-- col et bouchon -->
+     <rect x="134" y="106" width="32" height="24" rx="3" fill="#D7DAE0" stroke="#1D2333" stroke-opacity=".15"/>
+     <rect x="112" y="32" width="76" height="78" rx="8" fill="url(#g-laiton)"/>
+     <rect x="112" y="98" width="76" height="12" rx="3" fill="#000" fill-opacity=".18"/>
+    </svg>
+    <p class="resume" id="resume" aria-live="polite">Flacon violet, vernis brillant, teinte en dégradé.</p>
+    <p class="note">Illustration indicative : chaque finition se valide sur prototype.</p>
+    <button class="btn" type="button" id="joindre">Joindre cette finition à mon brief</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="atelier sec" id="atelier">
+ <div class="wrap">
+  <h2>Tout l'outillage sous un même toit.</h2>
+  <p class="intro">L'équipe Carrafont, forte de quarante ans d'expertise, vous conseille pour vos réalisations. Nos maquettistes, tous passionnés dans leur domaine, répondent à vos demandes d'usinage, de découpe, de modelage et de finition.</p>
+  <div class="at-g">
+   <div class="at-photos">
+    <figure class="haut"><img src="img/fraisage.webp" width="1000" height="1333" alt="Fraiseuse numérique en train d'usiner un motif dans un bloc de mousse" loading="lazy"><figcaption>Usinage numérique.</figcaption></figure>
+    <figure><img src="img/peintures.webp" width="1024" height="768" alt="Piles de pots de peinture aux couleurs mêlées" loading="lazy"><figcaption>Les pots du coloriste.</figcaption></figure>
+    <figure><img src="img/alveoles.webp" width="1000" height="1333" alt="Structure blanche en alvéoles hexagonales" loading="lazy"><figcaption>Alvéoles usinées.</figcaption></figure>
+   </div>
+   <dl class="fiche">
+    <div><dt>Usinage</dt><dd>Fraiseuses numériques 3 axes et 5 axes, tours, machines traditionnelles.</dd></div>
+    <div><dt>Laser</dt><dd>Découpe et gravure laser.</dd></div>
+    <div><dt>Formage</dt><dd>Thermoformeuses.</dd></div>
+    <div><dt>Sculpture</dt><dd>Manuelle ou numérique, selon la pièce.</dd></div>
+    <div><dt>Peinture</dt><dd>Cabine de peinture. Vernis mat, satin, brillant, soft touch ; teinte unie ou dégradée ; paillettes.</dd></div>
+    <div><dt>Impression</dt><dd>Imprimante UV tout support.</dd></div>
+    <div><dt>Emballage</dt><dd>Emballages sur mesure pour la protection et la présentation de vos projets.</dd></div>
+   </dl>
+  </div>
+  <p class="verbes">Découper, fraiser, percer, graver, sculpter, vernir, peindre. <span>En quelques mots : transformer, réinventer, sublimer la matière.</span></p>
+ </div>
+</section>
+
+<section class="presente sec" id="presentation">
+ <div class="wrap">
+  <h2>Livré dans son écrin.</h2>
+  <p class="intro">Nous réalisons des emballages sur mesure pour la protection et la présentation de vos projets. De la pièce unique à la petite série, le prototype arrive prêt à être montré.</p>
+  <div class="presente-g">
+   <figure class="p1"><img src="img/valise-rouge.webp" width="1400" height="933" alt="Valise ouverte, calages en mousse noire maintenant une pièce longue et des éléments rouges" loading="lazy"><figcaption>Valise de présentation, calages découpés.</figcaption></figure>
+   <figure class="p2"><img src="img/tiroirs.webp" width="1000" height="1505" alt="Coffret à tiroirs, chaque tiroir garni de mousse et d'objets" loading="lazy"><figcaption>Coffret à tiroirs.</figcaption></figure>
+   <figure class="p3"><img src="img/valise-carreaux.webp" width="1200" height="900" alt="Valise garnie d'échantillons de formes et de couleurs variées" loading="lazy"><figcaption>Valise d'échantillons.</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="visite sec" id="visite">
+ <div class="wrap vi-g">
+  <figure><img src="img/vitrine.webp" width="1400" height="1050" alt="Espace de présentation éclairé dans la pénombre, pièces exposées au mur" loading="lazy"><figcaption>La vitrine, à Montreuil.</figcaption></figure>
+  <div>
+   <h2>Venez voir l'atelier.</h2>
+   <p class="intro">Nous présentons notre savoir-faire dans une vitrine, puis tout au long d'une visite de l'atelier, au moment qui vous convient.</p>
+   <p>Pratique quand un projet demande de toucher les matières, de comparer des vernis ou de rencontrer le maquettiste qui le suivra.</p>
+   <div class="actions">
+    <a class="btn" href="#brief" data-objet="visite">Demander une visite</a>
+    <a class="btn creux" href="tel:+33148517676">01 48 51 76 76</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="brief sec" id="brief">
+ <div class="wrap">
+  <h2>Envoyez votre brief.</h2>
+  <p class="intro">Quelques lignes suffisent : le type de projet, la quantité, l'échéance. Joignez plans, fichiers 3D ou croquis si vous les avez.</p>
+  <div class="brief-g">
+   <form id="form" novalidate>
+    <fieldset>
+     <legend>Projet</legend>
+     <div class="choix">
+      <div class="opt"><input type="radio" name="objet" id="o1" value="flacon" checked><label for="o1">Flacon, cosmétique</label></div>
+      <div class="opt"><input type="radio" name="objet" id="o2" value="architecture"><label for="o2">Architecture</label></div>
+      <div class="opt"><input type="radio" name="objet" id="o3" value="design"><label for="o3">Design, objet</label></div>
+      <div class="opt"><input type="radio" name="objet" id="o4" value="sculpture"><label for="o4">Sculpture</label></div>
+      <div class="opt"><input type="radio" name="objet" id="o5" value="visite"><label for="o5">Visite de l'atelier</label></div>
+      <div class="opt"><input type="radio" name="objet" id="o6" value="autre"><label for="o6">Autre</label></div>
+     </div>
+    </fieldset>
+    <fieldset>
+     <legend>Quantité</legend>
+     <div class="choix">
+      <div class="opt"><input type="radio" name="qte" id="q1" value="unique" checked><label for="q1">Pièce unique</label></div>
+      <div class="opt"><input type="radio" name="qte" id="q2" value="serie"><label for="q2">Petite série</label></div>
+     </div>
+    </fieldset>
+    <div class="ligne">
+     <div class="champ"><label for="f-finition">Finition souhaitée</label><input id="f-finition" name="finition" placeholder="Ex. vernis satin, teinte unie"></div>
+     <div class="champ"><label for="f-date">Échéance</label><input id="f-date" name="date" placeholder="Ex. fin février"></div>
+    </div>
+    <div class="ligne">
+     <div class="champ"><label for="f-nom">Nom *</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+     <div class="champ"><label for="f-soc">Société</label><input id="f-soc" name="societe" autocomplete="organization"></div>
+    </div>
+    <div class="ligne">
+     <div class="champ"><label for="f-mail">E-mail *</label><input id="f-mail" name="mail" type="email" autocomplete="email" required></div>
+     <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="champ"><label for="f-msg">Votre projet</label><textarea id="f-msg" name="message" placeholder="Dimensions, matière, usage du prototype…"></textarea></div>
+    <div class="champ"><label for="f-fichiers">Fichiers</label><input id="f-fichiers" name="fichiers" type="file" multiple><span class="aide">Plans, fichiers 3D, croquis ou photos.</span></div>
+    <button class="btn" type="submit">Envoyer le brief</button>
+    <p id="merci" data-ok role="status"></p>
+   </form>
+   <aside class="coord">
+    <h3>Carrafont</h3>
+    <p>Mozinor<br>2 avenue du Président Salvador Allende<br>93100 Montreuil</p>
+    <p>Par téléphone<a class="grand-tel" href="tel:+33148517676">01 48 51 76 76</a></p>
+    <p>Par e-mail<br><a href="mailto:info@carrafont.fr">info@carrafont.fr</a></p>
+    <p>Vitrine et atelier visibles sur rendez-vous.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="pied">
+ <div class="wrap">
+  <div><img class="logo" src="img/logo.webp" alt="Carrafont" width="400" height="118" loading="lazy"><p style="margin-top:14px">Maquettiste, prototypiste, coloriste</p></div>
+  <div><p>Mozinor, 2 avenue du Président Salvador Allende</p><p>93100 Montreuil</p></div>
+  <div><p><a href="tel:+33148517676">01 48 51 76 76</a></p><p><a href="mailto:info@carrafont.fr">info@carrafont.fr</a></p></div>
+  <p class="note">Concept de site sur mesure pour Carrafont, par Sebbe. Textes et photos repris du site actuel carrafont.com.</p>
+ </div>
+</footer>
+
+<div class="barre-m">
+ <a class="btn creux" href="tel:+33148517676">Appeler</a>
+ <a class="btn" href="#brief">Envoyer un brief</a>
+</div>
+
+<script>
+(function(){
+ var b=document.querySelector('[data-menu]'),m=document.getElementById('menu-m');
+ b.addEventListener('click',function(){var o=m.classList.toggle('ouvert');b.setAttribute('aria-expanded',o)});
+ m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('ouvert');b.setAttribute('aria-expanded','false')}});
+
+ // paillettes
+ var g=document.getElementById('paillettes'),ns='http://www.w3.org/2000/svg',s=7;
+ function r(){s=(s*9301+49297)%233280;return s/233280}
+ for(var i=0;i<70;i++){var c=document.createElementNS(ns,'circle');c.setAttribute('cx',(80+r()*144).toFixed(1));c.setAttribute('cy',(132+r()*262).toFixed(1));c.setAttribute('r',(0.8+r()*1.8).toFixed(1));c.setAttribute('fill',r()>.35?'#fff':'#F1DDA4');c.style.animationDelay=(r()*2.6).toFixed(2)+'s';g.appendChild(c)}
+
+ var f=document.getElementById('flacon'),t=document.getElementById('teinte'),res=document.getElementById('resume');
+ var noms={mat:'vernis mat',satin:'vernis satin',brillant:'vernis brillant',soft:'vernis soft touch'};
+ function val(n){return document.querySelector('input[name="'+n+'"]:checked')}
+ function texte(){var c=val('c'),v=val('v').value,te=val('t').value,p=document.getElementById('pail').checked;
+  return 'Flacon '+c.dataset.nom+', '+noms[v]+', teinte '+(te==='degrade'?'en dégradé':'unie')+(p?', paillettes':'')+'.'}
+ function maj(){var c=val('c');f.style.setProperty('--c',c.value);f.dataset.vernis=val('v').value;f.dataset.paillettes=document.getElementById('pail').checked?'oui':'non';t.setAttribute('fill',val('t').value==='degrade'?'url(#g-deg)':'url(#g-uni)');res.textContent=texte()}
+ document.querySelector('.reglages').addEventListener('change',maj);maj();
+
+ var fin=document.getElementById('f-finition');
+ document.getElementById('joindre').addEventListener('click',function(){
+  fin.value=res.textContent.replace(/^Flacon /,'').replace(/\.$/,'');fin.classList.add('rempli');
+  document.getElementById('o1').checked=true;
+  document.getElementById('brief').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  setTimeout(function(){fin.focus({preventScroll:true})},500)});
+
+ document.querySelectorAll('[data-objet]').forEach(function(a){a.addEventListener('click',function(){var o=document.querySelector('input[name=objet][value="'+a.dataset.objet+'"]');if(o)o.checked=true})});
+
+ var form=document.getElementById('form'),ok=document.getElementById('merci');
+ form.addEventListener('submit',function(e){e.preventDefault();
+  var n=document.getElementById('f-nom'),ml=document.getElementById('f-mail');
+  if(!n.value.trim()){n.focus();ok.textContent='Indiquez votre nom pour que nous puissions vous répondre.';ok.classList.add('vu');return}
+  if(!/^\S+@\S+\.\S+$/.test(ml.value)){ml.focus();ok.textContent='Indiquez une adresse e-mail valide.';ok.classList.add('vu');return}
+  ok.textContent='Merci, '+n.value.trim().split(' ')[0]+'. Sur le vrai site, votre brief arrive directement chez Carrafont, qui vous répond par e-mail.';ok.classList.add('vu')});
+})();
+</script>
+</body>
+</html>
