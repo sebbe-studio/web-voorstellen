@@ -49,34 +49,24 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
 /* hero */
 .hero{padding:clamp(40px,6vw,80px) 0 clamp(60px,8vw,110px)}
 .hero .wrap{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(30px,5vw,70px);align-items:center}
-.hero h1{font-size:clamp(40px,5.2vw,76px);line-height:1.02}
+.hero h1{font-size:clamp(32px,3.7vw,56px);line-height:1.06;text-wrap:balance}
 .hero .lead{font-size:clamp(18px,1.5vw,20px);color:var(--grijs);margin-top:24px;max-width:31em}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
-.blad{position:relative;background:var(--wit);border:1px solid var(--lijn);box-shadow:0 1px 0 var(--lijn),0 18px 40px -24px rgba(28,36,25,.35);padding:14px 14px 0}
+.hero .ctas{display:flex;align-items:center;gap:14px 24px;flex-wrap:wrap;margin-top:32px}
+.bel{color:var(--grijs)}
+.bel a{font-weight:700;color:var(--inkt);text-decoration-color:var(--olijf);text-underline-offset:4px}
+.blad{position:relative;background:var(--wit);box-shadow:0 18px 40px -24px rgba(28,36,25,.35);padding:14px}
 .blad > img{width:100%;aspect-ratio:2000/1414;object-fit:cover}
-.titelblok{display:grid;grid-template-columns:1.3fr 1fr 1fr;border-top:1px solid var(--inkt);margin:14px -14px 0;font-size:13.5px}
-.titelblok div{padding:10px 14px;border-right:1px solid var(--inkt);line-height:1.35}
-.titelblok div:last-child{border-right:0}
-.titelblok dt{color:var(--grijs);font-size:12px}
-.titelblok dd{font-weight:600}
+.blad figcaption{font-size:14px;color:var(--grijs);padding:12px 2px 0;max-width:34em}
 .foto-op-blad{position:absolute;left:-36px;top:40%;width:38%;border:6px solid var(--wit);box-shadow:0 14px 30px -16px rgba(28,36,25,.5)}
 .foto-op-blad img{aspect-ratio:4/3;object-fit:cover;width:100%}
 
-/* feiten */
-.feiten{border-block:1px solid var(--lijn);background:var(--wit)}
-.feiten .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
-.feiten p{padding:26px 22px;border-left:1px solid var(--lijn);font-family:var(--serif);font-size:clamp(19px,1.6vw,23px);line-height:1.25}
-.feiten p:first-child{border-left:0;padding-left:0}
-.feiten span{display:block;font-family:var(--sans);font-size:14.5px;color:var(--grijs);margin-top:6px;line-height:1.4}
 
 /* legende */
 .legende{padding:clamp(80px,10vw,130px) 0}
 .sectiekop{font-size:clamp(34px,4vw,56px);line-height:1.05;max-width:16em}
 .sectie-intro{color:var(--grijs);max-width:38em;margin-top:16px;font-size:18px}
-.items{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:52px;border-top:1px solid var(--inkt)}
-.item{display:grid;grid-template-columns:64px 1fr;gap:22px;padding:30px 30px 34px 0;border-bottom:1px solid var(--lijn)}
-.item:nth-child(odd){border-right:1px solid var(--lijn)}
-.item:nth-child(even){padding-left:30px}
+.items{display:grid;grid-template-columns:repeat(2,1fr);gap:48px 64px;margin-top:56px}
+.item{display:grid;grid-template-columns:64px 1fr;gap:22px}
 .staal{width:64px;height:64px;border:1px solid var(--inkt)}
 .staal.ontwerp{background:repeating-linear-gradient(45deg,var(--wit) 0 6px,var(--olijf) 6px 7.5px)}
 .staal.aanleg{background:var(--mos)}
@@ -84,28 +74,27 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
 .staal.overige{background:repeating-linear-gradient(0deg,var(--wit) 0 7px,var(--inkt) 7px 8px),var(--wit)}
 .item h3{font-size:27px;line-height:1.1}
 .item p{color:var(--grijs);margin-top:10px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;list-style:none}
-.tags li{font-size:14px;border:1px solid var(--lijn);background:var(--wit);padding:4px 10px;border-radius:20px}
+.tags{margin-top:12px;font-size:15.5px;color:var(--inkt)}
 
 /* voor wie */
 .wie{background:var(--inkt);color:var(--papier);padding:clamp(80px,10vw,130px) 0}
 .wie .sectie-intro{color:#B8BFAE}
-.wissel{display:inline-flex;margin-top:36px;border:1px solid #5B6655;border-radius:40px;padding:4px}
-.wissel button{background:none;border:0;color:var(--papier);font:inherit;font-weight:600;font-size:15.5px;padding:11px 22px;border-radius:30px;cursor:pointer}
+.wissel{display:inline-flex;gap:4px;margin-top:36px;background:#2A3426;padding:4px}
+.wissel button{background:none;border:0;color:var(--papier);font:inherit;font-weight:600;font-size:15.5px;padding:12px 22px;cursor:pointer}
 .wissel button[aria-selected="true"]{background:var(--olijf);color:var(--wit)}
 .paneel{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center;margin-top:40px}
 .paneel[hidden]{display:none}
 .paneel img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .paneel h3{font-size:clamp(28px,2.6vw,38px);line-height:1.1}
-.paneel ul{list-style:none;margin-top:22px;border-top:1px solid #3E4A3A}
-.paneel li{padding:13px 0;border-bottom:1px solid #3E4A3A;display:flex;justify-content:space-between;gap:16px}
-.paneel li span{color:#B8BFAE;font-size:15px;text-align:right}
+.paneel ul{list-style:none;margin-top:22px;display:grid;gap:14px}
+.paneel li{font-weight:600}
+.paneel li span{display:block;font-weight:400;color:#B8BFAE;font-size:15.5px}
 .paneel .knop{margin-top:28px}
 
 /* realisaties */
 .real{padding:clamp(80px,10vw,130px) 0}
 .groep{margin-top:56px}
-.groep h3{font-size:24px;display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--inkt);padding-bottom:12px;margin-bottom:18px}
+.groep h3{font-size:24px;display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
 .groep h3 small{font-family:var(--sans);font-size:14.5px;color:var(--grijs)}
 .rij{display:grid;gap:14px}
 .rij.drie{grid-template-columns:1.4fr 1fr 1fr}
@@ -117,14 +106,14 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
 .rij figure img{flex:1}
 
 /* werkwijze */
-.werk{background:var(--wit);border-block:1px solid var(--lijn);padding:clamp(80px,10vw,130px) 0}
+.werk{background:var(--wit);padding:clamp(80px,10vw,130px) 0}
 .werk .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,90px);align-items:start}
 .plakker{position:sticky;top:110px}
-.plakker img{border:1px solid var(--lijn);background:#fff;padding:10px;width:100%}
+.plakker img{background:#fff;padding:10px;width:100%;box-shadow:0 18px 40px -28px rgba(28,36,25,.4)}
 .plakker p{font-size:14.5px;color:var(--grijs);margin-top:10px}
 .stappen{list-style:none;counter-reset:s;margin-top:40px}
-.stappen li{counter-increment:s;display:grid;grid-template-columns:70px 1fr;gap:10px;padding:28px 0;border-top:1px solid var(--lijn)}
-.stappen li::before{content:counter(s,decimal-leading-zero);font-family:var(--serif);font-size:34px;line-height:1;color:var(--olijf)}
+.stappen li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:10px;padding:22px 0}
+.stappen li::before{content:counter(s);font-family:var(--serif);font-size:40px;line-height:1;color:var(--olijf)}
 .stappen h3{font-size:25px;line-height:1.15}
 .stappen p{color:var(--grijs);margin-top:8px}
 
@@ -141,8 +130,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
 .offerte{background:var(--olijf);color:var(--wit);padding:clamp(80px,10vw,130px) 0}
 .offerte .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(36px,6vw,90px);align-items:start}
 .offerte .sectie-intro{color:#F1F2DC}
-.gegevens{margin-top:36px;border-top:1px solid rgba(255,255,255,.35)}
-.gegevens div{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.35)}
+.gegevens{margin-top:36px}
+.gegevens div{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:8px 0}
 .gegevens dt{color:#E6E8C6;font-size:15px}
 .gegevens dd{font-weight:600}
 form{background:var(--wit);color:var(--inkt);padding:clamp(24px,3vw,40px);border-radius:2px}
@@ -172,9 +161,6 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 @media (max-width:1000px){
   .hero .wrap,.paneel,.werk .wrap,.over .wrap,.offerte .wrap{grid-template-columns:1fr}
   .foto-op-blad{left:auto;right:-8px;top:auto;bottom:-34px;width:40%}
-  .feiten .wrap{grid-template-columns:1fr 1fr}
-  .feiten p:nth-child(3){border-left:0;padding-left:0}
-  .feiten p:nth-child(n+3){border-top:1px solid var(--lijn)}
   .plakker{position:static}
 }
 @media (max-width:760px){
@@ -187,20 +173,15 @@ form .knop{width:100%;margin-top:22px;padding:16px}
   .nav .knop{margin-top:16px;border-bottom:0;color:var(--wit)}
   .menuknop{display:block}
   .hero .ctas .knop{flex:1 1 100%}
-  .blad{padding:8px 8px 0}
-  .titelblok{margin:8px -8px 0;grid-template-columns:1fr 1fr;font-size:12.5px}
-  .titelblok div:first-child{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--inkt)}
+  .blad{padding:8px}
   .foto-op-blad{display:none}
-  .feiten p{padding:20px 14px 20px 0}
-  .feiten p:nth-child(even){padding-left:14px}
   .items{grid-template-columns:1fr}
-  .item{grid-template-columns:48px minmax(0,1fr);gap:16px;padding:26px 0!important;border-right:0!important}
+  .items{gap:36px}
+  .item{grid-template-columns:48px minmax(0,1fr);gap:16px}
   .item h3{font-size:23px;hyphens:auto;overflow-wrap:break-word}
   .staal{width:48px;height:48px}
   .wissel{display:flex;width:100%}
   .wissel button{flex:1;padding:11px 10px;font-size:14.5px}
-  .paneel li{flex-direction:column;gap:2px}
-  .paneel li span{text-align:left}
   .rij.drie,.rij.twee{grid-template-columns:1fr}
   .groep h3{flex-direction:column;gap:2px}
   .rij.drie figure:first-child img{aspect-ratio:4/3}
@@ -223,7 +204,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
       <a href="#realisaties">Realisaties</a>
       <a href="#werkwijze">Werkwijze</a>
       <a href="#over">Over ons</a>
-      <a class="knop olijf" href="#offerte">Gratis offerte</a>
+      <a class="knop olijf" href="#offerte">Gratis offerte aanvragen</a>
     </nav>
   </div>
 </header>
@@ -232,58 +213,45 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 <section class="hero">
   <div class="wrap">
     <div>
-      <h1>Wij tekenen uw tuin. En leggen hem ook aan.</h1>
-      <p class="lead">Twee tuinarchitecten vertalen uw wensen naar een ontwerp. Onze eigen ploegen voeren het uit, met een uitgebreid machine- en wagenpark. Voor particulieren en bedrijven, al meer dan 30 jaar vanuit Nossegem.</p>
+      <h1>Wij tekenen uw tuin en leggen hem met onze eigen ploegen aan</h1>
+      <p class="lead">Alain Wauters en zijn echtgenote zijn allebei tuinarchitect. Zij tekenen het plan, ons team van 15 mensen legt het aan met een eigen machine- en wagenpark. Voor particulieren en bedrijven, al meer dan 30 jaar vanuit Nossegem.</p>
       <div class="ctas">
-        <a class="knop olijf" href="#offerte">Vraag een gratis offerte</a>
-        <a class="knop rand" href="#realisaties">Bekijk realisaties</a>
+        <a class="knop olijf" href="#offerte">Vraag een gratis offerte aan</a>
+        <span class="bel">of bel <a href="tel:+3227594433">02 759 44 33</a></span>
       </div>
     </div>
     <figure class="blad">
       <img src="img/plan-tuin.webp" alt="Beplantingsplan van een tuin met terras, zwembad en borders, getekend door Alain Wauters Tuinarchitectuur" width="2000" height="1414" fetchpriority="high">
-      <dl class="titelblok">
-        <div><dt>Onderwerp</dt><dd>Uw tuin, van plan tot plant</dd></div>
-        <div><dt>Ontwerp</dt><dd>2 tuinarchitecten</dd></div>
-        <div><dt>Uitvoering</dt><dd>Eigen ploegen</dd></div>
-      </dl>
+      <figcaption>Een beplantingsplan uit ons bureau, en de tuin zoals hij erbij lag na de aanleg.</figcaption>
       <div class="foto-op-blad"><img src="img/tuin-schanskorf.webp" alt="Aangelegde tuin met gazon, terras en schanskorfmuur" width="1400" height="1050"></div>
     </figure>
   </div>
 </section>
 
-<section class="feiten" aria-label="In het kort">
-  <div class="wrap">
-    <p>Meer dan 30 jaar<span>Begonnen als bijverdienste, uitgegroeid tot een vast team.</span></p>
-    <p>Twee tuinarchitecten<span>Alain Wauters en zijn echtgenote, allebei tuinarchitect van opleiding.</span></p>
-    <p>15 medewerkers<span>Eigen personeel voor aanleg en onderhoud.</span></p>
-    <p>Eigen machinepark<span>Een uitgebreid machine- en wagenpark voor elk soort werk.</span></p>
-  </div>
-</section>
-
 <section class="legende" id="diensten">
   <div class="wrap">
-    <h2 class="sectiekop">Van een kleine aanpassing tot een volledige buitenomgeving.</h2>
+    <h2 class="sectiekop">Wat we voor uw tuin of terrein doen</h2>
     <p class="sectie-intro">Of het nu gaat om een aanpassing van het bestaande, een gedeeltelijke renovatie of volledig herbeginnen vanaf nul: door onze jarenlange ervaring kunnen wij elk project aan.</p>
     <div class="items">
       <article class="item">
         <i class="staal ontwerp" aria-hidden="true"></i>
         <div><h3>Tuin- en landschapsarchitectuur</h3><p>Onze tuinarchitecten vertalen uw dromen naar een doordacht ontwerp en een duidelijk plan.</p>
-        <ul class="tags"><li>Totaalprojecten</li><li>Tuinen</li><li>Terrassen en opritten</li><li>Daktuinen</li><li>Zwemvijvers</li></ul></div>
+        <p class="tags">Totaalprojecten, tuinen, terrassen en opritten, daktuinen en zwemvijvers.</p></div>
       </article>
       <article class="item">
         <i class="staal aanleg" aria-hidden="true"></i>
         <div><h3>Omgevingsaanleg</h3><p>Onze eigen ploegen leggen aan, op het juiste moment en met de juiste materialen en plantensoorten.</p>
-        <ul class="tags"><li>Parkings</li><li>Afsluitingen</li><li>Speelvelden</li><li>Daktuinen</li><li>Zwemvijvers</li></ul></div>
+        <p class="tags">Parkings, afsluitingen, speelvelden, daktuinen en zwemvijvers.</p></div>
       </article>
       <article class="item">
         <i class="staal onderhoud" aria-hidden="true"></i>
         <div><h3>Groenonderhoud</h3><p>Onze onderhoudsploegen komen op vaste tijdstippen of op afroep, afhankelijk van uw wensen en van wat het groen nodig heeft.</p>
-        <ul class="tags"><li>Gazon maaien</li><li>Hagen scheren</li><li>Bedrijventerreinen proper houden</li><li>Bomen snoeien en vellen</li></ul></div>
+        <p class="tags">Gazon maaien, hagen scheren, bedrijventerreinen proper houden, bomen snoeien en vellen.</p></div>
       </article>
       <article class="item">
         <i class="staal overige" aria-hidden="true"></i>
         <div><h3>En verder</h3><p>Ook voor het werk errond kan u bij ons terecht, zodat alles in één hand blijft.</p>
-        <ul class="tags"><li>Winteronderhoud en sneeuwvrij maken</li><li>Grondwerken</li><li>Rioleringswerken</li><li>Regenwaterputten</li><li>Tuinconstructies op maat</li><li>Tuinverlichting</li></ul></div>
+        <p class="tags">Winteronderhoud en sneeuwvrij maken, grondwerken, rioleringswerken, regenwaterputten, tuinconstructies op maat en tuinverlichting.</p></div>
       </article>
     </div>
   </div>
@@ -291,7 +259,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 
 <section class="wie" id="voor-wie">
   <div class="wrap">
-    <h2 class="sectiekop">Voor uw eigen tuin, of voor de omgeving van uw bedrijf.</h2>
+    <h2 class="sectiekop">We werken voor particulieren en voor bedrijven</h2>
     <p class="sectie-intro">We werken zowel voor particulieren als op de professionele markt. Kies wat op u van toepassing is.</p>
     <div class="wissel" role="tablist" aria-label="Kies uw situatie">
       <button type="button" role="tab" id="tab-p" aria-selected="true" aria-controls="p-part">Particulier</button>
@@ -300,7 +268,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
     <div class="paneel" id="p-part" role="tabpanel" aria-labelledby="tab-p">
       <img src="img/voortuin-trap.webp" alt="Voortuin met betonnen trap, plantvakken en grassen" width="960" height="540" loading="lazy">
       <div>
-        <h3>Een tuin die bij uw huis past.</h3>
+        <h3>Wat we voor particulieren doen</h3>
         <ul>
           <li>Tuinontwerp <span>op plan, door een tuinarchitect</span></li>
           <li>Terrassen en opritten <span>van ontwerp tot uitvoering</span></li>
@@ -313,7 +281,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
     <div class="paneel" id="p-bedr" role="tabpanel" aria-labelledby="tab-b" hidden>
       <img src="img/speelveld.webp" alt="Speelveld in kunstgras met tribune in groen" width="1600" height="744" loading="lazy">
       <div>
-        <h3>Groen dat er het hele jaar verzorgd bijligt.</h3>
+        <h3>Wat we voor bedrijven en organisaties doen</h3>
         <ul>
           <li>Parkings en afsluitingen <span>aanleg en renovatie</span></li>
           <li>Speelvelden <span>ook speelheuvels en natuurlijke speelruimte</span></li>
@@ -366,14 +334,14 @@ form .knop{width:100%;margin-top:22px;padding:16px}
       <p>Elk project begint op papier: een inplantingsplan uit ons bureau.</p>
     </div>
     <div>
-      <h2 class="sectiekop">Van uw vraag tot het onderhoud.</h2>
+      <h2 class="sectiekop">Zo verloopt een project bij ons</h2>
       <ol class="stappen">
         <li><div><h3>U stelt uw vraag</h3><p>Via het formulier, per mail of telefoon. Binnen de 24 uur nemen we contact met u op.</p></div></li>
         <li><div><h3>Ontwerp door een tuinarchitect</h3><p>Theoretische kennis en praktijkervaring komen samen in een plan dat klopt: de juiste materialen, de juiste planten, op de juiste plaats.</p></div></li>
         <li><div><h3>Aanleg met eigen ploegen</h3><p>Ons eigen personeel voert het ontwerp uit, met een uitgebreid machine- en wagenpark.</p></div></li>
         <li><div><h3>Onderhoud, als u dat wenst</h3><p>Op vaste tijdstippen of op afroep, zodat uw tuin of terrein er goed blijft bijliggen.</p></div></li>
       </ol>
-      <a class="knop olijf" href="#offerte">Vraag een gratis offerte</a>
+      <a class="knop olijf" href="#offerte">Vraag een gratis offerte aan</a>
     </div>
   </div>
 </section>
@@ -392,7 +360,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 <section class="offerte" id="offerte">
   <div class="wrap">
     <div>
-      <h2 class="sectiekop">Gratis offerte.</h2>
+      <h2 class="sectiekop">Vraag een gratis offerte aan</h2>
       <p class="sectie-intro">Stuur ons uw vraag en wij nemen binnen de 24 uur contact met u op.</p>
       <dl class="gegevens">
         <div><dt>Adres</dt><dd>Guldendelle 20<br>1930 Nossegem</dd></div>
@@ -418,7 +386,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
         <div class="veld"><label for="gemeente">Gemeente van het terrein</label><input id="gemeente" name="gemeente" placeholder="Bijvoorbeeld: Zaventem"></div>
         <div class="veld breed"><label for="vraag">Uw vraag</label><textarea id="vraag" name="vraag" placeholder="Bijvoorbeeld: nieuwe achtertuin van ongeveer 400 m², met terras en beplanting"></textarea></div>
       </div>
-      <button class="knop" type="submit">Verstuur aanvraag</button>
+      <button class="knop" type="submit">Offerte aanvragen</button>
       <p class="ok" data-ok role="status"></p>
       <p class="noot">Dit is een ontwerpvoorstel: in deze versie wordt er nog niets verstuurd.</p>
     </form>
