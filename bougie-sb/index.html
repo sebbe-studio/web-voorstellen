@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bougie SB, ciergerie en Bourgogne depuis 1827</title>
+<meta name="description" content="Société Bourguignonne des Cires et Dérivés : cierges pascals, cierges de dévotion, veilleuses et mobilier liturgique pour les paroisses. Entreprise du Patrimoine Vivant.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--nef:#18161F;--nef2:#221F2B;--nef3:#2E2A38;--cire:#EFE0B0;--or:#E9B04A;--or-f:#C98E2A;--pierre:#EBE9E4;--blanc:#FBFAF7;--encre:#211E28;--gris:#6B6672;--pourpre:#7A2335}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--pierre);color:var(--encre);font:17px/1.6 Karla,system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+h2{font-size:clamp(36px,4.2vw,58px);max-width:16ch}
+h3{font-size:28px;line-height:1.15}
+p{margin:0 0 1em;max-width:62ch}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.sec{padding:clamp(72px,9vw,124px) 0}
+.intro{font-size:19px;color:var(--gris);margin-top:18px}
+.sombre{background:var(--nef);color:#DCD7E2}
+.sombre h2,.sombre h3{color:#fff}
+.sombre .intro{color:#A9A3B3}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:4px;font:700 16px/1 Karla,sans-serif;text-decoration:none;border:2px solid var(--or);background:var(--or);color:var(--nef);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.btn:hover{background:#F4C566;border-color:#F4C566}
+.btn.creux{background:transparent;color:var(--or)}
+.btn.creux:hover{background:var(--or);color:var(--nef)}
+.clair .btn{background:var(--pourpre);border-color:var(--pourpre);color:#fff}
+.clair .btn:hover{background:#5E1A29;border-color:#5E1A29}
+.clair .btn.creux{background:transparent;color:var(--pourpre)}
+.clair .btn.creux:hover{background:var(--pourpre);color:#fff}
+
+/* en-tête */
+.tete{position:sticky;top:0;z-index:30;background:rgba(24,22,31,.96);backdrop-filter:blur(8px);color:#E8E3EE;border-bottom:1px solid #2E2A38}
+.tete .wrap{display:flex;align-items:center;gap:26px;height:72px}
+.marque{display:flex;align-items:center;gap:12px;text-decoration:none;line-height:1.15}
+.marque .pastille{width:46px;height:46px;border-radius:50%;background:var(--nef3);border:1px solid #4A4456;display:grid;place-items:center;flex:none}
+.marque .pastille img{width:34px}
+.marque b{display:block;font:600 21px/1 "Cormorant Garamond",serif;color:#fff}
+.marque small{font-size:12px;color:#A9A3B3}
+.nav{display:flex;gap:22px;margin-left:auto;font-size:15px;font-weight:500}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--or)}
+.tete .tel{font-weight:700;text-decoration:none;font-size:15px;white-space:nowrap}
+.tete .btn{min-height:42px;padding:0 16px;font-size:15px}
+.compte{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:var(--nef);color:var(--or);font-size:13px}
+.burger{display:none;margin-left:auto;width:46px;height:46px;border:1px solid #3A3546;border-radius:50%;background:transparent;cursor:pointer;align-items:center;justify-content:center}
+.burger span{display:block;width:18px;height:2px;background:#fff;box-shadow:0 6px 0 #fff,0 -6px 0 #fff}
+#menu-m{display:none;position:fixed;inset:72px 0 auto 0;z-index:29;background:var(--nef);color:#fff;padding:8px 28px 26px;border-bottom:1px solid #2E2A38}
+#menu-m.ouvert{display:block}
+#menu-m a{display:block;padding:14px 0;border-bottom:1px solid #2E2A38;text-decoration:none;font:600 22px/1.2 "Cormorant Garamond",serif}
+#menu-m .btn{margin-top:18px;width:100%;font:700 16px/1 Karla,sans-serif;border-bottom:2px solid var(--or)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - 72px);min-height:calc(100svh - 72px)}
+.hero-t{display:flex;flex-direction:column;justify-content:center;padding:64px clamp(28px,5vw,80px) 64px max(28px,calc((100vw - 1240px)/2 + 28px))}
+.hero h1{font-size:clamp(44px,4.6vw,72px);color:#fff;max-width:14ch;font-weight:600}
+.hero .lead{font-size:20px;color:#CFC9D6;margin:26px 0 32px;max-width:38ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.repere{display:flex;flex-wrap:wrap;gap:12px 32px;list-style:none;margin:44px 0 0;padding:24px 0 0;border-top:1px solid #3A3546;font-size:15px;color:#A9A3B3}
+.repere b{display:block;font:600 30px/1 "Cormorant Garamond",serif;color:var(--cire);margin-bottom:6px}
+.hero-f{margin:0;position:relative;overflow:hidden;background:#3B2A22}
+.hero-f img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero-f figcaption{position:absolute;left:20px;bottom:18px;right:20px;color:#fff;font-size:14px;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+.paques{display:inline-flex;align-items:center;gap:10px;margin-bottom:26px;font-weight:600;color:var(--cire);font-size:15px}
+.paques::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--or);box-shadow:0 0 12px 3px rgba(233,176,74,.6)}
+
+/* cierges pascals */
+.pascal .tetiere{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap}
+.pascal .tetiere p{margin:0;max-width:46ch}
+.atelier-p{display:grid;grid-template-columns:1fr 380px;gap:36px;margin-top:44px;align-items:start}
+.rail{background:var(--nef2);border-radius:6px;padding:26px 22px 18px;overflow-x:auto;scrollbar-width:thin}
+.series{display:flex;gap:26px;min-width:max-content}
+.serie h3{font:600 14px/1.3 Karla,sans-serif;color:#A9A3B3;margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid #3A3546}
+.serie .rang{display:flex;gap:10px;align-items:flex-end}
+.cierge{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding:30px 2px 0;background:none;border:0;cursor:pointer;color:#A9A3B3;font:600 13px/1 Karla,sans-serif}
+.cierge img{height:300px;width:auto;max-width:none;border-radius:2px;transition:transform .25s}
+.cierge::before{content:"";position:absolute;top:4px;left:50%;width:10px;height:22px;margin-left:-5px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(ellipse at 50% 70%,#fff 0%,#FFE7A3 30%,#E9B04A 60%,rgba(233,120,40,0) 75%);opacity:0;transform:scale(.4);transform-origin:50% 100%;transition:opacity .3s,transform .3s}
+.cierge:hover img{transform:translateY(-4px)}
+.cierge[aria-pressed="true"]{color:#fff}
+.cierge[aria-pressed="true"]::before{opacity:1;transform:scale(1);animation:vacille 1.8s ease-in-out infinite}
+.cierge[aria-pressed="true"] img{transform:translateY(-6px);box-shadow:0 0 0 2px var(--or)}
+@keyframes vacille{0%,100%{transform:scale(1) rotate(-1deg)}40%{transform:scale(1.06,1.1) rotate(1.5deg)}70%{transform:scale(.96,1.02) rotate(-1deg)}}
+.rail .astuce{font-size:13px;color:#8C8696;margin:14px 0 0}
+.fiche{background:var(--blanc);color:var(--encre);border-radius:6px;padding:26px;position:sticky;top:96px}
+.fiche-haut{display:grid;grid-template-columns:70px 1fr;gap:18px;align-items:start}
+.fiche-haut img{height:260px;width:auto;max-width:70px;object-fit:contain;justify-self:center}
+.fiche h3{font-size:30px;margin-bottom:4px;color:var(--encre)}
+.fiche .serie-nom{color:var(--gris);font-size:15px;margin:0 0 16px}
+.fiche fieldset{border:0;margin:0 0 16px;padding:0}
+.fiche legend{font-weight:700;font-size:14px;margin-bottom:8px;padding:0}
+.tailles{display:flex;flex-wrap:wrap;gap:6px}
+.tailles label{position:relative}
+.tailles input,.perce input{position:absolute;opacity:0;width:1px;height:1px}
+.tailles span,.perce span{display:block;padding:8px 10px;border:1px solid #D3CFD8;border-radius:4px;font-size:14px;cursor:pointer;background:#fff}
+.tailles input:checked+span,.perce input:checked+span{border-color:var(--pourpre);box-shadow:inset 0 0 0 1px var(--pourpre);color:var(--pourpre);font-weight:700}
+.tailles input:focus-visible+span,.perce input:focus-visible+span{outline:3px solid var(--or);outline-offset:2px}
+.perce{display:flex;gap:6px}
+.prix{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0;margin:4px 0 14px;border-top:1px solid #E3E0E6;border-bottom:1px solid #E3E0E6}
+.prix b{font:700 30px/1 "Cormorant Garamond",serif}
+.prix span{font-size:14px;color:var(--gris)}
+.cire-abeille{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin-bottom:16px;cursor:pointer}
+.cire-abeille input{width:20px;height:20px;accent-color:var(--pourpre);flex:none;margin-top:1px}
+.qte{display:flex;align-items:center;gap:12px;margin-bottom:16px;font-weight:700;font-size:14px}
+.qte input{width:80px;font:inherit;padding:10px;border:1px solid #D3CFD8;border-radius:4px}
+.fiche .btn{width:100%;background:var(--pourpre);border-color:var(--pourpre);color:#fff}
+.fiche .btn:hover{background:#5E1A29;border-color:#5E1A29}
+.fiche .note{font-size:13px;color:var(--gris);margin:12px 0 0}
+.ajoute{display:none;margin-top:10px;font-size:14px;font-weight:700;color:#2F6B3A}
+.ajoute.vu{display:block}
+
+/* dévotion */
+.devotion-g{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}
+.carte{background:var(--blanc);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.carte .photos{display:flex;align-items:flex-end;justify-content:center;gap:14px;height:300px;padding:22px;background:#121016}
+.carte .photos img{max-height:100%;width:auto}
+.carte .txt{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1}
+.carte h3{margin-bottom:10px}
+.carte p{color:#4A4552;font-size:16px}
+.carte ul{margin:0 0 18px;padding-left:18px;color:#4A4552;font-size:15px}
+.carte .btn{margin-top:auto;align-self:flex-start}
+
+/* mobilier */
+.mobilier-g{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:44px;background:#000;border-radius:6px;overflow:hidden}
+.mobilier-g figure{margin:0;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:30px 16px 18px;min-height:380px}
+.mobilier-g img{max-height:290px;width:auto}
+.mobilier-g figcaption{margin-top:14px;font-size:14px;color:#BDB7C6;text-align:center}
+.mobilier .apres{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:28px}
+.mobilier .apres p{margin:0;color:#A9A3B3}
+
+/* ciergerie */
+.ciergerie-g{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(32px,5vw,72px);align-items:start;margin-top:44px}
+.ciergerie-g figure{margin:0}
+.ciergerie-g figcaption{font-size:13px;color:var(--gris);margin-top:8px}
+.citation{font:500 italic clamp(26px,2.6vw,36px)/1.25 "Cormorant Garamond",serif;margin:0 0 30px;max-width:24ch}
+.citation footer{font:400 15px/1.4 Karla,sans-serif;font-style:normal;color:var(--gris);margin-top:12px}
+.dates{list-style:none;margin:0;padding:0;border-left:2px solid #CFCAD4}
+.dates li{position:relative;padding:0 0 22px 24px}
+.dates li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--pierre);border:2px solid var(--pourpre)}
+.dates b{display:block;font:700 24px/1.1 "Cormorant Garamond",serif}
+.dates span{color:#4A4552;font-size:16px}
+.elysee{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;margin-top:12px;padding:18px;background:var(--blanc);border-radius:6px}
+.elysee img{width:120px}
+.elysee p{margin:0;font-size:15px}
+
+/* demande */
+.demande-g{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(28px,4vw,56px);margin-top:40px;align-items:start}
+form{background:var(--blanc);border-radius:6px;padding:clamp(22px,3vw,36px);color:var(--encre)}
+.liste{margin:0 0 22px;padding:0;list-style:none;border:1px solid #E3E0E6;border-radius:4px}
+.liste li{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:12px 14px;border-bottom:1px solid #E3E0E6;font-size:15px}
+.liste li:last-child{border-bottom:0}
+.liste li.vide{display:block;color:var(--gris)}
+.liste .ret{background:none;border:0;color:var(--pourpre);font:700 14px/1 Karla,sans-serif;cursor:pointer;padding:6px}
+.total[hidden]{display:none}.total{display:flex;justify-content:space-between;font-weight:700;margin:-10px 0 22px;font-size:15px}
+.ligne{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.champ{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.champ label{font-weight:700;font-size:15px}
+.champ input,.champ textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px solid #D3CFD8;border-radius:4px;background:#fff;color:var(--encre);width:100%}
+.champ textarea{min-height:110px;resize:vertical}
+#merci{display:none;margin:16px 0 0;padding:14px 16px;background:#F3EBDA;border-left:4px solid var(--or-f);font-weight:700}
+#merci.vu{display:block}
+.coord h3{color:#fff;margin-bottom:14px}
+.coord p{color:#CFC9D6}
+.coord .grand-tel{display:block;font:600 36px/1.1 "Cormorant Garamond",serif;color:var(--cire);text-decoration:none;margin:4px 0}
+.coord a{color:var(--cire)}
+.coord .pdf{font-size:14px;color:#A9A3B3}
+
+.pied{background:#100F15;color:#A9A3B3;padding:52px 0 110px;font-size:15px}
+.pied .wrap{display:flex;flex-wrap:wrap;gap:24px 56px}
+.pied p{margin:0 0 6px}
+.pied b{color:#fff;font:600 22px/1.1 "Cormorant Garamond",serif;display:block;margin-bottom:8px}
+.pied .note{flex-basis:100%;border-top:1px solid #2E2A38;padding-top:20px;color:#8C8696;font-size:14px}
+.barre-m{display:none}
+
+@media (max-width:1120px){.nav{display:none}.burger{display:inline-flex}.tete .tel{margin-left:auto}}
+@media (max-width:960px){
+ .cierge img{height:230px}
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero-f{height:58vh;order:-1}
+ .hero-t{padding:44px 28px 56px}
+ .atelier-p{grid-template-columns:1fr}
+ .fiche{position:static}
+ .devotion-g{grid-template-columns:1fr}
+ .mobilier-g{grid-template-columns:1fr 1fr}
+ .ciergerie-g,.demande-g{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+ body{font-size:16px}
+ .wrap{padding:0 20px}
+ .tete .tel,.tete .btn,.marque small{display:none}
+ .hero-t{padding:36px 20px 48px}
+ .hero h1{font-size:46px}
+ .hero .lead{font-size:18px}
+ .hero-f{height:46vh}
+ .cierge img{height:170px}
+ .rail{margin:0 -20px;border-radius:0;padding:22px 20px 16px}
+ .fiche-haut{grid-template-columns:56px 1fr}
+ .fiche-haut img{height:200px;max-width:56px}
+ .mobilier-g figure{min-height:300px;padding:20px 10px 14px}
+ .mobilier-g img{max-height:210px}
+ .ligne{grid-template-columns:1fr}
+ .elysee{grid-template-columns:90px 1fr}.elysee img{width:90px}
+ .barre-m{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(24,22,31,.97);border-top:1px solid #2E2A38}
+ .barre-m .btn{min-height:48px;padding:0 12px;font-size:15px}
+}
+</style>
+</head>
+<body>
+
+<header class="tete">
+ <div class="wrap">
+  <a class="marque" href="#haut" aria-label="Bougie SB, retour en haut">
+   <span class="pastille"><img src="img/logo.webp" alt="" width="105" height="99"></span>
+   <span><b>Bougie SB</b><small>Société Bourguignonne des Cires et Dérivés</small></span>
+  </a>
+  <nav class="nav" aria-label="Menu principal">
+   <a href="#pascal">Cierges pascals</a>
+   <a href="#devotion">Dévotion et veilleuses</a>
+   <a href="#mobilier">Mobilier</a>
+   <a href="#ciergerie">La ciergerie</a>
+  </nav>
+  <a class="tel" href="tel:+33385434659">03 85 43 46 59</a>
+  <a class="btn" href="#demande">Ma demande <span class="compte" data-compte>0</span></a>
+  <button class="burger" type="button" data-menu aria-expanded="false" aria-controls="menu-m" aria-label="Ouvrir le menu"><span></span></button>
+ </div>
+</header>
+<nav id="menu-m" aria-label="Menu mobile">
+ <a href="#pascal">Cierges pascals</a>
+ <a href="#devotion">Dévotion et veilleuses</a>
+ <a href="#mobilier">Mobilier liturgique</a>
+ <a href="#ciergerie">La ciergerie</a>
+ <a href="tel:+33385434659">Appeler le 03 85 43 46 59</a>
+ <a class="btn" href="#demande"><span>Ma demande (<span data-compte>0</span>)</span></a>
+</nav>
+
+<main id="haut">
+<section class="hero sombre">
+ <div class="hero-t">
+  <p class="paques">Pâques 2027 : dimanche 28 mars</p>
+  <h1>Les cierges de vos églises, faits en Bourgogne depuis 1827.</h1>
+  <p class="lead">Cierges pascals, cierges de dévotion, veilleuses et mobilier liturgique pour les paroisses, les sanctuaires et les communautés.</p>
+  <div class="actions">
+   <a class="btn" href="#pascal">Choisir un cierge pascal</a>
+   <a class="btn creux" href="tel:+33385434659">03 85 43 46 59</a>
+  </div>
+  <ul class="repere">
+   <li><b>1827</b>création de la ciergerie</li>
+   <li><b>EPV</b>Entreprise du Patrimoine Vivant</li>
+   <li><b>Élysée</b>Grande Exposition du Fabriqué en France</li>
+  </ul>
+ </div>
+ <figure class="hero-f">
+  <img src="img/nef.webp" width="1240" height="1754" alt="Nef d'une église gothique vue vers le chœur, vitraux et autel éclairés" fetchpriority="high">
+ </figure>
+</section>
+
+<section class="pascal sec sombre" id="pascal" style="background:var(--nef2);padding-top:clamp(64px,8vw,104px)">
+ <div class="wrap">
+  <div class="tetiere">
+   <h2>Choisissez votre cierge pascal.</h2>
+   <p class="intro">Vingt et un décors du catalogue 2026, en cire surfine. Touchez un cierge, choisissez sa taille : la référence et le tarif s'affichent, et la ligne rejoint votre demande.</p>
+  </div>
+  <div class="atelier-p">
+   <div class="rail" id="rail" aria-label="Décors de cierges pascals">
+    <div class="series" id="series"></div>
+    <p class="astuce">Faites défiler pour voir tous les décors.</p>
+   </div>
+   <aside class="fiche" aria-live="polite">
+    <div class="fiche-haut">
+     <img id="f-img" src="img/pascal-1.webp" alt="" width="215" height="1326">
+     <div>
+      <h3 id="f-titre">Décor 1</h3>
+      <p class="serie-nom" id="f-serie">Décors liturgiques</p>
+      <fieldset>
+       <legend>Diamètre et hauteur</legend>
+       <div class="tailles" id="f-tailles"></div>
+      </fieldset>
+     </div>
+    </div>
+    <fieldset>
+     <legend>Perce</legend>
+     <div class="perce">
+      <label><input type="radio" name="perce" value="conique" checked><span>Conique Ø 2,5 × 10 cm</span></label>
+      <label><input type="radio" name="perce" value="cylindrique"><span>Cylindrique</span></label>
+     </div>
+    </fieldset>
+    <label class="cire-abeille"><input type="checkbox" id="f-abeille"> Qualité 30 % cire d'abeille (tarif sur demande)</label>
+    <div class="prix"><b id="f-prix">238,51 €</b><span id="f-ref">PRL89, TTC la pièce</span></div>
+    <div class="qte"><label for="f-qte">Quantité</label><input id="f-qte" type="number" min="1" max="99" value="1"></div>
+    <button class="btn" type="button" id="ajouter">Ajouter à ma demande</button>
+    <p class="ajoute" id="ajoute" role="status"></p>
+    <p class="note">Tarifs TTC du catalogue 2026. Votre pique est différente ? Indiquez le diamètre de sa base et sa hauteur dans votre demande : le cierge y sera adapté.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="devotion sec clair" id="devotion">
+ <div class="wrap">
+  <h2>Dévotion, veilleuses, implantation.</h2>
+  <p class="intro">Ce que les fidèles allument chaque jour, et le mobilier qui les accueille.</p>
+  <div class="devotion-g">
+   <article class="carte">
+    <div class="photos"><img src="img/elysee.webp" width="398" height="596" alt="Présentoir noir garni de cierges de dévotion, présenté à la Grande Exposition du Fabriqué en France" loading="lazy"></div>
+    <div class="txt">
+     <h3>Cierges de dévotion</h3>
+     <p>Percés ou en vrac, avec extinction automatique, de 29 à 75 cm. Vendus au kilo, en cartons de 10 à 15 kg, avec un tarif dégressif à partir de 100 et de 300 kg.</p>
+     <a class="btn" href="#demande" data-ligne="Cierges de dévotion (préciser la hauteur et le poids)">Ajouter à ma demande</a>
+    </div>
+   </article>
+   <article class="carte">
+    <div class="photos"><img src="img/veilleuse-effigie.webp" width="183" height="487" alt="Veilleuse blanche avec une effigie imprimée" loading="lazy"><img src="img/veilleuse-perso.webp" width="231" height="406" alt="Veilleuse avec couvercle doré et décor de croix personnalisé" loading="lazy"><img src="img/cierge-perso.webp" width="148" height="383" alt="Cierge blanc imprimé aux armes d'une abbaye" loading="lazy"></div>
+    <div class="txt">
+     <h3>Veilleuses et personnalisation</h3>
+     <p>Veilleuses votives, à huile solide, neuvaines, effigies standards. Votre sanctuaire, votre saint patron ou votre logo imprimés sur la veilleuse ou le cierge.</p>
+     <a class="btn" href="#demande" data-ligne="Veilleuses personnalisées (joindre le visuel)">Ajouter à ma demande</a>
+    </div>
+   </article>
+   <article class="carte">
+    <div class="photos"><img src="img/brule-veilleuses.webp" width="499" height="581" alt="Présentoir brûle-veilleuses en métal noir, veilleuses rouges allumées" loading="lazy"></div>
+    <div class="txt">
+     <h3>Solution d'implantation</h3>
+     <p>Un service complet, modulable selon votre église :</p>
+     <ul>
+      <li>Ensemble Lumière : présentoir brûle-veilleuses et cierges, tronc, signalétique, veilleuses et cierges de dévotion.</li>
+      <li>Chemin de Prière : le même ensemble, avec un serpentin de neuvaines.</li>
+     </ul>
+     <a class="btn" href="#demande" data-ligne="Étude d'implantation (Ensemble Lumière ou Chemin de Prière)">Demander une étude</a>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="mobilier sec sombre" id="mobilier">
+ <div class="wrap">
+  <h2>Mobilier liturgique et orfèvrerie.</h2>
+  <p class="intro">Présentoirs, pieds pascals, chandeliers, croix d'autel, ostensoirs. Les présentoirs existent en trois dimensions et peuvent être fabriqués sur mesure, selon les contraintes de votre église.</p>
+  <div class="mobilier-g">
+   <figure><img src="img/presentoir.webp" width="584" height="841" alt="Présentoir brûloir contemporain en métal noir garni de cierges et de veilleuses" loading="lazy"><figcaption>Présentoir brûloir contemporain</figcaption></figure>
+   <figure><img src="img/pied-pascal.webp" width="300" height="804" alt="Pied pascal en fer forgé portant un cierge pascal" loading="lazy"><figcaption>Pied pascal en fer forgé</figcaption></figure>
+   <figure><img src="img/crucifix.webp" width="386" height="761" alt="Croix d'autel dorée sur pied ouvragé" loading="lazy"><figcaption>Croix d'autel</figcaption></figure>
+   <figure><img src="img/ostensoir.webp" width="339" height="468" alt="Ostensoir doré à rayons" loading="lazy"><figcaption>Ostensoir</figcaption></figure>
+  </div>
+  <div class="apres">
+   <a class="btn" href="#demande" data-ligne="Mobilier liturgique (préciser l'objet et les dimensions)">Demander un mobilier sur mesure</a>
+   <p>Ou appelez pour parler de votre projet avec l'atelier.</p>
+  </div>
+ </div>
+</section>
+
+<section class="ciergerie sec clair" id="ciergerie">
+ <div class="wrap">
+  <h2>Le geste du cirier.</h2>
+  <div class="ciergerie-g">
+   <div>
+    <figure><img src="img/equipe.webp" width="1241" height="757" alt="L'équipe de la ciergerie réunie dans l'atelier, au milieu des cartons" loading="lazy"><figcaption>L'équipe, dans l'atelier de Châtenoy-le-Royal.</figcaption></figure>
+    <div class="elysee"><img src="img/elysee.webp" width="398" height="596" alt="" loading="lazy"><p>Nos cierges de dévotion ont été exposés au Palais de l'Élysée, lors de la Grande Exposition du Fabriqué en France, parmi les lauréats.</p></div>
+   </div>
+   <div>
+    <blockquote class="citation">« Le geste du cirier : précis, minutieux, humble. »<footer>Laurent Labadie, président</footer></blockquote>
+    <ol class="dates">
+     <li><b>1827</b><span>Création de la société.</span></li>
+     <li><b>Années 1950</b><span>Michel Porot développe l'activité.</span></li>
+     <li><b>1987</b><span>Avec Marc Porot, la ciergerie passe de l'artisanat à l'industrie : des artisans industriels.</span></li>
+     <li><b>Aujourd'hui</b><span>Label Entreprise du Patrimoine Vivant. Cierges et veilleuses fabriqués en France, en paraffine de qualité codex.</span></li>
+    </ol>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="demande sec sombre" id="demande">
+ <div class="wrap">
+  <h2>Votre demande.</h2>
+  <p class="intro">Fini le bon de commande à imprimer : vos lignes se rassemblent ici, la ciergerie vous confirme les quantités, les délais et la livraison.</p>
+  <div class="demande-g">
+   <form id="form" novalidate>
+    <ul class="liste" id="liste"><li class="vide">Aucune ligne pour l'instant. Choisissez un cierge pascal ou ajoutez un produit plus haut, ou décrivez simplement votre besoin.</li></ul>
+    <div class="total" id="total" hidden><span>Total indicatif (cierges pascals)</span><span id="total-v"></span></div>
+    <input type="hidden" name="lignes" id="lignes">
+    <div class="ligne">
+     <div class="champ"><label for="f-paroisse">Paroisse ou communauté</label><input id="f-paroisse" name="paroisse" autocomplete="organization"></div>
+     <div class="champ"><label for="f-nom">Nom *</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+    </div>
+    <div class="ligne">
+     <div class="champ"><label for="f-mail">E-mail *</label><input id="f-mail" name="mail" type="email" autocomplete="email" required></div>
+     <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="ligne">
+     <div class="champ"><label for="f-cp">Code postal de livraison</label><input id="f-cp" name="cp" autocomplete="postal-code" inputmode="numeric"></div>
+     <div class="champ"><label for="f-date">À livrer le</label><input id="f-date" name="date" placeholder="Ex. avant les Rameaux"></div>
+    </div>
+    <div class="champ"><label for="f-msg">Précisions</label><textarea id="f-msg" name="message" placeholder="Dimensions de votre pique, couleurs de veilleuses, visuel à imprimer…"></textarea></div>
+    <button class="btn" type="submit">Envoyer ma demande</button>
+    <p id="merci" data-ok role="status"></p>
+   </form>
+   <aside class="coord">
+    <h3>Société Bourguignonne des Cires et Dérivés</h3>
+    <p>Zone Verte, 8 rue de la Jonchère<br>71880 Châtenoy-le-Royal</p>
+    <p>En heures ouvrables<a class="grand-tel" href="tel:+33385434659">03 85 43 46 59</a></p>
+    <p>Par e-mail<br><a href="mailto:bougiesb@bougie-sb.com">bougiesb@bougie-sb.com</a></p>
+    <p class="pdf">Vous préférez le papier ? Le <a href="https://bougie-sb.com/catalogue/">catalogue 2026</a> et le bon de commande PDF restent disponibles.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="pied">
+ <div class="wrap">
+  <div><b>Bougie SB</b><p>Société Bourguignonne des Cires et Dérivés</p><p>Ciergerie depuis 1827, Entreprise du Patrimoine Vivant</p></div>
+  <div><p>Zone Verte, 8 rue de la Jonchère</p><p>71880 Châtenoy-le-Royal</p></div>
+  <div><p><a href="tel:+33385434659">03 85 43 46 59</a></p><p><a href="mailto:bougiesb@bougie-sb.com">bougiesb@bougie-sb.com</a></p></div>
+  <p class="note">Concept de site sur mesure pour la Société Bourguignonne des Cires et Dérivés, par Sebbe. Textes, tarifs et photos repris du site actuel bougie-sb.com et du catalogue 2026.</p>
+ </div>
+</footer>
+
+<div class="barre-m">
+ <a class="btn creux" href="tel:+33385434659">Appeler</a>
+ <a class="btn" href="#demande"><span>Ma demande (<span data-compte>0</span>)</span></a>
+</div>
+
+<script>
+(function(){
+ var b=document.querySelector('[data-menu]'),m=document.getElementById('menu-m');
+ b.addEventListener('click',function(){var o=m.classList.toggle('ouvert');b.setAttribute('aria-expanded',o)});
+ m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('ouvert');b.setAttribute('aria-expanded','false')}});
+
+ var T={
+  PRL:{nom:'Décors liturgiques',t:[['Ø 8 × 90 cm','PRL89',238.51],['Ø 9 × 100 cm','PRL910',294.69],['Ø 9 × 120 cm','PRL912',329.70],['Ø 10 × 100 cm','PRL1010',342.95],['Ø 10 × 120 cm','PRL1012',395.60]]},
+  PSR:{nom:'Décors cire',t:[['Ø 6 × 60 cm','PSR66',79.52],['Ø 6 × 80 cm','PSR68',96.94],['Ø 7 × 90 cm','PSR79',132.34],['Ø 8 × 90 cm','PSR89',167.38],['Ø 9 × 100 cm','PSR910',223.52],['Ø 9 × 120 cm','PSR912',258.74],['Ø 10 × 100 cm','PSR1010',273.38],['Ø 10 × 120 cm','PSR1012',326.06]]},
+  PSD:{nom:'Décor cire PSD',t:[['Ø 6 × 60 cm','PSD66',60.49],['Ø 6 × 80 cm','PSD68',77.96],['Ø 7 × 90 cm','PSD79',113.17],['Ø 8 × 90 cm','PSD89',148.53],['Ø 9 × 100 cm','PSD910',204.50],['Ø 9 × 120 cm','PSD912',239.72],['Ø 10 × 100 cm','PSD1010',254.38],['Ø 10 × 120 cm','PSD1012',310.70]]},
+  PAR:{nom:'Décors relief',t:[['Ø 7 × 90 cm','PAR79',135.79],['Ø 8 × 90 cm','PAR89',177.87],['Ø 9 × 100 cm','PAR910',245.41],['Ø 9 × 120 cm','PAR912',288.22],['Ø 10 × 100 cm','PAR1010',305.53],['Ø 10 × 120 cm','PAR1012',373.05]]}
+ };
+ var D=[];
+ for(var i=1;i<=12;i++)D.push({id:''+i,s:'PRL'});
+ for(i=13;i<=16;i++)D.push({id:''+i,s:'PSR'});
+ D.push({id:'17',s:'PSD'});
+ ['A','B','C','D'].forEach(function(x){D.push({id:x,s:'PAR'})});
+ var groupes=[['PRL','Décors liturgiques'],['PSR','Décors cire'],['PSD','Décor 17'],['PAR','Décors relief']];
+ var cont=document.getElementById('series');
+ groupes.forEach(function(g){
+  var s=document.createElement('div');s.className='serie';s.innerHTML='<h3>'+g[1]+'</h3><div class="rang"></div>';
+  D.filter(function(d){return d.s===g[0]}).forEach(function(d){
+   var bt=document.createElement('button');bt.type='button';bt.className='cierge';bt.dataset.id=d.id;bt.setAttribute('aria-pressed','false');bt.setAttribute('aria-label','Décor '+d.id+', '+T[d.s].nom);
+   bt.innerHTML='<img src="img/pascal-'+d.id+'.webp" alt="" loading="lazy">'+d.id;
+   s.querySelector('.rang').appendChild(bt)});
+  cont.appendChild(s)});
+
+ var cur=D[0],fr=function(n){return n.toFixed(2).replace('.',',')+' €'};
+ var tailles=document.getElementById('f-tailles');
+ function choisir(d){cur=d;
+  document.querySelectorAll('.cierge').forEach(function(c){c.setAttribute('aria-pressed',c.dataset.id===d.id?'true':'false')});
+  var im=document.getElementById('f-img');im.src='img/pascal-'+d.id+'.webp';im.alt='Cierge pascal, décor '+d.id;
+  document.getElementById('f-titre').textContent='Décor '+d.id;document.getElementById('f-serie').textContent=T[d.s].nom;
+  var ancien=(document.querySelector('input[name=taille]:checked')||{}).dataset;var garde=ancien?ancien.l:null;
+  tailles.innerHTML='';T[d.s].t.forEach(function(t,k){var l=document.createElement('label');l.innerHTML='<input type="radio" name="taille" value="'+k+'" data-l="'+t[0]+'"><span>'+t[0]+'</span>';tailles.appendChild(l)});
+  var cible=[].slice.call(tailles.querySelectorAll('input')).filter(function(x){return x.dataset.l===garde})[0]||tailles.querySelector('input');cible.checked=true;prix()}
+ function prix(){var k=+document.querySelector('input[name=taille]:checked').value,t=T[cur.s].t[k];
+  var ab=document.getElementById('f-abeille').checked;document.getElementById('f-prix').textContent=ab?'Sur demande':fr(t[2]);document.getElementById('f-ref').textContent=t[1]+(ab?', cire d\'abeille 30 %':', TTC la pièce')}
+ document.getElementById('f-abeille').addEventListener('change',prix);
+ tailles.addEventListener('change',prix);
+ cont.addEventListener('click',function(e){var c=e.target.closest('.cierge');if(c)choisir(D.filter(function(d){return d.id===c.dataset.id})[0])});
+ choisir(D[0]);
+
+ var L=[],liste=document.getElementById('liste'),tot=document.getElementById('total');
+ function rendre(){
+  document.querySelectorAll('[data-compte]').forEach(function(x){x.textContent=L.length});
+  if(!L.length){liste.innerHTML='<li class="vide">Aucune ligne pour l\'instant. Choisissez un cierge pascal ou ajoutez un produit plus haut, ou décrivez simplement votre besoin.</li>';tot.hidden=true}
+  else{liste.innerHTML='';var s=0;L.forEach(function(x,i){var li=document.createElement('li');li.innerHTML='<span></span><b></b><button class="ret" type="button" aria-label="Retirer cette ligne">Retirer</button>';li.querySelector('span').textContent=x.txt;li.querySelector('b').textContent=x.prix?fr(x.prix*x.q):'sur devis';li.querySelector('button').onclick=function(){L.splice(i,1);rendre()};liste.appendChild(li);if(x.prix)s+=x.prix*x.q});
+   tot.hidden=!s;document.getElementById('total-v').textContent=fr(s)+' TTC'}
+  document.getElementById('lignes').value=L.map(function(x){return x.txt}).join(' | ')}
+ document.getElementById('ajouter').addEventListener('click',function(){
+  var k=+document.querySelector('input[name=taille]:checked').value,t=T[cur.s].t[k],q=Math.max(1,Math.min(99,parseInt(document.getElementById('f-qte').value,10)||1));
+  var pe=document.querySelector('input[name=perce]:checked').value,ab=document.getElementById('f-abeille').checked;
+  L.push({txt:q+' × cierge pascal décor '+cur.id+', '+t[0]+' ('+t[1]+'), perce '+pe+(ab?', 30 % cire d\'abeille':''),prix:ab?0:t[2],q:q});rendre();
+  var a=document.getElementById('ajoute');a.textContent='Ajouté : décor '+cur.id+', '+t[0]+'. '+L.length+' ligne'+(L.length>1?'s':'')+' dans votre demande.';a.classList.add('vu')});
+ document.querySelectorAll('[data-ligne]').forEach(function(a){a.addEventListener('click',function(){L.push({txt:a.dataset.ligne,prix:0,q:1});rendre()})});
+
+ var form=document.getElementById('form'),ok=document.getElementById('merci');
+ form.addEventListener('submit',function(e){e.preventDefault();
+  var n=document.getElementById('f-nom'),ml=document.getElementById('f-mail');
+  if(!n.value.trim()){n.focus();ok.textContent='Indiquez votre nom pour que la ciergerie puisse vous répondre.';ok.classList.add('vu');return}
+  if(!/^\S+@\S+\.\S+$/.test(ml.value)){ml.focus();ok.textContent='Indiquez une adresse e-mail valide.';ok.classList.add('vu');return}
+  ok.textContent='Merci, '+n.value.trim().split(' ')[0]+'. Sur le vrai site, votre demande arrive directement à la ciergerie, qui vous confirme quantités, délais et livraison.';ok.classList.add('vu')});
+})();
+</script>
+</body>
+</html>
