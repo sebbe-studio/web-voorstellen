@@ -191,6 +191,23 @@ form .knop{width:100%;margin-top:22px;padding:16px}
   .gegevens div{grid-template-columns:92px 1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nav{transition:none}}
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:2px}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:2px}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
+:root{--olijf:#62661A;--olijf-d:#4C4F14}
 </style>
 </head>
 <body>
@@ -235,7 +252,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
     <div class="items">
       <article class="item">
         <i class="staal ontwerp" aria-hidden="true"></i>
-        <div><h3>Tuin- en landschapsarchitectuur</h3><p>Onze tuinarchitecten vertalen uw dromen naar een doordacht ontwerp en een duidelijk plan.</p>
+        <div><h3>Tuin- en landschapsarchitectuur</h3><p>Onze tuinarchitecten maken van uw wensen een doordacht ontwerp en een duidelijk plan.</p>
         <p class="tags">Totaalprojecten, tuinen, terrassen en opritten, daktuinen en zwemvijvers.</p></div>
       </article>
       <article class="item">
@@ -296,7 +313,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 
 <section class="real" id="realisaties">
   <div class="wrap">
-    <h2 class="sectiekop">Realisaties</h2>
+    <h2 class="sectiekop">Tuinen en terreinen die we aanlegden</h2>
     <p class="sectie-intro">Een greep uit ons werk, van voortuin tot speelplein.</p>
 
     <div class="groep">
@@ -357,6 +374,21 @@ form .knop{width:100%;margin-top:22px;padding:16px}
   </div>
 </section>
 
+<!-- vragen -->
+<section class="vragen" id="vragen" aria-labelledby="vragen-kop">
+  <div class="wrap">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop" class="sectiekop">Wat klanten ons vragen voor ze een offerte aanvragen</h2>
+      <div class="vragen-lijst">
+        <details><summary>Wat kost een offerte?</summary><p>Niets. U vraagt de offerte gratis aan, via het formulier, per mail of telefoon.</p></details>
+        <details><summary>Hoe snel hoor ik iets?</summary><p>Binnen de 24 uur na uw vraag nemen we contact met u op.</p></details>
+        <details><summary>Wie tekent het ontwerp?</summary><p>Alain Wauters en zijn echtgenote zijn allebei tuinarchitect. Zij tekenen het plan, onze eigen ploegen leggen het aan met een eigen machine- en wagenpark.</p></details>
+        <details><summary>Werken jullie ook voor bedrijven?</summary><p>Ja. We werken voor particulieren en op de professionele markt: parkings, afsluitingen, speelvelden, bedrijventerreinen en groen rond gebouwen.</p></details>
+        <details><summary>Kunnen jullie de tuin nadien onderhouden?</summary><p>Ja. Onze onderhoudsploegen komen op vaste tijdstippen of op afroep: gazon maaien, hagen scheren, bomen snoeien en vellen.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="offerte" id="offerte">
   <div class="wrap">
     <div>
