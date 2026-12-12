@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Les Charpentiers de Bourgogne, charpente, couverture et étanchéité à Dijon (concept)</title>
+<meta name="description" content="Charpente, couverture, étanchéité, maisons à ossature bois et travaux d’urgence en Bourgogne depuis 1978, à Longvic et Saint-Moré. Restauration de monuments historiques.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --platre:#F3F4F1; --blanc:#FFFFFF; --encre:#1C211D; --gris:#50574F; --filet:rgba(28,33,29,.14);
+  --vert:#39701D; --vert2:#2C5916; --sapin:#1D2920; --sapin2:#27352B; --sapin-txt:#E5EBE3; --sapin-gris:#A7B4A8; --clair:#8FCB62;
+  --titre:'Zilla Slab',Rockwell,Georgia,serif; --sans:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --pad:clamp(20px,4vw,48px); --cadre:min(1240px,100% - 2*var(--pad));
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--platre);color:var(--encre);font:400 17.5px/1.6 var(--sans);text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--titre);font-weight:600;margin:0;text-wrap:balance;letter-spacing:-.005em}
+h2{font-size:clamp(30px,3.6vw,48px);line-height:1.08}
+h3{font-size:clamp(22px,2vw,26px);line-height:1.15}
+p{margin:0 0 1em} p:last-child{margin-bottom:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--vert);outline-offset:3px}
+.cadre{width:var(--cadre);margin-inline:auto}
+.saut{position:absolute;left:-9999px;top:0;background:var(--encre);color:#fff;padding:10px 16px;z-index:20}
+.saut:focus{left:12px;top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--vert);color:#fff;
+  font:600 16.5px/1.2 var(--sans);text-decoration:none;border:0;border-radius:3px;cursor:pointer}
+.btn:hover{background:var(--vert2)}
+.nw{white-space:nowrap}
+.sec{padding-block:clamp(72px,9vw,128px)}
+
+/* kop */
+.tete{background:var(--blanc);border-bottom:1px solid var(--filet)}
+.tete-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:74px}
+.marque{display:flex;align-items:center;gap:12px;text-decoration:none}
+.marque img{height:48px;width:auto}
+.marque span{font:600 19px/1.1 var(--titre);max-width:9.5em}
+.nav{display:flex;gap:clamp(14px,1.8vw,26px);font-weight:600;font-size:15.5px}
+.nav a{text-decoration:none;padding-block:10px}
+.nav a:hover{color:var(--vert)}
+.tete-tel{font-weight:700;text-decoration:none;white-space:nowrap;padding-block:10px}
+.tete-tel:hover{color:var(--vert)}
+@media (max-width:1080px){.nav{display:none}}
+
+/* hero: foto links tot de rand, tekst rechts */
+.hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:var(--blanc)}
+.hero-fig{margin:0;position:relative;min-height:min(76vh,700px)}
+.hero-fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 35%}
+.hero-fig figcaption{position:absolute;left:var(--pad);bottom:14px;font-size:14px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.75)}
+.hero-txt{align-self:center;padding:clamp(36px,5vw,72px) var(--pad) clamp(36px,5vw,72px) clamp(28px,4vw,64px);max-width:600px}
+.hero h1{font-size:clamp(34px,3.6vw,52px);line-height:1.06;margin-bottom:20px}
+.hero-txt p{font-size:18.5px;color:var(--gris);max-width:30em}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:28px}
+.hero-actions .tel{font-weight:700;font-size:18px;text-decoration:none;padding-block:12px}
+.hero-actions .tel:hover{color:var(--vert)}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .hero-fig{min-height:0}
+  .hero-fig img{position:static;aspect-ratio:16/10;height:auto}
+  .hero-fig figcaption{position:static;color:var(--gris);text-shadow:none;padding:10px var(--pad) 0}
+  .hero-txt{max-width:none;padding:32px var(--pad) 48px}
+}
+
+/* monuments */
+.mo-raster{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(32px,5vw,80px);align-items:start}
+.mo-photo{margin:0;position:sticky;top:24px}
+.mo-photo img{width:100%}
+.mo-photo figcaption,.mo-rij figcaption,.ep-photos figcaption{font-size:14.5px;color:var(--gris);padding-top:8px}
+.mo-txt h2{margin-bottom:16px}
+.mo-intro{color:var(--gris);max-width:34em;margin-bottom:28px}
+.mo-txt h3{font-size:21px;margin:26px 0 10px}
+.mo-liste{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.mo-liste li{padding:0}
+.mo-liste strong{font-weight:600;display:block}
+.mo-liste span{display:block;color:var(--gris);font-size:15.5px}
+.mo-rij{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);margin-top:clamp(40px,5vw,72px)}
+.mo-rij figure{margin:0}
+.mo-rij img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.mo-rij strong{display:block;color:var(--encre);font:600 17px/1.3 var(--sans)}
+@media (max-width:900px){.mo-raster{grid-template-columns:1fr}.mo-photo{position:static}.mo-rij{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* épure */
+.epure-sec{background:var(--blanc);border-block:1px solid var(--filet)}
+.ep-kop{max-width:46em;margin-bottom:clamp(28px,3.5vw,44px)}
+.ep-kop h2{margin-bottom:14px}
+.ep-kop p{color:var(--gris)}
+.ep-raster{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(24px,4vw,56px);align-items:start}
+.planche{background-color:#FBFBF8;background-image:linear-gradient(rgba(57,112,29,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(57,112,29,.07) 1px,transparent 1px);
+  background-size:24px 24px;border:1px solid var(--filet);padding:clamp(8px,2vw,24px)}
+.epure{display:block;width:100%;height:auto;overflow:visible}
+.epure path{fill:none;stroke:var(--encre);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.epure .murs path{stroke:#9AA096;stroke-width:1.2;stroke-dasharray:5 5}
+.epure .piece{cursor:pointer;transition:opacity .25s}
+.epure.choix .piece{opacity:.22}
+.epure.choix .piece.aan{opacity:1}
+.epure .piece.aan path{stroke:var(--vert);stroke-width:3.6}
+#p-chevrons path{stroke-width:1.4}
+html.js .epure:not(.trace) .piece path{stroke-dasharray:1;stroke-dashoffset:1}
+html.js .epure.trace .piece path{stroke-dasharray:1;animation:trait 1.6s cubic-bezier(.3,.6,.2,1) both}
+html.js .epure.trace #p-pannes path{animation-delay:.35s} html.js .epure.trace #p-chevrons path{animation-delay:.7s}
+html.js .epure.trace #p-lucarne path,html.js .epure.trace #p-outeau path{animation-delay:1s}
+@keyframes trait{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.epure .piece{transition:none}html.js .epure .piece path{animation:none!important;stroke-dasharray:none!important;stroke-dashoffset:0!important}}
+.pieces{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:6px}
+.pb{width:100%;text-align:left;font:600 17px/1.2 var(--sans);color:var(--encre);background:transparent;border:1px solid var(--filet);border-radius:3px;padding:13px 16px;cursor:pointer;min-height:48px}
+.pb:hover{border-color:var(--encre)}
+.pb[aria-pressed="true"]{background:var(--vert);border-color:var(--vert);color:#fff}
+.ep-def{background:var(--platre);padding:20px 22px;min-height:9.5em}
+.ep-def h3{font-size:22px;margin-bottom:8px}
+.ep-def p{color:var(--gris);font-size:16.5px}
+.ep-photos{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.6vw,22px);margin-top:clamp(32px,4vw,56px)}
+.ep-photos figure{margin:0}
+.ep-photos img{width:100%;aspect-ratio:3/2;object-fit:cover}
+@media (max-width:900px){.ep-raster{grid-template-columns:1fr}.pieces{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}.ep-def{min-height:0}}
+@media (max-width:560px){.ep-photos{grid-template-columns:1fr}}
+
+/* chantiers */
+.ch-kop{margin-bottom:clamp(28px,3.5vw,44px);max-width:40em}
+.ch-kop p{color:var(--gris);margin-top:14px}
+.ch-une{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,60px);align-items:center;margin-bottom:clamp(40px,5vw,72px)}
+.ch-une figure{margin:0}
+.ch-une figcaption{font-size:14.5px;color:var(--gris);padding-top:8px}
+.ch-une h3{font-size:clamp(26px,2.6vw,34px);margin-bottom:14px}
+.chiffres{margin:24px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;background:var(--blanc);padding:18px 20px}
+.chiffres dt{font-size:14.5px;color:var(--gris)}
+.chiffres dd{margin:0;font:600 24px/1.2 var(--titre)}
+.ch-trois{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
+.ch-trois article img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:16px}
+.ch-trois h3{margin-bottom:8px}
+.ch-trois p{color:var(--gris);font-size:16.5px}
+.ch-trois .sans-photo{background:var(--blanc);padding:26px 24px;align-self:start}
+.ch-trois .lieu{font-size:14.5px;color:var(--gris);margin-bottom:6px}
+@media (max-width:900px){.ch-une,.ch-trois{grid-template-columns:1fr}}
+@media (max-width:480px){.chiffres{grid-template-columns:1fr 1fr}}
+
+/* métiers */
+.metiers-sec{background:var(--blanc);border-top:1px solid var(--filet)}
+.metiers-sec h2{margin-bottom:clamp(28px,3.5vw,48px)}
+.met-raster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,4vw,56px) clamp(20px,3vw,40px)}
+.metier img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:16px}
+.metier h3{margin-bottom:8px}
+.metier p{font-size:16.5px}
+.metier .plus{color:var(--gris);font-size:15px;margin-top:6px}
+@media (max-width:1000px){.met-raster{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.met-raster{grid-template-columns:1fr}}
+
+/* urgences */
+.urgences{background:var(--sapin);color:var(--sapin-txt)}
+.ur-raster{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:center}
+.urgences h2{color:#fff;margin-bottom:16px}
+.ur-liste{margin:18px 0 22px;padding:0 0 0 1.1em;display:grid;gap:8px}
+.ur-liste li::marker{color:var(--clair)}
+.ur-tel{display:inline-block;font:600 clamp(30px,3.4vw,40px)/1.1 var(--titre);color:#fff;text-decoration:none;margin:6px 0 4px}
+.ur-tel:hover{color:var(--clair)}
+.ur-note{color:var(--sapin-gris);font-size:15.5px}
+.entretien{background:var(--sapin2);padding:clamp(22px,3vw,32px);margin-top:28px}
+.entretien h3{color:#fff;margin-bottom:8px}
+.entretien p{color:var(--sapin-gris);font-size:16px}
+.urgences figure{margin:0}
+.urgences figure img{width:100%}
+.urgences figcaption{font-size:14.5px;color:var(--sapin-gris);padding-top:8px}
+.urgences :focus-visible{outline-color:#fff}
+@media (max-width:900px){.ur-raster{grid-template-columns:1fr}}
+
+/* entreprise */
+.ent-raster{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);align-items:start}
+.entreprise h2{margin-bottom:20px}
+.ent-txt p{max-width:36em}
+.faits{margin:0;display:grid;gap:22px;background:var(--blanc);padding:clamp(22px,3vw,32px)}
+.faits div{padding:0}
+.faits dt{font-size:14.5px;color:var(--gris)}
+.faits dd{margin:2px 0 0;font:600 22px/1.25 var(--titre)}
+.faits dd small{display:block;font:400 15.5px/1.45 var(--sans);color:var(--gris);margin-top:4px}
+@media (max-width:900px){.ent-raster{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--blanc);border-top:1px solid var(--filet)}
+.ct-raster{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,6vw,96px)}
+.contact h2{margin-bottom:14px}
+.ct-intro{color:var(--gris);max-width:34em;margin-bottom:28px}
+form{display:grid;gap:18px}
+fieldset{border:0;margin:0;padding:0}
+legend,label{font-weight:600;font-size:15px;display:block;margin-bottom:6px}
+.radios{display:flex;flex-wrap:wrap;gap:4px 22px}
+.radios label{font-weight:400;font-size:16.5px;display:flex;align-items:center;gap:8px;margin:0;min-height:44px;cursor:pointer}
+.radios input,.case input{width:20px;height:20px;accent-color:var(--vert);margin:0;flex:none}
+.case{display:flex;align-items:center;gap:10px;font-weight:400;font-size:16.5px;min-height:44px;cursor:pointer;margin:0}
+input[type=text],input[type=tel],input[type=email],select,textarea{width:100%;font:400 16.5px/1.4 var(--sans);color:var(--encre);
+  background:var(--blanc);border:1px solid #B9BDB5;border-radius:3px;padding:12px 14px;min-height:50px}
+textarea{min-height:130px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--vert);outline-offset:1px;border-color:var(--encre)}
+[aria-invalid="true"]{border-color:#A3302A!important}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.erreur{color:#A3302A;font-weight:700;margin:0}
+.merci{font:600 23px/1.35 var(--titre);max-width:28em;padding:28px;background:var(--platre)}
+.ct-aside h3{font-family:var(--sans);font-size:14.5px;font-weight:600;color:var(--gris);margin:0 0 4px}
+.ct-aside p{margin:0 0 24px}
+.ct-aside .gros{font:600 30px/1.2 var(--titre);text-decoration:none}
+.ct-aside .gros:hover{color:var(--vert)}
+@media (max-width:860px){.ct-raster{grid-template-columns:1fr}}
+@media (max-width:520px){.duo{grid-template-columns:1fr}}
+
+.pied{background:var(--encre);color:#AEB4AC;font-size:14.5px;padding-block:34px}
+.pied-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px}
+.pied strong{color:#E5E8E3;font-weight:600}
+.pied p{margin:0}
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:3px}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:3px}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
+</style>
+</head>
+<body>
+<a class="saut" href="#main">Aller au contenu</a>
+<header class="tete">
+  <div class="cadre tete-in">
+    <a class="marque" href="#main" aria-label="Les Charpentiers de Bourgogne, accueil"><img src="img/logo.webp" width="97" height="132" alt=""><span>Les Charpentiers de Bourgogne</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#monuments">Monuments</a>
+      <a href="#charpente">La charpente</a>
+      <a href="#chantiers">Chantiers</a>
+      <a href="#metiers">Métiers</a>
+      <a href="#urgences">Urgences</a>
+      <a href="#entreprise">L’entreprise</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="tete-tel" href="tel:+33380684690">03 80 68 46 90</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h-titre">
+  <figure class="hero-fig">
+    <img src="img/hero-1600.webp" srcset="img/hero-900.webp 900w, img/hero-1600.webp 1600w" sizes="(max-width:900px) 100vw, 60vw" width="1600" height="1024" alt="Une grue soulève une charpente circulaire en bois au-dessus des arbres, ciel bleu" fetchpriority="high">
+    <figcaption>Levage d’une charpente circulaire, sur l’un de nos chantiers</figcaption>
+  </figure>
+  <div class="hero-txt">
+    <h1 id="h-titre">Charpente, couverture et étanchéité à Dijon et dans toute la Bourgogne</h1>
+    <p>Depuis 1978, à Longvic et à Saint-Moré dans l’Yonne : monuments historiques, maisons à ossature bois, toitures et travaux d’urgence.</p>
+    <p class="hero-actions"><a class="btn" href="#contact">Demander un devis</a><a class="tel" href="tel:+33380684690">03 80 68 46 90</a></p>
+  </div>
+</section>
+
+<section class="sec" id="monuments" aria-labelledby="mo-titre">
+  <div class="cadre">
+    <div class="mo-raster">
+      <figure class="mo-photo">
+        <img src="img/mo-coupole.webp" width="1200" height="900" alt="Charpente rayonnante d’une coupole vue de l’intérieur, éclairée par des lanterneaux, au-dessus de grandes cuves en inox" loading="lazy" decoding="async">
+        <figcaption>Charpente rayonnante d’une coupole, vue de l’intérieur</figcaption>
+      </figure>
+      <div class="mo-txt">
+        <h2 id="mo-titre">Monuments historiques et patrimoine ancien</h2>
+        <p class="mo-intro">Nous restaurons charpentes et couvertures de monuments depuis 1985, avec des méthodes traditionnelles de taille et d’assemblage, et des techniques comme la résine époxy ou les ferrures métalliques pour renforcer les bois.</p>
+        <h3>En Côte-d’Or</h3>
+        <ul class="mo-liste"><li><strong>Cathédrale Saint-Bénigne de Dijon</strong><span>renfort de la base de la flèche par ferrures métalliques</span></li><li><strong>Église Notre-Dame de Dijon</strong><span>restauration des poutres à la résine époxy</span></li><li><strong>Château de Rochefort, Asnières-en-Montagne</strong><span>charpentes et toiture métallique du bâtiment d’entrée</span></li><li><strong>Église de Chamboeuf</strong><span>clocher, relevés par drone</span></li><li><strong>Léproserie de Meursault</strong><span>extension contemporaine d’un édifice médiéval</span></li></ul>
+        <h3>Dans l’Yonne</h3>
+        <ul class="mo-liste"><li><strong>Cathédrale de Sens</strong><span>restauration des poutres à la résine époxy</span></li><li><strong>Cathédrale Saint-Étienne d’Auxerre</strong></li><li><strong>Basilique de Vézelay</strong></li><li><strong>Abbaye de Pontigny</strong></li><li><strong>Tour de l’Horloge d’Avallon</strong></li><li><strong>Maison du Pilier à Sens</strong></li><li><strong>Église et château d’Irancy</strong></li></ul>
+      </div>
+    </div>
+    <div class="mo-rij"><figure><img src="img/mo-rochefort.webp" width="1000" height="668" alt="Charpente du château de Rochefort en cours de restauration, sous un parapluie de chantier" loading="lazy" decoding="async"><figcaption><strong>Château de Rochefort</strong>Restauration des charpentes du bâtiment d’entrée</figcaption></figure><figure><img src="img/mo-vernissee.webp" width="1000" height="640" alt="Toit en tuiles plates de plusieurs teintes et faîtage en tuiles rondes" loading="lazy" decoding="async"><figcaption><strong>Couverture en tuiles plates</strong>Tuiles de plusieurs teintes, faîtage en tuiles rondes</figcaption></figure><figure><img src="img/mo-chamboeuf.webp" width="900" height="601" alt="Un drone photographie la flèche en ardoise du clocher de Chamboeuf" loading="lazy" decoding="async"><figcaption><strong>Église de Chamboeuf</strong>Relevés du clocher par drone</figcaption></figure><figure><img src="img/mo-ardoise.webp" width="1000" height="640" alt="Un couvreur trace et pose des ardoises sur un ouvrage arrondi" loading="lazy" decoding="async"><figcaption><strong>Couverture en ardoise</strong>Tracé et pose à la main sur un ouvrage arrondi</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="sec epure-sec" id="charpente" aria-labelledby="ep-h2">
+  <div class="cadre">
+    <div class="ep-kop">
+      <h2 id="ep-h2">Comment se compose une charpente traditionnelle</h2>
+      <p>Une charpente traditionnelle est faite de fermes, de pannes et de chevrons, et parfois de lucarnes ou d’outeaux. Choisissez une pièce pour la voir sur le dessin.</p>
+    </div>
+    <div class="ep-raster">
+      <div class="planche"><svg class="epure" viewBox="-429 -185 840 520" role="img" aria-labelledby="ep-titre ep-desc"><title id="ep-titre">Dessin d’une charpente traditionnelle</title><desc id="ep-desc">Trois fermes reliées par des pannes, des chevrons sur un versant, une lucarne et un outeau.</desc><g class="murs"><path d="M0.0,0.0 L0.0,50.0 L-394.8,188.6 L-394.8,138.6"/><path d="M-394.8,188.6 L-18.8,320.6 L-18.8,270.6"/><path d="M-18.8,320.6 L376.0,182.0 L376.0,132.0"/></g><g class="piece" id="p-pannes" data-p="pannes"><path d="M20.7,-7.3 L-415.5,145.9" pathLength="1"/><path d="M88.4,-66.3 L-347.8,86.8" pathLength="1"/><path d="M152.3,-122.1 L-283.9,31.1" pathLength="1"/><path d="M396.7,124.7 L-39.5,277.9" pathLength="1"/><path d="M329.0,18.2 L-107.2,171.3" pathLength="1"/><path d="M265.1,-82.5 L-171.1,70.7" pathLength="1"/><path d="M208.7,-171.3 L-227.5,-18.1" pathLength="1"/></g><g class="piece" id="p-chevrons" data-p="chevrons"><path d="M389.2,152.7 L188.0,-164.0" pathLength="1"/><path d="M356.3,164.3 L155.1,-152.4" pathLength="1"/><path d="M323.4,175.8 L291.4,125.5" pathLength="1"/><path d="M201.2,-16.6 L122.2,-140.9" pathLength="1"/><path d="M290.5,187.4 L258.5,137.1" pathLength="1"/><path d="M168.3,-5.0 L89.3,-129.3" pathLength="1"/><path d="M257.6,198.9 L225.6,148.6" pathLength="1"/><path d="M135.4,6.5 L56.4,-117.8" pathLength="1"/><path d="M224.7,210.5 L23.5,-106.2" pathLength="1"/><path d="M191.8,222.0 L-9.4,-94.7" pathLength="1"/><path d="M158.9,233.6 L-42.3,-83.2" pathLength="1"/><path d="M126.0,245.1 L-75.2,-71.6" pathLength="1"/><path d="M93.1,256.7 L-14.1,88.0" pathLength="1"/><path d="M-63.0,11.0 L-108.1,-60.0" pathLength="1"/><path d="M60.2,268.2 L-141.0,-48.5" pathLength="1"/><path d="M27.3,279.8 L-173.9,-36.9" pathLength="1"/><path d="M-5.6,291.3 L-206.8,-25.4" pathLength="1"/></g><g class="piece" id="p-fermes" data-p="fermes"><path d="M0.0,0.0 L376.0,132.0" pathLength="1"/><path d="M0.0,0.0 L188.0,-164.0" pathLength="1"/><path d="M376.0,132.0 L188.0,-164.0" pathLength="1"/><path d="M188.0,66.0 L188.0,-164.0" pathLength="1"/><path d="M188.0,26.0 L94.0,-82.0" pathLength="1"/><path d="M188.0,26.0 L282.0,-16.0" pathLength="1"/><path d="M-197.4,69.3 L178.6,201.3" pathLength="1"/><path d="M-197.4,69.3 L-9.4,-94.7" pathLength="1"/><path d="M178.6,201.3 L-9.4,-94.7" pathLength="1"/><path d="M-9.4,135.3 L-9.4,-94.7" pathLength="1"/><path d="M-9.4,95.3 L-103.4,-12.7" pathLength="1"/><path d="M-9.4,95.3 L84.6,53.3" pathLength="1"/><path d="M-394.8,138.6 L-18.8,270.6" pathLength="1"/><path d="M-394.8,138.6 L-206.8,-25.4" pathLength="1"/><path d="M-18.8,270.6 L-206.8,-25.4" pathLength="1"/><path d="M-206.8,204.6 L-206.8,-25.4" pathLength="1"/><path d="M-206.8,164.6 L-300.8,56.6" pathLength="1"/><path d="M-206.8,164.6 L-112.8,122.6" pathLength="1"/></g><g class="piece" id="p-lucarne" data-p="lucarne"><path d="M291.4,125.5 L291.4,53.5" pathLength="1"/><path d="M197.4,158.5 L197.4,86.5" pathLength="1"/><path d="M291.4,125.5 L197.4,158.5" pathLength="1"/><path d="M291.4,53.5 L244.4,36.0 L197.4,86.5" pathLength="1"/><path d="M291.4,53.5 L197.4,86.5" pathLength="1"/><path d="M244.4,36.0 L157.8,5.6" pathLength="1"/><path d="M291.4,53.5 L232.5,32.8" pathLength="1"/><path d="M197.4,86.5 L138.5,65.8" pathLength="1"/></g><g class="piece" id="p-outeau" data-p="outeau"><path d="M14.1,78.1 L-42.3,97.9" pathLength="1"/><path d="M14.1,78.1 L-14.1,54.0 L-42.3,97.9" pathLength="1"/><path d="M-14.1,54.0 L-41.9,44.2" pathLength="1"/></g></svg></div>
+      <div>
+        <ul class="pieces" aria-label="Pièces de la charpente"><li><button type="button" class="pb" data-p="fermes" aria-pressed="true" aria-controls="ep-def">Les fermes</button></li><li><button type="button" class="pb" data-p="pannes" aria-pressed="false" aria-controls="ep-def">Les pannes</button></li><li><button type="button" class="pb" data-p="chevrons" aria-pressed="false" aria-controls="ep-def">Les chevrons</button></li><li><button type="button" class="pb" data-p="lucarne" aria-pressed="false" aria-controls="ep-def">La lucarne</button></li><li><button type="button" class="pb" data-p="outeau" aria-pressed="false" aria-controls="ep-def">L’outeau</button></li></ul>
+        <div class="ep-def" id="ep-def" aria-live="polite"><h3>Les fermes</h3><p>L’ossature en triangle qui porte le toit, répétée à intervalles réguliers. Chaque ferme réunit un entrait, la poutre horizontale du bas, deux arbalétriers inclinés et un poinçon vertical au centre.</p></div>
+      </div>
+    </div>
+    <div class="ep-photos">
+      <figure><img src="img/e-ferme.webp" width="1100" height="825" alt="Fermes anciennes en chêne sous la bâche d’un chantier de restauration" loading="lazy" decoding="async"><figcaption>Fermes anciennes en chêne, sous la bâche d’un chantier de restauration</figcaption></figure>
+      <figure><img src="img/e-pose.webp" width="1100" height="704" alt="Charpente neuve posée sur des murs anciens en pierre, sous échafaudage" loading="lazy" decoding="async"><figcaption>Charpente neuve posée sur des murs anciens en pierre</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="chantiers" aria-labelledby="ch-titre">
+  <div class="cadre">
+    <div class="ch-kop">
+      <h2 id="ch-titre">Quelques chantiers récents</h2>
+      <p>Bâtiments en bois et en paille, logements, ouvrages d’art : nos équipes travaillent aussi sur le neuf, pour des clients publics comme privés.</p>
+    </div>
+    <article class="ch-une">
+      <figure><img src="img/ch-ymag.webp" width="1000" height="668" alt="Vue en coupe du bâtiment YMAG : trois étages de bureaux, ombrière photovoltaïque sur le toit" loading="lazy" decoding="async"><figcaption>Perspective du bâtiment YMAG</figcaption></figure>
+      <div>
+        <p class="lieu">Dijon</p>
+        <h3>Bâtiment de la société YMAG, murs en ossature bois isolés en paille sur trois étages</h3>
+        <p>Façades en ossature bois, planchers mixtes bois-béton, bardage en Douglas et ombrière sur le toit-terrasse avec 290 m² de panneaux photovoltaïques.</p>
+        <dl class="chiffres">
+          <div><dt>Murs extérieurs</dt><dd>900 m²</dd></div>
+          <div><dt>Bottes de paille</dt><dd>1 600</dd></div>
+          <div><dt>Bois mis en œuvre</dt><dd>250 m³</dd></div>
+        </dl>
+      </div>
+    </article>
+    <div class="ch-trois">
+      <article>
+        <img src="img/ch-a6.webp" width="1000" height="668" alt="Passerelle au-dessus de l’autoroute A6 en chantier, nacelle et camionnette sur la voie" loading="lazy" decoding="async">
+        <p class="lieu">Autoroute A6, aire de Beaune-Tailly</p>
+        <h3>Bardages de la passerelle</h3>
+        <p>Deux mois de travaux, les deux côtés à la fois, sans interrompre la circulation. Nous avions déjà refait cette passerelle il y a une trentaine d’années.</p>
+      </article>
+      <article class="sans-photo">
+        <p class="lieu">Dijon</p>
+        <h3>Immeuble de 14 logements</h3>
+        <p>Charpente, couverture en bac acier, façade à joint debout, zinguerie et étanchéité des terrasses accessibles, inaccessibles et végétalisées.</p>
+        <p>Architecte : Topoïein Studio. Client : Habellis, groupe Action Logement.</p>
+      </article>
+      <article>
+        <img src="img/ch-saulon.webp" width="1000" height="668" alt="Extension en ossature bois à bardage douglas, avec pergola et jardin fleuri" loading="lazy" decoding="async">
+        <p class="lieu">Saulon-la-Rue</p>
+        <h3>Extension en structure bois</h3>
+        <p>Finition enduit, couverture en panneaux sandwich, brise-vue et bardage en Douglas pré-grisé.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec metiers-sec" id="metiers" aria-labelledby="met-titre">
+  <div class="cadre">
+    <h2 id="met-titre">Nos métiers, du toit à la maison entière</h2>
+    <div class="met-raster">
+      <article class="metier">
+        <img src="img/me-charpente.webp" width="1000" height="563" alt="Pavillon en bois sur un toit-terrasse, garde-corps et platelage en bois" loading="lazy" decoding="async">
+        <h3>Charpente</h3>
+        <p>Charpentes traditionnelles pour maisons, auvents et bâtiments publics, structures de plancher, lamellé-collé et lamibois quand les portées s’allongent, escaliers fabriqués dans nos ateliers.</p>
+        <p class="plus">Escaliers du siège du Crédit Agricole, du musée de l’abbaye Saint-Germain à Auxerre et du château de Beire-le-Châtel.</p>
+      </article>
+      <article class="metier">
+        <img src="img/me-couverture.webp" width="1000" height="640" alt="Couverture métallique à joints debout sur un immeuble ancien" loading="lazy" decoding="async">
+        <h3>Couverture et zinguerie</h3>
+        <p>Tuiles plates, mécaniques et canal, ardoises, bardeaux bitumeux, zinc, cuivre, plomb, inox et acier. Gouttières, chéneaux, lucarnes, œils-de-bœuf et épis.</p>
+        <p class="plus">Isolation des combles et de la toiture, pose de châssis de toit.</p>
+      </article>
+      <article class="metier">
+        <img src="img/me-etancheite.webp" width="1000" height="640" alt="Toiture-terrasse végétalisée en cours de réalisation, substrat rouge et gravillons" loading="lazy" decoding="async">
+        <h3>Étanchéité</h3>
+        <p>Toitures-terrasses et pentées sur béton, bac acier ou bois, en bitume ou en PVC, pour maisons, immeubles et bâtiments industriels. Lanterneaux et désenfumage.</p>
+        <p class="plus">Recherche de fuite par mise en eau, contrats d’entretien annuels.</p>
+      </article>
+      <article class="metier">
+        <img src="img/me-maison.webp" width="1000" height="640" alt="Maison à ossature bois bardée de bois, grandes baies éclairées le soir" loading="lazy" decoding="async">
+        <h3>Maisons à ossature bois</h3>
+        <p>Du clos couvert au clés en main, avec des architectes spécialistes du bois et notre bureau d’études : nous ne sous-traitons pas l’enveloppe de nos ouvrages.</p>
+        <p class="plus">Douglas de Bourgogne, murs isolés en paille, normes BBC et passives.</p>
+      </article>
+      <article class="metier">
+        <img src="img/me-extension.webp" width="1000" height="375" alt="Vue plongeante sur des toitures en zinc et en tuiles autour d’une cour d’immeubles" loading="lazy" decoding="async">
+        <h3>Extensions et surélévations</h3>
+        <p>Une ossature bois est légère : on peut ajouter un ou deux étages en limitant les fondations, ou agrandir au sol quand la place le permet.</p>
+        <p class="plus">Finition bois, enduit, métal ou zinc, selon la maison.</p>
+      </article>
+      <article class="metier">
+        <img src="img/me-bardage.webp" width="1000" height="640" alt="Façade d’immeuble habillée de bardage métallique gris et de menuiseries en bois" loading="lazy" decoding="async">
+        <h3>Vêture, bardage et isolation extérieure</h3>
+        <p>Isolation thermique par l’extérieur avec étude thermique, puis habillage en bois, panneaux stratifiés, enduit minéral, métal ou zinc.</p>
+        <p class="plus">Pour les maisons, les immeubles et les locaux professionnels.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec urgences" id="urgences" aria-labelledby="ur-titre">
+  <div class="cadre ur-raster">
+    <div>
+      <h2 id="ur-titre">Urgences toiture et charpente</h2>
+      <p>Après une tempête, une fuite ou un dégât des eaux, nos équipes interviennent tout de suite, souvent dans la journée :</p>
+      <ul class="ur-liste"><li>La mise hors d’eau, pour arrêter les infiltrations</li><li>Le bâchage du toit, dans les règles</li><li>La mise en sécurité de tuiles, ardoises, cheminées ou gouttières qui menacent de tomber</li><li>Les sondages après un dégât des eaux ou un incendie</li><li>L’étaiement de charpentes, de couvertures et de planchers</li></ul>
+      <a class="ur-tel" href="tel:+33380684690">03 80 68 46 90</a>
+      <p class="ur-note">Particuliers, syndics et gestionnaires d’immeubles.</p>
+      <div class="entretien">
+        <h3>Contrat d’entretien des toitures-terrasses</h3>
+        <p>Une visite par an, suivie d’un rapport complet avec dossier photo : vous voyez les points faibles de votre terrasse avant qu’une fuite apparaisse. L’entretien régulier est aussi obligatoire pour conserver la garantie.</p>
+      </div>
+    </div>
+    <figure><img src="img/ur-ardoise.webp" width="1000" height="563" alt="Un couvreur répare une couverture en ardoise à l’aide d’un marteau de couvreur" loading="lazy" decoding="async"><figcaption>Réparation d’une couverture en ardoise</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec entreprise" id="entreprise" aria-labelledby="ent-titre">
+  <div class="cadre ent-raster">
+    <div class="ent-txt">
+      <h2 id="ent-titre">Charpentiers depuis 1978</h2>
+      <p>L’entreprise est née du service charpente et coffrage de la société de gros œuvre Pouletty, et devient indépendante en 1978 sous la gérance de Jacques Gainet. La couverture et l’étanchéité arrivent en 1984, la restauration des monuments historiques un an plus tard.</p>
+      <p>Hubert Sauvain reprend ensuite l’entreprise et rachète deux agences dans l’Yonne. Depuis 2010, Christian Boucassot la préside. Aujourd’hui, notre agence de Saint-Moré, près d’Avallon, a son propre atelier de fabrication et ses équipes, pour l’Yonne et les départements voisins.</p>
+      <p>Nous avons été parmi les premiers à nous tourner vers la construction bois, et nous formons des jeunes et des moins jeunes avec les Compagnons du Devoir, les CFA et d’autres organismes de la région.</p>
+    </div>
+    <dl class="faits">
+      <div><dt>Depuis</dt><dd>1978</dd></div>
+      <div><dt>Deux sites</dt><dd>Longvic et Saint-Moré<small>4 rue Lavoisier, 21600 Longvic ; agence près d’Avallon, dans l’Yonne</small></dd></div>
+      <div><dt>Personnes accueillies et formées</dt><dd>Près de 300<small>dont beaucoup travaillent encore chez nous</small></dd></div>
+      <div><dt>Qualifications</dt><dd>Qualibat et RGE<small>dont la qualification nationale Monuments historiques</small></dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- vragen -->
+<section class="vragen" id="vragen" aria-labelledby="vragen-kop">
+  <div class="cadre">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop">Les questions qu’on nous pose avant un devis</h2>
+      <div class="vragen-lijst">
+        <details><summary>Pouvez-vous intervenir en urgence ?</summary><p>Oui. Nous avons un service dédié aux urgences sur les toitures, les charpentes et les planchers : mise hors d’eau, bâchage, étaiement. Ces interventions sont immédiates et souvent réalisées dans la journée.</p></details>
+        <details><summary>Où intervenez-vous ?</summary><p>Depuis Longvic, près de Dijon, et depuis notre agence de Saint-Moré, près d’Avallon, nous couvrons la Côte-d’Or, l’Yonne et l’ensemble de la Bourgogne, voire au-delà.</p></details>
+        <details><summary>Travaillez-vous pour les syndics ?</summary><p>Oui. Nous proposons un service dédié aux syndics : interventions d’urgence, recherche de fuites et contrats d’entretien annuels des toitures-terrasses, avec un rapport et un dossier photo après chaque visite.</p></details>
+        <details><summary>Êtes-vous qualifiés pour les monuments historiques ?</summary><p>Oui. Nous avons la qualification nationale Monuments historiques, et nous avons travaillé notamment sur la cathédrale de Sens, l’église Notre-Dame de Dijon, la basilique de Vézelay et l’abbaye de Pontigny.</p></details>
+        <details><summary>Construisez-vous des maisons à ossature bois clés en main ?</summary><p>Oui, du clos couvert au clés en main. Le contrat de construction comprend la caution d’achèvement, la livraison à prix et délai convenus et la garantie décennale.</p></details>
+        <details><summary>Mes travaux d’isolation peuvent-ils être aidés ?</summary><p>Nous sommes labellisés RGE : c’est la condition pour obtenir les aides à la rénovation énergétique, comme les certificats d’économie d’énergie. Il suffit de nous en parler au moment du devis.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec contact" id="contact" aria-labelledby="ct-titre">
+  <div class="cadre ct-raster">
+    <div>
+      <h2 id="ct-titre">Demander un devis</h2>
+      <p class="ct-intro">Décrivez votre bâtiment et vos travaux : nous vous recontactons pour en parler, et pour venir voir si besoin.</p>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>Vous êtes</legend>
+          <div class="radios">
+            <label><input type="radio" name="qui" value="particulier"> un particulier</label>
+            <label><input type="radio" name="qui" value="syndic"> un syndic ou un gestionnaire</label>
+            <label><input type="radio" name="qui" value="professionnel"> une entreprise, une collectivité ou un architecte</label>
+          </div>
+        </fieldset>
+        <div class="duo">
+          <div><label for="c-lieu">Commune du chantier</label><input type="text" id="c-lieu" name="lieu" autocomplete="address-level2"></div>
+          <div><label for="c-trav">Type de travaux</label>
+            <select id="c-trav" name="travaux"><option value="">Je ne sais pas encore</option><option>Charpente</option><option>Couverture, zinguerie</option><option>Étanchéité, toiture-terrasse</option><option>Maison à ossature bois</option><option>Extension, surélévation</option><option>Bardage, isolation extérieure</option><option>Monument, patrimoine ancien</option></select></div>
+        </div>
+        <div><label for="c-msg">Votre projet</label><textarea id="c-msg" name="msg"></textarea></div>
+        <label class="case"><input type="checkbox" id="c-urg" name="urgence"> C’est une urgence (fuite, élément qui menace de tomber)</label>
+        <div class="duo">
+          <div><label for="c-nom">Votre nom</label><input type="text" id="c-nom" name="nom" autocomplete="name"></div>
+          <div><label for="c-tel">Téléphone</label><input type="tel" id="c-tel" name="tel" autocomplete="tel"></div>
+        </div>
+        <div><label for="c-mail">E-mail</label><input type="email" id="c-mail" name="mail" autocomplete="email"></div>
+        <p class="erreur" id="erreur" role="alert" hidden></p>
+        <div><button class="btn" type="submit">Envoyer la demande</button></div>
+      </form>
+      <p class="merci" id="merci" tabindex="-1" hidden></p>
+    </div>
+    <aside class="ct-aside" aria-label="Coordonnées">
+      <h3>Par téléphone</h3>
+      <p><a class="gros" href="tel:+33380684690">03 80 68 46 90</a></p>
+      <h3>Par e-mail</h3>
+      <p><a href="mailto:st@charpentiersbourgogne.com">st@charpentiersbourgogne.com</a></p>
+      <h3>Siège</h3>
+      <p>4 rue Lavoisier<br>21600 Longvic</p>
+      <h3>Agence de l’Yonne</h3>
+      <p>Saint-Moré, près d’Avallon</p>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="cadre pied-in">
+    <p><strong>Les Charpentiers de Bourgogne</strong>, charpente, couverture, étanchéité et construction bois en Bourgogne. Photos : Les Charpentiers de Bourgogne.</p>
+    <p>Concept de site sur mesure pour Les Charpentiers de Bourgogne, par Sebbe.</p>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const PIECES = {"fermes": {"t": "Les fermes", "d": "L’ossature en triangle qui porte le toit, répétée à intervalles réguliers. Chaque ferme réunit un entrait, la poutre horizontale du bas, deux arbalétriers inclinés et un poinçon vertical au centre."}, "pannes": {"t": "Les pannes", "d": "Les poutres posées sur les fermes, dans la longueur du toit. La plus haute, au sommet, est la panne faîtière ; la plus basse, sur le mur, la panne sablière."}, "chevrons": {"t": "Les chevrons", "d": "Les pièces inclinées fixées sur les pannes, de l’égout jusqu’au faîtage. Elles reçoivent les liteaux ou les voliges, puis la couverture."}, "lucarne": {"t": "La lucarne", "d": "Une ouverture verticale qui sort du toit, avec sa propre petite charpente, pour éclairer les combles."}, "outeau": {"t": "L’outeau", "d": "Une petite ouverture, souvent triangulaire, ménagée dans la toiture pour aérer les combles."}};
+const svg = $('.epure'), def = $('#ep-def');
+function choisir(k) {
+  $$('.pb').forEach(b => b.setAttribute('aria-pressed', b.dataset.p === k));
+  $$('.epure .piece').forEach(g => g.classList.toggle('aan', g.dataset.p === k));
+  svg.classList.add('choix');
+  def.querySelector('h3').textContent = PIECES[k].t;
+  def.querySelector('p').textContent = PIECES[k].d;
+}
+$$('.pb').forEach(b => b.addEventListener('click', () => choisir(b.dataset.p)));
+$$('.epure .piece').forEach(g => g.addEventListener('click', () => choisir(g.dataset.p)));
+choisir('fermes');
+// het dessin tekent zich één keer als het in beeld komt
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { svg.classList.add('trace'); io.disconnect(); } }, { threshold: .35 });
+  io.observe(svg);
+} else svg.classList.add('trace');
+
+/* formulier */
+const form = $('#form'), err = $('#erreur');
+form.addEventListener('submit', ev => {
+  ev.preventDefault();
+  const manque = [], qui = form.querySelector('input[name=qui]:checked');
+  $$('#form [aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
+  if (!qui) manque.push('qui vous êtes');
+  [['#c-msg', 'votre projet'], ['#c-nom', 'votre nom'], ['#c-mail', 'votre e-mail']].forEach(([s, n]) => {
+    const el = $(s); const ok = s === '#c-mail' ? /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()) : el.value.trim();
+    if (!ok) { manque.push(n); el.setAttribute('aria-invalid', 'true'); }
+  });
+  if (manque.length) {
+    err.hidden = false; err.textContent = 'Il manque : ' + manque.join(', ') + '.';
+    (qui ? form.querySelector('[aria-invalid="true"]') : form.querySelector('input[name=qui]')).focus(); return;
+  }
+  err.hidden = true;
+  const m = $('#merci'), urgent = $('#c-urg').checked;
+  m.textContent = 'Merci, ' + $('#c-nom').value.trim() + '. Votre demande est prête. Sur le vrai site, elle arrive directement chez Les Charpentiers de Bourgogne, qui vous recontactent.' + (urgent ? ' Pour une urgence, appelez aussi le 03 80 68 46 90.' : '');
+  form.hidden = true; m.hidden = false; m.focus();
+});
+</script>
+</body>
+</html>
