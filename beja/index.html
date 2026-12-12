@@ -40,11 +40,11 @@ h1,h2,h3{font-family:var(--kop);font-weight:600;letter-spacing:-.02em;line-heigh
 
 .hero{position:relative;display:flex;align-items:flex-end;min-height:calc(100vh - 74px);min-height:calc(100svh - 74px)}
 .hero .tekst{position:relative;z-index:4;background:var(--wit);width:min(600px,100% - 48px);margin:0 0 clamp(24px,4vw,56px) max(24px,calc((100vw - 1260px)/2));padding:clamp(28px,3.4vw,50px)}
-.hero h1{font-size:clamp(38px,4.1vw,62px)}
-.hero h1 span{display:block}
-.hero h1 span+span{color:var(--grijs)}
+.hero h1{font-size:clamp(32px,3.4vw,52px);line-height:1.06;text-wrap:balance}
 .hero .lead{font-size:clamp(17px,1.35vw,19.5px);color:var(--grijs);margin-top:26px;max-width:30em}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.hero .ctas{display:flex;align-items:center;gap:14px 24px;flex-wrap:wrap;margin-top:34px}
+.bel{color:var(--grijs)}
+.bel a{font-weight:600;color:var(--kool);text-decoration-color:var(--rood);text-underline-offset:4px}
 .beeld{position:absolute;inset:0;overflow:hidden;background:var(--papier)}
 .beeld img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease .2s}
 .beeld.klaar img{opacity:1}
@@ -55,12 +55,12 @@ h1,h2,h3{font-family:var(--kop);font-weight:600;letter-spacing:-.02em;line-heigh
 @keyframes teken{to{stroke-dashoffset:0}}
 .beeld .label{position:absolute;z-index:3;right:max(24px,calc((100vw - 1260px)/2));bottom:18px;background:var(--wit);font-size:13.5px;padding:6px 12px;color:var(--kool)}
 
-.stappen{background:#fff;border-bottom:1px solid var(--lijn);padding:56px 0 60px}
+.stappen{background:#fff;padding:56px 0 60px}
 .stappen .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,2fr);gap:48px;align-items:start}
 .stappen h2{font-size:clamp(24px,2.2vw,30px);line-height:1.1}
 .stappen ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s}
-.stappen li{counter-increment:s;border-top:2px solid var(--rood);padding-top:16px}
-.stappen li::before{content:counter(s);display:block;font-family:var(--kop);font-weight:700;font-size:15px;color:var(--rood);margin-bottom:6px}
+.stappen li{counter-increment:s}
+.stappen li::before{content:counter(s);display:block;font-family:var(--kop);font-weight:700;font-size:40px;line-height:1;color:var(--rood);margin-bottom:12px}
 .stappen b{display:block;font-family:var(--kop);font-weight:600;font-size:19px;line-height:1.2;letter-spacing:-.01em}
 .stappen p{color:var(--grijs);margin-top:8px;font-size:15.5px}
 
@@ -79,22 +79,21 @@ h1,h2,h3{font-family:var(--kop);font-weight:600;letter-spacing:-.02em;line-heigh
 
 .interieur{background:var(--kool);color:var(--wit)}
 .interieur .intro{color:#BDB6AE}
-.lijst{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;margin-top:50px;list-style:none;border-top:1px solid #4A4541}
-.lijst li{padding:20px 0;border-bottom:1px solid #4A4541}
+.lijst{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 40px;margin-top:50px;list-style:none}
 .lijst b{font-family:var(--kop);font-weight:600;font-size:20px;display:block;letter-spacing:-.01em}
 .lijst span{color:#BDB6AE;font-size:15.5px}
 
 .atelier .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
 .atelier img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.jaren{display:flex;align-items:baseline;gap:12px;margin-top:36px;border-top:1px solid var(--lijn);padding-top:22px}
+.jaren{display:flex;align-items:baseline;gap:14px;margin-top:36px;background:var(--papier);padding:22px 24px}
 .jaren b{font-family:var(--kop);font-size:46px;line-height:1;color:var(--rood)}
 .jaren span{color:var(--grijs);max-width:20em}
 .atelier p{color:var(--grijs);margin-top:18px;max-width:34em}
 
 .toonzaal{background:var(--papier)}
 .toonzaal .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,90px);align-items:start}
-.uren{margin-top:34px;border-top:1px solid #CFC8BE}
-.uren div{display:grid;grid-template-columns:130px 1fr;gap:14px;padding:11px 0;border-bottom:1px solid #CFC8BE;font-size:16px}
+.uren{margin-top:34px}
+.uren div{display:grid;grid-template-columns:130px 1fr;gap:14px;padding:6px 0;font-size:16px}
 .uren dt{color:var(--grijs)}
 .adres{margin-top:28px;line-height:1.7}
 .adres a{text-underline-offset:3px}
@@ -176,11 +175,11 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 <main>
 <section class="hero">
   <div class="tekst">
-    <h1><span>Eerst een schets.</span><span>Dan uw keuken, uit ons eigen atelier.</span></h1>
-    <p class="lead">Sinds 1965 ontwerpt en maakt familiebedrijf Beja keukens, kasten en interieur op maat, in het atelier achter de toonzaal in Herzele. Vandaag in de vierde generatie.</p>
+    <h1>Beja ontwerpt en maakt keukens op maat in het eigen atelier in Herzele</h1>
+    <p class="lead">Voor u beslist, krijgt u gratis een prijsofferte met schets. Familiebedrijf Beja maakt sinds 1965 ook kasten en interieur op maat, in het atelier achter de toonzaal. Vandaag zit de vierde generatie mee in de zaak.</p>
     <div class="ctas">
       <a class="knop" href="#offerte">Vraag een gratis offerte met schets</a>
-      <a class="knop rand" href="#keukens">Bekijk keukens</a>
+      <span class="bel">of bel <a href="tel:+3253622025">053 62 20 25</a></span>
     </div>
   </div>
   <div class="beeld" id="beeld">
@@ -199,7 +198,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 
 <section class="stappen" aria-labelledby="stappen-kop">
   <div class="wrap">
-    <h2 id="stappen-kop">Van schets tot plaatsing, bij één familiebedrijf.</h2>
+    <h2 id="stappen-kop">Zo verloopt een keuken op maat bij Beja</h2>
     <ol>
       <li><b>Gratis prijsofferte met schets</b><p>Voor we beginnen, ziet u hoe uw keuken of kast eruit zal zien, en wat hij kost.</p></li>
       <li><b>Gemaakt in ons eigen atelier</b><p>Alles wordt ontworpen en vervaardigd in het atelier achter de toonzaal.</p></li>
@@ -210,7 +209,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 
 <section class="sectie" id="keukens">
   <div class="wrap">
-    <h2 class="sectiekop">Maatwerk is onze specialiteit.</h2>
+    <h2 class="sectiekop">Keukens die we de voorbije jaren maakten</h2>
     <p class="intro">Elke keuken die we maken, is ontworpen voor één ruimte en één gezin. Een greep uit ons werk.</p>
     <div class="keukens">
       <figure class="groot"><img src="img/zingem-tafel.webp" alt="Open leefkeuken met taupe kasten, eiland en een lange tafel" width="1800" height="1202" loading="lazy"><figcaption><b>Open leefkeuken</b><span>Zingem</span></figcaption></figure>
@@ -226,7 +225,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 
 <section class="sectie interieur" id="interieur">
   <div class="wrap">
-    <h2 class="sectiekop">Niet alleen keukens.</h2>
+    <h2 class="sectiekop">We richten ook de rest van uw huis in</h2>
     <p class="intro">Wat we voor uw keuken doen, doen we ook voor de rest van het huis. Van één kast tot een volledige totaalinrichting.</p>
     <ul class="lijst">
       <li><b>Kasten en dressings</b><span>Op maat van elke nis en hoogte.</span></li>
@@ -246,7 +245,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
   <div class="wrap">
     <img src="img/fineer-wand.webp" alt="Keuken met wand in houtfineer, wit eiland en hanglampen" width="1400" height="1166" loading="lazy">
     <div>
-      <h2 class="sectiekop">Vier generaties, één atelier.</h2>
+      <h2 class="sectiekop">Het atelier achter de toonzaal</h2>
       <p>Achter onze toonzaal in Herzele ligt het atelier waar elke keuken en elke kast gemaakt wordt. Zo houden we ontwerp, productie en plaatsing in eigen hand, en weet u altijd bij wie u terechtkunt.</p>
       <p>Maatwerk is onze specialiteit, ervaring onze troef.</p>
       <div class="jaren"><b>1965</b><span>Het jaar waarin Beja begon. Vandaag zit de vierde generatie mee in de zaak.</span></div>
@@ -257,7 +256,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 <section class="sectie toonzaal" id="toonzaal">
   <div class="wrap">
     <div>
-      <h2 class="sectiekop">Kom langs in de toonzaal.</h2>
+      <h2 class="sectiekop">Kom langs in de toonzaal in Herzele</h2>
       <p class="intro">Bekijk onze keukens en materialen in het echt. Breng gerust uw plan of een paar foto's van de ruimte mee.</p>
       <dl class="uren">
         <div><dt>Maandag</dt><dd>Gesloten</dd></div>
@@ -269,7 +268,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
       <p class="adres">Stationsstraat 15, 9550 Herzele<br><a href="tel:+3253622025">053 62 20 25</a><br><a href="mailto:info@beja.be">info@beja.be</a></p>
     </div>
     <form id="offerte" novalidate>
-      <h3>Gratis offerte met schets</h3>
+      <h3>Vraag een gratis offerte met schets</h3>
       <p>Vertel kort wat u zoekt, dan nemen we contact met u op.</p>
       <div class="velden">
         <div class="veld breed"><span class="lbl">Waarvoor?</span>
@@ -287,7 +286,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
         <div class="veld"><label for="wanneer">Wanneer?</label><select id="wanneer" name="wanneer"><option>Zo snel mogelijk</option><option>Binnen 3 maanden</option><option>Binnen het jaar</option><option>Ik oriënteer me nog</option></select></div>
         <div class="veld breed"><label for="vraag">Uw vraag</label><textarea id="vraag" name="vraag" placeholder="Bijvoorbeeld: nieuwe keuken met eiland in een ruimte van 5 op 4 meter"></textarea></div>
       </div>
-      <button class="knop" type="submit">Vraag mijn offerte aan</button>
+      <button class="knop" type="submit">Offerte met schets aanvragen</button>
       <p class="ok" data-ok role="status"></p>
       <p class="noot">Dit is een ontwerpvoorstel: in deze versie wordt er nog niets verstuurd.</p>
     </form>
