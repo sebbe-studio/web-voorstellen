@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>SARL Denis Mallejac · Restauration de bâti ancien en terre, pierre et chaux, Pacé / Rennes</title>
+<meta name="description" content="Maçonnerie de terre, taille de pierre, enduits et badigeons à la chaux, enduits de terre, terre cuite ancienne. Bâti ancien autour de Rennes depuis 1990. Entreprise du Patrimoine Vivant.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blanc:#FFFFFF;
+  --chaux:#EFEFEA;
+  --sable:#DCC7A4;
+  --argile:#BE8A55;
+  --terre:#8C5533;
+  --humus:#2C2420;
+  --encre:#231E1B;
+  --gris:#5C5650;
+  --filet:#D9D5CC;
+  --vert:#367A26;
+  --vert-c:#64B34E;
+  --slab:'Zilla Slab',Georgia,serif;
+  --sans:'Public Sans',system-ui,-apple-system,sans-serif;
+  --bord:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--encre);background:var(--blanc);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--vert-c);outline-offset:3px}
+.bord{max-width:1360px;margin:0 auto;padding:0 var(--bord)}
+h1,h2,h3{font-family:var(--slab);font-weight:600;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.2vw,56px);max-width:18ch}
+h3{font-size:clamp(21px,1.8vw,26px)}
+.chapo{font-size:clamp(17px,1.35vw,20px);color:var(--gris);max-width:58ch;margin-top:18px}
+.sec{padding:clamp(72px,9vw,128px) 0}
+
+/* boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:3px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-vert{background:var(--vert);color:#fff}
+.btn-vert:hover{background:#2B6420}
+.btn-ligne{border-color:var(--encre);color:var(--encre);background:transparent}
+.btn-ligne:hover{background:var(--encre);color:#fff}
+.lien{font-weight:600;color:var(--vert);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+
+/* entête */
+.tete{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--filet)}
+.tete .bord{display:flex;align-items:center;gap:28px;height:76px}
+.marque{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.marque img{width:62px;height:auto}
+.marque b{display:block;font-family:var(--slab);font-weight:700;font-size:19px;line-height:1.05}
+.marque small{display:block;font-size:12.5px;color:var(--gris);letter-spacing:.01em}
+.nav{display:flex;gap:24px}
+.nav a{text-decoration:none;font-weight:500;font-size:15.5px}
+.nav a:hover{color:var(--vert)}
+.tel{font-weight:700;text-decoration:none;white-space:nowrap}
+.tete .btn{min-height:44px;padding:0 18px;font-size:15px}
+.burger{display:none;width:46px;height:46px;border:0;background:none;cursor:pointer;margin-right:-10px}
+.burger span{display:block;width:24px;height:2px;background:var(--encre);margin:5px auto;transition:transform .25s,opacity .25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.menu-m{display:none}
+
+/* héros */
+.heros{padding:clamp(40px,6vw,88px) 0 0;background:var(--blanc)}
+.heros .bord{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:center}
+.heros h1{font-size:clamp(38px,4.4vw,64px);max-width:15ch}
+.heros .chapo{color:var(--encre);opacity:.86}
+.heros .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.label{display:flex;align-items:center;gap:14px;margin-top:40px;padding-top:22px;border-top:1px solid var(--filet);font-size:15px;color:var(--gris);max-width:520px}
+.label i{flex:none;width:44px;height:44px;border-radius:50%;background:#B3172B;color:#fff;font:italic 600 15px/44px var(--slab);text-align:center}
+.mur{position:relative;display:grid;grid-template-rows:repeat(4,1fr);gap:5px;aspect-ratio:4/3}
+.mur div{background-image:url(img/chapelle-betton.webp);background-size:100% 400%;background-repeat:no-repeat}
+.mur div{transform:translateX(var(--x))}
+.mur div:nth-child(1){background-position:0 0;--x:-14px}
+.mur div:nth-child(2){background-position:0 33.333%;--x:10px}
+.mur div:nth-child(3){background-position:0 66.666%;--x:-6px}
+.mur div:nth-child(4){background-position:0 100%;--x:0px}
+.js .mur div{opacity:0;transform:translate(var(--x),-26px)}
+.js .mur.pose div{animation:levee .62s cubic-bezier(.2,.7,.2,1) forwards}
+.js .mur.pose div:nth-child(4){animation-delay:.05s}
+.js .mur.pose div:nth-child(3){animation-delay:.27s}
+.js .mur.pose div:nth-child(2){animation-delay:.49s}
+.js .mur.pose div:nth-child(1){animation-delay:.71s}
+@keyframes levee{to{opacity:1;transform:translate(var(--x),0)}}
+.legende{font-size:14px;color:var(--gris);margin-top:12px}
+
+/* bande de levées */
+.levees{display:block;width:100%;height:clamp(54px,7vw,96px);margin-top:clamp(48px,6vw,80px)}
+
+/* ville / campagne */
+.terrains{background:var(--chaux)}
+.terrains-grille{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,64px);margin-top:clamp(40px,5vw,64px)}
+.terrain h3{font-size:clamp(26px,2.4vw,34px)}
+.terrain p{margin-top:12px;color:var(--gris);max-width:46ch}
+.terrain .photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px;align-items:start}
+.terrain figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.terrain figcaption{font-size:14px;color:var(--gris);margin-top:8px;line-height:1.4}
+.protege{margin-top:clamp(40px,5vw,64px);padding:24px 0 0;border-top:2px solid var(--encre);display:grid;grid-template-columns:auto 1fr;gap:12px 40px;align-items:baseline}
+.protege b{font-family:var(--slab);font-size:22px;font-weight:600}
+.protege p{color:var(--gris);max-width:70ch}
+
+/* échantillons */
+.echantillons{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:clamp(40px,5vw,60px);list-style:none}
+.echantillons li{display:flex;flex-direction:column}
+.echantillons .ech{aspect-ratio:3/4;background-size:cover;background-position:center;border-radius:2px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.echantillons h3{font-size:19px;margin-top:14px}
+.echantillons p{font-size:14px;color:var(--gris);margin-top:6px;line-height:1.45}
+
+/* la terre */
+.terre{background:var(--sable);position:relative}
+.terre h2{max-width:17ch}
+.terre .chapo{color:#4A3B30}
+.chemin{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:clamp(40px,5vw,64px);list-style:none;counter-reset:etape}
+.chemin li{counter-increment:etape;border-top:3px solid var(--humus);padding-top:16px}
+.chemin li::before{content:counter(etape);display:block;font-family:var(--slab);font-weight:700;font-size:44px;line-height:1;color:var(--terre)}
+.chemin img{width:100%;aspect-ratio:5/4;object-fit:cover;margin:14px 0 14px}
+.chemin h3{font-size:20px}
+.chemin p{font-size:15px;margin-top:8px;color:#3F3228}
+.terre-pied{display:grid;grid-template-columns:1fr auto;gap:24px 48px;align-items:center;margin-top:clamp(40px,5vw,60px);padding-top:28px;border-top:1px solid rgba(44,36,32,.25)}
+.terre-pied p{max-width:62ch;font-size:17px}
+
+/* zone */
+.zone{background:var(--humus);color:#EFE7DC}
+.zone h2{color:#fff}
+.zone .chapo{color:#CBBFAF}
+.zone-grille{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);margin-top:clamp(36px,4vw,56px);align-items:start}
+.carte{position:relative}
+.carte svg{width:100%;height:auto;display:block;overflow:visible}
+.carte .anneau{fill:none;stroke:#6E5E52;stroke-width:1}
+.carte .anneau-50{stroke:var(--argile);stroke-width:2;stroke-dasharray:6 6}
+.carte .zone50{fill:rgba(190,138,85,.10)}
+.carte .ann-t{fill:#A99886;font:500 12px var(--sans)}
+.carte .ville circle{fill:#A99886}
+.carte .ville text{fill:#D8CCBD;font:500 13px var(--sans)}
+.carte .chantier{cursor:pointer}
+.carte .chantier rect{fill:var(--vert-c);stroke:var(--humus);stroke-width:2;transition:transform .2s}
+.carte .chantier text{fill:#fff;font:700 13.5px var(--sans)}
+.carte .chantier.actif rect{fill:#fff}
+.carte .chantier:focus-visible{outline:none}
+.carte .chantier:focus-visible rect{stroke:#fff;stroke-width:3}
+.carte .ch-t{fill:#fff;font:600 13.5px var(--sans);pointer-events:none}
+.carte .atelier path{fill:#fff}
+.carte .atelier text{fill:#fff;font:600 12.5px var(--sans)}
+.carte .vous circle{fill:#F2C14E;stroke:var(--humus);stroke-width:2}
+.carte .vous text{fill:#F2C14E;font:700 13.5px var(--sans)}
+.carte .trait{stroke:#F2C14E;stroke-width:1.5;stroke-dasharray:3 4}
+.nord{fill:#A99886;font:600 12px var(--sans)}
+.verif{background:#3A302A;padding:24px;border-radius:3px}
+.verif label{display:block;font-family:var(--slab);font-size:23px;font-weight:600;color:#fff}
+.verif .ligne{display:flex;gap:10px;margin-top:14px}
+.verif input{flex:1;min-width:0;height:52px;padding:0 16px;border:1px solid #7A6A5C;background:#2C2420;color:#fff;border-radius:3px}
+.verif input::placeholder{color:#9C8E80}
+.verif .btn{min-height:52px}
+.reponse{margin-top:14px;font-size:16px;color:#EFE7DC;min-height:3.2em}
+.reponse b{color:#fff}
+.reponse a{color:#9FD88C}
+.visionneuse{margin-top:22px}
+.visionneuse figure{position:relative;background:#3A302A}
+.visionneuse img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.visionneuse figcaption{padding:14px 0 0;font-size:16px}
+.visionneuse figcaption b{display:block;font-family:var(--slab);font-size:21px;font-weight:600;color:#fff}
+.visionneuse .nav-ch{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}
+.visionneuse .nav-ch button{min-height:44px;padding:0 16px;border:1px solid #7A6A5C;background:transparent;color:#fff;border-radius:3px;cursor:pointer}
+.visionneuse .nav-ch button:hover{border-color:#fff}
+.visionneuse .compte{font-size:14px;color:#CBBFAF}
+.puces{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.puces button{min-height:40px;padding:0 14px;border:1px solid #6E5E52;border-radius:40px;background:transparent;color:#EFE7DC;cursor:pointer;font-size:14.5px}
+.puces button[aria-pressed="true"]{background:var(--vert-c);border-color:var(--vert-c);color:var(--humus);font-weight:600}
+.zone-note{font-size:13.5px;color:#A99886;margin-top:14px;max-width:60ch}
+
+/* bâti de demain */
+.demain .bord{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.demain ul{list-style:none;margin-top:26px;border-top:1px solid var(--filet)}
+.demain li{padding:14px 0;border-bottom:1px solid var(--filet)}
+.demain .photos{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:12px}
+.demain .photos img{width:100%;height:100%;object-fit:cover}
+.demain .photos figure:first-child{grid-column:1/3}
+.demain .photos figure:first-child img{aspect-ratio:16/9}
+.demain .photos figure:not(:first-child) img{aspect-ratio:4/3}
+
+/* atelier & équipe */
+.equipe{background:var(--chaux)}
+.equipe .bord{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.equipe figure img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 40%}
+.equipe figcaption{font-size:14px;color:var(--gris);margin-top:10px}
+.citation{margin-top:24px;padding-left:20px;border-left:3px solid var(--argile);font-family:var(--slab);font-size:21px;line-height:1.4;font-weight:500;max-width:34ch}
+.citation small{display:block;font-family:var(--sans);font-size:14px;color:var(--gris);margin-top:10px;font-weight:400}
+.actus{list-style:none;margin-top:36px}
+.actus li{display:grid;grid-template-columns:minmax(0,1fr);padding:14px 0;border-top:1px solid var(--filet)}
+.actus li b{font-weight:600}
+.actus li span{font-size:15px;color:var(--gris)}
+
+/* contact */
+.contact .bord{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,80px)}
+form{margin-top:32px}
+fieldset{border:0;margin-bottom:26px}
+legend{font-weight:600;margin-bottom:12px}
+.choix{display:flex;flex-wrap:wrap;gap:8px}
+.choix label{position:relative}
+.choix input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.choix span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #BDB6AA;border-radius:3px;font-size:15px;background:#fff;transition:background .15s,border-color .15s}
+.choix input:checked+span{background:var(--humus);border-color:var(--humus);color:#fff}
+.choix input:focus-visible+span{outline:3px solid var(--vert-c);outline-offset:2px}
+.champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.champ{display:flex;flex-direction:column;gap:6px}
+.champ.large{grid-column:1/3}
+.champ label{font-size:15px;font-weight:500}
+.champ input,.champ textarea{width:100%;min-height:50px;padding:12px 14px;border:1px solid #BDB6AA;border-radius:3px;background:#fff}
+.champ textarea{min-height:130px;resize:vertical}
+.champ input:focus,.champ textarea:focus{border-color:var(--vert);outline:2px solid var(--vert);outline-offset:0}
+.envoi{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:24px}
+.envoi small{color:var(--gris);font-size:14px;max-width:40ch}
+#merci{display:none;margin-top:24px;padding:22px;background:var(--chaux);border-left:4px solid var(--vert)}
+#merci.vu{display:block}
+.coord{background:var(--humus);color:#EFE7DC;padding:clamp(26px,3vw,40px);align-self:start;border-radius:3px}
+.coord h3{color:#fff;font-size:26px}
+.coord dl{margin-top:18px}
+.coord dt{font-size:13.5px;color:#A99886;margin-top:16px}
+.coord dd{font-size:17px}
+.coord dd a{text-decoration:none}
+.coord .gros{font-family:var(--slab);font-size:30px;font-weight:600;color:#fff}
+
+/* pied */
+.pied{background:var(--humus);color:#CBBFAF;padding:0 0 110px}
+.pied .levees{margin-top:0}
+.pied .bord{display:grid;grid-template-columns:auto 1fr;gap:24px 48px;align-items:start;padding-top:40px}
+.pied .logo-pied{background:#fff;padding:10px 12px;border-radius:3px;width:110px}
+.pied p{font-size:14.5px;max-width:72ch}
+.pied p+p{margin-top:8px}
+.pied b{color:#fff;font-weight:600}
+
+.barre-m{display:none}
+
+@media (max-width:1180px){
+  .nav{display:none}
+  .burger{display:block}
+  .tete .btn{display:none}
+  .menu-m{position:fixed;inset:76px 0 auto 0;background:#fff;border-bottom:1px solid var(--filet);padding:12px var(--bord) 24px;z-index:49}
+  .menu-m.ouvert{display:block}
+  .menu-m a{display:block;padding:14px 0;border-bottom:1px solid var(--filet);text-decoration:none;font-family:var(--slab);font-size:22px;font-weight:600}
+  .echantillons{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  body{font-size:16.5px}
+  .heros .bord,.terrains-grille,.zone-grille,.demain .bord,.equipe .bord,.contact .bord{grid-template-columns:minmax(0,1fr)}
+  .heros .bord{gap:36px}
+  .chemin{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:76%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-right:calc(-1 * var(--bord));padding-right:var(--bord)}
+  .chemin li{scroll-snap-align:start}
+  .terre-pied{grid-template-columns:1fr}
+  .protege{grid-template-columns:1fr}
+  .demain .photos{order:-1}
+}
+@media (max-width:640px){
+  .tete .bord{height:68px;gap:12px}
+  html{scroll-padding-top:76px}
+  .menu-m{inset:68px 0 auto 0}
+  .marque img{width:50px}
+  .marque b{font-size:17px}
+  .marque small{display:none}
+  .tel{display:none}
+  .heros{padding-top:28px}
+  .heros .actions .btn{flex:1 1 100%}
+  .label{margin-top:28px}
+  .terrain .photos{grid-template-columns:1fr 1fr}
+  .echantillons{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:44%;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:calc(-1 * var(--bord));padding-right:var(--bord);padding-bottom:10px}
+  .echantillons li{scroll-snap-align:start}
+  .verif{padding:18px}
+  .verif .ligne{flex-direction:column}
+  .verif input{flex:none;width:100%}
+  .carte .ville text,.carte .ch-t{font-size:21px}
+  .carte .ann-t,.nord{font-size:19px}
+  .carte .atelier text{font-size:19px}
+  .carte .mineur{display:none}
+  .carte .vous text{font-size:22px}
+  .carte .chantier rect{transform-box:fill-box;transform-origin:center;transform:scale(1.35)}
+  .carte .ville circle{r:5px}
+  .champs{grid-template-columns:1fr}
+  .champ.large{grid-column:auto}
+  .pied .bord{grid-template-columns:1fr}
+  .barre-m{display:grid;grid-template-columns:1fr 1.3fr;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -1px 0 var(--filet)}
+  .barre-m a{display:flex;align-items:center;justify-content:center;height:58px;font-weight:700;text-decoration:none;font-size:16px}
+  .barre-m a:first-child{background:#fff;color:var(--encre)}
+  .barre-m a:last-child{background:var(--vert);color:#fff}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .mur div{opacity:1;transform:translateX(var(--x))}
+  .js .mur.pose div{animation:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');document.body.classList.add('js')</script>
+
+<header class="tete">
+  <div class="bord">
+    <a class="marque" href="#haut" aria-label="SARL Denis Mallejac, accueil">
+      <img src="img/logo.webp" alt="" width="420" height="291">
+      <span><b>SARL Denis Mallejac</b><small>Restauration de bâti ancien</small></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#savoir-faire">Savoir-faire</a>
+      <a href="#terre">La terre</a>
+      <a href="#zone">Chantiers et zone</a>
+      <a href="#demain">Éco-construction</a>
+      <a href="#atelier">L'atelier</a>
+    </nav>
+    <a class="tel" href="tel:+33299855933">02 99 85 59 33</a>
+    <a class="btn btn-vert" href="#contact">Demander un devis</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-m" aria-label="Ouvrir le menu" data-menu><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="menu-m" id="menu-m" aria-label="Menu">
+  <a href="#savoir-faire">Savoir-faire</a>
+  <a href="#terre">La terre</a>
+  <a href="#zone">Chantiers et zone</a>
+  <a href="#demain">Éco-construction</a>
+  <a href="#atelier">L'atelier</a>
+  <a href="#contact">Demander un devis</a>
+  <a href="tel:+33299855933">Appeler le 02 99 85 59 33</a>
+</nav>
+
+<main id="haut">
+<section class="heros" aria-labelledby="t-heros">
+  <div class="bord">
+    <div>
+      <h1 id="t-heros">Le bâti ancien autour de Rennes, restauré en terre, pierre et chaux.</h1>
+      <p class="chapo">Depuis 1990, nous restaurons maisons à pans de bois, longères en bauge, manoirs et immeubles anciens avec les matériaux de leur construction d'origine : granit, schiste, grès, pierre calcaire, et la terre du bassin rennais, que nous préparons nous-mêmes à Pacé.</p>
+      <div class="actions">
+        <a class="btn btn-vert" href="#contact">Demander un devis</a>
+        <a class="btn btn-ligne" href="#zone">Intervenez-vous chez moi ?</a>
+      </div>
+      <p class="label"><i>EPV</i><span>Labellisée Entreprise du Patrimoine Vivant depuis 2007 pour son savoir-faire de la terre du bassin rennais. Label reconduit.</span></p>
+    </div>
+    <figure>
+      <div class="mur" id="mur" role="img" aria-label="Chantier de réhabilitation d'une ancienne chapelle en bauge à Betton, sous échafaudage"><div></div><div></div><div></div><div></div></div>
+      <figcaption class="legende">Betton : réhabilitation d'une ancienne chapelle en bauge.</figcaption>
+    </figure>
+  </div>
+  <svg class="levees" viewBox="0 0 1440 96" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#E7D7BC" d="M0 18 L180 14 L410 21 L640 12 L880 19 L1120 11 L1300 17 L1440 13 V96 H0Z"/>
+    <path fill="#DCC7A4" d="M0 38 L220 34 L470 41 L700 33 L930 40 L1180 32 L1440 37 V96 H0Z"/>
+    <path fill="#BE8A55" d="M0 58 L160 55 L390 61 L620 54 L860 60 L1090 53 L1310 59 L1440 55 V96 H0Z"/>
+    <path fill="#8C5533" d="M0 76 L240 73 L500 79 L760 72 L1010 78 L1260 72 L1440 76 V96 H0Z"/>
+  </svg>
+</section>
+
+<section class="sec terrains" aria-labelledby="t-terrains">
+  <div class="bord">
+    <h2 id="t-terrains">En ville comme à la campagne, le même soin.</h2>
+    <p class="chapo">Nous intervenons dans un rayon de 50 km autour de Rennes, sur des bâtiments remarquables, individuels ou collectifs. Les savoir-faire artisanaux et la connaissance des matériaux locaux s'appliquent aussi aux constructions neuves.</p>
+    <div class="terrains-grille">
+      <article class="terrain">
+        <h3>En ville</h3>
+        <p>Surtout des maisons à pans de bois des XVIe et XVIIe siècles, et des immeubles anciens en pierre des XVIIe et XVIIIe.</p>
+        <div class="photos">
+          <figure><img src="img/antrain-facade.webp" alt="Façade à pans de bois rue d'Antrain à Rennes après ravalement" width="1400" height="1096" loading="lazy"><figcaption>Rennes, 14, rue d'Antrain : ravalement de la façade sur rue.</figcaption></figure>
+          <figure><img src="img/pdb-rennes.webp" alt="Façades d'immeubles anciens, dont un immeuble à pans de bois, dans une rue de Rennes" width="900" height="1200" loading="lazy"><figcaption>Rennes : réhabilitation d'un immeuble à pans de bois.</figcaption></figure>
+        </div>
+      </article>
+      <article class="terrain">
+        <h3>À la campagne</h3>
+        <p>Longères en bauge, manoirs et châteaux. La bauge est la technique de construction en terre la plus répandue du bassin rennais.</p>
+        <div class="photos">
+          <figure><img src="img/ferme-betton.webp" alt="Longue ferme ancienne en terre et pierre sous échafaudage à Betton" width="1500" height="1125" loading="lazy"><figcaption>Betton : réhabilitation d'une ancienne ferme du XVIe siècle.</figcaption></figure>
+          <figure><img src="img/combourg-enduit.webp" alt="Deux maçons appliquent un enduit de terre sur un mur en bauge à Combourg" width="900" height="1200" loading="lazy"><figcaption>Combourg : enduit de finition sur mur en bauge.</figcaption></figure>
+        </div>
+      </article>
+    </div>
+    <div class="protege">
+      <b>Bâtiments protégés</b>
+      <p>Nous intervenons régulièrement sur des bâtiments classés monuments historiques, inscrits à l'inventaire supplémentaire ou situés en secteur sauvegardé.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="savoir-faire" aria-labelledby="t-sf">
+  <div class="bord">
+    <h2 id="t-sf">Six savoir-faire, des matériaux de la région.</h2>
+    <p class="chapo">Terre, granit, schiste, grès, pierre calcaire : nous travaillons avec les matériaux qui ont servi à bâtir l'édifice, et les techniques qui vont avec.</p>
+    <ul class="echantillons">
+      <li><div class="ech" style="background-image:url(img/chapelle-betton.webp);background-size:420%;background-position:38% 46%" role="img" aria-label="Détail d'un mur en bauge"></div><h3>Maçonnerie de terre</h3><p>Bauge et terre crue, en restauration comme en neuf.</p></li>
+      <li><div class="ech" style="background-image:url(img/taille-pierre.webp)" role="img" aria-label="Deux tailleurs de pierre travaillent sur des marches en pierre, devant une façade ancienne"></div><h3>Taille de pierre</h3><p>Granit, schiste, grès et pierre calcaire.</p></li>
+      <li><div class="ech" style="background-image:url(img/rennes-terre-chaux.webp);background-position:70% 50%" role="img" aria-label="Façade ancienne sous échafaudage à Rennes, ravalement terre et chaux"></div><h3>Enduits et badigeons à la chaux</h3><p>Rennes : ravalement terre et chaux.</p></li>
+      <li><div class="ech" style="background-image:url(img/combourg-texture.webp)" role="img" aria-label="Texture d'un enduit de terre ocre"></div><h3>Enduits de terre</h3><p>Combourg : enduit de finition sur mur en bauge.</p></li>
+      <li><div class="ech" style="background-image:url(img/tomettes.webp)" role="img" aria-label="Sol en tomettes de terre cuite ancienne dans une pièce lumineuse"></div><h3>Terre cuite ancienne</h3><p>Pose de terre cuite ancienne.</p></li>
+      <li><div class="ech" style="background-image:url(img/pan-de-bois.webp)" role="img" aria-label="Pignon à pans de bois avec son remplissage en terre"></div><h3>Pans de bois</h3><p>Maisons des XVIe et XVIIe siècles.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec terre" id="terre" aria-labelledby="t-terre">
+  <div class="bord">
+    <h2 id="t-terre">Notre terre, du sol au chantier.</h2>
+    <p class="chapo">L'argile contenue dans la terre sert de liant. Encore faut-il choisir la bonne terre et la préparer : l'équipe s'en charge dans notre atelier de Pacé.</p>
+    <ol class="chemin">
+      <li><img src="img/profil-sol.webp" alt="Profil d'un sol argileux ocre, en coupe" width="720" height="576" loading="lazy"><h3>Choisir la terre</h3><p>Nous sélectionnons des terres argileuses du bassin rennais.</p></li>
+      <li><img src="img/atelier-terre.webp" alt="Terre ocre travaillée au godet dans l'atelier" width="720" height="576" loading="lazy"><h3>La travailler</h3><p>La terre est transformée par l'équipe, à l'atelier.</p></li>
+      <li><img src="img/criblage.webp" alt="Machine de criblage et tracteur devant l'atelier de Pacé" width="720" height="576" loading="lazy"><h3>Cribler, tamiser</h3><p>Le criblage ou le tamisage prépare sa mise en œuvre.</p></li>
+      <li><img src="img/bigbags.webp" alt="Big bags de terre empilés sur des palettes" width="720" height="576" loading="lazy"><h3>Conditionner</h3><p>En big bag d'un demi-mètre cube ou d'un mètre cube.</p></li>
+      <li><img src="img/quenouilles.webp" alt="Une équipe mélange terre et paille sur une table pour réaliser des quenouilles" width="765" height="588" loading="lazy"><h3>La mettre en œuvre</h3><p>Sur nos chantiers, comme ici rue Lebastard pour réaliser des quenouilles.</p></li>
+    </ol>
+    <div class="terre-pied">
+      <p><b>Vous construisez en terre ?</b> Nous vendons aussi notre terre préparée aux professionnels et aux particuliers de la région.</p>
+      <a class="btn btn-ligne" href="#contact" data-objet="terre">Commander de la terre</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec zone" id="zone" aria-labelledby="t-zone">
+  <div class="bord">
+    <h2 id="t-zone">Cinquante kilomètres autour de Rennes.</h2>
+    <p class="chapo">C'est notre rayon d'action, en ville comme à la campagne. Tapez votre commune pour savoir où vous vous situez, ou ouvrez nos chantiers sur la carte.</p>
+    <div class="zone-grille">
+      <div class="carte">
+        <svg id="carte" viewBox="0 0 640 640" role="group" aria-label="Carte des distances autour de Rennes, avec nos chantiers"></svg>
+        <p class="zone-note">Distances à vol d'oiseau depuis le centre de Rennes, données à titre indicatif. Les carrés verts sont nos chantiers : touchez-les pour les voir.</p>
+      </div>
+      <div>
+        <div class="verif">
+          <label for="commune">Intervenez-vous chez moi ?</label>
+          <div class="ligne">
+            <input id="commune" list="communes" autocomplete="off" placeholder="Votre commune, ex. Vitré">
+            <button class="btn btn-vert" type="button" id="verifier">Vérifier</button>
+          </div>
+          <datalist id="communes"></datalist>
+          <p class="reponse" id="reponse" aria-live="polite">Tapez une commune d'Ille-et-Vilaine ou des environs.</p>
+        </div>
+        <div class="visionneuse" id="visionneuse">
+          <figure>
+            <img id="v-img" src="img/antrain-facade.webp" alt="" width="1400" height="1096" loading="lazy">
+            <figcaption><b id="v-titre">Rennes</b><span id="v-texte">14, rue d'Antrain : ravalement de la façade sur rue.</span></figcaption>
+          </figure>
+          <div class="nav-ch">
+            <button type="button" id="v-prec" aria-label="Chantier précédent">Précédent</button>
+            <span class="compte" id="v-compte" aria-live="polite">1 / 13</span>
+            <button type="button" id="v-suiv" aria-label="Chantier suivant">Suivant</button>
+          </div>
+        </div>
+        <div class="puces" id="puces" aria-label="Choisir une commune"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec demain" id="demain" aria-labelledby="t-demain">
+  <div class="bord">
+    <div>
+      <h2 id="t-demain">Le bâti de demain, avec les mêmes matériaux.</h2>
+      <p class="chapo">De la transformation de la matière à sa mise en œuvre, nous accompagnons aussi la conception de maisons passives en éco-matériaux. Les matériaux restent les mêmes, leur mise en œuvre est modernisée pour rendre les ouvrages plus performants.</p>
+      <ul>
+        <li>Diagnostic et accompagnement à la conception</li>
+        <li>Plans et étude thermique</li>
+        <li>Construction de votre maison passive en éco-matériaux</li>
+      </ul>
+      <p style="margin-top:26px"><a class="lien" href="#contact" data-objet="neuf">Parler de votre projet neuf</a></p>
+    </div>
+    <div class="photos">
+      <figure><img src="img/pise.webp" alt="Mur en terre aux strates visibles, le long d'une galerie vitrée plantée" width="800" height="600" loading="lazy"></figure>
+      <figure><img src="img/escalier-terre.webp" alt="Mur intérieur en terre aux strates claires, avec un escalier en bois" width="800" height="600" loading="lazy"></figure>
+      <figure><img src="img/maison-neuve.webp" alt="Maison neuve aux murs en terre et menuiseries bleues" width="800" height="600" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec equipe" id="atelier" aria-labelledby="t-atelier">
+  <div class="bord">
+    <figure>
+      <img src="img/equipe.webp" alt="L'équipe de la SARL Denis Mallejac, bras levés, sur le camion de l'entreprise devant un échafaudage" width="1400" height="1475" loading="lazy">
+      <figcaption>L'équipe, sur le camion de l'entreprise.</figcaption>
+    </figure>
+    <div>
+      <h2 id="t-atelier">Une entreprise du patrimoine vivant.</h2>
+      <p class="chapo">Créée en 1990 pour participer à la conservation du patrimoine breton, l'entreprise est installée à Pacé, au parc d'activités de La Teillais.</p>
+      <p class="citation">« Un patrimoine économique composé en particulier d'un savoir-faire rare, renommé ou ancestral, reposant sur la maîtrise de techniques traditionnelles ou de haute technicité et circonscrit à un territoire. »<small>Ce que promeut le label Entreprise du Patrimoine Vivant, attribué en 2007 et reconduit depuis.</small></p>
+      <ul class="actus">
+        <li><b>Visite du préfet à l'atelier de Pacé</b><span>Reportage Ouest France.</span></li>
+        <li><b>Visite des chantiers du 11, place des Lices et du 14, rue d'Antrain</b><span>Réhabilitation et logements abordables, à Rennes.</span></li>
+        <li><b>Panorama Bois</b><span>Gymnase de Beauregard, salle associative et belvédère des Cartoucheries, à Rennes.</span></li>
+        <li><b>Forum Adopter son Patrimoine</b><span>20e édition, aux halles Martenot à Rennes.</span></li>
+        <li><b>Collectif L'Oeilleton</b><span>Une immersion sonore sur le chantier des Cartoucheries.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact" aria-labelledby="t-contact">
+  <div class="bord">
+    <div>
+      <h2 id="t-contact">Parlons de votre bâtiment.</h2>
+      <p class="chapo">Décrivez-nous le bâtiment et les travaux envisagés. Nous vous rappelons pour en discuter et, si besoin, passer voir sur place.</p>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>Votre demande</legend>
+          <div class="choix">
+            <label><input type="radio" name="objet" value="restauration" checked><span>Restauration de bâti ancien</span></label>
+            <label><input type="radio" name="objet" value="enduits"><span>Enduits terre ou chaux</span></label>
+            <label><input type="radio" name="objet" value="pierre"><span>Pierre, rejointoiement</span></label>
+            <label><input type="radio" name="objet" value="neuf"><span>Construction neuve en éco-matériaux</span></label>
+            <label><input type="radio" name="objet" value="terre"><span>Achat de terre</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Le bâtiment</legend>
+          <div class="choix">
+            <label><input type="radio" name="bati" value="pans-de-bois" checked><span>Maison à pans de bois</span></label>
+            <label><input type="radio" name="bati" value="bauge"><span>Longère ou maison en bauge</span></label>
+            <label><input type="radio" name="bati" value="pierre"><span>Maison ou immeuble en pierre</span></label>
+            <label><input type="radio" name="bati" value="manoir"><span>Manoir, château</span></label>
+            <label><input type="radio" name="bati" value="autre"><span>Autre</span></label>
+          </div>
+        </fieldset>
+        <div class="champs">
+          <div class="champ"><label for="f-nom">Prénom et nom *</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+          <div class="champ"><label for="f-ville">Commune du chantier</label><input id="f-ville" name="ville" autocomplete="address-level2"></div>
+          <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+          <div class="champ"><label for="f-mail">E-mail *</label><input id="f-mail" name="mail" type="email" autocomplete="email" required></div>
+          <div class="champ large"><label for="f-msg">Votre projet</label><textarea id="f-msg" name="msg" placeholder="Époque du bâtiment, travaux envisagés, état des murs, délais…"></textarea></div>
+        </div>
+        <div class="envoi">
+          <button class="btn btn-vert" type="submit">Envoyer ma demande</button>
+          <small>Vos coordonnées servent uniquement à vous répondre.</small>
+        </div>
+        <p id="merci" data-ok role="status"></p>
+      </form>
+    </div>
+    <aside class="coord" aria-label="Coordonnées">
+      <h3>SARL Denis Mallejac</h3>
+      <dl>
+        <dt>Téléphone</dt><dd><a class="gros" href="tel:+33299855933">02 99 85 59 33</a></dd>
+        <dt>E-mail</dt><dd><a href="mailto:sarl.denismallejac@orange.fr">sarl.denismallejac@orange.fr</a></dd>
+        <dt>Atelier</dt><dd>Parc d'activités La Teillais<br>Rue Jean-Marie David<br>35740 Pacé</dd>
+        <dt>Zone d'intervention</dt><dd>50 km autour de Rennes</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <svg class="levees" viewBox="0 0 1440 96" preserveAspectRatio="none" aria-hidden="true">
+    <rect width="1440" height="96" fill="#fff"/>
+    <path fill="#DCC7A4" d="M0 22 L200 17 L450 24 L690 15 L930 23 L1170 14 L1440 20 V96 H0Z"/>
+    <path fill="#BE8A55" d="M0 44 L240 40 L480 47 L730 39 L980 46 L1220 38 L1440 43 V96 H0Z"/>
+    <path fill="#8C5533" d="M0 64 L170 61 L420 67 L650 60 L900 66 L1130 59 L1440 64 V96 H0Z"/>
+    <path fill="#2C2420" d="M0 82 L260 79 L520 85 L780 78 L1040 84 L1290 78 L1440 81 V96 H0Z"/>
+  </svg>
+  <div class="bord">
+    <img class="logo-pied" src="img/logo.webp" alt="Logo SARL Denis Mallejac" width="420" height="291" loading="lazy">
+    <div>
+      <p><b>SARL Denis Mallejac</b>, restauration de bâti ancien. Parc d'activités La Teillais, rue Jean-Marie David, 35740 Pacé. 02 99 85 59 33.</p>
+      <p>Concept de site sur mesure pour la SARL Denis Mallejac, par Sebbe. Textes, photos et légendes repris du site actuel mallejac-maconnerie.com.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="barre-m">
+  <a href="tel:+33299855933">Appeler</a>
+  <a href="#contact">Demander un devis</a>
+</div>
+
+<script>
+(function(){
+  /* menu */
+  var b=document.querySelector('[data-menu]'),m=document.getElementById('menu-m');
+  b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',o);m.classList.toggle('ouvert',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')});
+  m.addEventListener('click',function(e){if(e.target.tagName==='A'){b.setAttribute('aria-expanded','false');m.classList.remove('ouvert')}});
+
+  /* levées du héros : posées de bas en haut */
+  var mur=document.getElementById('mur');
+  requestAnimationFrame(function(){mur.classList.add('pose')});
+
+  /* objet présélectionné */
+  document.querySelectorAll('[data-objet]').forEach(function(a){a.addEventListener('click',function(){var r=document.querySelector('input[name=objet][value="'+a.dataset.objet+'"]');if(r)r.checked=true})});
+
+  /* formulaire */
+  var f=document.getElementById('form'),ok=document.getElementById('merci');
+  f.addEventListener('submit',function(e){e.preventDefault();
+    var nom=f.nom.value.trim(),mail=f.mail.value.trim();
+    if(!nom||!/^\S+@\S+\.\S+$/.test(mail)){ok.textContent='Indiquez votre nom et une adresse e-mail valide pour que nous puissions vous répondre.';ok.classList.add('vu');return}
+    ok.textContent='Merci, '+nom.split(' ')[0]+'. Sur le vrai site, votre demande partirait directement à l\'atelier de Pacé, qui vous rappelle pour en parler.';ok.classList.add('vu');f.querySelector('button[type=submit]').disabled=true});
+
+  /* carte des 50 km */
+  var R0={la:48.1113,lo:-1.6800};
+  var V=[['Rennes',48.1113,-1.6800],['Pacé',48.1478,-1.7739],['Betton',48.1825,-1.6436],['Combourg',48.4097,-1.7508],['Chavagne',48.0544,-1.7856],['Bréal-sous-Montfort',48.0497,-1.8656],
+    ['Saint-Malo',48.6493,-2.0257],['Dinan',48.4556,-2.0503],['Dinard',48.6328,-2.0614],['Cancale',48.6764,-1.8517],['Dol-de-Bretagne',48.5497,-1.7522],['Pontorson',48.5536,-1.5089],['Fougères',48.3517,-1.1994],['Vitré',48.1239,-1.2086],['Redon',47.6514,-2.0839],['Bain-de-Bretagne',47.8436,-1.6822],['Châteaubriant',47.7175,-1.3764],['Ploërmel',47.9317,-2.3967],
+    ['Montfort-sur-Meu',48.1375,-1.9561],['Saint-Méen-le-Grand',48.1894,-2.1944],['Montauban-de-Bretagne',48.1994,-2.0469],['Guichen',47.9672,-1.7950],['Janzé',47.9614,-1.4989],['Châteaugiron',48.0469,-1.5036],['Châteaubourg',48.1117,-1.4006],['Liffré',48.2133,-1.5078],['Saint-Aubin-d\'Aubigné',48.2611,-1.6025],['Saint-Aubin-du-Cormier',48.2603,-1.3994],['Tinténiac',48.3283,-1.8356],['Hédé-Bazouges',48.2961,-1.8008],['Bécherel',48.2967,-1.9447],['Romillé',48.2164,-1.8889],['Gévezé',48.2194,-1.7894],['Melesse',48.2175,-1.6947],['Saint-Brice-en-Coglès',48.4114,-1.3703],['Antrain',48.4600,-1.4839],['La Guerche-de-Bretagne',47.9411,-1.2300],['Retiers',47.9125,-1.3803],['Plélan-le-Grand',48.0011,-2.0950],['Paimpont',48.0181,-2.1717],['Guer',47.9058,-2.1222],['Guipry-Messac',47.8233,-1.8064],['Pipriac',47.8086,-1.9461],['Iffendic',48.1300,-2.0367],
+    ['Bruz',48.0247,-1.7458],['Cesson-Sévigné',48.1214,-1.6036],['Saint-Grégoire',48.1511,-1.6853],['Le Rheu',48.1014,-1.7958],['Mordelles',48.0753,-1.8433],['Vern-sur-Seiche',48.0458,-1.6008],['Saint-Jacques-de-la-Lande',48.0650,-1.7194],['Thorigné-Fouillard',48.1592,-1.5786],['Chartres-de-Bretagne',48.0392,-1.7050],['L\'Hermitage',48.1239,-1.8094],['Montgermont',48.1550,-1.7139],['Vezin-le-Coquet',48.1186,-1.7533],['Noyal-Châtillon-sur-Seiche',48.0525,-1.6683],
+    ['Laval',48.0733,-0.7700],['Lamballe',48.4692,-2.5167],['Saint-Brieuc',48.5141,-2.7603],['Vannes',47.6582,-2.7608],['Nantes',47.2184,-1.5536]];
+  var AFF=['Saint-Malo','Dinan','Dol-de-Bretagne','Fougères','Vitré','Redon','Bain-de-Bretagne','Châteaubriant','Ploërmel','Tinténiac','Janzé'],MIN=['Dol-de-Bretagne','Châteaubriant','Ploërmel','Tinténiac','Janzé'];
+  var C=[
+    {v:'Rennes',t:"14, rue d'Antrain : ravalement de la façade sur rue.",i:'antrain-facade',a:"Façade à pans de bois rue d'Antrain après ravalement"},
+    {v:'Rennes',t:"14, rue d'Antrain : dégrossis intérieurs.",i:'antrain-degrossis',a:"Mur intérieur en cours de dégrossis à la terre"},
+    {v:'Rennes',t:"14, rue d'Antrain : le chantier, vu des toits.",i:'antrain-vue',a:"Échafaudage et toits d'ardoise du centre de Rennes"},
+    {v:'Rennes',t:"12, rue de Penhoët : enduits terre intérieurs.",i:'penhoet-enduits',a:"Couloir aux murs enduits de terre"},
+    {v:'Rennes',t:"12, rue de Penhoët : ravalement de la façade sur rue.",i:'penhoet-facade',a:"Façade enduite avec fenêtres bleues et pans de bois"},
+    {v:'Rennes',t:"Ravalement terre et chaux.",i:'rennes-terre-chaux',a:"Façade ancienne sous échafaudage pendant un ravalement"},
+    {v:'Rennes',t:"Ravalement de façade en pierre.",i:'ravalement-pierre',a:"Échafaudage le long d'une façade en pierre et brique"},
+    {v:'Rennes',t:"Rejointoiement.",i:'rejointoiement',a:"Un maçon rejointoie un mur de brique et pans de bois"},
+    {v:'Betton',t:"Réhabilitation d'une ancienne chapelle en bauge.",i:'chapelle-betton',a:"Ancienne chapelle en bauge sous échafaudage"},
+    {v:'Betton',t:"Réhabilitation d'une ancienne ferme du XVIe siècle.",i:'ferme-betton',a:"Longue ferme ancienne sous échafaudage"},
+    {v:'Combourg',t:"Enduit de finition sur mur en bauge.",i:'combourg-enduit',a:"Deux maçons appliquent un enduit de terre"},
+    {v:'Bréal-sous-Montfort',t:"Extension avec réemploi des pierres.",i:'breal',a:"Mur de pierres de réemploi d'une extension"},
+    {v:'Chavagne',t:"Logements collectifs.",i:'chavagne',a:"Chantier de logements collectifs avec grue"}];
+  function xy(la,lo){var k=5;return [320+(lo-R0.lo)*111.32*Math.cos(R0.la*Math.PI/180)*k,320-(la-R0.la)*110.57*k]}
+  function km(la,lo){var r=Math.PI/180,d1=(la-R0.la)*r,d2=(lo-R0.lo)*r,a=Math.sin(d1/2)*Math.sin(d1/2)+Math.cos(R0.la*r)*Math.cos(la*r)*Math.sin(d2/2)*Math.sin(d2/2);return 6371*2*Math.atan2(Math.sqrt(a),Math.sqrt(1-a))}
+  var s=document.getElementById('carte'),NS='http://www.w3.org/2000/svg',h='';
+  h+='<circle class="zone50" cx="320" cy="320" r="'+(50*5)+'"/>';
+  [10,25].forEach(function(r){h+='<circle class="anneau" cx="320" cy="320" r="'+(r*5)+'"/><text class="ann-t" x="'+(320+r*5*.71+4)+'" y="'+(320+r*5*.71+12)+'">'+r+' km</text>'});
+  h+='<circle class="anneau anneau-50" cx="320" cy="320" r="'+(50*5)+'"/><text class="ann-t" x="'+(320+50*5*.71+6)+'" y="'+(320+50*5*.71+18)+'" style="fill:#BE8A55;font-weight:700">50 km</text>';
+  h+='<text class="nord" x="320" y="22" text-anchor="middle">N</text><path d="M320 28 L314 44 L320 40 L326 44Z" fill="#A99886"/>';
+  V.forEach(function(v){if(AFF.indexOf(v[0])<0)return;var p=xy(v[1],v[2]);var g=p[0]>420?'end':(p[0]<220?'start':'middle');var dx=g==='end'?-7:(g==='start'?7:0);h+='<g class="ville'+(MIN.indexOf(v[0])>=0?' mineur':'')+'"><circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="3.5"/><text x="'+(p[0]+dx).toFixed(1)+'" y="'+(p[1]-8).toFixed(1)+'" text-anchor="'+g+'">'+v[0]+'</text></g>'});
+  var pa=xy(48.1478,-1.7739);h+='<g class="atelier"><path d="M'+pa[0]+' '+(pa[1]-10)+' l9 8 v9 h-18 v-9z"/><text x="'+(pa[0]-14)+'" y="'+(pa[1]+3)+'" text-anchor="end">Atelier, Pacé</text></g>';
+  var lieux={};C.forEach(function(c,i){(lieux[c.v]=lieux[c.v]||[]).push(i)});
+  var ETI={'Rennes':[22,5,'start'],'Betton':[17,5,'start'],'Combourg':[17,5,'start'],'Chavagne':[0,30,'middle'],'Bréal-sous-Montfort':[-17,5,'end']};
+  var pos={'Rennes':[48.1113,-1.6800],'Betton':[48.1825,-1.6436],'Combourg':[48.4097,-1.7508],'Chavagne':[48.0544,-1.7856],'Bréal-sous-Montfort':[48.0497,-1.8656]};
+  Object.keys(lieux).forEach(function(n){var p=xy(pos[n][0],pos[n][1]),z=lieux[n].length;var w=z>1?30:22;h+='<g class="chantier" tabindex="0" role="button" data-lieu="'+n+'" aria-label="'+n+' : '+z+' chantier'+(z>1?'s':'')+'"><rect x="'+(p[0]-w/2)+'" y="'+(p[1]-11)+'" width="'+w+'" height="22" rx="2"/>'+(z>1?'<text x="'+p[0]+'" y="'+(p[1]+5)+'" text-anchor="middle" style="fill:#2C2420">'+z+'</text>':'')+'</g>';var L=ETI[n];h+='<text class="ch-t" x="'+(p[0]+L[0])+'" y="'+(p[1]+L[1])+'" text-anchor="'+L[2]+'">'+n+'</text>'});
+  h+='<g id="vous"></g>';
+  s.innerHTML=h;
+
+  /* visionneuse */
+  var cur=0,vi=document.getElementById('v-img'),vt=document.getElementById('v-titre'),vx=document.getElementById('v-texte'),vc=document.getElementById('v-compte'),pu=document.getElementById('puces');
+  Object.keys(lieux).forEach(function(n){var bt=document.createElement('button');bt.type='button';bt.textContent=n+(lieux[n].length>1?' ('+lieux[n].length+')':'');bt.dataset.lieu=n;bt.setAttribute('aria-pressed','false');pu.appendChild(bt)});
+  function voir(i){cur=(i+C.length)%C.length;var c=C[cur];vi.src='img/'+c.i+'.webp';vi.alt=c.a;vt.textContent=c.v;vx.textContent=c.t;vc.textContent=(cur+1)+' / '+C.length;
+    s.querySelectorAll('.chantier').forEach(function(g){g.classList.toggle('actif',g.dataset.lieu===c.v)});
+    pu.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.lieu===c.v?'true':'false')})}
+  document.getElementById('v-prec').onclick=function(){voir(cur-1)};
+  document.getElementById('v-suiv').onclick=function(){voir(cur+1)};
+  function lieu(n){var l=lieux[n];if(!l)return;var j=l.indexOf(cur);voir(j>=0?l[(j+1)%l.length]:l[0])}
+  s.addEventListener('click',function(e){var g=e.target.closest('.chantier');if(g)lieu(g.dataset.lieu)});
+  s.addEventListener('keydown',function(e){var g=e.target.closest('.chantier');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();lieu(g.dataset.lieu)}});
+  pu.addEventListener('click',function(e){var x=e.target.closest('button');if(x)lieu(x.dataset.lieu)});
+  voir(0);
+
+  /* vérification de commune */
+  var dl=document.getElementById('communes');V.forEach(function(v){var o=document.createElement('option');o.value=v[0];dl.appendChild(o)});
+  function norm(t){return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z]/g,'')}
+  var inp=document.getElementById('commune'),rep=document.getElementById('reponse'),vous=document.getElementById('vous');
+  function verifier(){var q=norm(inp.value);if(!q){rep.textContent='Tapez une commune d\'Ille-et-Vilaine ou des environs.';vous.innerHTML='';return}
+    var v=V.filter(function(x){return norm(x[0])===q})[0]||V.filter(function(x){return norm(x[0]).indexOf(q)===0})[0];
+    if(!v){rep.innerHTML='Nous n\'avons pas <b>'+inp.value.replace(/[<>&"]/g,'')+'</b> dans cette liste. Le plus simple : appelez l\'atelier au <a href="tel:+33299855933">02 99 85 59 33</a>.';vous.innerHTML='';document.getElementById('f-ville').value=inp.value.trim();return}
+    var d=Math.round(km(v[1],v[2])),p=xy(v[1],v[2]),msg;
+    if(d<=45)msg='<b>'+v[0]+'</b> est à environ '+d+' km de Rennes : vous êtes dans notre rayon d\'intervention. <a href="#contact" data-v="'+v[0]+'">Demander un devis</a>.';
+    else if(d<=55)msg='<b>'+v[0]+'</b> est à environ '+d+' km de Rennes, à la limite de notre rayon de 50 km. Parlons-en : <a href="tel:+33299855933">02 99 85 59 33</a>.';
+    else msg='<b>'+v[0]+'</b> est à environ '+d+' km de Rennes, au-delà de notre rayon habituel de 50 km. Appelez-nous pour en parler : <a href="tel:+33299855933">02 99 85 59 33</a>.';
+    rep.innerHTML=msg;
+    var lx=Math.max(14,Math.min(626,p[0])),ly=Math.max(14,Math.min(626,p[1]));
+    vous.innerHTML='<line class="trait" x1="320" y1="320" x2="'+lx.toFixed(1)+'" y2="'+ly.toFixed(1)+'"/><g class="vous"><circle cx="'+lx.toFixed(1)+'" cy="'+ly.toFixed(1)+'" r="7"/><text x="'+lx.toFixed(1)+'" y="'+(ly+24).toFixed(1)+'" text-anchor="middle">'+v[0]+(d>60?' ('+d+' km)':'')+'</text></g>';
+    document.getElementById('f-ville').value=v[0]}
+  document.getElementById('verifier').onclick=verifier;
+  inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();verifier()}});
+  inp.addEventListener('change',verifier);
+})();
+</script>
+</body>
+</html>
