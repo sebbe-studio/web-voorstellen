@@ -58,11 +58,12 @@ p{margin:0 0 1em}
 .sombre{background:var(--ardoise);color:var(--chaux)}
 .heros{padding:clamp(40px,3.4vw,52px) 0 clamp(36px,4vw,56px);background:linear-gradient(180deg,var(--ardoise) 0%,#1E2730 100%);overflow:hidden}
 .heros-haut{display:grid;grid-template-columns:8fr 4fr;gap:clamp(32px,5vw,80px);align-items:end}
-.heros h1{font-size:clamp(40px,4.1vw,60px);line-height:1.04;max-width:22ch;padding-left:84px}
+.heros h1{font-size:clamp(34px,3.4vw,52px);line-height:1.04;max-width:22ch;padding-left:84px}
 .heros .sous{font-size:clamp(18px,1.35vw,21px);color:#D6DADD;max-width:52ch;margin:24px 0 28px;padding-left:84px}
 .heros .actions{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;padding-left:84px}
 .heros .actions .lien{color:var(--chaux)}
-.nd{border-left:1px solid #4A5764;padding:6px 0 6px 28px;max-width:36ch}
+.nd{background:#2A3540;padding:22px 26px;max-width:38ch}
+.heros .bel{color:#D6DADD}
 .nd p{font-size:18px;color:#D6DADD;margin:0}
 .nd strong{display:block;font-weight:400;font-size:clamp(22px,1.7vw,26px);line-height:1.22;color:var(--chaux);margin-bottom:10px}
 .nd .petit{font-family:var(--sans);font-size:15px;color:var(--argile-c);margin:0}
@@ -249,7 +250,7 @@ input:focus,textarea:focus{outline:3px solid var(--suie);outline-offset:1px}
   .entete .bord{height:64px}
   .fanion,.fanion img{width:46px}
   .nav.ouvert{top:64px;left:-20px;right:-20px;padding-inline:20px}
-  .heros h1{font-size:40px;padding-top:44px}
+  .heros h1{font-size:33px;padding-top:44px}
   .nd{border-left:0;border-top:1px solid #4A5764;padding:22px 0 0}
   .metier-corps,.deux,.real-photos,.hist-photos{grid-template-columns:1fr}
   .art-photos{grid-template-columns:1fr 1fr}
@@ -303,11 +304,11 @@ input:focus,textarea:focus{outline:3px solid var(--suie);outline-offset:1px}
   <div class="bord">
     <div class="heros-haut">
       <div>
-        <h1 id="titre">Cloches, carillons et bronzes d'art, coulés à Villedieu-les-Poêles depuis&nbsp;1865.</h1>
-        <p class="sous">Une centaine de cloches monumentales naissent chaque année dans notre atelier normand. Nos campanistes les posent, les motorisent et les entretiennent.</p>
+        <h1 id="titre">La fonderie Cornille Havard coule des cloches depuis&nbsp;1865</h1>
+        <p class="sous">Une centaine de cloches monumentales naissent chaque année dans notre atelier de Villedieu-les-Poêles, en Normandie. Nos campanistes les posent, les motorisent et les entretiennent.</p>
         <div class="actions">
           <a class="bouton vif" href="#devis">Demander un devis</a>
-          <a class="lien" href="#visiter">Visiter la fonderie</a>
+          <span class="bel">ou appelez le <a class="lien" href="tel:+33233610056">02&nbsp;33&nbsp;61&nbsp;00&nbsp;56</a></span>
         </div>
       </div>
       <div class="nd">
@@ -405,7 +406,7 @@ input:focus,textarea:focus{outline:3px solid var(--suie);outline-offset:1px}
 <section class="sec fab" id="fabrication" aria-labelledby="t-fab">
   <div class="bord">
     <div class="sec-tete">
-      <h2 id="t-fab">Une cloche, de A à&nbsp;Z</h2>
+      <h2 id="t-fab">Comment nous coulons une cloche</h2>
       <p>Le moule est construit «&nbsp;au trousseau&nbsp;», comme autrefois, avec un mélange d'argile, de crottin de cheval et de poils de chèvre. Faites défiler&nbsp;: la coupe du moule suit chaque étape.</p>
     </div>
     <div class="fab-grille">
@@ -520,7 +521,7 @@ input:focus,textarea:focus{outline:3px solid var(--suie);outline-offset:1px}
 <section class="sec" id="histoire" aria-labelledby="t-hist" style="padding-top:0">
   <div class="bord">
     <div class="sec-tete">
-      <h2 id="t-hist">Une famille de fondeurs, un atelier de&nbsp;1865</h2>
+      <h2 id="t-hist">Adolphe Havard a installé la fonderie à Villedieu en&nbsp;1865</h2>
       <p>Avant 1865, les fondeurs étaient itinérants&nbsp;: ils coulaient les cloches au pied des églises et des cathédrales. Adolphe Havard les a fixés à Villedieu.</p>
     </div>
     <div class="hist-grille">
