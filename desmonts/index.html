@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ateliers Desmonts, charpentes en bois vert taillées à la main, Normandie</title>
+<meta name="description" content="Ateliers Desmonts : charpentes traditionnelles en bois vert taillé à la hache, restauration de monuments historiques et de pans de bois en Normandie. Charpente de la nef de Notre-Dame de Paris, 2023.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,600;1,400&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --page:#FCFBF9;--enduit:#ECE7DE;--filet:#D6D0C4;--encre:#2B2722;--taupe:#7C7165;--gris:#5F584F;
+  --chene:#8A5A2B;--chene-c:#C69A66;--sanguine:#A13D27;
+  --serif:'Alegreya',Georgia,serif;--sans:'Alegreya Sans','Helvetica Neue',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--page);color:var(--encre);font-family:var(--serif);font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:500;line-height:1.1}
+p{margin:0 0 1em}
+.bord{width:min(1260px,100% - 56px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--sanguine);outline-offset:3px}
+.saut{position:absolute;left:-9999px;top:8px;background:var(--encre);color:#fff;padding:10px 16px;z-index:100;font-family:var(--sans)}
+.saut:focus{left:8px}
+figure{margin:0}
+figcaption{font-family:var(--sans);font-size:15px;color:var(--gris);margin-top:10px;line-height:1.4}
+
+.bouton{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;background:var(--encre);color:#fff;font-family:var(--sans);font-weight:700;font-size:18px;text-decoration:none;border:0;border-radius:3px;cursor:pointer;transition:background .2s}
+.bouton:hover{background:var(--sanguine)}
+.lien{font-family:var(--sans);font-weight:500;font-size:18px;text-decoration:underline;text-decoration-color:var(--sanguine);text-decoration-thickness:2px;text-underline-offset:6px}
+.lien:hover{color:var(--sanguine)}
+
+/* en-tête */
+.entete{position:sticky;top:0;z-index:50;background:rgba(252,251,249,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--filet)}
+.entete .bord{display:flex;align-items:center;gap:30px;height:76px}
+.logo img{width:84px;height:56px}
+.nav{display:flex;gap:28px;margin-left:auto;font-family:var(--sans);font-size:18px;font-weight:500}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-bottom-color:var(--sanguine)}
+.tel{font-family:var(--sans);font-weight:700;font-size:18px;text-decoration:none;white-space:nowrap}
+.entete .bouton{min-height:44px;padding:8px 18px;font-size:17px}
+.burger{display:none;margin-left:auto;background:none;border:0;width:48px;height:48px;padding:12px;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--encre);margin:6px 0;transition:transform .25s,opacity .2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* héros */
+.heros{padding:clamp(40px,4.4vw,68px) 0 clamp(32px,4vw,56px)}
+.heros h1{font-size:clamp(42px,5.4vw,80px);line-height:1.06;font-weight:500;letter-spacing:-.012em;max-width:25ch}
+.nw{white-space:nowrap}
+.heros h1 img{display:inline-block;height:.74em;width:1.55em;object-fit:cover;border-radius:999px;vertical-align:-.04em;margin:0 .02em 0 .1em}
+.cordeau{height:2px;background:var(--sanguine);margin:28px 0 26px;transform-origin:left center;animation:claque 1.1s cubic-bezier(.2,.8,.2,1) .25s both;max-width:780px}
+@keyframes claque{0%{transform:scaleX(0) translateY(0)}55%{transform:scaleX(1) translateY(0)}68%{transform:scaleX(1) translateY(-3px)}80%{transform:scaleX(1) translateY(2px)}100%{transform:scaleX(1) translateY(0)}}
+.heros-bas{display:grid;grid-template-columns:7fr 5fr;gap:40px;align-items:end}
+.heros .sous{font-size:clamp(19px,1.45vw,22px);max-width:46ch;margin:0}
+.actions{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:flex-end}
+.bandeau{margin-top:clamp(32px,3.4vw,48px)}
+.bandeau img{width:100%;height:clamp(300px,46vw,640px);object-fit:cover}
+.bandeau figcaption{width:min(1260px,100% - 56px);margin:10px auto 0}
+
+.sec{padding:clamp(72px,9vw,128px) 0}
+.sec h2{font-size:clamp(34px,3.8vw,56px);letter-spacing:-.01em;max-width:20ch}
+.intro{max-width:60ch;color:var(--gris);font-size:20px}
+.titre-ligne{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.titre-ligne .intro{margin:0}
+
+/* Notre-Dame */
+.nd-grille{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,5vw,80px);align-items:start}
+.nd-an{font-family:var(--sans);font-weight:700;font-size:20px;color:var(--sanguine);margin-bottom:14px}
+.nd-texte p{font-size:20px}
+.nd-texte .cite{border-left:2px solid var(--sanguine);padding:4px 0 4px 22px;margin:32px 0 0;font-style:italic;font-size:19px;color:var(--gris)}
+.cite footer{font-style:normal;font-family:var(--sans);font-size:15px;margin-top:8px}
+.nd-trio{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
+.nd-trio img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* fil du bois */
+.bois{background:var(--enduit)}
+.poutre{position:relative;display:grid;grid-template-columns:repeat(5,1fr);border-top:3px solid var(--encre);border-bottom:1px solid var(--taupe)}
+.poutre::after{content:"";position:absolute;left:0;right:0;top:46px;height:1.5px;background:var(--sanguine);opacity:.85}
+.poutre li{list-style:none;padding:20px 22px 30px 0}
+.poutre li+li{padding-left:22px;border-left:1px solid var(--filet)}
+.marque{display:block;font-family:var(--sans);font-weight:700;font-size:28px;letter-spacing:.06em;color:var(--sanguine);line-height:1;height:44px;position:relative;z-index:1}
+.poutre h3{font-size:24px;margin:18px 0 10px}
+.poutre p{font-size:17px;color:var(--gris);margin:0}
+.poutre{margin:0;padding:0}
+.bois-photos{display:grid;grid-template-columns:4fr 3fr 3fr;gap:20px;margin-top:48px}
+.bois-photos img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.pourquoi{display:grid;grid-template-columns:4fr 8fr;gap:clamp(24px,4vw,64px);margin-top:clamp(56px,6vw,88px);padding-top:40px;border-top:1px solid var(--filet)}
+.pourquoi h3{font-size:30px}
+.pourquoi ul{margin:0;padding:0;list-style:none;columns:2;column-gap:40px}
+.pourquoi li{break-inside:avoid;padding:0 0 16px 22px;position:relative;font-size:18px}
+.pourquoi li::before{content:"";position:absolute;left:0;top:.7em;width:12px;height:2px;background:var(--sanguine)}
+
+/* réalisations */
+.projets{border-top:2px solid var(--encre)}
+.projet{border-bottom:1px solid var(--filet)}
+.projet summary{list-style:none;display:grid;grid-template-columns:90px 230px 1fr 40px;gap:20px;align-items:baseline;padding:22px 0;cursor:pointer}
+.projet summary::-webkit-details-marker{display:none}
+.projet .an{font-family:var(--sans);font-weight:700;font-size:20px;color:var(--chene)}
+.projet .lieu{font-family:var(--sans);font-size:17px;color:var(--gris)}
+.projet .quoi{font-size:23px;line-height:1.25}
+.projet .plus{justify-self:end;width:28px;height:28px;position:relative}
+.projet .plus::before,.projet .plus::after{content:"";position:absolute;left:4px;right:4px;top:13px;height:2px;background:var(--encre);transition:transform .25s}
+.projet .plus::after{transform:rotate(90deg)}
+.projet[open] .plus::after{transform:rotate(0)}
+.projet summary:hover .quoi{color:var(--sanguine)}
+.projet-corps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:4px 0 32px 110px}
+.projet-corps.deux{grid-template-columns:repeat(2,1fr)}
+.projet-corps img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.projet-note{margin:-12px 0 0;padding:0 0 32px 110px;color:var(--gris);font-size:18px;max-width:calc(64ch + 110px)}
+
+/* atelier */
+.atelier-grille{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,80px);align-items:start}
+.faits{margin:0;display:grid;grid-template-columns:auto 1fr;gap:0 20px;font-size:18px}
+.faits dt{font-family:var(--sans);font-weight:700;color:var(--chene);padding:14px 0;border-top:1px solid var(--filet);font-size:17px}
+.faits dd{margin:0;padding:14px 0;border-top:1px solid var(--filet)}
+.atelier-photos{display:grid;gap:24px}
+
+/* projet */
+.devis{background:var(--encre);color:#F3F0EA}
+.devis .intro{color:#CFC8BC}
+.devis-grille{display:grid;grid-template-columns:7fr 4fr;gap:clamp(32px,5vw,88px);align-items:start}
+form{display:grid;gap:22px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,label{font-family:var(--sans);font-weight:700;font-size:17px;display:block;margin-bottom:8px;padding:0}
+.puces{display:flex;flex-wrap:wrap;gap:8px}
+.puces label{margin:0;font-weight:500;cursor:pointer}
+.puces input{position:absolute;opacity:0;width:1px;height:1px}
+.puces span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid #6B635A;border-radius:3px}
+.puces input:checked+span{background:#F3F0EA;color:var(--encre);border-color:#F3F0EA}
+.puces input:focus-visible+span{outline:3px solid var(--chene-c);outline-offset:2px}
+.deux{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+input[type=text],input[type=email],input[type=tel],textarea{width:100%;font:inherit;font-size:18px;padding:12px 14px;border:1px solid #6B635A;border-radius:3px;background:#36312B;color:#F3F0EA}
+textarea{min-height:140px;resize:vertical}
+input:focus,textarea:focus{outline:3px solid var(--chene-c);outline-offset:1px}
+.aide{font-family:var(--sans);font-size:15px;color:#BDB5A8;display:block;margin-top:6px}
+.champ .err{display:none;color:#F0A58F;font-family:var(--sans);font-size:15px;margin-top:6px}
+.champ.ko input{border-color:#F0A58F}
+.champ.ko .err{display:block}
+.devis .bouton{background:#F3F0EA;color:var(--encre)}
+.devis .bouton:hover{background:var(--chene-c)}
+.merci{display:none;border-left:3px solid var(--chene-c);padding:22px 26px;background:#36312B;font-size:19px}
+.merci strong{display:block;font-weight:500;font-size:28px;margin-bottom:6px}
+.devis aside h3{font-size:26px;margin-bottom:14px}
+.devis aside ul{padding-left:20px;margin:0 0 32px;color:#CFC8BC;font-size:17px}
+.devis aside li{margin-bottom:8px}
+.coord a{font-family:var(--sans);font-weight:700;font-size:22px;text-decoration:none}
+.coord p{margin-bottom:12px}
+
+.pied{background:#211E1A;color:#BDB5A8;padding:56px 0 44px;font-size:16px}
+.pied-grille{display:grid;grid-template-columns:auto 1fr 1fr;gap:48px;align-items:start}
+.pied img{width:120px;height:80px}
+.pied h3{font-family:var(--sans);font-weight:700;font-size:17px;color:#F3F0EA;margin-bottom:10px}
+.pied a{text-decoration:none}
+.pied a:hover{text-decoration:underline}
+.mention{border-top:1px solid #3A352F;margin-top:36px;padding-top:22px;font-size:15px;color:#9C9486}
+.mention p{margin:0 0 6px}
+.barre-mobile{display:none}
+
+@media (max-width:1180px){.entete .tel{display:none}.nav{gap:20px}}
+@media (max-width:980px){
+  .nav,.entete .bouton.ent{display:none}
+  .burger{display:block}
+  .nav.ouvert{display:flex;flex-direction:column;gap:0;position:absolute;top:76px;left:0;right:0;background:var(--page);padding:8px 28px 24px;border-bottom:1px solid var(--filet)}
+  .nav.ouvert a{padding:14px 0;font-size:20px;border-bottom:1px solid var(--filet)}
+  .heros-bas,.titre-ligne,.nd-grille,.atelier-grille,.devis-grille,.pourquoi{grid-template-columns:1fr}
+  .actions{justify-content:flex-start}
+  .poutre{grid-template-columns:1fr;border-bottom:0}
+  .poutre::after{display:none}
+  .poutre li,.poutre li+li{padding:22px 0 22px 64px;border-left:0;border-bottom:1px solid var(--filet);position:relative}
+  .marque{position:absolute;left:0;top:24px;font-size:24px;height:auto}
+  .poutre h3{margin-top:0}
+  .projet summary{grid-template-columns:64px 1fr 32px;gap:4px 16px}
+  .projet .lieu{grid-column:2;grid-row:2}
+  .projet .quoi{grid-column:2;grid-row:1}
+  .projet .plus{grid-column:3;grid-row:1}
+  .projet-corps,.projet-note{padding-left:0}
+  .pied-grille{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:18px}
+  .bord{width:calc(100% - 40px)}
+  .entete .bord{height:66px}
+  .logo img{width:72px;height:48px}
+  .nav.ouvert{top:66px;padding-inline:20px}
+  .heros h1{font-size:40px}
+  .bandeau img{height:280px}
+  .bandeau figcaption{width:calc(100% - 40px)}
+  .deux{grid-template-columns:1fr}
+  .nd-trio,.bois-photos,.projet-corps,.projet-corps.deux{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-20px;padding-right:20px;scrollbar-width:none}
+  .nd-trio>*,.bois-photos>*,.projet-corps>figure{scroll-snap-align:start}
+  .bois-photos{margin-top:36px}
+  .pourquoi ul{columns:1}
+  .faits{grid-template-columns:1fr}
+  .faits dt{padding-bottom:0}
+  .faits dd{border-top:0;padding-top:2px}
+  .pied-grille{grid-template-columns:1fr}
+  .pied{padding-bottom:110px}
+  .barre-mobile{display:grid;grid-template-columns:1fr 1.5fr;position:fixed;left:0;right:0;bottom:0;z-index:40;border-top:1px solid var(--filet)}
+  .barre-mobile a{display:flex;align-items:center;justify-content:center;min-height:58px;text-decoration:none;font-family:var(--sans);font-weight:700;font-size:18px}
+  .barre-mobile a:first-child{background:var(--page);color:var(--encre)}
+  .barre-mobile a:last-child{background:var(--encre);color:#fff}
+}
+</style>
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="bord">
+    <a class="logo" href="#haut"><img src="img/Logo-Ateliers-Desmonts-03.svg" width="84" height="56" alt="Ateliers Desmonts, accueil"></a>
+    <nav class="nav" id="menu" aria-label="Menu principal">
+      <a href="#notre-dame">Notre-Dame</a>
+      <a href="#savoir-faire">Savoir-faire</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#atelier">L'atelier</a>
+      <a href="#projet">Contact</a>
+    </nav>
+    <a class="tel" href="tel:+33626274412">06 26 27 44 12</a>
+    <a class="bouton ent" href="#projet">Parler de votre projet</a>
+    <button class="burger" data-menu aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="heros" id="haut" aria-labelledby="titre">
+  <div class="bord">
+    <h1 id="titre">Des charpentes taillées à la <span class="nw">hache <img src="img/hache.webp" width="1280" height="853" alt="">,</span> dans du bois vert abattu dans <span class="nw">l'année <img src="img/pan.webp" width="1400" height="1050" alt="">.</span></h1>
+    <div class="cordeau" aria-hidden="true"></div>
+    <div class="heros-bas">
+      <p class="sous">Les Ateliers Desmonts restaurent charpentes, pans de bois et menuiseries de monuments historiques en Normandie depuis 2007. En 2023, ils ont restitué la charpente de la nef de Notre-Dame de Paris.</p>
+      <div class="actions">
+        <a class="bouton" href="#projet">Parler de votre projet</a>
+        <a class="lien" href="#realisations">Voir les réalisations</a>
+      </div>
+    </div>
+  </div>
+  <figure class="bandeau">
+    <img src="img/hache.webp" width="1280" height="853" alt="Deux charpentiers équarrissent une grume à la grande cognée, debout sur la pièce, dans l'atelier">
+    <figcaption>Premier débit à la grande cognée, debout sur la grume.</figcaption>
+  </figure>
+</section>
+
+<section class="sec" id="notre-dame" aria-labelledby="t-nd" style="padding-top:clamp(56px,6vw,88px)">
+  <div class="bord">
+    <div class="nd-grille">
+      <div class="nd-texte">
+        <p class="nd-an">Paris, 2023</p>
+        <h2 id="t-nd">La charpente médiévale de la nef de Notre-Dame, restituée à l'identique</h2>
+        <p style="margin-top:28px">Pour la reconstruire en une seule année, l'équipe a été renforcée par des charpentières et des charpentiers venus de nombreux pays, tous passionnés par le travail manuel du bois.</p>
+        <p>L'objectif&nbsp;: restituer le plus exactement possible la charpente du XIII<sup>e</sup>&nbsp;siècle, qui avait traversé huit siècles et aurait sans doute encore duré sans l'incendie. En décrypter la conception, innovante à l'époque, nous a beaucoup appris.</p>
+        <blockquote class="cite">
+          <p>«&nbsp;Je laisse une partie de mon cœur dans les ateliers Desmonts… excellence, beauté, passion du métier, savoir-faire ancestral transmis.&nbsp;»</p>
+          <footer>Laurence Bost, artiste peintre, qui a suivi les artisans de la restitution de Notre-Dame</footer>
+        </blockquote>
+      </div>
+      <figure>
+        <img src="img/nd-vue.webp" width="960" height="1280" alt="Vue aérienne de Notre-Dame de Paris en chantier, la nef sous échafaudages" loading="lazy">
+        <figcaption>Notre-Dame de Paris pendant le chantier de restauration.</figcaption>
+      </figure>
+    </div>
+    <div class="nd-trio">
+      <figure><img src="img/nd-fermes.webp" width="960" height="1280" alt="Rangée de fermes de charpente en chêne, vues dans l'axe" loading="lazy"><figcaption>Les fermes de la charpente de la nef.</figcaption></figure>
+      <figure><img src="img/nd-levage.webp" width="1100" height="733" alt="Charpentiers sur un échafaudage, montage d'une ferme sous abri" loading="lazy"><figcaption>Montage sous abri.</figcaption></figure>
+      <figure><img src="img/nd-maillet.webp" width="1100" height="733" alt="Un charpentier taille un assemblage au maillet dans l'atelier" loading="lazy"><figcaption>Taille d'un assemblage, à l'atelier.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec bois" id="savoir-faire" aria-labelledby="t-bois">
+  <div class="bord">
+    <div class="titre-ligne">
+      <h2 id="t-bois">Le fil du bois</h2>
+      <p class="intro">Comme avant la Révolution industrielle, nous travaillons le bois quand il est encore vert, fraîchement abattu&nbsp;: tendre, il se laisse entailler par les outils manuels. Cinq gestes, de l'arbre à l'assemblage.</p>
+    </div>
+    <ol class="poutre">
+      <li><span class="marque" aria-hidden="true">I</span><h3>Choisir l'arbre</h3><p>Sur pied, en forêt&nbsp;: hauteur, diamètre et courbure décident de sa place dans la charpente.</p></li>
+      <li><span class="marque" aria-hidden="true">II</span><h3>Abattre dans l'année</h3><p>Le bois reste assez frais pour être taillé à la main.</p></li>
+      <li><span class="marque" aria-hidden="true">III</span><h3>Équarrir à la cognée</h3><p>Debout sur la grume, la grande cognée retire un maximum de matière en suivant le fil du bois.</p></li>
+      <li><span class="marque" aria-hidden="true">IIII</span><h3>Dresser à la doloire</h3><p>Hache à simple biseau et au manche désaxé, qui protège les mains&nbsp;: elle finit la face.</p></li>
+      <li><span class="marque" aria-hidden="true">V</span><h3>Tailler les assemblages</h3><p>Ciseau, hache, herminette, rabot et bisaigüe, et des machines-outils quand leur usage est pertinent.</p></li>
+    </ol>
+    <div class="bois-photos">
+      <figure><img src="img/foret.webp" width="436" height="1280" alt="Tableau : deux personnes observent les arbres en forêt" loading="lazy"><figcaption>La recherche de bois en forêt, peinte par Laurence Bost.</figcaption></figure>
+      <figure><img src="img/doloire.webp" width="900" height="1200" alt="Une hache posée sur une pièce de bois équarrie" loading="lazy"><figcaption>La finition de la face, à la hache.</figcaption></figure>
+      <figure><img src="img/ciseau.webp" width="900" height="600" alt="Mains tenant un ciseau à bois dans une mortaise" loading="lazy"><figcaption>Un assemblage taillé au ciseau.</figcaption></figure>
+    </div>
+    <div class="pourquoi">
+      <h3>Pourquoi équarrir à la hache</h3>
+      <ul>
+        <li>On valorise des arbres qu'une scierie ne prendrait pas, autrement destinés au chauffage.</li>
+        <li>La pièce est plus résistante, parce que son fil n'est pas tranché.</li>
+        <li>En restauration, le bois neuf s'harmonise avec l'existant.</li>
+        <li>Peu de machines, donc peu d'énergie.</li>
+        <li>Moins de perte&nbsp;: chaque section est optimisée dans la grume.</li>
+        <li>Les copeaux de la cognée finissent en bûches, dans nos cheminées.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="realisations" aria-labelledby="t-real">
+  <div class="bord">
+    <div class="titre-ligne">
+      <h2 id="t-real">Réalisations</h2>
+      <p class="intro">Manoirs, chapelles, granges et pressoirs, surtout en Normandie, souvent avec les architectes et les archéologues. Ouvrez un projet pour voir le chantier.</p>
+    </div>
+    <div class="projets">
+      <details class="projet" open>
+        <summary><span class="an">2024</span><span class="lieu">Terres-de-Caux (76)</span><span class="quoi">Manoir de Vertot&nbsp;: restauration de l'oratoire en pan de bois</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="projet-corps">
+          <figure><img src="img/vertot.webp" width="867" height="1156" alt="L'oratoire du manoir de Vertot, en pan de bois, restauré" loading="lazy"><figcaption>L'oratoire restauré.</figcaption></figure>
+          <figure><img src="img/pan.webp" width="1400" height="1050" alt="Le pan de bois de l'oratoire monté à blanc dans l'atelier" loading="lazy"><figcaption>Le pan de bois, monté à l'atelier.</figcaption></figure>
+          <figure><img src="img/sculpture.webp" width="900" height="1200" alt="Détail d'un décor sculpté dans le chêne" loading="lazy"><figcaption>Un décor sculpté.</figcaption></figure>
+        </div>
+      </details>
+      <details class="projet">
+        <summary><span class="an">2023</span><span class="lieu">Paris (75)</span><span class="quoi">Notre-Dame de Paris&nbsp;: restitution à l'identique de la charpente médiévale de la nef</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="projet-corps deux">
+          <figure><img src="img/nd-fermes.webp" width="960" height="1280" alt="Fermes de la charpente de la nef de Notre-Dame" loading="lazy"></figure>
+          <figure><img src="img/nd-levage.webp" width="1100" height="733" alt="Montage d'une ferme de la nef" loading="lazy"></figure>
+        </div>
+        <p class="projet-note">Une charpente du XIII<sup>e</sup>&nbsp;siècle reconstruite en une seule année. <a class="lien" href="#notre-dame">Le chantier en détail</a></p>
+      </details>
+      <details class="projet">
+        <summary><span class="an">2021</span><span class="lieu">Mesnil-sous-Jumièges (27)</span><span class="quoi">Grange dîmière&nbsp;: démontage de l'ensemble et restitution à partir de l'existant</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="projet-corps deux">
+          <figure><img src="img/grange.webp" width="1280" height="960" alt="La charpente de la grange dîmière remontée, en plein air" loading="lazy"></figure>
+          <figure><img src="img/grange2.webp" width="1100" height="825" alt="La structure de la grange dîmière en cours de restitution" loading="lazy"></figure>
+        </div>
+      </details>
+      <details class="projet">
+        <summary><span class="an">2020</span><span class="lieu">Saint-Martin-de-Boscherville (76)</span><span class="quoi">Manoir de l'Aumônerie&nbsp;: restitution de la charpente d'un pressoir du XIII<sup>e</sup>&nbsp;siècle, détruite par le feu</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="projet-corps deux">
+          <figure><img src="img/pressoir.webp" width="1100" height="825" alt="La nouvelle charpente posée sur les murs de pierre du pressoir" loading="lazy"></figure>
+          <figure><img src="img/pressoir2.webp" width="1100" height="733" alt="Intérieur du pressoir sous sa charpente restituée, éclairé" loading="lazy"></figure>
+        </div>
+      </details>
+      <details class="projet">
+        <summary><span class="an">2019</span><span class="lieu">Sahurs (76)</span><span class="quoi">Château de Soquence, chapelle Saint-Pierre&nbsp;: réfection de la charpente en chevrons-formant-fermes</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="projet-corps deux">
+          <figure><img src="img/chapelle.webp" width="960" height="1280" alt="Intérieur de la chapelle Saint-Pierre sous sa charpente lambrissée" loading="lazy"></figure>
+          <figure><img src="img/chapelle2.webp" width="960" height="1280" alt="Voûte lambrissée de la chapelle, vue de dessous" loading="lazy"></figure>
+        </div>
+      </details>
+      <details class="projet">
+        <summary><span class="an">2018</span><span class="lieu">Mesnil-sous-Jumièges (27)</span><span class="quoi">Manoir Agnès Sorel&nbsp;: restauration de la charpente, de la voûte, du plancher et de l'escalier</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="projet-corps deux">
+          <figure><img src="img/sorel.webp" width="960" height="1280" alt="Escalier en bois restauré du manoir Agnès Sorel" loading="lazy"></figure>
+          <figure><img src="img/sorel2.webp" width="1100" height="825" alt="Charpente du manoir Agnès Sorel" loading="lazy"></figure>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="atelier" aria-labelledby="t-atelier" style="padding-top:0">
+  <div class="bord">
+    <div class="atelier-grille">
+      <div>
+        <h2 id="t-atelier">Un atelier de famille, ouvert sur le monde du compagnonnage</h2>
+        <p class="intro" style="margin:24px 0 32px">Sensibilisés à la taille manuelle du bois vert par Charpentiers sans frontières, Rémy et Loïc Desmonts ont adapté ces techniques et les ont transmises à leurs collaborateurs.</p>
+        <dl class="faits">
+          <dt>Depuis 2007</dt><dd>En Normandie, région riche de petit patrimoine en pans de bois et de monuments classés ou inscrits.</dd>
+          <dt>2023</dt><dd>Rémy transmet l'entreprise à son fils Loïc. La même année, Rémy Desmonts et Lou Karoui reçoivent le titre de Maître d'art et élève, des mains de la ministre de la Culture Rima Abdul Malak.</dd>
+          <dt>L'équipe</dt><dd>Dix salariés, et des matériaux locaux.</dd>
+          <dt>L'atelier</dt><dd>1&nbsp;000&nbsp;m² de fabrication à Nassandres-sur-Risle, dans l'Eure.</dd>
+          <dt>Engagements</dt><dd>Fondation du patrimoine, Maisons paysannes de France, Monuments et sites de l'Eure, réseau Charpentiers sans frontières.</dd>
+        </dl>
+      </div>
+      <div class="atelier-photos">
+        <figure><img src="img/equipe.webp" width="1280" height="853" alt="L'équipe des Ateliers Desmonts allongée sur une charpente en cours d'assemblage, vue d'en haut" loading="lazy"><figcaption>L'équipe, sur une charpente en cours d'assemblage.</figcaption></figure>
+        <figure><img src="img/gaillard.webp" width="1280" height="1067" alt="Vue aérienne du Château-Gaillard au-dessus de la Seine" loading="lazy"><figcaption>Château-Gaillard&nbsp;: un chantier livré par héliportage.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec devis" id="projet" aria-labelledby="t-projet">
+  <div class="bord">
+    <div class="titre-ligne">
+      <h2 id="t-projet">Parlez-nous de votre bâtiment</h2>
+      <p class="intro">Propriétaire, commune, architecte du patrimoine&nbsp;: décrivez la charpente ou le pan de bois en quelques lignes, Loïc Desmonts vous répond.</p>
+    </div>
+    <div class="devis-grille">
+      <div>
+        <form id="form" novalidate>
+          <fieldset>
+            <legend>Le projet</legend>
+            <div class="puces">
+              <label><input type="radio" name="projet" value="Restauration de charpente" checked><span>Restauration de charpente</span></label>
+              <label><input type="radio" name="projet" value="Pan de bois"><span>Pan de bois</span></label>
+              <label><input type="radio" name="projet" value="Charpente neuve à l'ancienne"><span>Charpente neuve à l'ancienne</span></label>
+              <label><input type="radio" name="projet" value="Menuiserie et décors"><span>Menuiserie et décors</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Le bâtiment</legend>
+            <div class="puces">
+              <label><input type="radio" name="statut" value="Monument historique" checked><span>Monument historique</span></label>
+              <label><input type="radio" name="statut" value="Bâti ancien non protégé"><span>Bâti ancien non protégé</span></label>
+              <label><input type="radio" name="statut" value="Je ne sais pas"><span>Je ne sais pas</span></label>
+            </div>
+          </fieldset>
+          <div class="deux">
+            <div class="champ"><label for="lieu">Commune du bâtiment</label><input type="text" id="lieu" name="lieu" autocomplete="off"></div>
+            <div class="champ"><label for="archi">Architecte, s'il y en a un</label><input type="text" id="archi" name="archi" autocomplete="off"><span class="aide">Facultatif.</span></div>
+          </div>
+          <div class="deux">
+            <div class="champ" id="c-nom"><label for="nom">Nom</label><input type="text" id="nom" name="nom" autocomplete="name" required><span class="err">Indiquez votre nom.</span></div>
+            <div class="champ"><label for="tel">Téléphone</label><input type="tel" id="tel" name="tel" autocomplete="tel"></div>
+          </div>
+          <div class="champ" id="c-mail"><label for="mail">E-mail</label><input type="email" id="mail" name="mail" autocomplete="email" required><span class="err">Indiquez une adresse e-mail valide.</span></div>
+          <div class="champ"><label for="msg">Votre message</label><textarea id="msg" name="msg"></textarea></div>
+          <div><button class="bouton" type="submit">Envoyer à l'atelier</button></div>
+        </form>
+        <div class="merci" id="merci" data-ok role="status" tabindex="-1"></div>
+      </div>
+      <aside>
+        <h3>Ce qui aide pour un premier échange</h3>
+        <ul>
+          <li>la commune et le type de bâtiment&nbsp;;</li>
+          <li>ce qui est à reprendre&nbsp;: charpente, pan de bois, plancher, escalier, menuiseries&nbsp;;</li>
+          <li>si le bâtiment est protégé, et l'architecte qui suit le projet&nbsp;;</li>
+          <li>l'échéance que vous visez.</li>
+        </ul>
+        <div class="coord">
+          <p><a href="tel:+33626274412">06 26 27 44 12</a></p>
+          <p><a href="mailto:loicdesmonts@ateliersdesmonts.fr">loicdesmonts@ateliersdesmonts.fr</a></p>
+          <p>Ateliers Desmonts<br>24 voie de l'Artisanat<br>27170 Nassandres-sur-Risle</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="bord">
+    <div class="pied-grille">
+      <img src="img/Logo-Ateliers-Desmonts-05.svg" width="120" height="80" alt="Ateliers Desmonts">
+      <div>
+        <h3>Ateliers Desmonts</h3>
+        <p>24 voie de l'Artisanat<br>27170 Nassandres-sur-Risle<br><a href="tel:+33626274412">06 26 27 44 12</a><br><a href="mailto:loicdesmonts@ateliersdesmonts.fr">loicdesmonts@ateliersdesmonts.fr</a></p>
+      </div>
+      <div>
+        <h3>Sur cette page</h3>
+        <p><a href="#notre-dame">Notre-Dame de Paris</a><br><a href="#savoir-faire">Le fil du bois</a><br><a href="#realisations">Réalisations</a><br><a href="#atelier">L'atelier</a></p>
+      </div>
+    </div>
+    <div class="mention">
+      <p>Concept de site sur mesure pour les Ateliers Desmonts, par Sebbe.</p>
+      <p>Photos, textes et chiffres repris du site actuel ateliersdesmonts.fr.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="barre-mobile">
+  <a href="tel:+33626274412">Appeler</a>
+  <a href="#projet">Parler de votre projet</a>
+</div>
+
+<script>
+(function(){
+  var b=document.querySelector('.burger'),m=document.getElementById('menu');
+  function ferme(){m.classList.remove('ouvert');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Ouvrir le menu');}
+  b.addEventListener('click',function(){var o=m.classList.toggle('ouvert');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');});
+  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',ferme);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')ferme();});
+
+  var f=document.getElementById('form'),ok=document.getElementById('merci');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=f.nom.value.trim(),ml=f.mail.value.trim(),bon=true;
+    document.getElementById('c-nom').classList.toggle('ko',!n);if(!n)bon=false;
+    var vm=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ml);document.getElementById('c-mail').classList.toggle('ko',!vm);if(!vm)bon=false;
+    if(!bon){(n?f.mail:f.nom).focus();return;}
+    var c=f.querySelector('input[name=projet]:checked'),p=c?c.value:'Projet',s=function(x){return x.replace(/[<>&"]/g,'');};
+    ok.innerHTML='<strong>Merci, '+s(n)+'.</strong>Sur le vrai site, votre demande («&nbsp;'+s(p)+'&nbsp;») arriverait directement chez Loïc Desmonts. Dans cette maquette, rien n\'est envoyé.';
+    f.style.display='none';ok.style.display='block';ok.focus();
+  });
+})();
+</script>
+</body>
+</html>
