@@ -70,7 +70,7 @@ h3{font-size:clamp(21px,1.8vw,26px)}
 /* héros */
 .heros{padding:clamp(40px,6vw,88px) 0 0;background:var(--blanc)}
 .heros .bord{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:center}
-.heros h1{font-size:clamp(38px,4.4vw,64px);max-width:15ch}
+.heros h1{font-size:clamp(36px,4.2vw,62px);max-width:15ch;text-wrap:balance}
 .heros .chapo{color:var(--encre);opacity:.86}
 .heros .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
 .label{display:flex;align-items:center;gap:14px;margin-top:40px;padding-top:22px;border-top:1px solid var(--filet);font-size:15px;color:var(--gris);max-width:520px}
@@ -294,6 +294,11 @@ legend{font-weight:600;margin-bottom:12px}
   .js .mur div{opacity:1;transform:translateX(var(--x))}
   .js .mur.pose div{animation:none}
 }
+/* herzien 12 dec */
+.heros .actions{align-items:center;gap:14px 24px}
+.heros .bel{font-size:16px}
+.citation{border-left:0!important;padding:22px 24px!important;background:var(--chaux)}
+#merci{border-left:0!important}
 </style>
 </head>
 <body>
@@ -331,13 +336,12 @@ legend{font-weight:600;margin-bottom:12px}
 <section class="heros" aria-labelledby="t-heros">
   <div class="bord">
     <div>
-      <h1 id="t-heros">Le bâti ancien autour de Rennes, restauré en terre, pierre et chaux.</h1>
+      <h1 id="t-heros">Nous restaurons le bâti ancien autour de&nbsp;Rennes</h1>
       <p class="chapo">Depuis 1990, nous restaurons maisons à pans de bois, longères en bauge, manoirs et immeubles anciens avec les matériaux de leur construction d'origine : granit, schiste, grès, pierre calcaire, et la terre du bassin rennais, que nous préparons nous-mêmes à Pacé.</p>
       <div class="actions">
         <a class="btn btn-vert" href="#contact">Demander un devis</a>
-        <a class="btn btn-ligne" href="#zone">Intervenez-vous chez moi ?</a>
+        <span class="bel">ou appelez le <a class="lien" href="tel:+33299855933">02&nbsp;99&nbsp;85&nbsp;59&nbsp;33</a></span>
       </div>
-      <p class="label"><i>EPV</i><span>Labellisée Entreprise du Patrimoine Vivant depuis 2007 pour son savoir-faire de la terre du bassin rennais. Label reconduit.</span></p>
     </div>
     <figure>
       <div class="mur" id="mur" role="img" aria-label="Chantier de réhabilitation d'une ancienne chapelle en bauge à Betton, sous échafaudage"><div></div><div></div><div></div><div></div></div>
@@ -354,7 +358,7 @@ legend{font-weight:600;margin-bottom:12px}
 
 <section class="sec terrains" aria-labelledby="t-terrains">
   <div class="bord">
-    <h2 id="t-terrains">En ville comme à la campagne, le même soin.</h2>
+    <h2 id="t-terrains">Nous restaurons des maisons de ville comme des longères à la campagne</h2>
     <p class="chapo">Nous intervenons dans un rayon de 50 km autour de Rennes, sur des bâtiments remarquables, individuels ou collectifs. Les savoir-faire artisanaux et la connaissance des matériaux locaux s'appliquent aussi aux constructions neuves.</p>
     <div class="terrains-grille">
       <article class="terrain">
@@ -383,7 +387,7 @@ legend{font-weight:600;margin-bottom:12px}
 
 <section class="sec" id="savoir-faire" aria-labelledby="t-sf">
   <div class="bord">
-    <h2 id="t-sf">Six savoir-faire, des matériaux de la région.</h2>
+    <h2 id="t-sf">Nous travaillons avec les matériaux qui ont bâti votre maison</h2>
     <p class="chapo">Terre, granit, schiste, grès, pierre calcaire : nous travaillons avec les matériaux qui ont servi à bâtir l'édifice, et les techniques qui vont avec.</p>
     <ul class="echantillons">
       <li><div class="ech" style="background-image:url(img/chapelle-betton.webp);background-size:420%;background-position:38% 46%" role="img" aria-label="Détail d'un mur en bauge"></div><h3>Maçonnerie de terre</h3><p>Bauge et terre crue, en restauration comme en neuf.</p></li>
@@ -398,7 +402,7 @@ legend{font-weight:600;margin-bottom:12px}
 
 <section class="sec terre" id="terre" aria-labelledby="t-terre">
   <div class="bord">
-    <h2 id="t-terre">Notre terre, du sol au chantier.</h2>
+    <h2 id="t-terre">Nous préparons notre propre terre à l'atelier de Pacé</h2>
     <p class="chapo">L'argile contenue dans la terre sert de liant. Encore faut-il choisir la bonne terre et la préparer : l'équipe s'en charge dans notre atelier de Pacé.</p>
     <ol class="chemin">
       <li><img src="img/profil-sol.webp" alt="Profil d'un sol argileux ocre, en coupe" width="720" height="576" loading="lazy"><h3>Choisir la terre</h3><p>Nous sélectionnons des terres argileuses du bassin rennais.</p></li>
@@ -416,7 +420,7 @@ legend{font-weight:600;margin-bottom:12px}
 
 <section class="sec zone" id="zone" aria-labelledby="t-zone">
   <div class="bord">
-    <h2 id="t-zone">Cinquante kilomètres autour de Rennes.</h2>
+    <h2 id="t-zone">Nous intervenons jusqu'à 50 kilomètres autour de Rennes</h2>
     <p class="chapo">C'est notre rayon d'action, en ville comme à la campagne. Tapez votre commune pour savoir où vous vous situez, ou ouvrez nos chantiers sur la carte.</p>
     <div class="zone-grille">
       <div class="carte">
@@ -453,7 +457,7 @@ legend{font-weight:600;margin-bottom:12px}
 <section class="sec demain" id="demain" aria-labelledby="t-demain">
   <div class="bord">
     <div>
-      <h2 id="t-demain">Le bâti de demain, avec les mêmes matériaux.</h2>
+      <h2 id="t-demain">Nous construisons aussi des maisons neuves en éco-matériaux</h2>
       <p class="chapo">De la transformation de la matière à sa mise en œuvre, nous accompagnons aussi la conception de maisons passives en éco-matériaux. Les matériaux restent les mêmes, leur mise en œuvre est modernisée pour rendre les ouvrages plus performants.</p>
       <ul>
         <li>Diagnostic et accompagnement à la conception</li>
@@ -477,9 +481,9 @@ legend{font-weight:600;margin-bottom:12px}
       <figcaption>L'équipe, sur le camion de l'entreprise.</figcaption>
     </figure>
     <div>
-      <h2 id="t-atelier">Une entreprise du patrimoine vivant.</h2>
+      <h2 id="t-atelier">L'entreprise est labellisée Entreprise du Patrimoine Vivant</h2>
       <p class="chapo">Créée en 1990 pour participer à la conservation du patrimoine breton, l'entreprise est installée à Pacé, au parc d'activités de La Teillais.</p>
-      <p class="citation">« Un patrimoine économique composé en particulier d'un savoir-faire rare, renommé ou ancestral, reposant sur la maîtrise de techniques traditionnelles ou de haute technicité et circonscrit à un territoire. »<small>Ce que promeut le label Entreprise du Patrimoine Vivant, attribué en 2007 et reconduit depuis.</small></p>
+      <p class="citation">« Un patrimoine économique composé en particulier d'un savoir-faire rare, renommé ou ancestral, reposant sur la maîtrise de techniques traditionnelles ou de haute technicité et circonscrit à un territoire. »<small>Ce que promeut le label Entreprise du Patrimoine Vivant, attribué en 2007 pour le savoir-faire de la terre du bassin rennais et reconduit depuis.</small></p>
       <ul class="actus">
         <li><b>Visite du préfet à l'atelier de Pacé</b><span>Reportage Ouest France.</span></li>
         <li><b>Visite des chantiers du 11, place des Lices et du 14, rue d'Antrain</b><span>Réhabilitation et logements abordables, à Rennes.</span></li>
@@ -494,7 +498,7 @@ legend{font-weight:600;margin-bottom:12px}
 <section class="sec contact" id="contact" aria-labelledby="t-contact">
   <div class="bord">
     <div>
-      <h2 id="t-contact">Parlons de votre bâtiment.</h2>
+      <h2 id="t-contact">Demandez un devis pour votre bâtiment</h2>
       <p class="chapo">Décrivez-nous le bâtiment et les travaux envisagés. Nous vous rappelons pour en discuter et, si besoin, passer voir sur place.</p>
       <form id="form" novalidate>
         <fieldset>
