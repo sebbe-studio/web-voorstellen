@@ -226,6 +226,23 @@ form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
 .actions{align-items:center}
 .bel{font-size:16px}
 .bel a{color:inherit;font-weight:600;text-underline-offset:4px}
+
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:3px}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:3px}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
 </style>
 </head>
 <body>
@@ -288,7 +305,7 @@ form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
   <article class="dom d1">
    <div class="txt">
     <h3>Flaconnage et cosmétique</h3>
-    <p>Notre activité principale répond à une clientèle de luxe exigeante. La minutie des détails et la qualité des rendus vous transportent dans un monde de rêves.</p>
+    <p>Notre activité principale répond à une clientèle de luxe exigeante.</p>
     <a class="btn creux" href="#brief" data-objet="flacon">Un projet de flacon</a>
    </div>
    <figure class="f1"><img src="img/flacons-violet.webp" width="1400" height="1050" alt="Deux flacons violets ronds aux motifs gravés, éclairés par dessous" loading="lazy"><figcaption>Flacons teintés, motif en relief.</figcaption></figure>
@@ -407,7 +424,7 @@ form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
 <section class="atelier sec" id="atelier">
  <div class="wrap">
   <h2>Tout notre outillage se trouve dans le même atelier</h2>
-  <p class="intro">L'équipe Carrafont, forte de quarante ans d'expertise, vous conseille pour vos réalisations. Nos maquettistes, tous passionnés dans leur domaine, répondent à vos demandes d'usinage, de découpe, de modelage et de finition.</p>
+  <p class="intro">L'équipe Carrafont, forte de quarante ans d'expertise, vous conseille pour vos réalisations. Nos maquettistes répondent à vos demandes d'usinage, de découpe, de modelage et de finition.</p>
   <div class="at-g">
    <div class="at-photos">
     <figure class="haut"><img src="img/fraisage.webp" width="1000" height="1333" alt="Fraiseuse numérique en train d'usiner un motif dans un bloc de mousse" loading="lazy"><figcaption>Usinage numérique.</figcaption></figure>
@@ -424,7 +441,7 @@ form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
     <div><dt>Emballage</dt><dd>Emballages sur mesure pour la protection et la présentation de vos projets.</dd></div>
    </dl>
   </div>
-  <p class="verbes">Découper, fraiser, percer, graver, sculpter, vernir, peindre. <span>En quelques mots : transformer, réinventer, sublimer la matière.</span></p>
+  <p class="verbes">Découper, fraiser, percer, graver, sculpter, vernir, peindre.</p>
  </div>
 </section>
 
@@ -455,6 +472,21 @@ form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
  </div>
 </section>
 
+<!-- vragen -->
+<section class="vragen sec" id="vragen" aria-labelledby="vragen-kop">
+  <div class="wrap">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop">Ce que les marques nous demandent avant un brief</h2>
+      <div class="vragen-lijst">
+        <details><summary>Faites-vous aussi des petites séries ?</summary><p>Oui, de la pièce unique à la petite série.</p></details>
+        <details><summary>Pouvez-vous partir d&#x27;un croquis ?</summary><p>Oui. Joignez à votre brief vos plans, fichiers 3D, croquis ou photos.</p></details>
+        <details><summary>Peut-on voir les finitions avant de valider ?</summary><p>Oui. Chaque finition se valide sur prototype, et vous pouvez venir comparer les vernis et toucher les matières à l&#x27;atelier de Montreuil, sur rendez-vous.</p></details>
+        <details><summary>Le prototype arrive-t-il prêt à présenter ?</summary><p>Oui. Nous réalisons des emballages sur mesure, valises de présentation ou coffrets, pour que le prototype arrive prêt à être montré.</p></details>
+        <details><summary>Quels procédés avez-vous à l&#x27;atelier ?</summary><p>Usinage numérique 3 et 5 axes, découpe et gravure laser, thermoformage, sculpture manuelle ou numérique, cabine de peinture et impression UV, dans le même atelier.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="brief sec" id="brief">
  <div class="wrap">
   <h2>Envoyez votre brief</h2>
