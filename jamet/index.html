@@ -60,7 +60,7 @@ figure{margin:0}
 /* héros */
 .heros{padding:clamp(40px,5vw,72px) 0 clamp(56px,7vw,104px)}
 .heros .bord{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,88px);align-items:center}
-.heros h1{font-size:clamp(40px,4.9vw,74px);letter-spacing:-.012em;font-variation-settings:'opsz' 30}
+.heros h1{font-size:clamp(34px,3.7vw,58px);letter-spacing:-.012em;font-variation-settings:'opsz' 30}
 .heros .sous{font-size:clamp(18px,1.35vw,21px);max-width:44ch;margin:28px 0 34px;color:var(--gris)}
 .actions{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
 .vitrine{position:relative;background:var(--blanc);padding:clamp(20px,2.4vw,36px) clamp(20px,2.4vw,36px) 0}
@@ -185,7 +185,7 @@ input:focus,textarea:focus{outline:3px solid var(--porte-f);outline-offset:1px}
   .logo img{width:36px;height:44px}
   .logo span{font-size:17px}
   .nav.ouvert{top:64px;padding-inline:20px}
-  .heros h1{font-size:38px}
+  .heros h1{font-size:32px}
   .vitrine{padding:14px 14px 0}
   .vitrine img{max-height:56vh}
   .vitrine .cartel{position:static;width:auto;margin:0 -14px;border-left:0;border-right:0}
@@ -212,6 +212,9 @@ input:focus,textarea:focus{outline:3px solid var(--porte-f);outline-offset:1px}
   .barre-mobile a:first-child{background:var(--mur);color:var(--encre)}
   .barre-mobile a:last-child{background:var(--encre);color:#fff}
 }
+/* herzien 12 dec */
+.heros .bel{color:inherit;opacity:.85}
+.heros h1{text-wrap:balance}
 </style>
 </head>
 <body>
@@ -236,11 +239,11 @@ input:focus,textarea:focus{outline:3px solid var(--porte-f);outline-offset:1px}
 <section class="heros" id="haut" aria-labelledby="titre">
   <div class="bord">
     <div>
-      <h1 id="titre">Conservation-restauration de mobilier, du XVII<sup style="font-size:.45em">e</sup>&nbsp;siècle au design d'après-guerre.</h1>
-      <p class="sous">Depuis 1977, un atelier d'ébénistes restaurateurs dans le XVIII<sup>e</sup>&nbsp;arrondissement de Paris. Deux Meilleurs Ouvriers de France et deux Maîtres d'art ont travaillé à ses établis.</p>
+      <h1 id="titre">L'atelier Michel Jamet restaure des meubles anciens à&nbsp;Paris depuis&nbsp;1977</h1>
+      <p class="sous">Un atelier d'ébénistes restaurateurs dans le XVIII<sup>e</sup>&nbsp;arrondissement de Paris, pour des meubles du XVII<sup>e</sup>&nbsp;siècle jusqu'au design d'après-guerre. Deux Meilleurs Ouvriers de France et deux Maîtres d'art ont travaillé à ses établis.</p>
       <div class="actions">
         <a class="bouton" href="#contact">Confier un meuble à l'atelier</a>
-        <a class="lien" href="#collections">Voir les collections</a>
+        <span class="bel">ou appelez le <a class="lien" href="tel:+33146062788">01&nbsp;46&nbsp;06&nbsp;27&nbsp;88</a></span>
       </div>
     </div>
     <figure class="vitrine">
@@ -253,7 +256,7 @@ input:focus,textarea:focus{outline:3px solid var(--porte-f);outline-offset:1px}
 
 <section class="sec loupe-sec" id="loupe" aria-labelledby="t-loupe">
   <div class="bord">
-    <h2 id="t-loupe" style="margin-bottom:clamp(28px,3vw,44px)">Sous la loupe</h2>
+    <h2 id="t-loupe" style="margin-bottom:clamp(28px,3vw,44px)">Ce que l'atelier sait restaurer</h2>
     <div class="loupe-grille">
       <div>
         <div class="planche" id="planche" tabindex="0" role="img" aria-label="Marqueterie Boulle en cours de désoxydation, avec une loupe que l'on déplace au doigt, à la souris ou avec les flèches du clavier">
@@ -291,7 +294,7 @@ input:focus,textarea:focus{outline:3px solid var(--porte-f);outline-offset:1px}
       <figcaption>Photographie d'Edouard Elias.</figcaption>
     </figure>
     <div>
-      <h2 id="t-methode">Rien n'est décidé avant d'avoir compris le meuble</h2>
+      <h2 id="t-methode">Comment l'atelier choisit le bon traitement pour votre meuble</h2>
       <ol class="etapes">
         <li><div><h3>Constat d'état</h3><p>Un constat d'état et un diagnostic des altérations ciblent les axes de restauration possibles.</p></div></li>
         <li><div><h3>Propositions</h3><p>Les membres de l'équipe définissent plusieurs propositions d'intervention.</p></div></li>
@@ -305,7 +308,7 @@ input:focus,textarea:focus{outline:3px solid var(--porte-f);outline-offset:1px}
 
 <section class="sec" id="collections" aria-labelledby="t-coll">
   <div class="bord">
-    <h2 id="t-coll">Passés par l'atelier</h2>
+    <h2 id="t-coll">Des meubles et des objets que l'atelier a restaurés</h2>
     <p class="intro" style="margin-top:22px">Une sélection de meubles et d'objets restaurés, accrochés comme dans un musée&nbsp;: salle par salle, de Louis&nbsp;XIV à Carlo Mollino.</p>
 
     <div class="salle">
@@ -354,7 +357,7 @@ input:focus,textarea:focus{outline:3px solid var(--porte-f);outline-offset:1px}
 
 <section class="sec transmission" id="transmission" aria-labelledby="t-trans">
   <div class="bord">
-    <h2 id="t-trans">Un savoir-faire qui passe de main en main</h2>
+    <h2 id="t-trans">Trois générations d'ébénistes se sont transmis le métier à l'atelier</h2>
     <p class="intro" style="margin-top:22px">Trois générations d'ébénistes, reliées par le dispositif Maître d'art et élève du ministère de la Culture.</p>
     <ol class="lignee">
       <li><span class="an">1977</span><h3>L'atelier se spécialise</h3><p>Conservation-restauration de mobilier et d'objets d'art.</p></li>
