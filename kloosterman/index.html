@@ -190,6 +190,22 @@ form .knop{width:100%;margin-top:22px;padding:16px}
   html{scroll-behavior:auto}
   .kap svg path{animation:none;stroke-dashoffset:0}
 }
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:3px}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:3px}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
 </style>
 </head>
 <body>
@@ -356,6 +372,21 @@ form .knop{width:100%;margin-top:22px;padding:16px}
   </div>
 </section>
 
+<!-- vragen -->
+<section class="vragen" id="vragen" aria-labelledby="vragen-kop">
+  <div class="wrap">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop" class="sectiekop">Wat eigenaren ons vragen over hun rieten dak</h2>
+      <div class="vragen-lijst">
+        <details><summary>Wat kost een rieten dak?</summary><p>Dat hangt af van de moeilijkheidsgraad, de oppervlakte en de afwerking. Daarom maken we de prijsopgave persoonlijk, na een gesprek over uw wensen en het pand.</p></details>
+        <details><summary>Kan mijn pannendak een rieten dak worden?</summary><p>Ja. Een oudere woning die toe is aan renovatie kan van pannen naar riet. Een rieten dak isoleert veel beter dan een pannendak.</p></details>
+        <details><summary>Wanneer moet een rieten dak gerestaureerd worden?</summary><p>Wordt het bindmateriaal zichtbaar, dan is het dak nog niet versleten. Door doordekken restaureren we het geheel, voor tien tot vijftien jaar extra.</p></details>
+        <details><summary>Wat doen jullie tegen mos en algen?</summary><p>We kammen mos en algen van het dak en kloppen het riet weer strak, zodat het beter droogt. Daarna kunnen we het dak periodiek sprayen met onze speciale apparatuur.</p></details>
+        <details><summary>Met welk riet werken jullie?</summary><p>Vrijwel altijd met Hollands riet, natuurlijk gedroogd en van eersteklas kwaliteit. Desgewenst ook met buitenlands kwaliteitsriet.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="sectie prijs" id="prijsopgave">
   <div class="wrap">
     <div>
