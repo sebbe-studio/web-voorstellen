@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Les Frères Piacentini, taille de pierre, maçonnerie, charpente et couverture en Corse (concept)</title>
+<meta name="description" content="Restauration de monuments historiques et rénovation du bâti ancien dans toute la Corse depuis 1977 : couverture en lauze et tuile canal, taille de pierre, maçonnerie, charpente, enduits à la chaux.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --chaux:#F6F5F2; --pierre:#E8E4DC; --blanc:#FFFFFF; --encre:#1C2226; --gris:#596168; --filet:rgba(28,34,38,.14);
+  --lauze:#2E3A42; --lauze2:#3A4851; --lauze-txt:#E8ECEE; --lauze-gris:#AEB8BE; --mer:#0E5876; --mer2:#0A4560; --clair:#8FC3D9;
+  --titre:'Marcellus',Georgia,'Times New Roman',serif; --sans:'Karla',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --pad:clamp(20px,4vw,48px); --cadre:min(1240px,100% - 2*var(--pad));
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--chaux);color:var(--encre);font:400 17.5px/1.6 var(--sans);text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--titre);font-weight:400;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,3.9vw,54px);line-height:1.08;letter-spacing:.005em}
+p{margin:0 0 1em} p:last-child{margin-bottom:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--mer);outline-offset:3px}
+.cadre{width:var(--cadre);margin-inline:auto}
+.saut{position:absolute;left:-9999px;top:0;background:var(--encre);color:#fff;padding:10px 16px;z-index:20}
+.saut:focus{left:12px;top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--mer);color:#fff;
+  font:700 16px/1.2 var(--sans);text-decoration:none;border:0;border-radius:4px;cursor:pointer}
+.btn:hover{background:var(--mer2)}
+.nw{white-space:nowrap}
+
+/* kop */
+.tete-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
+.marque{display:flex;align-items:center;gap:12px;text-decoration:none}
+.marque img{height:44px;width:auto}
+.marque span{font:400 22px/1.1 var(--titre);letter-spacing:.01em}
+.nav{display:flex;gap:clamp(16px,2.2vw,30px);font-weight:500;font-size:16px}
+.nav a{text-decoration:none;padding-block:10px}
+.nav a:hover{color:var(--mer)}
+.tete-tel{font-weight:700;text-decoration:none;white-space:nowrap;padding-block:10px}
+.tete-tel:hover{color:var(--mer)}
+@media (max-width:1000px){.nav{display:none}}
+@media (max-width:420px){.marque span{font-size:18px} .marque img{height:38px}}
+
+/* hero: foto over de volle breedte, tekstblok in lauze dat erover schuift */
+.hero-fig{margin:0;position:relative}
+.hero-fig img{width:100%;height:min(60vh,620px);object-fit:cover;object-position:50% 35%}
+.hero-fig figcaption{position:absolute;right:var(--pad);bottom:14px;font-size:14px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+.hero-panel{position:relative;margin-top:calc(-1 * clamp(110px,20vh,200px));background:var(--lauze);color:var(--lauze-txt);
+  width:min(840px,100%);padding:clamp(28px,3.4vw,46px) clamp(26px,4vw,56px) clamp(30px,3.4vw,46px)}
+.hero h1{font-size:clamp(34px,3.7vw,52px);line-height:1.06;color:#fff;margin-bottom:18px}
+.hero-panel p{font-size:18.5px;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:22px}
+.hero-actions .btn{background:#fff;color:var(--lauze)}
+.hero-actions .btn:hover{background:var(--clair)}
+.hero-actions .tel{font-weight:700;font-size:18px;color:#fff;text-decoration:none;padding-block:12px}
+.hero-actions .tel:hover{color:var(--clair)}
+.hero :focus-visible{outline-color:#fff}
+@media (max-width:760px){
+  .hero-fig img{height:auto;aspect-ratio:4/3}
+  .hero-fig figcaption{position:static;color:var(--gris);text-shadow:none;padding:10px var(--pad) 0}
+  .hero-panel{margin-top:16px;width:100%}
+}
+
+/* carnets */
+.carnets{padding-block:clamp(72px,9vw,128px)}
+.cn-kop{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(28px,3.5vw,44px)}
+.cn-kop p{color:var(--gris);max-width:34em}
+.onglets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.onglets button{font:500 16px/1.2 var(--sans);color:var(--encre);background:var(--blanc);border:1px solid var(--filet);border-radius:4px;padding:12px 16px;cursor:pointer;min-height:46px}
+.onglets button:hover{border-color:var(--encre)}
+.onglets button[aria-selected="true"]{background:var(--lauze);border-color:var(--lauze);color:#fff}
+.cn-desc{font-size:17px;color:var(--gris);margin-bottom:20px;min-height:1.6em}
+.stades{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,22px)}
+.stade{margin:0;min-width:0}
+.st-foto{aspect-ratio:4/3;background:var(--pierre);overflow:hidden}
+.st-foto img{width:100%;height:100%;object-fit:cover}
+.stade figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:10px;min-height:54px}
+.st-nom{font:400 21px/1.2 var(--titre)}
+.st-nav{display:flex;align-items:center;gap:4px}
+.st-nav[hidden]{display:none}
+.st-nav button{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--filet);border-radius:50%;background:var(--blanc);color:var(--encre);cursor:pointer}
+.st-nav button:hover{border-color:var(--encre)}
+.st-n{font-size:14.5px;color:var(--gris);min-width:3.2em;text-align:center}
+@media (max-width:900px){.cn-kop{grid-template-columns:1fr}}
+@media (max-width:760px){
+  .onglets{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(-1 * var(--pad));padding-inline:var(--pad);padding-bottom:4px}
+  .onglets button{flex:none}
+  .stades{grid-template-columns:repeat(3,82%);overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1 * var(--pad));padding-inline:var(--pad);scroll-padding-inline:var(--pad)}
+  .stade{scroll-snap-align:start}
+}
+
+/* monuments */
+.monuments{background:var(--pierre);padding-block:clamp(72px,9vw,128px)}
+.mo-kop{max-width:44em;margin-bottom:clamp(28px,3.5vw,48px)}
+.mo-kop h2{margin-bottom:16px}
+.mo-kop p{color:var(--gris)}
+.galerie{columns:3 300px;column-gap:clamp(12px,1.6vw,22px)}
+.galerie figure{break-inside:avoid;margin:0 0 clamp(18px,2vw,28px)}
+.galerie img{width:100%}
+@media (max-width:560px){.galerie{columns:2}}
+.galerie figcaption{font-size:15px;color:var(--gris);padding-top:8px}
+.galerie strong{font:400 19px/1.25 var(--titre);color:var(--encre);margin-right:6px}
+.toutes{margin:clamp(36px,4vw,56px) 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(28px,4vw,64px)}
+.toutes dt{font:400 22px/1.2 var(--titre);margin-bottom:6px}
+.toutes dd{margin:0;color:var(--gris);font-size:16.5px}
+@media (max-width:760px){.toutes{grid-template-columns:1fr}}
+
+/* métiers */
+.metiers{padding-block:clamp(72px,9vw,128px)}
+.metiers h2{margin-bottom:clamp(28px,3.5vw,48px);max-width:16em}
+.met-raster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,4vw,60px) clamp(24px,3.5vw,56px)}
+.metier img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:18px}
+.metier h3{font-size:clamp(26px,2.4vw,32px);line-height:1.12;margin-bottom:10px}
+.metier p{max-width:34em}
+.metier .ex{font-size:15.5px;color:var(--gris);margin-top:8px}
+@media (max-width:760px){.met-raster{grid-template-columns:1fr}}
+
+/* entreprise */
+.entreprise{background:var(--lauze);color:var(--lauze-txt);padding-block:clamp(72px,9vw,128px)}
+.ent-raster{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,6vw,96px);align-items:start}
+.entreprise h2{color:#fff;margin-bottom:22px}
+.ent-txt p{max-width:35em}
+.faits{margin:30px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.faits dt{font-size:14.5px;color:var(--lauze-gris);margin-bottom:2px}
+.faits dd{margin:0;font:400 22px/1.25 var(--titre);color:#fff}
+.qualif{background:var(--lauze2);padding:clamp(24px,3vw,36px);border-radius:4px}
+.qualif h3{font-size:24px;color:#fff;margin-bottom:6px}
+.qualif p{color:var(--lauze-gris);font-size:15.5px;margin-bottom:14px}
+.qualif ul{margin:0;padding:0 0 0 1.1em;display:grid;gap:8px}
+.qualif li::marker{color:var(--clair)}
+@media (max-width:900px){.ent-raster{grid-template-columns:1fr}}
+@media (max-width:560px){.faits{grid-template-columns:1fr}}
+
+/* contact */
+.contact{padding-block:clamp(72px,9vw,128px)}
+.ct-raster{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,6vw,96px)}
+.contact h2{margin-bottom:14px}
+.ct-intro{color:var(--gris);max-width:34em;margin-bottom:28px}
+form{display:grid;gap:18px}
+fieldset{border:0;margin:0;padding:0}
+legend,label{font-weight:700;font-size:15px;display:block;margin-bottom:6px}
+.radios{display:flex;flex-wrap:wrap;gap:8px 22px}
+.radios label{font-weight:400;font-size:16.5px;display:flex;align-items:center;gap:8px;margin:0;min-height:44px;cursor:pointer}
+.radios input{width:20px;height:20px;accent-color:var(--mer);margin:0}
+input[type=text],input[type=tel],input[type=email],select,textarea{width:100%;font:400 16.5px/1.4 var(--sans);color:var(--encre);
+  background:var(--blanc);border:1px solid #BDB8AE;border-radius:4px;padding:12px 14px;min-height:50px}
+textarea{min-height:130px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--mer);outline-offset:1px;border-color:var(--encre)}
+[aria-invalid="true"]{border-color:#A3302A!important}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.erreur{color:#A3302A;font-weight:700;margin:0}
+.merci{font:400 24px/1.35 var(--titre);max-width:28em;padding:28px;background:var(--pierre)}
+.ct-aside h3{font-family:var(--sans);font-size:14.5px;font-weight:700;color:var(--gris);margin:0 0 4px}
+.ct-aside p{margin:0 0 24px}
+.ct-aside .gros{font:400 30px/1.2 var(--titre);text-decoration:none}
+.ct-aside .gros:hover{color:var(--mer)}
+@media (max-width:860px){.ct-raster{grid-template-columns:1fr}}
+@media (max-width:520px){.duo{grid-template-columns:1fr}}
+
+.pied{background:var(--encre);color:var(--lauze-gris);font-size:14.5px;padding-block:34px}
+.pied-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px}
+.pied strong{color:var(--lauze-txt);font-weight:700}
+.pied p{margin:0}
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:4px}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:4px}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
+</style>
+</head>
+<body>
+<a class="saut" href="#main">Aller au contenu</a>
+<header class="tete">
+  <div class="cadre tete-in">
+    <a class="marque" href="#main" aria-label="Les Frères Piacentini, accueil"><img src="img/logo.webp" width="108" height="139" alt="" fetchpriority="high"><span>Les Frères Piacentini</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#chantiers">Chantiers</a>
+      <a href="#monuments">Monuments</a>
+      <a href="#metiers">Nos métiers</a>
+      <a href="#entreprise">L’entreprise</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="tete-tel" href="tel:+33495335143">04 95 33 51 43</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h-titre">
+  <figure class="hero-fig">
+    <img src="img/hero-1600.webp" srcset="img/hero-900.webp 900w, img/hero-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="La citadelle de Corte sur son rocher, remparts et tour ronde en pierre, ciel bleu" fetchpriority="high">
+    <figcaption>Citadelle de Corte, l’un de nos chantiers</figcaption>
+  </figure>
+  <div class="cadre">
+    <div class="hero-panel">
+      <h1 id="h-titre">Maçons, tailleurs de pierre et couvreurs, dans toute la Corse</h1>
+      <p>Depuis 1977, nous restaurons les monuments historiques de l’île, des tours génoises aux églises, et nous rénovons ou construisons maisons et villas dans le respect de la tradition corse.</p>
+      <p class="hero-actions"><a class="btn" href="#contact">Demander un devis</a><a class="tel" href="tel:+33495335143">04 95 33 51 43</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="carnets" id="chantiers" aria-labelledby="cn-titre">
+  <div class="cadre">
+    <div class="cn-kop">
+      <h2 id="cn-titre">Avant, pendant et après nos travaux</h2>
+      <p>Deux tours génoises et deux églises, photographiées avant le chantier, pendant les travaux et une fois terminées. Choisissez un chantier.</p>
+    </div>
+    <div class="onglets" role="tablist" aria-label="Choisir un chantier"><button type="button" role="tab" id="t-miomo" aria-controls="carnet" aria-selected="true" tabindex="0">Tour génoise de Miomo</button><button type="button" role="tab" id="t-scalu" aria-controls="carnet" aria-selected="false" tabindex="-1">Tour du Scalu, L’Île-Rousse</button><button type="button" role="tab" id="t-porta" aria-controls="carnet" aria-selected="false" tabindex="-1">Église de La Porta</button><button type="button" role="tab" id="t-borgo" aria-controls="carnet" aria-selected="false" tabindex="-1">Église de Borgo</button></div>
+    <div id="carnet" role="tabpanel" aria-labelledby="t-miomo">
+      <p class="cn-desc" id="cn-desc">Tour génoise sur le rivage, au nord de Bastia : maçonnerie de la tour, de sa plateforme et de son parapet.</p>
+      <div class="stades">
+        <figure class="stade" data-s="0">
+          <div class="st-foto"><img src="img/c-miomo-0-0.webp" width="640" height="480" alt="Sommet de la tour de Miomo en ruine avant travaux, parapet effondré" loading="lazy" decoding="async"></div>
+          <figcaption>
+            <span class="st-nom">Avant travaux</span>
+            <span class="st-nav">
+              <button type="button" class="st-pr" aria-label="Photo précédente, avant travaux"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M11 3 5 9l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <span class="st-n" aria-live="polite">1 / 2</span>
+              <button type="button" class="st-sv" aria-label="Photo suivante, avant travaux"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="m7 3 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </span>
+          </figcaption>
+        </figure>
+        <figure class="stade" data-s="1">
+          <div class="st-foto"><img src="img/c-miomo-1-0.webp" width="640" height="458" alt="Tour de Miomo sous échafaudage et filet vert, au bord de la mer" loading="lazy" decoding="async"></div>
+          <figcaption>
+            <span class="st-nom">Pendant les travaux</span>
+            <span class="st-nav">
+              <button type="button" class="st-pr" aria-label="Photo précédente, pendant les travaux"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M11 3 5 9l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <span class="st-n" aria-live="polite">1 / 2</span>
+              <button type="button" class="st-sv" aria-label="Photo suivante, pendant les travaux"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="m7 3 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </span>
+          </figcaption>
+        </figure>
+        <figure class="stade" data-s="2">
+          <div class="st-foto"><img src="img/c-miomo-2-0.webp" width="640" height="475" alt="Tour génoise de Miomo restaurée, couronnement en pierre et ciel bleu" loading="lazy" decoding="async"></div>
+          <figcaption>
+            <span class="st-nom">Résultat</span>
+            <span class="st-nav">
+              <button type="button" class="st-pr" aria-label="Photo précédente, résultat"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M11 3 5 9l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <span class="st-n" aria-live="polite">1 / 2</span>
+              <button type="button" class="st-sv" aria-label="Photo suivante, résultat"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="m7 3 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="monuments" id="monuments" aria-labelledby="mo-titre">
+  <div class="cadre">
+    <div class="mo-kop">
+      <h2 id="mo-titre">De Barcaggio à Bonifacio</h2>
+      <p>Tours, églises, couvents, ponts génois, citadelles : depuis 1991, nos équipes ont travaillé sur plusieurs des emblèmes de l’île.</p>
+    </div>
+    <div class="galerie"><figure><img src="img/g-stjean-bastia.webp" width="900" height="675" alt="Façade de l’église Saint-Jean-Baptiste de Bastia et ses deux clochers" loading="lazy" decoding="async"><figcaption><strong>Église Saint-Jean-Baptiste</strong> Bastia</figcaption></figure><figure><img src="img/g-lamaghjosu.webp" width="900" height="600" alt="Pont du Lamaghjosu au-dessus d’un torrent de montagne" loading="lazy" decoding="async"><figcaption><strong>Pont du Lamaghjosu</strong></figcaption></figure><figure><img src="img/g-carbini.webp" width="900" height="506" alt="Église romane de Carbini et son toit en lauze" loading="lazy" decoding="async"><figcaption><strong>Église de Carbini</strong> toiture en lauze</figcaption></figure><figure><img src="img/g-dragon.webp" width="900" height="675" alt="Jetée du Dragon à Bastia, un ferry entre dans le port" loading="lazy" decoding="async"><figcaption><strong>Jetée du Dragon</strong> Bastia</figcaption></figure><figure><img src="img/g-alesani.webp" width="900" height="675" alt="Salle boisée du couvent d’Alesani, sol en terre cuite" loading="lazy" decoding="async"><figcaption><strong>Couvent d’Alesani</strong></figcaption></figure><figure><img src="img/g-bonifacio-dominique.webp" width="900" height="675" alt="Église Saint-Dominique de Bonifacio en pierre claire" loading="lazy" decoding="async"><figcaption><strong>Église Saint-Dominique</strong> Bonifacio</figcaption></figure><figure><img src="img/g-casone.webp" width="675" height="900" alt="Façade enduite du Casone à Cervione" loading="lazy" decoding="async"><figcaption><strong>U Casone</strong> Cervione</figcaption></figure><figure><img src="img/g-zaglia.webp" width="900" height="600" alt="Pont génois de Zaglia à Évisa, parapet en pierre restauré" loading="lazy" decoding="async"><figcaption><strong>Pont de Zaglia</strong> Évisa</figcaption></figure><figure><img src="img/g-calvi.webp" width="640" height="389" alt="Bastion de la citadelle de Calvi sous échafaudage, sur le port" loading="lazy" decoding="async"><figcaption><strong>Citadelle de Calvi</strong> pendant les travaux</figcaption></figure></div>
+    <dl class="toutes"><div><dt>Tours génoises</dt><dd>Porto, Fautea, Campomoro, Capo di Muro, Capitello, Miomo, L’Île-Rousse</dd></div><div><dt>Églises et couvents</dt><dd>Saint-Michel de Murato ; Sainte-Marie et Saint-Jean-Baptiste à Bastia ; Santa-Maria-Assunta à Ajaccio ; Sainte-Marie-Majeure et Saint-Dominique à Bonifacio ; couvents de Santo-Pietro-di-Tenda, d’Alesani et de Zuani</dd></div><div><dt>Clochers</dt><dd>Silvareccio, Bastia, Cargèse, Calvi, Calenzana</dd></div><div><dt>Citadelles et édifices</dt><dd>Citadelles de Calvi et de Corte ; château de la Punta à Ajaccio ; palais des gouverneurs à Bastia ; sémaphore d’Ersa ; pont génois d’Altiani ; extension de l’hôpital de Corte</dd></div><div><dt>Maisons</dt><dd>Rénovation de moulins et de villas anciennes ; construction de villas et d’immeubles</dd></div></dl>
+  </div>
+</section>
+
+<section class="metiers" id="metiers" aria-labelledby="met-titre">
+  <div class="cadre">
+    <h2 id="met-titre">Nos métiers, de la rénovation au neuf</h2>
+    <div class="met-raster">
+      <article class="metier">
+        <img src="img/m-lauze.webp" width="900" height="675" alt="Toit en lauze de schiste en cours de pose, vue d’en haut" loading="lazy" decoding="async">
+        <h3>Couverture</h3>
+        <p>Lauze, tuile canal, cuivre, zinc ou plomb : nous refaisons les toitures dans le respect des matériaux de chaque bâtiment, des chapelles romanes aux maisons de village.</p>
+        <p class="ex">Couverture en lauze et en tuile canal, travail du cuivre, couverture en métaux</p>
+      </article>
+      <article class="metier">
+        <img src="img/m-pierre.webp" width="900" height="600" alt="Pont de Zaglia, parapet en pierre de taille restauré" loading="lazy" decoding="async">
+        <h3>Taille de pierre et maçonnerie</h3>
+        <p>Pierre de taille, maçonnerie de pierre et maçonnerie générale, pour restaurer un pont génois, une tour ou une façade, comme pour construire du neuf.</p>
+        <p class="ex">Restauration de pierre de taille, maçonnerie de pierre, gros œuvre</p>
+      </article>
+      <article class="metier">
+        <img src="img/m-charpente.webp" width="675" height="900" alt="Charpente en bois du bâtiment Crocicchia, sous le toit, murs en pierre" loading="lazy" decoding="async">
+        <h3>Charpente</h3>
+        <p>Fourniture et pose de charpentes traditionnelles, pour une chapelle comme pour une maison ancienne.</p>
+        <p class="ex">Charpente traditionnelle, voligeage</p>
+      </article>
+      <article class="metier">
+        <img src="img/m-enduit.webp" width="900" height="600" alt="Voûte de l’église de Stoppia Nova après la reprise des enduits intérieurs" loading="lazy" decoding="async">
+        <h3>Enduits, dallages et pavages</h3>
+        <p>Enduits à la chaux, à l’intérieur comme en façade, dallages et pavages en pierre, sols en terre cuite.</p>
+        <p class="ex">Enduits à la chaux, dallage et pavage en pierre, terre cuite</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="entreprise" id="entreprise" aria-labelledby="ent-titre">
+  <div class="cadre ent-raster">
+    <div class="ent-txt">
+      <h2 id="ent-titre">Une entreprise familiale, au service du patrimoine corse</h2>
+      <p>La SARL Les Frères Piacentini existe depuis 1977. Xavier Piacentini, présent depuis sa création, en a pris la direction en 1991, et l’entreprise s’est spécialisée dans la restauration des monuments historiques.</p>
+      <p>Notre volonté : conserver le patrimoine historique et culturel de l’île, travailler dans les règles de l’art avec un personnel qualifié, et transmettre un savoir-faire qui tend à disparaître. Nous sommes présents à chaque étape, en rénovation comme en construction neuve.</p>
+      <dl class="faits">
+        <div><dt>Depuis</dt><dd>1977</dd></div>
+        <div><dt>Siège</dt><dd>Biguglia, Haute-Corse</dd></div>
+        <div><dt>Intervention</dt><dd>Toute la Corse</dd></div>
+      </dl>
+    </div>
+    <aside class="qualif" aria-labelledby="q-titre">
+      <h3 id="q-titre">Qualifications Qualibat</h3>
+      <p>Parmi les 16 qualifications de l’entreprise :</p>
+      <ul><li>Restauration pierre de taille et maçonnerie des monuments historiques</li><li>Restauration pierre de taille du patrimoine ancien</li><li>Couverture en lauzes</li><li>Tuiles à canal</li><li>Couverture en plomb</li><li>Fourniture et pose de charpente traditionnelle</li><li>Ravalement en maçonnerie</li><li>Enduits</li></ul>
+    </aside>
+  </div>
+</section>
+
+<!-- vragen -->
+<section class="vragen" id="vragen" aria-labelledby="vragen-kop">
+  <div class="cadre">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop">Les questions qu’on nous pose avant un devis</h2>
+      <div class="vragen-lijst">
+        <details><summary>Intervenez-vous partout en Corse ?</summary><p>Oui. De Barcaggio à Bonifacio, nous travaillons dans toute l’île, en Haute-Corse comme en Corse-du-Sud.</p></details>
+        <details><summary>Travaillez-vous pour les particuliers ?</summary><p>Oui. Nous rénovons des moulins et des villas anciennes, nous construisons des villas neuves, et nous proposons pour chaque projet, en rénovation comme en neuf, une solution adaptée à vos besoins.</p></details>
+        <details><summary>Savez-vous refaire un toit en lauze ?</summary><p>Oui. La couverture en lauze fait partie de nos qualifications Qualibat, comme la tuile canal, le cuivre, le zinc et le plomb. Nous avons par exemple refait le toit en lauze de l’église de La Porta et celui de l’église de Carbini.</p></details>
+        <details><summary>Êtes-vous qualifiés pour les monuments historiques ?</summary><p>Oui. Nous avons la qualification Qualibat « Restauration pierre de taille et maçonnerie des monuments historiques », et nous avons travaillé sur les citadelles de Calvi et de Corte, des tours génoises, des églises et des couvents.</p></details>
+        <details><summary>Faites-vous aussi de la construction neuve ?</summary><p>Oui. Nous construisons des villas et des immeubles, et nous avons réalisé l’extension de l’hôpital de Corte.</p></details>
+        <details><summary>Travaillez-vous avec des enduits à la chaux ?</summary><p>Oui. Enduits à la chaux, dallages et pavages en pierre font partie de nos travaux, dans le respect de la tradition corse.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="contact" id="contact" aria-labelledby="ct-titre">
+  <div class="cadre ct-raster">
+    <div>
+      <h2 id="ct-titre">Demander un devis</h2>
+      <p class="ct-intro">Décrivez votre bâtiment et les travaux envisagés : nous vous recontactons pour en parler.</p>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>Vous êtes</legend>
+          <div class="radios">
+            <label><input type="radio" name="qui" value="particulier"> un particulier</label>
+            <label><input type="radio" name="qui" value="collectivite"> une commune ou une collectivité</label>
+            <label><input type="radio" name="qui" value="professionnel"> un architecte ou un maître d’œuvre</label>
+          </div>
+        </fieldset>
+        <div class="duo">
+          <div><label for="c-lieu">Commune du chantier</label><input type="text" id="c-lieu" name="lieu" autocomplete="address-level2"></div>
+          <div><label for="c-trav">Type de travaux</label>
+            <select id="c-trav" name="travaux"><option value="">Je ne sais pas encore</option><option>Restauration d’un monument</option><option>Toiture (lauze, tuile, métal)</option><option>Taille de pierre ou maçonnerie</option><option>Charpente</option><option>Enduits, dallage</option><option>Construction neuve</option></select></div>
+        </div>
+        <div><label for="c-msg">Votre projet</label><textarea id="c-msg" name="msg"></textarea></div>
+        <div class="duo">
+          <div><label for="c-nom">Votre nom</label><input type="text" id="c-nom" name="nom" autocomplete="name"></div>
+          <div><label for="c-tel">Téléphone</label><input type="tel" id="c-tel" name="tel" autocomplete="tel"></div>
+        </div>
+        <div><label for="c-mail">E-mail</label><input type="email" id="c-mail" name="mail" autocomplete="email"></div>
+        <p class="erreur" id="erreur" role="alert" hidden></p>
+        <div><button class="btn" type="submit">Envoyer la demande</button></div>
+      </form>
+      <p class="merci" id="merci" tabindex="-1" hidden></p>
+    </div>
+    <aside class="ct-aside" aria-label="Coordonnées">
+      <h3>Par téléphone</h3>
+      <p><a class="gros" href="tel:+33495335143">04 95 33 51 43</a></p>
+      <h3>Par e-mail</h3>
+      <p><a href="mailto:fr.piacentini@wanadoo.fr">fr.piacentini@wanadoo.fr</a></p>
+      <h3>Siège</h3>
+      <p>Lieu-dit Lustincone, RT 11<br>20620 Biguglia</p>
+      <h3>Où nous intervenons</h3>
+      <p>Dans toute la Corse, en Haute-Corse comme en Corse-du-Sud.</p>
+      <h3>Sur Facebook</h3>
+      <p><a href="https://www.facebook.com/FreresPiacentini/" rel="noopener">facebook.com/FreresPiacentini</a></p>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="cadre pied-in">
+    <p><strong>Les Frères Piacentini</strong>, taille de pierre, maçonnerie, charpente et couverture en Corse. Photos : Les Frères Piacentini.</p>
+    <p>Concept de site sur mesure pour Les Frères Piacentini, par Sebbe.</p>
+  </div>
+</footer>
+
+<script>
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const CN = [{"k": "miomo", "n": "Tour génoise de Miomo", "d": "Tour génoise sur le rivage, au nord de Bastia : maçonnerie de la tour, de sa plateforme et de son parapet.", "s": [[{"f": "c-miomo-0-0", "a": "Sommet de la tour de Miomo en ruine avant travaux, parapet effondré", "w": 640, "h": 480}, {"f": "c-miomo-0-1", "a": "Mur extérieur de la tour de Miomo, pierres disjointes et végétation", "w": 640, "h": 480}], [{"f": "c-miomo-1-0", "a": "Tour de Miomo sous échafaudage et filet vert, au bord de la mer", "w": 640, "h": 458}, {"f": "c-miomo-1-1", "a": "Plateforme de la tour en cours de restauration, parapet repris", "w": 640, "h": 480}], [{"f": "c-miomo-2-0", "a": "Tour génoise de Miomo restaurée, couronnement en pierre et ciel bleu", "w": 640, "h": 475}, {"f": "c-miomo-2-1", "a": "La tour de Miomo restaurée, vue depuis le rivage", "w": 640, "h": 353}]]}, {"k": "scalu", "n": "Tour du Scalu, L’Île-Rousse", "d": "Tour génoise au cœur de la ville : façades de la tour reprises du pied au couronnement.", "s": [[{"f": "c-scalu-0-0", "a": "Tour du Scalu avant travaux, enduit noirci et lacunaire", "w": 640, "h": 543}, {"f": "c-scalu-0-1", "a": "Base de la tour du Scalu avant travaux, maçonnerie à nu", "w": 640, "h": 502}], [{"f": "c-scalu-1-0", "a": "Tour du Scalu sous échafaudage et filet de protection", "w": 640, "h": 427}, {"f": "c-scalu-1-1", "a": "Échafaudage autour de la tour du Scalu pendant les travaux", "w": 640, "h": 515}], [{"f": "c-scalu-2-0", "a": "Tour du Scalu restaurée, enduit clair et cordon de pierre", "w": 640, "h": 423}, {"f": "c-scalu-2-1", "a": "Tour du Scalu restaurée, sur la place, sous un ciel bleu", "w": 640, "h": 297}]]}, {"k": "porta", "n": "Église de La Porta", "d": "Église Saint-Jean-Baptiste, en Castagniccia : rénovation du toit de l’église et de ses façades.", "s": [[{"f": "c-porta-0-0", "a": "Façade baroque de l’église Saint-Jean-Baptiste de La Porta", "w": 640, "h": 405}], [{"f": "c-porta-1-0", "a": "Façade latérale de l’église de La Porta sous échafaudage", "w": 640, "h": 375}, {"f": "c-porta-1-1", "a": "Toit en lauze de l’église de La Porta en cours de pose", "w": 640, "h": 360}, {"f": "c-porta-1-2", "a": "Charpente et voligeage du toit de l’église pendant les travaux", "w": 640, "h": 480}], [{"f": "c-porta-2-0", "a": "Église de La Porta après travaux, toits de lauze et façades enduites", "w": 640, "h": 435}, {"f": "c-porta-2-1", "a": "Façade latérale de l’église de La Porta enduite après travaux", "w": 640, "h": 369}, {"f": "c-porta-2-2", "a": "L’église de La Porta et son clocher, vue depuis la place", "w": 640, "h": 381}]]}, {"k": "borgo", "n": "Église de Borgo", "d": "Église du village de Borgo : restauration du clocher et des façades.", "s": [[{"f": "c-borgo-0-0", "a": "Clocher de l’église de Borgo avant travaux", "w": 640, "h": 514}], [{"f": "c-borgo-1-0", "a": "Clocher de l’église de Borgo sous échafaudage", "w": 900, "h": 628}, {"f": "c-borgo-1-1", "a": "Clocher de Borgo entièrement bâché pendant les travaux", "w": 640, "h": 468}, {"f": "c-borgo-1-2", "a": "Façade de l’église de Borgo sous échafaudage", "w": 640, "h": 480}], [{"f": "c-borgo-2-0", "a": "Clocher de l’église de Borgo après rénovation", "w": 640, "h": 471}, {"f": "c-borgo-2-1", "a": "Clocher de Borgo rénové, vu depuis une ruelle du village", "w": 640, "h": 508}]]}];
+let ci = 0; const pos = [0, 0, 0];
+const tabs = $$('.onglets [role=tab]'), stades = $$('.stade'), desc = $('#cn-desc'), panel = $('#carnet');
+
+function zetFoto(s) {
+  const lijst = CN[ci].s[s], p = lijst[pos[s]], st = stades[s], im = st.querySelector('img');
+  im.src = 'img/' + p.f + '.webp'; im.alt = p.a; im.width = p.w; im.height = p.h;
+  st.querySelector('.st-n').textContent = (pos[s] + 1) + ' / ' + lijst.length;
+  st.querySelector('.st-nav').hidden = lijst.length < 2;
+}
+function kies(i, focus) {
+  ci = i; pos.fill(0);
+  tabs.forEach((t, j) => { t.setAttribute('aria-selected', j === i); t.tabIndex = j === i ? 0 : -1; });
+  panel.setAttribute('aria-labelledby', tabs[i].id);
+  desc.textContent = CN[i].d;
+  [0, 1, 2].forEach(zetFoto);
+  if (focus) tabs[i].focus();
+  // de rest van dit chantier alvast laden
+  CN[i].s.flat().forEach(p => { const x = new Image(); x.src = 'img/' + p.f + '.webp'; });
+}
+tabs.forEach((t, i) => {
+  t.addEventListener('click', () => kies(i));
+  t.addEventListener('keydown', ev => {
+    const n = tabs.length; let j = null;
+    if (ev.key === 'ArrowRight') j = (i + 1) % n; else if (ev.key === 'ArrowLeft') j = (i - 1 + n) % n;
+    else if (ev.key === 'Home') j = 0; else if (ev.key === 'End') j = n - 1;
+    if (j !== null) { ev.preventDefault(); kies(j, true); }
+  });
+});
+stades.forEach((st, s) => {
+  const stap = d => { const n = CN[ci].s[s].length; pos[s] = (pos[s] + d + n) % n; zetFoto(s); };
+  st.querySelector('.st-pr').addEventListener('click', () => stap(-1));
+  st.querySelector('.st-sv').addEventListener('click', () => stap(1));
+});
+
+/* formulier */
+const form = $('#form'), err = $('#erreur');
+form.addEventListener('submit', ev => {
+  ev.preventDefault();
+  const manque = [], qui = form.querySelector('input[name=qui]:checked');
+  $$('#form [aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
+  if (!qui) manque.push('qui vous êtes');
+  [['#c-msg', 'votre projet'], ['#c-nom', 'votre nom'], ['#c-mail', 'votre e-mail']].forEach(([s, n]) => {
+    const el = $(s); const ok = s === '#c-mail' ? /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()) : el.value.trim();
+    if (!ok) { manque.push(n); el.setAttribute('aria-invalid', 'true'); }
+  });
+  if (manque.length) {
+    err.hidden = false; err.textContent = 'Il manque : ' + manque.join(', ') + '.';
+    (qui ? form.querySelector('[aria-invalid="true"]') : form.querySelector('input[name=qui]')).focus(); return;
+  }
+  err.hidden = true;
+  const m = $('#merci');
+  m.textContent = 'Merci, ' + $('#c-nom').value.trim() + '. Votre demande est prête. Sur le vrai site, elle arrive directement chez Les Frères Piacentini, qui vous recontactent.';
+  form.hidden = true; m.hidden = false; m.focus();
+});
+</script>
+</body>
+</html>
