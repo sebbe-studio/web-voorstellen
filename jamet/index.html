@@ -215,6 +215,25 @@ input:focus,textarea:focus{outline:3px solid var(--porte-f);outline-offset:1px}
 /* herzien 12 dec */
 .heros .bel{color:inherit;opacity:.85}
 .heros h1{text-wrap:balance}
+
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:0}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:0}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
+.cartel small{color:#676C73}
+@media (max-width:700px){a.lien{padding-block:12px;margin-block:-12px}}
 </style>
 </head>
 <body>
@@ -376,6 +395,21 @@ input:focus,textarea:focus{outline:3px solid var(--porte-f);outline-offset:1px}
   </div>
 </section>
 
+<!-- vragen -->
+<section class="vragen sec" id="vragen" aria-labelledby="vragen-kop">
+  <div class="bord">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop">Ce qu&#x27;on demande à l&#x27;atelier avant de lui confier un meuble</h2>
+      <div class="vragen-lijst">
+        <details><summary>L&#x27;atelier restaure-t-il pour les particuliers ?</summary><p>Oui. Musées nationaux, ministères, châteaux et ambassades confient leurs meubles à l&#x27;atelier, mais aussi des collectionneurs et une clientèle de proximité.</p></details>
+        <details><summary>Faut-il apporter le meuble à l&#x27;atelier ?</summary><p>Pas pour commencer. Décrivez l&#x27;objet en quelques lignes : Tristan Desforges vous répond et vous propose, si besoin, de venir le voir ou de lui envoyer des photos.</p></details>
+        <details><summary>La restauration est-elle réversible ?</summary><p>Oui. Chaque intervention reste réversible et respecte la déontologie de la conservation-restauration.</p></details>
+        <details><summary>Quels meubles l&#x27;atelier restaure-t-il ?</summary><p>Des meubles du XVIIe siècle jusqu&#x27;au design d&#x27;après-guerre : marqueterie Boulle et de bois, sièges, objets en écaille, corne, nacre ou parchemin.</p></details>
+        <details><summary>Quand joindre l&#x27;atelier ?</summary><p>Du lundi au vendredi, de 8 h à 17 h, au 01 46 06 27 88.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="sec" id="contact" aria-labelledby="t-contact">
   <div class="bord contact-grille">
     <div>
