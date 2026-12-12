@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Atelier CoRéum, conservation-restauration de mobilier et d'objets d'art (concept)</title>
+<meta name="description" content="Conservation-restauration de retables, de statues et de mobilier d'art à Pluméliau-Bieuzy (Morbihan) depuis 1986 : menuiserie d'art, polychromie-dorure et bureau d'étude.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&family=Piazzolla:ital,opsz,wght@0,8..30,400..700;1,8..30,400..600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --chaux:#ECEDE8; --papier:#F7F7F3; --encre:#1C1E21; --granit:#53585B; --filet:rgba(28,30,33,.16);
+  --lambris:#213656; --lambris2:#2A4470; --lambris3:#35527F; --ciel:#B9C7DE;
+  --or:#C99A3E; --or-fonce:#8E6A22; --vermillon:#C4553A; --chene:#A87444; --craie:#ECE7DA;
+  --serif:'Piazzolla',Georgia,'Times New Roman',serif;
+  --sans:'Commissioner',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--chaux);color:var(--encre);font-family:var(--serif);font-size:18px;line-height:1.62;font-optical-sizing:auto}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;letter-spacing:-.01em}
+p{margin:0}
+button{font:inherit;color:inherit}
+.cadre{max-width:1240px;margin:0 auto;padding:0 32px}
+.saut{position:absolute;left:-9999px;top:0;background:var(--encre);color:var(--papier);padding:10px 16px;z-index:50;font-family:var(--sans)}
+.saut:focus{left:12px;top:12px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:2px solid var(--or-fonce);outline-offset:3px}
+.chantiers :focus-visible{outline-color:var(--or)}
+
+/* ---------- tête ---------- */
+.tete{border-bottom:1px solid var(--filet)}
+.tete-in{display:flex;align-items:center;gap:28px;min-height:84px}
+.logo{display:block;flex:none}
+.logo img{width:236px;height:auto}
+.nav{display:flex;gap:26px;margin-left:auto;font:500 15.5px/1 var(--sans)}
+.nav a{text-decoration:none;padding:8px 0;border-bottom:1.5px solid transparent}
+.nav a:hover{border-bottom-color:var(--or)}
+.tel{font:600 15.5px/1 var(--sans);text-decoration:none;white-space:nowrap;padding:11px 16px;border:1.5px solid var(--encre);border-radius:2px}
+.tel:hover{background:var(--encre);color:var(--papier)}
+.menu-btn{display:none;margin-left:auto;background:none;border:1.5px solid var(--encre);border-radius:2px;padding:10px 14px;font:600 15px/1 var(--sans);cursor:pointer}
+
+/* ---------- ouverture ---------- */
+.ouverture{padding:64px 0 0}
+.ouv-grille{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:end}
+.ouverture h1{font-size:clamp(38px,4.4vw,62px);line-height:1.06;font-weight:500;max-width:17ch}
+.ouv-cote p{font-size:19px;color:var(--granit);max-width:42ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;font:600 16px/1 var(--sans);text-decoration:none;border:1.5px solid var(--encre);border-radius:2px;cursor:pointer;background:transparent}
+.btn.plein{background:var(--lambris);border-color:var(--lambris);color:#fff}
+.btn.plein:hover{background:var(--lambris2);border-color:var(--lambris2)}
+.btn:not(.plein):hover{background:var(--encre);color:var(--papier)}
+
+.constat{margin:52px 0 0}
+.bande{position:relative;overflow:hidden;background:#3a3631}
+.bande-in{position:relative;width:100%}
+.bande-in img{width:100%;height:auto}
+.repere{position:absolute;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;border:2px solid #fff;background:rgba(28,30,33,.62);color:#fff;font:600 16px/1 var(--sans);cursor:pointer;display:grid;place-items:center;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.repere:hover{background:rgba(28,30,33,.85)}
+.repere[aria-pressed="true"]{background:var(--or);border-color:#fff;color:var(--encre)}
+.repere[aria-pressed="true"]::after{content:"";position:absolute;inset:-9px;border-radius:50%;border:2px solid var(--or);animation:pouls 1.8s ease-out 1}
+@keyframes pouls{from{opacity:1;transform:scale(.8)}to{opacity:0;transform:scale(1.35)}}
+.zone{position:absolute;border:2px dashed rgba(255,255,255,.85);pointer-events:none;opacity:0;transition:opacity .25s}
+.zone.on{opacity:1}
+.glisser{display:none}
+.legende{padding:22px 0 0}
+.reperes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--filet)}
+.reperes li{border-right:1px solid var(--filet)}
+.reperes li:last-child{border-right:0}
+.reperes button{display:flex;gap:14px;text-align:left;background:none;border:0;padding:18px 20px 16px;width:100%;height:100%;cursor:pointer;border-top:3px solid transparent;margin-top:-1px}
+.reperes button[aria-pressed="true"]{border-top-color:var(--or);background:var(--papier)}
+.reperes .num{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--encre);display:grid;place-items:center;font:600 14px/1 var(--sans)}
+.reperes button[aria-pressed="true"] .num{background:var(--or);border-color:var(--or)}
+.reperes b{display:block;font:600 16px/1.3 var(--sans);margin-bottom:4px}
+.reperes .txt{font-size:15.5px;line-height:1.5;color:var(--granit)}
+.credit{font:400 13.5px/1.4 var(--sans);color:var(--granit);margin-top:14px}
+
+/* ---------- métiers ---------- */
+.section{padding:104px 0}
+.titre-sec{font-size:clamp(32px,3.4vw,46px);line-height:1.1;max-width:22ch}
+.chapo{font-size:19px;color:var(--granit);max-width:56ch;margin-top:18px}
+.pole{margin-top:72px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px;align-items:start}
+.pole + .pole{padding-top:72px;border-top:1px solid var(--filet)}
+.pole h3{font-size:30px;line-height:1.15}
+.pole-texte p{margin-top:14px;font-size:17.5px}
+.pole-texte p:first-of-type{margin-top:16px}
+.pole-texte ul{margin:18px 0 0;padding:0;list-style:none;font:400 15.5px/1.45 var(--sans)}
+.pole-texte li{padding:10px 0;border-top:1px solid var(--filet)}
+.pole-texte li b{font-weight:600}
+.pole-bande{grid-column:1/-1;height:300px;overflow:hidden;background:#3a3631}
+.pole-bande img{width:100%;height:100%;object-fit:cover}
+.gestes{grid-column:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px;margin:0;padding:0;list-style:none}
+.geste figure{margin:0}
+.geste img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#cfcfc8}
+.geste figcaption{margin-top:10px;font:400 15px/1.45 var(--sans);color:var(--granit)}
+.geste figcaption b{display:block;color:var(--encre);font-weight:600;margin-bottom:2px}
+.etude-fig{margin:0}
+.pole-etude .gestes{grid-column:1/-1}
+.etude-fig .triptyque{position:relative;background:#F1EFEA;overflow:hidden;aspect-ratio:700/412}
+.etude-fig .triptyque img{width:100%;height:auto}
+.etude-fig ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;border-top:1px solid var(--filet);padding-top:12px;margin-top:2px}
+.etude-fig li{font:400 14.5px/1.4 var(--sans);color:var(--granit)}
+.etude-fig li b{display:block;color:var(--encre);font-weight:600}
+.etude-fig figcaption{font:400 14.5px/1.45 var(--sans);color:var(--granit);margin-top:14px}
+
+/* ---------- chantiers (carte) ---------- */
+.chantiers{background:var(--lambris);color:#EEF1F6;padding:104px 0}
+.chantiers .chapo{color:var(--ciel)}
+.carte-tete{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap}
+.cles{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.cle{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 15px;border:1.5px solid rgba(255,255,255,.35);border-radius:2px;background:none;color:#fff;font:500 15px/1 var(--sans);cursor:pointer}
+.cle .pt{width:12px;height:12px;border-radius:50%;flex:none}
+.cle[aria-pressed="false"]{opacity:.5;border-style:dashed}
+.cle .n{color:var(--ciel);font-weight:400}
+.carte-grille{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;margin-top:40px;align-items:start}
+.carte{position:relative}
+.carte svg{display:block;width:100%;height:auto}
+.dep{fill:#1A2B46;stroke:#47618C;stroke-width:.9}
+.dep.bzh{fill:#2E4A78}
+.dep.hi{fill:#46679E}
+.dep-nom{font:500 11px var(--sans);fill:#9FB2D3;letter-spacing:.02em;pointer-events:none}
+.pin{cursor:pointer}
+.pin .hit{fill:transparent}
+.pin .dot{stroke:#152238;stroke-width:1.6}
+.pin.off{display:none}
+.pin .ring{fill:none;stroke:#fff;stroke-width:2.2;opacity:0}
+.pin.actif .ring{opacity:1}
+.c-menuiserie .dot{fill:var(--chene)} .c-polychromie .dot{fill:var(--vermillon)} .c-sculpture .dot{fill:var(--craie)} .c-etude .dot{fill:var(--or)}
+.pin:focus{outline:none}
+.pin:focus-visible .hit{stroke:var(--or);stroke-width:2;fill:rgba(201,154,62,.18)}
+.atelier-pt rect{fill:#fff}
+.atelier-pt text{font:600 12px var(--sans);fill:#fff}
+.hors{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font:400 14.5px/1.4 var(--sans);color:var(--ciel)}
+.hors button{background:none;border:0;padding:0;color:#fff;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit}
+.fiche{background:#F7F7F3;color:var(--encre);border-radius:2px;overflow:hidden}
+.fiche-img{aspect-ratio:4/3;background:#cfcfc8}
+.fiche-img{position:relative}
+.fiche-img img{width:100%;height:100%;object-fit:cover}
+.fiche-vide{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;font:500 15px/1.4 var(--sans);color:var(--granit);background:repeating-linear-gradient(90deg,#E4E5DF 0 22px,#DCDDD6 22px 23px)}
+.fiche-vide[hidden]{display:none}
+.fiche-corps{padding:22px 24px 20px}
+.fiche-cat{display:inline-flex;align-items:center;gap:8px;font:500 14px/1 var(--sans);color:var(--granit)}
+.fiche-cat .pt{width:10px;height:10px;border-radius:50%}
+.fiche h3{font-size:27px;line-height:1.15;margin-top:10px}
+.fiche-desc{margin-top:10px;font-size:17px}
+.fiche-ctrl{margin-top:12px;font:400 14.5px/1.5 var(--sans);color:var(--granit)}
+.fiche-nav{display:flex;align-items:center;gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid var(--filet)}
+.fiche-nav button{min-width:44px;min-height:44px;border:1.5px solid var(--encre);background:none;border-radius:2px;cursor:pointer;font:600 15px/1 var(--sans);padding:0 14px}
+.fiche-nav button:hover{background:var(--encre);color:var(--papier)}
+.fiche-pos{font:500 14.5px/1 var(--sans);color:var(--granit);margin-right:auto}
+.choix{margin-top:18px;display:flex;flex-direction:column;gap:8px;font:500 14.5px/1 var(--sans);color:var(--ciel)}
+.choix select{min-height:48px;border-radius:2px;border:1.5px solid rgba(255,255,255,.4);background:var(--lambris2);color:#fff;font:400 16px var(--sans);padding:0 12px}
+
+/* ---------- démarche ---------- */
+.etapes{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;counter-reset:e}
+.etapes li{padding:0 22px 0 0;position:relative}
+.etapes li + li{padding-left:22px;border-left:1px solid var(--filet)}
+.etapes .chiffre{font:500 52px/1 var(--serif);color:var(--or-fonce);font-variant-numeric:lining-nums}
+.etapes h3{font-size:22px;line-height:1.2;margin-top:16px}
+.etapes p{margin-top:10px;font:400 15.5px/1.55 var(--sans);color:var(--granit)}
+
+/* ---------- actualités ---------- */
+.actus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:48px}
+.actu{background:var(--papier);display:flex;flex-direction:column}
+.actu img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.actu-corps{padding:20px 22px 24px}
+.actu time{font:500 14px/1 var(--sans);color:var(--or-fonce)}
+.actu h3{font-size:22px;line-height:1.2;margin-top:10px}
+.actu p{margin-top:10px;font:400 15.5px/1.55 var(--sans);color:var(--granit)}
+
+/* ---------- atelier ---------- */
+.atelier{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.atelier-img{height:520px;overflow:hidden;background:#3a3631}
+.atelier-img img{width:100%;height:100%;object-fit:cover;object-position:18% 50%}
+.atelier-texte p{margin-top:16px;font-size:18px}
+.dates{margin:28px 0 0;padding:0;list-style:none;font:400 15.5px/1.5 var(--sans)}
+.dates li{display:grid;grid-template-columns:72px 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--filet)}
+.dates b{font-weight:600;font-variant-numeric:lining-nums}
+.label{display:flex;align-items:center;gap:16px;margin-top:26px;font:400 14.5px/1.45 var(--sans);color:var(--granit)}
+.label img{width:64px;height:64px}
+
+/* ---------- contact ---------- */
+.contact{background:var(--papier);border-top:1px solid var(--filet)}
+.contact-grille{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:64px}
+form{margin-top:36px}
+.champs{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.champ{display:flex;flex-direction:column;gap:7px}
+.champ.large{grid-column:1/-1}
+.champ label,.champ legend{font:600 15px/1.3 var(--sans)}
+.champ .aide{font:400 13.5px/1.4 var(--sans);color:var(--granit)}
+.champ input,.champ select,.champ textarea{font:400 16.5px/1.4 var(--sans);color:var(--encre);background:#fff;border:1.5px solid #9EA3A5;border-radius:2px;padding:12px 13px;min-height:50px;width:100%}
+.champ textarea{min-height:130px;resize:vertical}
+.champ input:focus,.champ select:focus,.champ textarea:focus{border-color:var(--lambris);outline:2px solid var(--lambris);outline-offset:0}
+.champ [aria-invalid="true"]{border-color:var(--vermillon)}
+fieldset.champ{border:0;margin:0;padding:0}
+.radios{display:flex;flex-wrap:wrap;gap:8px}
+.radios label{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 14px;border:1.5px solid #9EA3A5;border-radius:2px;background:#fff;font:500 15px/1 var(--sans);cursor:pointer}
+.radios input{width:18px;height:18px;min-height:0;margin:0;accent-color:var(--lambris)}
+.radios label:has(input:checked){border-color:var(--lambris);background:#E6ECF5}
+.envoi{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:26px}
+.erreur{font:500 15px/1.4 var(--sans);color:#9C3320}
+.merci{margin-top:36px;padding:28px;background:#E6ECF5;border-left:4px solid var(--lambris);font-size:19px}
+.coord{font:400 16px/1.6 var(--sans)}
+.coord h3{font:600 17px/1.3 var(--sans);margin-top:26px}
+.coord h3:first-child{margin-top:0}
+.coord a{text-underline-offset:3px}
+.coord p{margin-top:6px}
+
+/* ---------- pied ---------- */
+.pied{background:var(--encre);color:#C9CDD2;padding:40px 0;font:400 14.5px/1.6 var(--sans)}
+.pied-in{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.pied strong{color:#fff;font-weight:600}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .nav{gap:18px}
+  .tel{display:none}
+  .pole{grid-template-columns:1fr;gap:28px}
+  .gestes{grid-column:1}
+  .etapes{grid-template-columns:1fr 1fr;gap:36px 0}
+  .etapes li:nth-child(odd){padding-left:0;border-left:0}
+}
+@media (max-width:900px){
+  .cadre{padding:0 22px}
+  .tete-in{min-height:70px}
+  .logo img{width:196px}
+  .menu-btn{display:block}
+  .nav{display:none;position:absolute;left:0;right:0;top:70px;background:var(--chaux);flex-direction:column;gap:0;padding:8px 22px 18px;border-bottom:1px solid var(--filet);z-index:20}
+  .nav.ouvert{display:flex}
+  .nav a{padding:15px 0;border-bottom:1px solid var(--filet)}
+  .tete{position:relative}
+  .ouverture{padding-top:40px}
+  .ouv-grille{grid-template-columns:1fr;gap:22px}
+  .ouv-cote p{font-size:18px}
+  .bande{overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+  .bande-in{width:1080px;max-width:none}
+  .glisser{display:block;font:400 14px/1.4 var(--sans);color:var(--granit);padding:10px 22px 0}
+  .reperes{grid-template-columns:1fr}
+  .reperes li{border-right:0;border-bottom:1px solid var(--filet)}
+  .reperes button{border-top:0;border-left:3px solid transparent;margin:0;padding:15px 14px}
+  .reperes button[aria-pressed="true"]{border-left-color:var(--or)}
+  .section,.chantiers{padding:72px 0}
+  .pole{margin-top:48px}
+  .pole + .pole{padding-top:48px}
+  .pole-bande{height:190px}
+  .gestes{grid-template-columns:1fr 1fr;gap:22px 14px}
+  .carte-grille{grid-template-columns:1fr;gap:24px}
+  .actus{grid-template-columns:1fr;gap:22px}
+  .atelier{grid-template-columns:1fr;gap:30px}
+  .atelier-img{height:260px}
+  .contact-grille{grid-template-columns:1fr;gap:44px}
+  .champs{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  body{font-size:17px}
+  .etapes{grid-template-columns:1fr;gap:28px}
+  .etapes li,.etapes li + li{padding:0 0 0 0;border-left:0}
+  .etapes li + li{padding-top:26px;border-top:1px solid var(--filet)}
+  .etapes .chiffre{font-size:40px}
+  .gestes{grid-template-columns:1fr 1fr}
+  .geste figcaption{font-size:14px}
+  .etude-fig ol{gap:8px}
+  .etude-fig li{font-size:13px}
+  .fiche h3{font-size:24px}
+  .fiche-corps{padding:18px 18px 16px}
+  .pied-in{flex-direction:column}
+}
+</style>
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<header class="tete">
+  <div class="cadre tete-in">
+    <a class="logo" href="#haut" aria-label="Atelier CoRéum, accueil"><img src="img/logo.webp" width="350" height="52" alt="Atelier CoRéum"></a>
+    <button class="menu-btn" type="button" data-menu aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#metiers">Savoir-faire</a>
+      <a href="#chantiers">Chantiers</a>
+      <a href="#demarche">Démarche</a>
+      <a href="#atelier">L'atelier</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="tel" href="tel:+33297277352">02 97 27 73 52</a>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="ouverture" id="haut" aria-labelledby="titre">
+  <div class="cadre ouv-grille">
+    <h1 id="titre">Conservation-restauration de retables, de statues et de mobilier d'art, en Bretagne depuis 1986.</h1>
+    <div class="ouv-cote">
+      <p>Menuiserie d'art, polychromie-dorure et bureau d'étude, réunis dans une ancienne école de Pluméliau-Bieuzy (Morbihan). Nous intervenons dans tout le Grand Ouest pour les communes, les services de l'État, les architectes et les propriétaires privés.</p>
+      <div class="actions">
+        <a class="btn plein" href="#chantiers">Voir les chantiers</a>
+        <a class="btn" href="#contact">Décrire votre projet</a>
+      </div>
+    </div>
+  </div>
+
+  <figure class="constat" aria-labelledby="constat-titre">
+    <p class="glisser" id="glisser">Faites glisser la photo pour la voir en entier.</p>
+    <div class="bande" tabindex="0" aria-describedby="glisser" aria-label="Photo annotée d'un nettoyage en cours">
+      <div class="bande-in">
+        <img src="img/b-nettoyage.webp" width="2050" height="546" alt="Panneau de bois peint en cours de nettoyage : à gauche, un carré nettoyé fait réapparaître une main peinte ; à droite, un visage de jeune femme aux cheveux blonds, nettoyé au coton.">
+        <span class="zone" data-z="1" style="left:9.5%;top:1%;width:19.8%;height:54%"></span>
+        <span class="zone" data-z="2" style="left:41.8%;top:0;width:2.6%;height:100%"></span>
+        <span class="zone" data-z="3" style="left:76%;top:6%;width:17%;height:72%"></span>
+        <span class="zone" data-z="4" style="left:60%;top:74%;width:12%;height:23%"></span>
+        <button class="repere" type="button" data-n="1" style="left:19.4%;top:28%" aria-pressed="true" aria-label="Repère 1, fenêtre d'essai">1</button>
+        <button class="repere" type="button" data-n="2" style="left:42.9%;top:62%" aria-pressed="false" aria-label="Repère 2, joint du support">2</button>
+        <button class="repere" type="button" data-n="3" style="left:84.5%;top:42%" aria-pressed="false" aria-label="Repère 3, écaillage">3</button>
+        <button class="repere" type="button" data-n="4" style="left:56.5%;top:86%" aria-pressed="false" aria-label="Repère 4, nettoyage au coton">4</button>
+      </div>
+    </div>
+    <figcaption class="cadre legende">
+      <h2 class="vh" id="constat-titre">Ce que montre la photo</h2>
+      <ol class="reperes">
+        <li><button type="button" data-n="1" aria-pressed="true"><span class="num">1</span><span><b>Fenêtre d'essai</b><span class="txt">Un petit carré dégagé à l'essai : une main peinte y réapparaît, bien plus lisible que le reste du panneau.</span></span></button></li>
+        <li><button type="button" data-n="2" aria-pressed="false"><span class="num">2</span><span><b>Joint du support</b><span class="txt">Le panneau est fait de planches assemblées. Joints ouverts et fentes relèvent de la menuiserie.</span></span></button></li>
+        <li><button type="button" data-n="3" aria-pressed="false"><span class="num">3</span><span><b>Écaillage</b><span class="txt">Écaillages et soulèvements : la couche picturale se refixe par injection de colle à leurs bords.</span></span></button></li>
+        <li><button type="button" data-n="4" aria-pressed="false"><span class="num">4</span><span><b>Nettoyage au coton</b><span class="txt">Le nettoyage se fait au coton, petite zone par petite zone, sur le visage peint.</span></span></button></li>
+      </ol>
+      <p class="credit">Photo de l'atelier CoRéum. Touchez un repère pour lire l'annotation.</p>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="section" id="metiers" aria-labelledby="metiers-titre">
+  <div class="cadre">
+    <h2 class="titre-sec" id="metiers-titre">Trois savoir-faire sous le même toit</h2>
+    <p class="chapo">Une dizaine de techniciens qualifiés et très expérimentés associent les savoir-faire traditionnels (ébénisterie, sculpture, dorure, décor) à des techniques actuelles, comme le traitement insecticide par anoxie. Pour les analyses, l'atelier travaille avec des laboratoires et des restaurateurs d'autres spécialités.</p>
+
+    <article class="pole" aria-labelledby="p1">
+      <div class="pole-bande"><img src="img/b-menuiserie.webp" width="1800" height="479" alt="Main d'un sculpteur taillant au ciseau un élément d'ornement en chêne, à côté d'un élément ancien doré." loading="lazy"></div>
+      <div class="pole-texte">
+        <h3 id="p1">Menuiserie, ébénisterie et sculpture</h3>
+        <p>Menuisiers, ébénistes et sculpteurs interviennent sur toutes sortes de mobiliers et d'objets d'art en bois : retables, stalles, chaires, autels, lambris.</p>
+        <p>Pour une clientèle publique et privée, l'atelier fabrique aussi des mobiliers d'après copie ou sur commande.</p>
+        <ul>
+          <li><b>Bois :</b> restauration d'éléments sculptés, sculpture d'ornement, statuaire en ronde-bosse.</li>
+          <li><b>Plâtre :</b> du traitement des armatures corrodées au complément des parties cassées, moulage possible.</li>
+          <li><b>Pierre :</b> tuffeau polychrome, retables de type lavallois, sculptures de calvaire.</li>
+        </ul>
+      </div>
+      <ul class="gestes"><li class="geste"><figure><img src="img/g-diapodemont.webp" width="620" height="465" alt="Éléments d'un retable démonté, posés à plat : colonnes, niche et panneaux dorés." loading="lazy"><figcaption><b>Démontage</b>Démontage d'un élément de retable et purge des pointes oxydées.</figcaption></figure></li><li class="geste"><figure><img src="img/g-diapoconlid-0.webp" width="620" height="465" alt="Pièces de bois sculptées en cours de consolidation à la résine." loading="lazy"><figcaption><b>Consolidation</b>Consolidation du bois par imprégnation de résine (Paraloïd B72).</figcaption></figure></li><li class="geste"><figure><img src="img/g-diapomontage.webp" width="620" height="465" alt="Retable blanc et doré remonté à l'atelier, en cours de restauration." loading="lazy"><figcaption><b>Montage</b>Montage à l'atelier d'un retable en cours de restauration.</figcaption></figure></li><li class="geste"><figure><img src="img/g-diapos-voute-0.webp" width="620" height="465" alt="Voûte lambrissée en chêne au-dessus d'un vitrail, dans le chœur d'une église." loading="lazy"><figcaption><b>Fabrication</b>Façon et réalisation d'une voûte lambrissée en chêne.</figcaption></figure></li><li class="geste"><figure><img src="img/g-diaporama-j-luc.webp" width="620" height="465" alt="Un sculpteur taille au ciseau un élément de retable." loading="lazy"><figcaption><b>Sculpture</b>Sculpture à l'identique d'un élément de retable.</figcaption></figure></li><li class="geste"><figure><img src="img/g-diapomain-0.webp" width="620" height="465" alt="Main de statue en plâtre, avant et après réfection." loading="lazy"><figcaption><b>Plâtre</b>Réfection d'une main de statue en plâtre polychrome, avant et après restauration.</figcaption></figure></li></ul>
+    </article>
+
+    <article class="pole" aria-labelledby="p2">
+      <div class="pole-bande"><img src="img/b-dorure.webp" width="1800" height="479" alt="Rinceaux sculptés et dorés à la feuille ; une main pose un papier et une brosse pendant la reprise de la dorure." loading="lazy"></div>
+      <div class="pole-texte">
+        <h3 id="p2">Polychromie et dorure</h3>
+        <p>Conservation-restauration des décors peints ou dorés sur la statuaire (bois, pierre, plâtre) et sur les ensembles de boiseries : retables, plafonds peints, meubles. Ces techniques demandent patience et mesure, pour garder une bonne lisibilité des œuvres.</p>
+        <p>Les mêmes compétences s'exercent sur le patrimoine exposé en extérieur, et l'atelier crée aussi des décors : faux-marbres, faux-bois, plafonds peints.</p>
+      </div>
+      <ul class="gestes"><li class="geste"><figure><img src="img/g-diapos-fixage.webp" width="620" height="465" alt="Injection de colle à la seringue sur un angelot sculpté et doré." loading="lazy"><figcaption><b>Fixage</b>Fixage de la couche picturale par injection de colle aux bords des écaillages.</figcaption></figure></li><li class="geste"><figure><img src="img/g-diapos-nettopoly.webp" width="620" height="465" alt="Application d'un traitement sur un plafond peint représentant un ange." loading="lazy"><figcaption><b>Traitement</b>Application d'un traitement fongicide sur un plafond peint.</figcaption></figure></li><li class="geste"><figure><img src="img/g-diaporama-reint-ruffiac.webp" width="620" height="465" alt="Retouche au pinceau d'un décor peint représentant un château dans un cartouche." loading="lazy"><figcaption><b>Réintégration picturale</b>Plafond, cheminée en pierre polychrome et plancher d'un manoir privé.</figcaption></figure></li><li class="geste"><figure><img src="img/g-diapo-dorure.webp" width="620" height="465" alt="Pose de la feuille d'or sur un ornement sculpté." loading="lazy"><figcaption><b>Dorure à la feuille</b>Mise en dorure à la feuille.</figcaption></figure></li><li class="geste"><figure><img src="img/g-diapofauxmarbre.webp" width="620" height="465" alt="Décor de faux-marbre peint au pinceau, veines rouges sur fond vert." loading="lazy"><figcaption><b>Faux-marbres</b>Décor de faux-marbres sur des socles de statues, par glacis et brèches superposés.</figcaption></figure></li><li class="geste"><figure><img src="img/g-diapocalvaire-0.webp" width="620" height="465" alt="Calvaire à trois croix vertes après restauration." loading="lazy"><figcaption><b>Patrimoine extérieur</b>Restauration en polychromie et en dorure d'un calvaire (bois et métal).</figcaption></figure></li></ul>
+    </article>
+
+    <article class="pole pole-etude" aria-labelledby="p3">
+      <div class="pole-texte">
+        <h3 id="p3">Bureau d'étude</h3>
+        <p>Nous réalisons des études préalables à la restauration, sous la direction des conservateurs des monuments historiques ou des antiquités et objets d'art, et des architectes en chef ou du patrimoine.</p>
+        <p>Avant de gros travaux sur un édifice, nous protégeons et conditionnons le mobilier sur place, avec les précautions et les moyens que demandent des objets d'art.</p>
+      </div>
+      <figure class="etude-fig">
+        <div class="triptyque"><img src="img/r-chateaulin2.webp" width="700" height="525" alt="Trois vues d'une Vierge à l'Enfant en pierre : photographie, relevé, et proposition de restitution colorée en bleu, rouge et ocre." loading="lazy"></div>
+        <ol>
+          <li><b>État actuel</b>Pierre anciennement polychrome</li>
+          <li><b>Relevé</b>Témoins de couleur existants</li>
+          <li><b>Proposition</b>Restitution colorée</li>
+        </ol>
+        <figcaption>Châteaulin (29), chapelle de Kerluan : étude stratigraphique de la Vierge à l'Enfant, sous le contrôle de la conservatrice en chef des antiquités et objets d'art du Finistère.</figcaption>
+      </figure>
+      <ul class="gestes"><li class="geste"><figure><img src="img/g-diaporadio.webp" width="620" height="465" alt="Deux radiographies d'une statue en bois où l'on voit pointes et clous." loading="lazy"><figcaption><b>Radiographie</b>Radiographie d'une sculpture : présence de pointes et de clous.</figcaption></figure></li><li class="geste"><figure><img src="img/g-diapo.webp" width="620" height="465" alt="Relevé d'un retable avec un code couleur des altérations." loading="lazy"><figcaption><b>Diagnostic des altérations</b>Relevés in situ des matériaux, des assemblages et des pathologies du mobilier.</figcaption></figure></li><li class="geste"><figure><img src="img/g-diapotyvek.webp" width="620" height="465" alt="Statues sur leurs consoles, puis protégées par des housses blanches sur mesure." loading="lazy"><figcaption><b>Protection</b>Housses sur mesure contre les poussières de chantier, avant et après intervention.</figcaption></figure></li></ul>
+    </article>
+  </div>
+</section>
+
+<section class="chantiers" id="chantiers" aria-labelledby="chantiers-titre">
+  <div class="cadre">
+    <div class="carte-tete">
+      <div>
+        <h2 class="titre-sec" id="chantiers-titre">Trente chantiers de référence</h2>
+        <p class="chapo">Cathédrales, églises de bourg, chapelles et manoirs. Sur les objets protégés, chaque intervention se fait sous contrôle scientifique et technique : DRAC, conservateurs, architectes des bâtiments de France ou en chef des monuments historiques.</p>
+      </div>
+      <ul class="cles" aria-label="Afficher par savoir-faire">
+        <li><button class="cle" type="button" data-cat="menuiserie" aria-pressed="true"><span class="pt" style="background:var(--chene)"></span>Menuiserie <span class="n" data-n="menuiserie"></span></button></li>
+        <li><button class="cle" type="button" data-cat="polychromie" aria-pressed="true"><span class="pt" style="background:var(--vermillon)"></span>Polychromie <span class="n" data-n="polychromie"></span></button></li>
+        <li><button class="cle" type="button" data-cat="sculpture" aria-pressed="true"><span class="pt" style="background:var(--craie)"></span>Sculpture <span class="n" data-n="sculpture"></span></button></li>
+        <li><button class="cle" type="button" data-cat="etude" aria-pressed="true"><span class="pt" style="background:var(--or)"></span>Études <span class="n" data-n="etude"></span></button></li>
+      </ul>
+    </div>
+
+    <div class="carte-grille">
+      <div>
+        <div class="carte">
+          <svg viewBox="0 0 614 421" role="group" aria-label="Carte des chantiers : Bretagne et départements voisins">
+<rect width="614" height="421" fill="#182A45"/>
+<path class="dep" data-code="14" d="M588.4,-86.4L594.7,-94.0L602.1,-94.2L608.5,-96.0L616.0,-95.5L625.9,-89.6L633.6,-86.8L649.4,-84.4L660.8,-84.2L668.4,-82.8L675.3,-84.2L681.2,-84.0L690.9,-81.8L696.6,-81.8L704.9,-78.9L713.9,-73.2L725.7,-69.4L734.3,-70.4L745.6,-73.2L760.2,-79.5L771.7,-88.6L777.3,-95.3L780.3,-97.3L787.3,-99.4L794.1,-102.8L806.0,-103.5L807.8,-93.8L806.7,-90.0L810.0,-82.9L808.3,-78.7L809.9,-72.9L816.4,-72.5L818.8,-69.5L819.1,-65.3L809.7,-61.7L812.2,-57.8L816.6,-54.3L821.0,-52.5L819.6,-40.0L825.9,-38.4L821.7,-27.7L823.0,-22.4L818.6,-20.2L818.3,-16.0L820.3,-12.5L825.7,-12.0L828.9,-8.0L827.0,-5.7L826.2,3.2L823.7,6.8L822.7,3.8L818.3,1.7L815.3,6.8L811.5,8.6L808.0,6.3L803.7,7.1L802.2,3.5L797.9,4.9L797.5,8.2L789.1,9.1L784.4,12.7L779.9,6.4L774.9,10.2L771.2,11.0L769.0,17.8L761.7,20.5L755.6,24.4L751.3,29.1L747.3,31.1L737.8,33.5L733.2,33.5L720.1,29.1L715.1,29.5L709.9,28.2L710.1,32.1L707.1,36.3L701.0,31.0L697.5,25.1L694.1,24.3L688.3,25.5L684.4,30.2L676.7,30.4L664.1,35.2L653.8,30.5L652.0,32.9L655.5,36.4L650.9,41.2L640.4,44.5L634.5,51.9L631.2,52.4L626.6,51.6L619.1,48.3L614.2,43.9L604.8,47.9L601.0,45.4L597.7,47.5L593.0,45.7L590.8,38.0L583.1,36.3L582.9,33.0L591.4,25.7L595.8,25.2L599.2,19.8L604.6,14.7L603.3,12.2L613.5,3.2L615.5,2.8L620.0,-2.5L621.1,-6.0L627.9,-12.6L624.5,-13.5L626.6,-22.6L625.2,-25.0L625.4,-31.5L624.1,-34.4L617.3,-38.1L616.4,-41.8L622.7,-50.2L618.9,-55.4L610.5,-48.8L601.5,-54.8L594.6,-58.6L587.6,-66.2L588.1,-69.4L585.2,-73.0L585.3,-75.9L589.3,-80.0L588.4,-86.4Z"/>
+<path class="dep bzh" data-code="22" d="M198.3,73.8L201.8,71.1L210.2,71.3L209.7,60.5L214.2,58.1L215.0,53.3L209.8,48.1L210.8,44.1L217.3,40.8L216.4,36.1L219.2,34.5L227.7,36.0L233.4,42.0L238.5,41.2L240.8,37.7L244.7,36.9L249.9,32.8L259.3,33.3L261.8,28.3L265.8,26.1L268.4,33.5L273.7,29.2L280.4,26.5L285.0,25.8L286.7,35.1L291.3,37.9L297.4,36.3L298.6,41.3L292.5,44.2L297.8,49.1L307.2,49.8L310.4,52.0L308.0,59.6L311.0,62.6L316.4,64.9L317.8,70.3L321.6,70.4L326.1,75.8L327.8,85.2L327.2,88.9L333.4,90.8L334.4,94.2L342.5,97.6L342.4,102.8L345.8,109.1L349.3,107.9L348.4,103.2L356.3,104.4L356.2,101.6L360.1,98.5L367.1,90.5L377.1,85.3L380.5,82.1L381.2,76.0L386.2,75.4L389.8,77.9L397.7,74.6L404.8,70.4L407.9,73.6L405.0,79.8L401.3,82.9L405.2,84.8L407.1,81.9L412.7,77.4L421.6,92.3L426.2,92.8L429.0,90.1L427.7,86.4L434.1,86.4L434.2,89.9L438.9,93.7L446.2,95.6L446.0,100.3L452.1,95.2L457.4,102.4L461.1,101.5L464.6,100.0L466.8,106.4L464.4,115.7L464.8,119.4L461.0,122.7L460.5,126.7L462.8,128.8L462.6,135.4L461.2,140.5L464.0,145.6L458.2,146.6L460.1,152.5L453.4,157.1L451.0,161.1L444.9,156.8L441.4,160.1L436.2,167.2L433.6,165.7L428.1,166.5L424.4,168.7L424.8,176.4L419.4,178.9L418.6,186.2L415.0,190.3L409.6,192.0L409.0,194.6L405.9,193.9L403.8,197.0L396.0,197.2L395.4,192.9L391.7,189.8L390.6,186.8L384.1,185.6L382.9,187.8L378.0,189.7L371.2,189.3L373.8,196.0L368.8,202.6L368.9,207.8L363.9,210.0L356.6,217.6L350.1,213.8L349.7,210.8L352.3,206.0L352.8,198.2L350.5,194.9L345.2,198.3L336.7,199.9L333.0,197.7L328.7,191.8L322.4,192.9L314.5,188.0L308.8,185.9L301.4,188.7L297.7,185.8L297.4,182.4L293.3,178.6L279.5,179.8L278.1,187.8L275.7,188.9L269.3,188.0L266.4,191.3L260.8,191.1L257.7,193.2L253.5,189.8L251.0,189.8L246.6,186.3L241.9,187.9L236.2,191.6L232.5,189.6L234.8,185.9L225.9,182.6L219.2,184.3L212.8,182.7L216.9,177.9L213.8,172.8L214.5,169.8L218.7,165.4L219.9,160.6L216.4,156.6L214.0,148.2L214.3,138.5L206.5,136.5L207.3,128.4L213.0,124.2L210.2,118.5L207.5,117.2L206.7,111.4L210.1,108.8L214.4,103.4L212.0,97.5L208.4,97.8L208.9,91.4L201.0,88.1L199.0,83.5L198.3,73.8Z"/>
+<path class="dep bzh" data-code="29" d="M-23.4,125.1L-23.6,116.8L-17.8,114.7L-13.9,118.4L-17.4,122.1L-23.4,125.1ZM198.3,73.8L199.0,83.5L201.0,88.1L208.9,91.4L208.4,97.8L212.0,97.5L214.4,103.4L210.1,108.8L206.7,111.4L207.5,117.2L210.2,118.5L213.0,124.2L207.3,128.4L206.5,136.5L214.3,138.5L214.0,148.2L216.4,156.6L219.9,160.6L218.7,165.4L214.5,169.8L213.8,172.8L216.9,177.9L212.8,182.7L203.0,186.6L199.4,189.4L192.8,190.7L189.6,192.7L189.3,197.5L186.8,199.4L188.0,203.6L191.5,205.3L192.3,211.1L195.8,211.8L197.7,220.8L201.2,228.8L210.2,228.4L214.2,227.0L220.3,231.1L223.1,230.8L225.6,236.5L228.5,237.3L236.1,231.3L239.3,235.4L237.9,238.5L240.1,242.6L237.1,244.5L237.5,256.2L230.5,257.2L229.1,263.0L224.5,266.0L220.9,264.0L219.2,260.1L216.6,263.1L216.2,266.5L219.2,270.9L216.8,280.0L212.9,278.6L204.7,278.4L197.1,275.8L194.9,276.7L186.5,270.1L182.5,273.6L176.6,274.2L173.5,272.1L168.8,272.3L161.1,262.6L155.9,252.4L149.1,247.2L147.6,252.7L149.3,259.0L139.6,260.9L134.9,256.7L126.6,256.6L120.8,260.1L119.0,253.9L115.6,257.4L118.4,262.4L121.4,264.1L117.8,271.3L112.7,273.0L104.6,273.5L100.1,271.3L90.3,272.4L87.7,266.3L92.2,264.3L92.1,258.2L89.5,249.5L86.3,242.3L80.9,233.9L76.3,229.6L67.6,224.2L62.9,222.5L59.2,225.4L51.1,221.6L48.7,218.6L45.7,220.3L38.5,219.0L35.9,211.0L42.4,211.4L43.6,209.2L50.4,209.6L56.8,206.6L60.9,207.7L64.1,205.1L71.0,205.5L74.2,202.6L80.0,202.6L88.4,200.1L98.8,204.9L102.1,201.3L102.3,196.2L104.2,194.8L104.0,189.9L100.5,188.3L101.1,184.8L99.4,180.6L94.9,178.0L89.5,178.2L88.1,175.5L74.8,170.6L68.9,172.4L66.0,181.4L60.8,186.8L61.1,177.6L59.3,172.0L62.3,169.9L60.5,166.0L56.3,167.5L52.8,165.4L58.9,159.5L56.8,151.9L61.0,147.5L62.2,150.8L61.0,157.7L63.7,160.1L66.4,157.5L68.7,160.8L76.0,158.1L80.8,158.3L82.6,161.6L86.9,162.1L94.0,159.7L98.6,157.1L104.2,157.3L105.7,161.1L111.7,157.3L102.7,153.1L95.4,153.0L97.4,148.2L89.5,146.3L88.3,150.4L78.0,150.2L77.7,145.2L84.0,135.7L80.6,134.0L79.1,137.2L75.6,136.7L68.0,139.1L63.3,143.3L61.5,142.1L52.4,147.7L49.4,147.8L41.7,143.7L39.2,144.3L37.2,149.0L27.3,149.7L27.7,142.2L29.0,139.7L27.0,135.8L27.1,132.3L23.8,130.4L26.4,122.1L29.3,117.2L26.6,109.7L29.5,105.6L28.8,103.3L33.7,97.4L37.7,94.5L41.3,94.9L49.5,92.2L52.2,93.0L55.2,88.8L59.5,87.8L60.3,82.0L66.1,79.4L68.8,82.5L79.6,79.3L81.8,74.8L84.8,74.6L92.2,69.8L97.3,70.8L104.2,76.0L111.6,76.3L113.7,71.2L117.2,67.5L129.2,65.7L137.1,66.9L137.7,63.6L140.9,61.5L145.8,61.7L148.5,58.4L151.0,59.9L150.0,63.5L150.6,70.1L153.7,75.2L160.7,72.6L162.9,77.8L169.6,81.2L168.0,76.1L169.6,73.2L168.3,67.5L173.5,64.1L178.6,64.0L181.9,62.4L186.9,62.7L191.6,66.6L198.3,65.6L200.8,70.8L198.3,73.8Z"/>
+<path class="dep bzh" data-code="35" d="M434.1,86.4L431.4,80.2L436.1,78.3L441.9,78.2L444.7,81.1L448.5,82.1L448.0,85.2L451.0,90.3L452.1,95.2L446.0,100.3L446.2,95.6L438.9,93.7L434.2,89.9L434.1,86.4ZM461.1,101.5L459.1,98.8L454.4,88.8L451.8,85.6L449.1,79.5L449.1,75.5L453.9,73.6L457.8,67.5L462.6,65.7L467.6,66.6L469.9,64.6L476.4,65.6L478.2,68.7L474.2,71.9L472.8,76.5L476.9,83.6L487.8,86.6L505.2,84.9L519.0,81.3L523.8,87.4L523.3,91.9L527.0,95.1L524.8,99.4L526.9,101.2L530.6,108.4L531.5,112.8L537.7,113.6L540.8,119.0L548.0,120.3L553.8,116.6L556.2,111.3L563.8,108.3L564.9,102.6L575.0,100.7L577.8,103.8L580.5,103.3L584.1,106.4L586.7,105.4L595.9,108.4L595.1,110.5L596.6,121.6L594.0,125.7L594.9,130.7L598.4,137.1L596.8,140.7L599.8,150.0L594.1,156.8L591.1,165.2L595.4,179.2L594.5,183.2L597.5,190.9L599.1,204.7L603.1,209.6L601.4,217.7L603.9,222.6L603.5,226.6L595.8,229.6L591.0,227.9L587.4,231.5L583.1,233.3L582.2,239.4L579.7,249.0L576.5,250.9L577.7,255.9L573.9,261.2L573.5,264.2L570.1,269.1L569.0,276.8L557.8,273.2L551.3,271.8L546.8,264.9L542.5,265.1L535.3,263.4L533.7,265.6L535.1,269.7L529.3,271.2L525.6,274.7L515.6,276.9L512.1,279.6L509.1,284.6L508.7,289.3L506.0,292.0L500.6,291.4L495.6,294.7L491.2,292.7L488.1,294.8L480.4,293.0L474.0,292.8L462.9,297.5L460.1,300.9L457.9,297.1L451.7,301.0L447.6,301.6L445.3,305.6L441.6,305.5L438.2,310.2L435.6,306.0L437.1,299.7L434.3,298.4L434.8,292.0L432.9,289.3L436.4,286.0L444.1,285.6L440.1,280.0L433.4,280.3L442.0,273.6L442.3,268.8L445.5,267.5L447.6,264.0L445.2,262.1L445.2,257.9L439.1,261.4L438.3,257.0L435.3,252.8L437.0,247.9L440.1,247.1L441.0,243.9L438.0,240.2L436.0,234.8L431.0,229.2L426.4,230.1L421.7,226.8L417.4,225.7L409.7,227.5L410.2,219.3L416.0,213.2L423.4,213.6L427.0,210.8L424.3,206.8L417.3,208.0L413.9,210.3L413.9,200.2L409.0,194.6L409.6,192.0L415.0,190.3L418.6,186.2L419.4,178.9L424.8,176.4L424.4,168.7L428.1,166.5L433.6,165.7L436.2,167.2L441.4,160.1L444.9,156.8L451.0,161.1L453.4,157.1L460.1,152.5L458.2,146.6L464.0,145.6L461.2,140.5L462.6,135.4L462.8,128.8L460.5,126.7L461.0,122.7L464.8,119.4L464.4,115.7L466.8,106.4L464.6,100.0L461.1,101.5Z"/>
+<path class="dep" data-code="44" d="M382.7,352.3L383.5,349.1L388.1,345.7L391.7,350.5L396.1,348.8L398.6,350.8L405.1,348.6L405.0,343.6L407.2,340.3L413.0,337.3L415.6,341.9L423.8,337.6L425.0,342.3L429.4,341.2L429.2,335.3L438.0,332.6L438.3,323.8L437.2,319.8L439.8,316.8L440.1,312.5L438.2,310.2L441.6,305.5L445.3,305.6L447.6,301.6L451.7,301.0L457.9,297.1L460.1,300.9L462.9,297.5L474.0,292.8L480.4,293.0L488.1,294.8L491.2,292.7L495.6,294.7L500.6,291.4L506.0,292.0L508.7,289.3L509.1,284.6L512.1,279.6L515.6,276.9L525.6,274.7L529.3,271.2L535.1,269.7L533.7,265.6L535.3,263.4L542.5,265.1L546.8,264.9L551.3,271.8L557.8,273.2L569.0,276.8L570.5,281.3L567.6,286.7L573.6,290.1L576.8,289.4L577.6,294.6L579.9,295.7L578.7,301.8L582.0,304.4L582.5,309.0L585.5,312.9L591.3,312.6L598.0,317.1L602.7,317.6L605.7,319.9L598.7,325.8L600.6,329.2L599.9,339.1L605.4,342.9L611.7,342.1L611.8,347.7L613.8,351.0L612.7,359.2L614.4,362.4L614.3,367.2L610.6,370.0L604.0,371.4L594.6,370.1L590.1,371.3L581.0,371.2L578.6,373.9L571.6,374.9L566.6,377.0L560.7,377.7L555.1,382.0L553.8,386.2L560.4,385.7L563.7,387.7L563.8,392.2L568.0,398.3L571.6,400.3L576.3,397.2L578.9,400.0L577.8,404.8L579.3,410.9L581.6,412.7L579.7,417.9L574.8,422.3L570.3,424.4L572.0,427.9L569.5,432.1L580.6,434.0L584.4,439.7L589.0,441.0L588.7,446.2L583.9,448.6L575.9,446.2L571.3,440.5L568.6,439.7L565.5,435.9L562.1,439.3L561.5,446.3L558.7,447.7L551.0,446.0L548.6,448.3L551.0,454.2L548.7,457.5L551.6,459.7L549.4,466.4L542.5,468.5L536.3,472.5L534.3,470.8L536.5,465.8L533.5,459.8L534.7,454.9L533.6,448.6L529.9,446.0L527.5,449.0L521.4,451.9L523.4,454.6L521.6,460.4L525.2,468.1L525.6,472.9L529.8,482.1L522.5,487.6L509.2,483.4L504.7,484.2L501.2,480.6L496.1,482.0L493.5,479.1L493.6,475.8L491.3,471.6L487.6,472.6L479.1,471.0L479.0,466.0L472.7,466.2L465.8,461.1L465.9,457.4L461.8,456.6L457.9,449.0L456.1,448.8L452.4,441.3L448.1,438.5L444.9,433.8L435.6,430.1L429.2,429.4L425.8,427.3L420.2,426.9L418.3,425.3L418.4,420.4L427.5,417.2L428.8,407.3L425.4,401.8L426.9,400.3L427.0,393.7L424.3,390.9L415.4,396.5L411.7,400.3L406.8,401.0L401.0,396.7L396.3,391.6L391.9,390.7L385.2,395.5L383.2,393.7L374.2,389.9L375.9,379.8L373.1,372.9L367.3,369.2L371.1,367.3L378.8,360.5L383.9,357.6L382.7,352.3Z"/>
+<path class="dep" data-code="49" d="M569.0,276.8L570.1,269.1L576.2,272.5L577.1,274.4L583.2,276.5L587.9,275.0L596.3,277.6L603.6,277.6L610.0,280.1L613.6,279.0L612.8,272.2L618.2,274.2L625.0,279.8L631.4,282.4L631.3,278.7L635.0,278.0L639.9,282.8L643.7,282.0L646.4,285.6L651.2,284.1L657.2,284.9L659.9,286.7L666.5,286.2L670.5,281.0L678.5,282.7L682.0,274.6L689.0,278.6L690.5,281.4L694.5,278.8L701.1,278.5L701.7,280.5L702.7,285.4L709.0,289.5L716.3,290.0L723.6,293.4L729.2,288.6L732.3,291.4L729.6,295.6L726.5,296.8L730.4,303.3L730.7,306.4L736.2,306.9L739.4,309.6L743.8,304.7L749.3,304.0L751.9,306.3L759.6,306.4L762.9,312.5L768.3,315.9L778.1,316.1L781.8,319.4L788.7,317.5L788.9,313.8L795.7,315.5L796.4,322.5L793.4,324.2L791.3,330.2L794.9,334.1L794.1,340.0L792.5,341.9L788.2,351.3L788.8,357.7L786.1,362.2L786.1,366.4L788.4,367.9L783.3,372.1L783.0,376.0L778.4,379.0L772.4,390.1L770.8,398.5L771.5,404.7L768.5,410.0L770.6,411.7L768.6,417.7L766.0,418.5L763.2,415.0L758.7,419.2L754.8,426.6L753.5,434.0L747.1,432.2L745.3,434.4L744.6,440.5L740.6,442.9L737.6,439.3L732.9,439.4L737.0,432.2L731.9,430.5L729.2,433.4L723.2,431.1L716.1,432.1L707.9,435.3L705.3,433.9L701.4,435.2L698.8,439.1L694.5,438.7L689.0,439.9L689.3,436.6L684.2,436.5L674.4,441.2L675.0,445.4L673.5,450.9L665.8,457.0L661.4,456.9L656.5,455.0L650.4,458.7L646.1,455.2L643.3,457.2L639.4,454.2L628.9,460.2L623.3,461.0L621.7,456.8L616.9,453.4L611.8,454.2L606.7,450.6L604.3,454.4L595.3,453.5L584.5,449.6L583.9,448.6L588.7,446.2L589.0,441.0L584.4,439.7L580.6,434.0L569.5,432.1L572.0,427.9L570.3,424.4L574.8,422.3L579.7,417.9L581.6,412.7L579.3,410.9L577.8,404.8L578.9,400.0L576.3,397.2L571.6,400.3L568.0,398.3L563.8,392.2L563.7,387.7L560.4,385.7L553.8,386.2L555.1,382.0L560.7,377.7L566.6,377.0L571.6,374.9L578.6,373.9L581.0,371.2L590.1,371.3L594.6,370.1L604.0,371.4L610.6,370.0L614.3,367.2L614.4,362.4L612.7,359.2L613.8,351.0L611.8,347.7L611.7,342.1L605.4,342.9L599.9,339.1L600.6,329.2L598.7,325.8L605.7,319.9L602.7,317.6L598.0,317.1L591.3,312.6L585.5,312.9L582.5,309.0L582.0,304.4L578.7,301.8L579.9,295.7L577.6,294.6L576.8,289.4L573.6,290.1L567.6,286.7L570.5,281.3L569.0,276.8Z"/>
+<path class="dep" data-code="50" d="M588.4,-86.4L589.3,-80.0L585.3,-75.9L585.2,-73.0L588.1,-69.4L587.6,-66.2L594.6,-58.6L601.5,-54.8L610.5,-48.8L618.9,-55.4L622.7,-50.2L616.4,-41.8L617.3,-38.1L624.1,-34.4L625.4,-31.5L625.2,-25.0L626.6,-22.6L624.5,-13.5L627.9,-12.6L621.1,-6.0L620.0,-2.5L615.5,2.8L613.5,3.2L603.3,12.2L604.6,14.7L599.2,19.8L595.8,25.2L591.4,25.7L582.9,33.0L583.1,36.3L590.8,38.0L593.0,45.7L597.7,47.5L601.0,45.4L604.8,47.9L614.2,43.9L619.1,48.3L626.6,51.6L631.2,52.4L629.9,57.3L634.7,57.2L638.7,63.2L647.4,68.1L641.5,74.2L644.8,82.3L644.9,87.1L642.3,89.6L641.4,96.0L636.6,98.9L630.1,105.5L628.2,110.1L622.7,111.6L618.7,107.6L613.4,106.6L611.0,111.6L606.1,112.9L597.4,106.9L595.9,108.4L586.7,105.4L584.1,106.4L580.5,103.3L577.8,103.8L575.0,100.7L564.9,102.6L563.8,108.3L556.2,111.3L553.8,116.6L548.0,120.3L540.8,119.0L537.7,113.6L531.5,112.8L530.6,108.4L526.9,101.2L524.8,99.4L527.0,95.1L523.3,91.9L523.8,87.4L519.0,81.3L523.2,80.2L527.5,83.2L533.4,83.1L538.6,81.1L546.3,75.8L532.1,67.5L528.7,66.4L525.0,57.3L520.7,56.2L518.5,52.5L519.3,40.8L518.5,36.4L513.8,32.7L516.5,30.7L518.2,26.2L519.2,18.6L522.0,16.5L523.3,11.3L520.4,9.0L520.6,-4.9L515.5,-9.8L513.1,-22.8L513.5,-29.9L515.4,-34.9L513.4,-49.8L516.2,-58.3L512.0,-57.9L509.7,-53.9L506.2,-60.1L504.6,-65.7L497.5,-79.4L495.5,-79.8L489.3,-88.2L482.8,-90.1L480.2,-96.9L479.7,-108.8L477.0,-112.9L475.8,-122.0L471.3,-124.0L470.7,-128.9L474.9,-131.5L477.5,-136.1L476.9,-147.0L474.6,-154.1L469.1,-157.5L461.4,-159.7L462.9,-164.2L461.2,-166.7L462.0,-171.5L465.9,-171.3L471.1,-166.9L474.8,-169.2L477.8,-168.3L480.3,-163.4L487.7,-161.2L496.5,-161.0L501.2,-159.4L503.4,-155.9L509.5,-156.5L510.8,-153.3L526.8,-155.8L532.1,-158.5L534.4,-164.8L536.7,-163.6L542.0,-166.5L550.1,-167.1L560.7,-164.1L565.6,-164.5L565.1,-160.9L570.0,-154.7L571.5,-144.6L567.7,-145.5L565.8,-141.0L561.2,-138.7L559.2,-131.7L559.7,-128.6L567.9,-115.1L577.1,-104.0L580.9,-98.4L581.9,-94.7L579.3,-91.6L581.5,-88.9L588.4,-86.4Z"/>
+<path class="dep" data-code="53" d="M595.9,108.4L597.4,106.9L606.1,112.9L611.0,111.6L613.4,106.6L618.7,107.6L622.7,111.6L628.2,110.1L637.8,118.4L640.8,118.4L640.6,122.8L644.0,125.0L650.5,122.1L647.3,119.3L648.1,116.7L652.5,117.9L658.0,113.6L660.3,123.3L668.4,117.1L675.8,116.3L678.9,111.5L682.7,109.1L686.9,110.0L692.2,107.2L703.9,112.0L708.4,110.3L711.1,105.1L718.6,108.7L719.9,105.0L723.2,101.9L720.1,99.4L724.3,96.1L728.5,95.9L734.3,101.9L738.1,104.0L734.8,106.8L738.3,120.8L744.0,122.5L752.4,121.2L751.5,126.8L752.0,137.5L748.4,140.5L743.1,139.3L739.1,142.3L740.0,146.4L736.3,147.5L736.6,153.2L739.1,157.9L735.4,165.6L735.6,170.5L738.0,173.8L737.8,178.2L729.8,184.4L721.9,189.3L721.3,194.0L727.1,199.2L723.7,205.8L725.8,208.4L724.9,211.8L718.6,210.4L711.6,215.0L708.1,222.7L711.8,224.2L716.9,235.0L715.0,238.3L708.4,241.3L702.7,240.9L699.5,242.4L697.8,245.9L698.1,250.0L702.4,251.3L702.8,258.0L697.4,258.0L691.5,264.0L693.7,269.3L700.7,270.2L702.7,278.9L701.7,280.5L701.1,278.5L694.5,278.8L690.5,281.4L689.0,278.6L682.0,274.6L678.5,282.7L670.5,281.0L666.5,286.2L659.9,286.7L657.2,284.9L651.2,284.1L646.4,285.6L643.7,282.0L639.9,282.8L635.0,278.0L631.3,278.7L631.4,282.4L625.0,279.8L618.2,274.2L612.8,272.2L613.6,279.0L610.0,280.1L603.6,277.6L596.3,277.6L587.9,275.0L583.2,276.5L577.1,274.4L576.2,272.5L570.1,269.1L573.5,264.2L573.9,261.2L577.7,255.9L576.5,250.9L579.7,249.0L582.2,239.4L583.1,233.3L587.4,231.5L591.0,227.9L595.8,229.6L603.5,226.6L603.9,222.6L601.4,217.7L603.1,209.6L599.1,204.7L597.5,190.9L594.5,183.2L595.4,179.2L591.1,165.2L594.1,156.8L599.8,150.0L596.8,140.7L598.4,137.1L594.9,130.7L594.0,125.7L596.6,121.6L595.1,110.5L595.9,108.4Z"/>
+<path class="dep bzh" data-code="56" d="M234.7,312.8L231.8,311.1L228.6,312.7L221.5,308.1L223.2,305.0L233.6,307.7L234.7,312.8ZM269.7,371.2L275.6,372.4L278.1,379.5L285.2,382.9L290.6,383.7L288.0,389.2L284.9,390.3L274.9,388.2L273.8,386.0L269.4,387.8L265.6,387.6L261.3,382.7L262.7,381.1L259.5,374.3L259.4,369.8L265.8,368.1L269.7,371.2ZM219.2,260.1L220.9,264.0L224.5,266.0L229.1,263.0L230.5,257.2L237.5,256.2L237.1,244.5L240.1,242.6L237.9,238.5L239.3,235.4L236.1,231.3L228.5,237.3L225.6,236.5L223.1,230.8L220.3,231.1L214.2,227.0L210.2,228.4L201.2,228.8L197.7,220.8L195.8,211.8L192.3,211.1L191.5,205.3L188.0,203.6L186.8,199.4L189.3,197.5L189.6,192.7L192.8,190.7L199.4,189.4L203.0,186.6L212.8,182.7L219.2,184.3L225.9,182.6L234.8,185.9L232.5,189.6L236.2,191.6L241.9,187.9L246.6,186.3L251.0,189.8L253.5,189.8L257.7,193.2L260.8,191.1L266.4,191.3L269.3,188.0L275.7,188.9L278.1,187.8L279.5,179.8L293.3,178.6L297.4,182.4L297.7,185.8L301.4,188.7L308.8,185.9L314.5,188.0L322.4,192.9L328.7,191.8L333.0,197.7L336.7,199.9L345.2,198.3L350.5,194.9L352.8,198.2L352.3,206.0L349.7,210.8L350.1,213.8L356.6,217.6L363.9,210.0L368.9,207.8L368.8,202.6L373.8,196.0L371.2,189.3L378.0,189.7L382.9,187.8L384.1,185.6L390.6,186.8L391.7,189.8L395.4,192.9L396.0,197.2L403.8,197.0L405.9,193.9L409.0,194.6L413.9,200.2L413.9,210.3L417.3,208.0L424.3,206.8L427.0,210.8L423.4,213.6L416.0,213.2L410.2,219.3L409.7,227.5L417.4,225.7L421.7,226.8L426.4,230.1L431.0,229.2L436.0,234.8L438.0,240.2L441.0,243.9L440.1,247.1L437.0,247.9L435.3,252.8L438.3,257.0L439.1,261.4L445.2,257.9L445.2,262.1L447.6,264.0L445.5,267.5L442.3,268.8L442.0,273.6L433.4,280.3L440.1,280.0L444.1,285.6L436.4,286.0L432.9,289.3L434.8,292.0L434.3,298.4L437.1,299.7L435.6,306.0L438.2,310.2L440.1,312.5L439.8,316.8L437.2,319.8L438.3,323.8L438.0,332.6L429.2,335.3L429.4,341.2L425.0,342.3L423.8,337.6L415.6,341.9L413.0,337.3L407.2,340.3L405.0,343.6L405.1,348.6L398.6,350.8L396.1,348.8L391.7,350.5L388.1,345.7L383.5,349.1L382.7,352.3L379.5,353.5L376.5,350.2L377.9,346.3L376.1,342.8L385.4,341.3L381.5,337.7L373.6,334.3L369.6,335.1L368.2,337.5L360.4,336.7L360.4,333.3L352.9,331.3L353.0,333.7L348.5,341.4L343.2,339.1L332.7,341.7L331.0,343.6L322.6,340.7L322.9,337.6L318.7,332.5L312.9,330.5L313.5,326.6L317.5,326.0L320.7,331.0L327.3,329.5L329.4,327.8L336.0,332.0L340.3,328.4L343.2,322.8L343.4,319.0L336.8,314.4L337.2,309.1L331.0,312.9L325.4,314.2L322.4,313.0L316.7,316.5L315.8,321.6L309.2,318.2L307.1,322.2L298.8,325.1L295.5,321.1L284.9,325.5L280.6,324.4L279.1,332.9L281.6,341.3L285.0,344.4L279.6,346.4L276.2,339.5L276.2,334.0L278.9,329.2L278.1,322.1L275.2,315.8L269.8,312.4L267.3,308.0L267.6,302.8L270.3,298.4L273.9,298.9L279.9,293.1L280.2,289.0L275.0,285.8L272.4,286.4L272.8,293.9L266.1,301.9L266.5,307.0L257.9,299.3L255.3,294.2L247.2,292.4L245.9,287.8L240.1,294.0L233.4,293.7L230.0,295.5L223.0,287.6L219.5,281.1L218.1,275.4L220.1,270.2L217.2,267.6L216.8,263.1L219.2,260.1Z"/>
+<path class="dep" data-code="61" d="M631.2,52.4L634.5,51.9L640.4,44.5L650.9,41.2L655.5,36.4L652.0,32.9L653.8,30.5L664.1,35.2L676.7,30.4L684.4,30.2L688.3,25.5L694.1,24.3L697.5,25.1L701.0,31.0L707.1,36.3L710.1,32.1L709.9,28.2L715.1,29.5L720.1,29.1L733.2,33.5L737.8,33.5L747.3,31.1L751.3,29.1L755.6,24.4L761.7,20.5L769.0,17.8L771.2,11.0L774.9,10.2L779.9,6.4L784.4,12.7L789.1,9.1L797.5,8.2L797.9,4.9L802.2,3.5L803.7,7.1L808.0,6.3L811.5,8.6L815.3,6.8L818.3,1.7L822.7,3.8L823.7,6.8L820.4,12.2L819.6,16.0L825.1,18.7L824.9,21.1L830.0,23.0L833.5,21.4L837.5,23.4L845.2,24.0L849.1,19.9L854.2,29.2L853.7,33.9L863.0,39.6L866.2,42.6L872.8,44.7L876.8,48.8L875.7,50.7L879.4,55.8L874.5,60.5L878.0,65.1L877.7,70.1L880.5,72.1L885.5,71.3L887.3,80.4L885.9,83.6L890.4,86.3L890.8,91.0L893.6,93.5L897.2,93.8L904.5,98.8L902.0,101.7L908.8,104.9L906.9,109.5L907.2,114.5L904.1,116.0L907.5,123.6L905.3,129.8L906.0,132.8L900.0,140.2L896.1,143.4L886.1,145.1L881.0,147.1L878.4,151.4L882.6,159.5L881.3,165.3L887.9,176.1L882.8,180.7L877.7,183.6L871.5,179.8L867.2,171.0L864.1,166.8L860.7,164.7L856.1,169.0L849.3,169.2L842.7,167.9L841.8,164.3L836.3,159.4L835.2,154.6L826.6,154.9L822.7,153.0L819.1,148.6L819.2,143.7L817.4,131.0L818.9,127.6L815.0,120.0L806.4,114.9L793.8,116.4L789.5,119.2L786.8,118.5L783.6,124.8L778.2,125.2L775.6,131.0L770.9,131.9L769.9,137.3L763.6,138.0L760.8,134.3L753.5,138.1L752.0,137.5L751.5,126.8L752.4,121.2L744.0,122.5L738.3,120.8L734.8,106.8L738.1,104.0L734.3,101.9L728.5,95.9L724.3,96.1L720.1,99.4L723.2,101.9L719.9,105.0L718.6,108.7L711.1,105.1L708.4,110.3L703.9,112.0L692.2,107.2L686.9,110.0L682.7,109.1L678.9,111.5L675.8,116.3L668.4,117.1L660.3,123.3L658.0,113.6L652.5,117.9L648.1,116.7L647.3,119.3L650.5,122.1L644.0,125.0L640.6,122.8L640.8,118.4L637.8,118.4L628.2,110.1L630.1,105.5L636.6,98.9L641.4,96.0L642.3,89.6L644.9,87.1L644.8,82.3L641.5,74.2L647.4,68.1L638.7,63.2L634.7,57.2L629.9,57.3L631.2,52.4Z"/>
+<path class="dep" data-code="72" d="M752.0,137.5L753.5,138.1L760.8,134.3L763.6,138.0L769.9,137.3L770.9,131.9L775.6,131.0L778.2,125.2L783.6,124.8L786.8,118.5L789.5,119.2L793.8,116.4L806.4,114.9L815.0,120.0L818.9,127.6L817.4,131.0L819.2,143.7L819.1,148.6L822.7,153.0L826.6,154.9L835.2,154.6L836.3,159.4L841.8,164.3L842.7,167.9L849.3,169.2L856.1,169.0L860.7,164.7L864.1,166.8L867.2,171.0L871.5,179.8L877.7,183.6L882.8,180.7L888.9,187.0L892.7,187.0L900.4,191.2L900.7,194.3L891.3,194.7L889.5,201.7L889.8,208.7L883.4,209.0L882.8,216.8L889.4,220.6L888.2,226.2L886.1,227.9L889.0,232.6L890.2,238.9L885.8,240.5L884.6,245.9L880.2,246.0L876.7,250.4L879.3,262.3L874.8,265.4L871.7,271.7L860.4,281.7L855.7,283.5L854.3,287.9L849.5,291.6L854.7,295.7L854.8,298.4L850.1,301.6L846.3,301.1L844.0,304.4L839.7,304.8L836.9,307.1L830.5,308.5L829.4,313.0L825.4,313.3L821.2,308.0L816.3,311.4L821.3,318.8L822.2,322.3L818.5,324.6L812.5,322.1L809.9,319.0L803.0,318.0L800.1,314.6L795.7,315.5L788.9,313.8L788.7,317.5L781.8,319.4L778.1,316.1L768.3,315.9L762.9,312.5L759.6,306.4L751.9,306.3L749.3,304.0L743.8,304.7L739.4,309.6L736.2,306.9L730.7,306.4L730.4,303.3L726.5,296.8L729.6,295.6L732.3,291.4L729.2,288.6L723.6,293.4L716.3,290.0L709.0,289.5L702.7,285.4L701.7,280.5L702.7,278.9L700.7,270.2L693.7,269.3L691.5,264.0L697.4,258.0L702.8,258.0L702.4,251.3L698.1,250.0L697.8,245.9L699.5,242.4L702.7,240.9L708.4,241.3L715.0,238.3L716.9,235.0L711.8,224.2L708.1,222.7L711.6,215.0L718.6,210.4L724.9,211.8L725.8,208.4L723.7,205.8L727.1,199.2L721.3,194.0L721.9,189.3L729.8,184.4L737.8,178.2L738.0,173.8L735.6,170.5L735.4,165.6L739.1,157.9L736.6,153.2L736.3,147.5L740.0,146.4L739.1,142.3L743.1,139.3L748.4,140.5L752.0,137.5Z"/>
+<path class="dep" data-code="85" d="M406.3,522.2L401.6,527.1L397.0,525.5L392.8,521.8L391.8,518.4L396.1,516.9L404.2,520.0L406.3,522.2ZM583.9,448.6L584.5,449.6L595.3,453.5L604.3,454.4L606.7,450.6L611.8,454.2L616.9,453.4L621.7,456.8L623.3,461.0L626.2,468.2L629.5,467.7L633.0,470.7L634.8,477.5L632.5,482.0L635.1,483.1L640.3,491.5L647.8,496.5L651.4,496.6L648.6,508.8L652.8,516.2L657.6,520.4L659.5,524.2L655.8,527.4L662.4,533.1L662.9,538.8L666.0,542.7L664.0,546.1L666.3,550.1L664.4,552.6L667.1,556.1L667.8,562.7L664.4,563.6L661.2,568.4L664.3,571.0L665.7,579.2L665.3,584.5L662.5,586.0L661.9,589.7L665.0,595.6L666.6,590.2L673.4,595.0L677.7,596.5L674.0,602.7L667.7,602.3L667.4,605.6L662.5,607.8L660.8,612.5L657.1,612.7L653.2,610.6L649.7,613.0L649.4,615.9L645.1,615.4L637.1,610.6L636.1,607.6L631.3,607.1L629.6,612.4L624.0,610.3L621.3,613.2L616.7,613.4L612.6,611.1L615.3,608.1L617.2,601.3L612.2,601.4L610.2,604.6L604.6,603.6L598.7,606.6L594.3,611.5L586.8,614.0L581.0,611.9L575.7,612.7L576.7,616.3L575.0,619.0L574.9,624.1L563.4,614.1L553.8,606.8L550.4,605.2L545.1,607.1L540.9,605.6L535.2,606.7L531.8,597.7L529.6,594.0L524.7,591.4L522.4,592.1L512.8,590.3L497.9,581.7L490.6,576.2L487.4,572.1L481.7,571.5L480.6,564.9L475.2,545.4L469.9,539.4L462.2,526.5L458.4,526.2L455.8,519.7L442.1,505.4L431.5,497.3L429.3,480.8L434.3,480.4L437.2,473.6L444.2,466.7L448.6,453.4L456.1,448.8L457.9,449.0L461.8,456.6L465.9,457.4L465.8,461.1L472.7,466.2L479.0,466.0L479.1,471.0L487.6,472.6L491.3,471.6L493.6,475.8L493.5,479.1L496.1,482.0L501.2,480.6L504.7,484.2L509.2,483.4L522.5,487.6L529.8,482.1L525.6,472.9L525.2,468.1L521.6,460.4L523.4,454.6L521.4,451.9L527.5,449.0L529.9,446.0L533.6,448.6L534.7,454.9L533.5,459.8L536.5,465.8L534.3,470.8L536.3,472.5L542.5,468.5L549.4,466.4L551.6,459.7L548.7,457.5L551.0,454.2L548.6,448.3L551.0,446.0L558.7,447.7L561.5,446.3L562.1,439.3L565.5,435.9L568.6,439.7L571.3,440.5L575.9,446.2L583.9,448.6ZM422.7,466.6L418.8,463.4L412.5,464.4L406.9,457.9L408.2,452.5L410.6,448.8L414.6,449.1L419.5,453.5L418.4,460.9L429.0,466.9L430.5,470.5L430.3,475.4L427.3,476.5L426.1,471.7L422.7,466.6Z"/>
+<text class="dep-nom" x="372" y="72" text-anchor="middle">Côtes-d'Armor</text>
+<text class="dep-nom" x="70" y="250" text-anchor="middle">Finistère</text>
+<text class="dep-nom" x="540" y="150" text-anchor="middle">Ille-et-Vilaine</text>
+<text class="dep-nom" x="470" y="395" text-anchor="middle">Loire-Atlantique</text>
+<text class="dep-nom" x="575" y="36" text-anchor="middle">Manche</text>
+<text class="dep-nom" x="392" y="272" text-anchor="middle">Morbihan</text>
+<g class="atelier-pt" aria-hidden="true"><rect x="295.6" y="226.2" width="11" height="11" transform="rotate(45 301.1 231.7)"/><text x="290.1" y="235.7" text-anchor="end">Atelier</text></g>
+<g class="pin c-menuiserie" data-i="0" tabindex="0" role="button" aria-label="Saint-Brieuc, menuiserie"><circle class="hit" cx="335.5" cy="107.9" r="15"/><circle class="ring" cx="335.5" cy="107.9" r="11"/><circle class="dot" cx="335.5" cy="107.9" r="6.5"/></g>
+<g class="pin c-menuiserie" data-i="1" tabindex="0" role="button" aria-label="Stival (Pontivy), menuiserie"><circle class="hit" cx="304.2" cy="210.2" r="15"/><circle class="ring" cx="304.2" cy="210.2" r="11"/><circle class="dot" cx="304.2" cy="210.2" r="6.5"/></g>
+<g class="pin c-menuiserie" data-i="3" tabindex="0" role="button" aria-label="Saint-Gilles, menuiserie"><circle class="hit" cx="476.2" cy="190.5" r="15"/><circle class="ring" cx="476.2" cy="190.5" r="11"/><circle class="dot" cx="476.2" cy="190.5" r="6.5"/></g>
+<g class="pin c-menuiserie" data-i="4" tabindex="0" role="button" aria-label="Loqueffret, menuiserie"><circle class="hit" cx="169.5" cy="150.0" r="15"/><circle class="ring" cx="169.5" cy="150.0" r="11"/><circle class="dot" cx="169.5" cy="150.0" r="6.5"/></g>
+<g class="pin c-menuiserie" data-i="5" tabindex="0" role="button" aria-label="Trédias, menuiserie"><circle class="hit" cx="418.7" cy="141.0" r="15"/><circle class="ring" cx="418.7" cy="141.0" r="11"/><circle class="dot" cx="418.7" cy="141.0" r="6.5"/></g>
+<g class="pin c-polychromie" data-i="6" tabindex="0" role="button" aria-label="Locronan, polychromie-dorure"><circle class="hit" cx="113.6" cy="203.4" r="15"/><circle class="ring" cx="113.6" cy="203.4" r="11"/><circle class="dot" cx="113.6" cy="203.4" r="6.5"/></g>
+<g class="pin c-polychromie" data-i="7" tabindex="0" role="button" aria-label="Landudal, polychromie-dorure"><circle class="hit" cx="148.8" cy="211.9" r="15"/><circle class="ring" cx="148.8" cy="211.9" r="11"/><circle class="dot" cx="148.8" cy="211.9" r="6.5"/></g>
+<g class="pin c-polychromie" data-i="8" tabindex="0" role="button" aria-label="Vannes, polychromie-dorure"><circle class="hit" cx="338.2" cy="304.1" r="15"/><circle class="ring" cx="338.2" cy="304.1" r="11"/><circle class="dot" cx="338.2" cy="304.1" r="6.5"/></g>
+<g class="pin c-polychromie" data-i="9" tabindex="0" role="button" aria-label="Priziac, polychromie-dorure"><circle class="hit" cx="233.4" cy="211.8" r="15"/><circle class="ring" cx="233.4" cy="211.8" r="11"/><circle class="dot" cx="233.4" cy="211.8" r="6.5"/></g>
+<g class="pin c-polychromie" data-i="11" tabindex="0" role="button" aria-label="Saint-Ségal, polychromie-dorure"><circle class="hit" cx="134.6" cy="171.4" r="15"/><circle class="ring" cx="134.6" cy="171.4" r="11"/><circle class="dot" cx="134.6" cy="171.4" r="6.5"/></g>
+<g class="pin c-polychromie" data-i="13" tabindex="0" role="button" aria-label="Le Vivier-sur-Mer, polychromie-dorure"><circle class="hit" cx="487.1" cy="88.4" r="15"/><circle class="ring" cx="487.1" cy="88.4" r="11"/><circle class="dot" cx="487.1" cy="88.4" r="6.5"/></g>
+<g class="pin c-polychromie" data-i="14" tabindex="0" role="button" aria-label="Rennes, polychromie-dorure"><circle class="hit" cx="501.0" cy="198.7" r="15"/><circle class="ring" cx="501.0" cy="198.7" r="11"/><circle class="dot" cx="501.0" cy="198.7" r="6.5"/></g>
+<g class="pin c-polychromie" data-i="15" tabindex="0" role="button" aria-label="Locquirec, polychromie-dorure"><circle class="hit" cx="196.5" cy="68.6" r="15"/><circle class="ring" cx="196.5" cy="68.6" r="11"/><circle class="dot" cx="196.5" cy="68.6" r="6.5"/></g>
+<g class="pin c-polychromie" data-i="17" tabindex="0" role="button" aria-label="Lannédern, polychromie-dorure"><circle class="hit" cx="160.8" cy="159.1" r="15"/><circle class="ring" cx="160.8" cy="159.1" r="11"/><circle class="dot" cx="160.8" cy="159.1" r="6.5"/></g>
+<g class="pin c-sculpture" data-i="18" tabindex="0" role="button" aria-label="La Ferrière, sculpture"><circle class="hit" cx="361.6" cy="185.6" r="15"/><circle class="ring" cx="361.6" cy="185.6" r="11"/><circle class="dot" cx="361.6" cy="185.6" r="6.5"/></g>
+<g class="pin c-sculpture" data-i="19" tabindex="0" role="button" aria-label="Quimper, sculpture"><circle class="hit" cx="131.0" cy="225.8" r="15"/><circle class="ring" cx="131.0" cy="225.8" r="11"/><circle class="dot" cx="131.0" cy="225.8" r="6.5"/></g>
+<g class="pin c-sculpture" data-i="20" tabindex="0" role="button" aria-label="Ploemeur, sculpture"><circle class="hit" cx="230.6" cy="287.2" r="15"/><circle class="ring" cx="230.6" cy="287.2" r="11"/><circle class="dot" cx="230.6" cy="287.2" r="6.5"/></g>
+<g class="pin c-sculpture" data-i="21" tabindex="0" role="button" aria-label="Moréac, sculpture"><circle class="hit" cx="330.2" cy="241.4" r="15"/><circle class="ring" cx="330.2" cy="241.4" r="11"/><circle class="dot" cx="330.2" cy="241.4" r="6.5"/></g>
+<g class="pin c-sculpture" data-i="22" tabindex="0" role="button" aria-label="Le Faouët, sculpture"><circle class="hit" cx="221.0" cy="215.6" r="15"/><circle class="ring" cx="221.0" cy="215.6" r="11"/><circle class="dot" cx="221.0" cy="215.6" r="6.5"/></g>
+<g class="pin c-sculpture" data-i="23" tabindex="0" role="button" aria-label="Bréal-sous-Montfort, sculpture"><circle class="hit" cx="472.6" cy="215.2" r="15"/><circle class="ring" cx="472.6" cy="215.2" r="11"/><circle class="dot" cx="472.6" cy="215.2" r="6.5"/></g>
+<g class="pin c-sculpture" data-i="24" tabindex="0" role="button" aria-label="Drouges, sculpture"><circle class="hit" cx="567.2" cy="247.5" r="15"/><circle class="ring" cx="567.2" cy="247.5" r="11"/><circle class="dot" cx="567.2" cy="247.5" r="6.5"/></g>
+<g class="pin c-etude" data-i="25" tabindex="0" role="button" aria-label="Locronan, étude préalable"><circle class="hit" cx="126.6" cy="203.4" r="15"/><circle class="ring" cx="126.6" cy="203.4" r="11"/><circle class="dot" cx="126.6" cy="203.4" r="6.5"/></g>
+<g class="pin c-etude" data-i="26" tabindex="0" role="button" aria-label="Le Vivier-sur-Mer, étude préalable"><circle class="hit" cx="500.1" cy="88.4" r="15"/><circle class="ring" cx="500.1" cy="88.4" r="11"/><circle class="dot" cx="500.1" cy="88.4" r="6.5"/></g>
+<g class="pin c-etude" data-i="27" tabindex="0" role="button" aria-label="Brec'h, étude préalable"><circle class="hit" cx="295.5" cy="292.8" r="15"/><circle class="ring" cx="295.5" cy="292.8" r="11"/><circle class="dot" cx="295.5" cy="292.8" r="6.5"/></g>
+<g class="pin c-etude" data-i="28" tabindex="0" role="button" aria-label="Châteaulin, étude préalable"><circle class="hit" cx="134.2" cy="178.9" r="15"/><circle class="ring" cx="134.2" cy="178.9" r="11"/><circle class="dot" cx="134.2" cy="178.9" r="6.5"/></g>
+<g class="pin c-etude" data-i="29" tabindex="0" role="button" aria-label="Servon, étude préalable"><circle class="hit" cx="543.5" cy="87.0" r="15"/><circle class="ring" cx="543.5" cy="87.0" r="11"/><circle class="dot" cx="543.5" cy="87.0" r="6.5"/></g>
+</svg>
+        </div>
+        <p class="hors"><span>Hors carte : <button type="button" id="mirambeau">Mirambeau (Charente-Maritime)</button></span><span>Trois chantiers chez des particuliers ne sont situés que par département.</span></p>
+      </div>
+      <div>
+        <article class="fiche" aria-live="polite" aria-labelledby="f-lieu">
+          <div class="fiche-img"><img id="f-img" src="img/r-fondstsegal.webp" alt="" width="700" height="525"><p class="fiche-vide" id="f-vide" hidden>Pas de photo en ligne pour ce chantier.</p></div>
+          <div class="fiche-corps">
+            <span class="fiche-cat"><span class="pt" id="f-pt"></span><span id="f-cat"></span></span>
+            <h3 id="f-lieu"></h3>
+            <p class="fiche-desc" id="f-desc"></p>
+            <p class="fiche-ctrl" id="f-ctrl"></p>
+            <div class="fiche-nav">
+              <span class="fiche-pos" id="f-pos"></span>
+              <button type="button" id="f-prec" aria-label="Chantier précédent">Précédent</button>
+              <button type="button" id="f-suiv" aria-label="Chantier suivant">Suivant</button>
+            </div>
+          </div>
+        </article>
+        <label class="choix" for="f-choix">Aller directement à un chantier
+          <select id="f-choix"></select>
+        </label>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="demarche" aria-labelledby="demarche-titre">
+  <div class="cadre">
+    <h2 class="titre-sec" id="demarche-titre">Un retable abîmé dans votre église : comment cela se passe</h2>
+    <p class="chapo">Pour une commune, une paroisse ou un propriétaire, le chemin est le même. Il commence par quelques photos.</p>
+    <ol class="etapes">
+      <li><span class="chiffre">1</span><h3>Vous nous écrivez</h3><p>Quelques photos, la commune où se trouve l'objet, et s'il est classé ou inscrit au titre des monuments historiques. Si vous ne le savez pas, nous vérifions.</p></li>
+      <li><span class="chiffre">2</span><h3>L'étude préalable</h3><p>Recherches en archives, constat d'état détaillé, diagnostic des altérations. Vous recevez un protocole de restauration chiffré : coût estimatif et durée des travaux.</p></li>
+      <li><span class="chiffre">3</span><h3>La présentation</h3><p>Les conclusions sont présentées à la mairie, à la DRAC et à l'architecte, comme à Saint-Caradec fin septembre 2021.</p></li>
+      <li><span class="chiffre">4</span><h3>La protection</h3><p>Si l'édifice est en travaux, nous protégeons et conditionnons le mobilier avant le gros œuvre.</p></li>
+      <li><span class="chiffre">5</span><h3>La restauration</h3><p>Sur place ou dans notre atelier, une enceinte protégée et sécurisée : menuiserie, traitement par anoxie, polychromie, dorure, puis remontage.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="actualites" aria-labelledby="actus-titre" style="padding-top:0">
+  <div class="cadre">
+    <h2 class="titre-sec" id="actus-titre">Derniers chantiers</h2>
+    <div class="actus">
+      <article class="actu">
+        <img src="img/a-bodilis.webp" width="498" height="235" alt="Trois retables polychromes et dorés de l'église de Bodilis." loading="lazy">
+        <div class="actu-corps"><time datetime="2022">De 2020 à 2022</time><h3>Les retables de Bodilis (29)</h3><p>La polychromie des retables classés des XVII<sup>e</sup> et XVIII<sup>e</sup> siècles : maître-autel, retables nord, du rosaire et des transepts, bas-relief, reliquaires et statuaire.</p></div>
+      </article>
+      <article class="actu">
+        <img src="img/a-stgdg.webp" width="498" height="362" alt="Statue équestre de saint Georges en bois polychrome, sur sa console, dans l'église de Saint-Georges-de-Gréhaigne." loading="lazy">
+        <div class="actu-corps"><time datetime="2022-07">Juillet 2022</time><h3>Saint-Georges-de-Gréhaigne (35)</h3><p>Onze statues en bois polychrome et une statue en plâtre polychrome restaurées et sécurisées dans l'église.</p></div>
+      </article>
+      <article class="actu">
+        <img src="img/a-caradec.webp" width="480" height="326" alt="Retable central de l'église de Saint-Caradec, en blanc et or." loading="lazy">
+        <div class="actu-corps"><time datetime="2021-09">Fin septembre 2021</time><h3>Étude à Saint-Caradec (22)</h3><p>Étude et constat d'état des décors polychromes des trois retables (central, nord et sud), présentés à la mairie, à la DRAC de Bretagne et à l'architecte du patrimoine, maître d'œuvre de l'étude.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="atelier" aria-labelledby="atelier-titre" style="padding-top:0">
+  <div class="cadre atelier">
+    <div class="atelier-img"><img src="img/b-reintegration.webp" width="1400" height="373" alt="Visage d'une statue en bois polychrome ; un pinceau fin reprend une lacune sur le voile noir." loading="lazy"></div>
+    <div class="atelier-texte">
+      <h2 class="titre-sec" id="atelier-titre">L'atelier</h2>
+      <p>En 1986, Gilbert Le Goël crée un atelier spécialisé dans la conservation-restauration de mobiliers et d'objets d'art. En 2009, il transmet l'entreprise à ses collaborateurs, qui fondent l'atelier CoRéum.</p>
+      <p>Situé en centre Bretagne, dans une ancienne école, l'atelier intervient dans tout le Grand Ouest. Les objets y sont accueillis dans une enceinte protégée et sécurisée.</p>
+      <ul class="dates">
+        <li><b>1986</b><span>Création de l'atelier par Gilbert Le Goël</span></li>
+        <li><b>2009</b><span>Reprise par les collaborateurs : naissance de CoRéum</span></li>
+        <li><b>2022</b><span>Label Entreprise du Patrimoine Vivant</span></li>
+      </ul>
+      <p class="label"><img src="img/epv.webp" width="128" height="128" alt="Label Entreprise du Patrimoine Vivant" loading="lazy"><span>Visite de l'atelier sur demande préalable, par téléphone, par e-mail ou avec le formulaire ci-dessous.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact" aria-labelledby="contact-titre">
+  <div class="cadre contact-grille">
+    <div>
+      <h2 class="titre-sec" id="contact-titre">Décrivez-nous l'objet</h2>
+      <p class="chapo">Une première description suffit. Nous vous répondons pour une visite, une étude ou un devis.</p>
+      <form id="form" novalidate>
+        <div class="champs">
+          <fieldset class="champ large">
+            <legend>Vous êtes</legend>
+            <div class="radios">
+              <label><input type="radio" name="qui" value="commune" required> Une commune</label>
+              <label><input type="radio" name="qui" value="etat"> Un service de l'État</label>
+              <label><input type="radio" name="qui" value="architecte"> Un architecte</label>
+              <label><input type="radio" name="qui" value="paroisse"> Une paroisse ou une association</label>
+              <label><input type="radio" name="qui" value="prive"> Un propriétaire privé</label>
+            </div>
+          </fieldset>
+          <div class="champ">
+            <label for="f-objet">L'objet</label>
+            <select id="f-objet" required>
+              <option value="">Choisir</option>
+              <option>Retable</option>
+              <option>Statue</option>
+              <option>Voûte lambrissée ou plafond peint</option>
+              <option>Chaire, stalles, autel ou boiseries</option>
+              <option>Objet d'art ou cadre doré</option>
+              <option>Création ou copie</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="champ">
+            <label for="f-mh">Protection monument historique</label>
+            <select id="f-mh">
+              <option value="">Je ne sais pas</option>
+              <option>Classé</option>
+              <option>Inscrit</option>
+              <option>Non protégé</option>
+            </select>
+          </div>
+          <div class="champ large">
+            <label for="f-commune">Commune et édifice</label>
+            <input id="f-commune" type="text" autocomplete="off" placeholder="Par exemple : église Saint-Pierre, Ploemeur">
+          </div>
+          <div class="champ large">
+            <label for="f-msg">Votre message</label>
+            <textarea id="f-msg" required aria-describedby="f-msg-aide"></textarea>
+            <span class="aide" id="f-msg-aide">L'état de l'objet, ce qui vous inquiète, et un délai éventuel (travaux de l'édifice, fête patronale…).</span>
+          </div>
+          <div class="champ">
+            <label for="f-nom">Nom</label>
+            <input id="f-nom" type="text" autocomplete="name" required>
+          </div>
+          <div class="champ">
+            <label for="f-mail">E-mail</label>
+            <input id="f-mail" type="email" autocomplete="email" required>
+          </div>
+          <div class="champ">
+            <label for="f-tel">Téléphone <span class="aide">(facultatif)</span></label>
+            <input id="f-tel" type="tel" autocomplete="tel">
+          </div>
+        </div>
+        <div class="envoi">
+          <button class="btn plein" type="submit">Envoyer la demande</button>
+          <p class="erreur" id="erreur" role="alert" hidden></p>
+        </div>
+      </form>
+      <p class="merci" id="merci" data-ok tabindex="-1" hidden></p>
+    </div>
+    <aside class="coord" aria-label="Coordonnées">
+      <h3>Atelier CoRéum</h3>
+      <p>488 Le Resto, Bieuzy-les-Eaux<br>56310 Pluméliau-Bieuzy</p>
+      <h3>Téléphone</h3>
+      <p><a href="tel:+33297277352">02 97 27 73 52</a></p>
+      <h3>E-mail</h3>
+      <p><a href="mailto:atelier.coreum@orange.fr">atelier.coreum@orange.fr</a></p>
+      <h3>Horaires</h3>
+      <p>Du lundi au vendredi<br>9 h – 12 h et 14 h – 18 h</p>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="cadre pied-in">
+    <p><strong>Atelier CoRéum</strong>, conservation-restauration d'objets et de mobiliers d'art. Photos : SARL CoRéum.</p>
+    <p>Concept de site sur mesure pour l'Atelier CoRéum, par Sebbe.</p>
+  </div>
+</footer>
+
+<script>
+const REFS = [{"cat":"menuiserie","lieu":"Saint-Brieuc","dep":"22","desc":"Cathédrale, plancher, stalles du chœur, confessionnaux, vierge à l'enfant, Saint Yves et retable.","ctrl":"Contrôle scientifique et technique : Monsieur Stéphane Aubertin - S.T.A.P. des Côtes d'Armor.","prive":false,"img":"img/r-saint-brieuc.webp","alt":"Saint-Brieuc : Cathédrale, plancher, stalles du chœur, confessionnaux, vierge à l'enfant, Saint Yves et retable"},{"cat":"menuiserie","lieu":"Stival (Pontivy)","dep":"56","desc":"Église Saint-Mériadec, retables latéraux en bois polychrome. Restauration en menuiserie et en polychromie.","ctrl":"Contrôle scientifique et technique : Madame Cécile Oulhen, C.R.M.H., DRAC de Bretagne et Agence De Ponthaud, architecte en chef des Monuments Historiques.","prive":false,"img":"img/r-stival.webp","alt":"Stival (Pontivy) : Église Saint-Mériadec, retables latéraux en bois polychrome. Restauration en menuiserie et en polychromie"},{"cat":"menuiserie","lieu":"Côtes-d'Armor","dep":"22","desc":"Chapelle privée, retable, plafond peint et des statues.","ctrl":"Contrôle scientifique et technique : Madame Christine JABLONSKI, C.R.M.H., DRAC Bretagne.","prive":true,"img":"","alt":""},{"cat":"menuiserie","lieu":"Saint-Gilles","dep":"35","desc":"Église, retable nord et retable sud.","ctrl":"Contrôle scientifique et technique : Madame Cécile Oulhen, C.R.M.H., DRAC de Bretagne.","prive":false,"img":"img/r-st-gilles.webp","alt":"Saint-Gilles : Église, retable nord et retable sud"},{"cat":"menuiserie","lieu":"Loqueffret","dep":"29","desc":"Église, Sainte Trinité avec niche à panneaux sculptés en bois polychrome.","ctrl":"Contrôle scientifique et technique : Madame Christine Jablonski C.R.M.H., DRAC de Bretagne et Madame Isabelle Gargadennec conservatrice en chef A.O.A. du Finistère.","prive":false,"img":"img/r-loqueffret.webp","alt":"Loqueffret : Église, Sainte Trinité avec niche à panneaux sculptés en bois polychrome"},{"cat":"menuiserie","lieu":"Trédias","dep":"22","desc":"Église, liste des morts pour la Révolution et l’Empire et chaire à prêcher.","ctrl":"Contrôle scientifique et technique : Madame Céline Robert, conservatrice A.O.A. des côtes d’Armor.","prive":false,"img":"img/r-tredias-0.webp","alt":"Trédias : Église, liste des morts pour la Révolution et l’Empire et chaire à prêcher"},{"cat":"polychromie","lieu":"Locronan","dep":"29","desc":"Église Saint-Ronan, chaire à prêcher, bois polychrome, datant de 1707, une œuvre réalisée par Louis Barion et par Guillaume Le Poupon.","ctrl":"Contrôle scientifique et technique : DRAC de Bretagne.","prive":false,"img":"img/r-locronan-chair-0.webp","alt":"Locronan : Église Saint-Ronan, chaire à prêcher, bois polychrome, datant de 1707, une œuvre réalisée par Louis Barion et par Guillaume Le Poupon"},{"cat":"polychromie","lieu":"Landudal","dep":"29","desc":"Église, 4 statues en bois polychrome, (de gauche à droite) Saint Jean, Saint Hervé, Saint Roch, Vierge, Saint Yves, Saint Alar et Sainte Barbe.","ctrl":"Contrôle scientifique et technique : Madame Isabelle Gargadennec, conservatrice en chef des A.O.A. du Finistère.","prive":false,"img":"img/r-landudal-1.webp","alt":"Landudal : Église, 4 statues en bois polychrome, (de gauche à droite) Saint Jean, Saint Hervé, Saint Roch, Vierge, Saint Yves, Saint Alar et Sainte Barbe"},{"cat":"polychromie","lieu":"Vannes","dep":"56","desc":"Porte Saint Vincent, Place Gambetta, Saint Vincent.","ctrl":"Contrôle scientifique et technique : Monsieur Christophe GARRETA, A.B.F., S.T.A.P - Vannes – Oeuvre fondu par Maurice Denonvilliers.","prive":false,"img":"img/r-vannes-0.webp","alt":"Vannes : Porte Saint Vincent, Place Gambetta, Saint Vincent"},{"cat":"polychromie","lieu":"Priziac","dep":"56","desc":"Chapelle Saint-Nicolas, jubé.","ctrl":"Contrôle technique et scientifique : Madame Catherine Hervé-Commereuc, DRAC de Bretagne.","prive":false,"img":"img/r-priziac.webp","alt":"Priziac : Chapelle Saint-Nicolas, jubé"},{"cat":"polychromie","lieu":"Mirambeau","dep":"17","desc":"Église Saint-Martin du Petit Niort. Retable central en bois polychrome. Restauration en menuiserie et en polychromie-dorure.","ctrl":"Contrôle scientifique et technique : Monsieur Villeneuve, ACMH.","prive":false,"img":"img/r-fondmirambeau.webp","alt":"Mirambeau : Église Saint-Martin du Petit Niort. Retable central en bois polychrome. Restauration en menuiserie et en polychromie-dorure"},{"cat":"polychromie","lieu":"Saint-Ségal","dep":"29","desc":"Chapelle Saint-Sébastien. Retable central, retable nord, retable sud et table de communion, bois polychrome. Restauration de la polychromie-dorure.","ctrl":"Maître d'œuvre : Madame Marie Suzanne De Ponthaud, architecte en chef des Monuments Historiques. Contrôle scientifique et technique : Madame Christine Jablonski, CRMH DRAC Bretagne - Rennes et Madame Isabelle Gargadennec, conservatrice en chef AOA du Finistère.","prive":false,"img":"img/r-fondstsegal.webp","alt":"Saint-Ségal : Chapelle Saint-Sébastien. Retable central, retable nord, retable sud et table de communion, bois polychrome. Restauration de la polychromie-dorure"},{"cat":"polychromie","lieu":"Loire-Atlantique","dep":"44","desc":"Chapelle privée, maître-autel, table de communion et façon d'un nouvel emmarchement.","ctrl":"","prive":true,"img":"","alt":""},{"cat":"polychromie","lieu":"Le Vivier-sur-Mer","dep":"35","desc":"Église Saint-Nicolas, retable nord, retable central et retable sud, bois polychrome, Restauration en menuiserie et en polychromie-dorure.","ctrl":"Contrôle scientifique et technique : Madame Frédérique Le Bec, architecte du patrimoine et Monsieur Denis Chambet, conservateur AOA.","prive":false,"img":"img/r-fondvivier.webp","alt":"Le Vivier-sur-Mer : Église Saint-Nicolas, retable nord, retable central et retable sud, bois polychrome, Restauration en menuiserie et en polychromie-dorure"},{"cat":"polychromie","lieu":"Rennes","dep":"35","desc":"Immeuble, 34 place des Lices, panneau en bois polychrome, effigie de Louis XIV en moulage.","ctrl":"Contrôle scientifique et technique : Madame Christine Jablonski, C.R.M.H., DRAC de Bretagne.","prive":false,"img":"img/r-rennes.webp","alt":"Rennes : Immeuble, 34 place des Lices, panneau en bois polychrome, effigie de Louis XIV en moulage"},{"cat":"polychromie","lieu":"Locquirec","dep":"29","desc":"Église saint-jacques, voûte lambrissée (chœur et transept).","ctrl":"Contrôle scientifique et technique : Madame Christine Jablonski, C.R.M.H., DRAC de Bretagne et Monsieur Maël Kerguillec, S.T.A.P. du Finistère.","prive":false,"img":"img/r-locquirec-0.webp","alt":"Locquirec : Église saint-jacques, voûte lambrissée (chœur et transept)"},{"cat":"polychromie","lieu":"Finistère","dep":"29","desc":"Manoir privé, boiseries, poutres, solives et trois portes.","ctrl":"Contrôle scientifique et technique : M. Yves Dubost, architecte du patrimoine.","prive":true,"img":"img/r-arzano.webp","alt":"Finistère : Manoir privé, boiseries, poutres, solives et trois portes"},{"cat":"polychromie","lieu":"Lannédern","dep":"29","desc":"Église Saint-Edern, retable du maître-autel, deux niches du chœur, statues de la Vierge à l’Enfant et de Saint Edern, bois polychrome.","ctrl":"Contrôle scientifique et technique : Madame Cécile Oulhen, C.R.M.H., DRAC de Bretagne et Madame Isabelle Gargadennec, conservatrice en chef C.A.O.A. du Finistère.","prive":false,"img":"img/r-lannedern.webp","alt":"Lannédern : Église Saint-Edern, retable du maître-autel, deux niches du chœur, statues de la Vierge à l’Enfant et de Saint Edern, bois polychrome"},{"cat":"sculpture","lieu":"La Ferrière","dep":"22","desc":"Église, groupe de crucifixion, en bois polychrome.","ctrl":"Contrôle scientifique et technique : Madame Céline Robert, conservatrice A.O.A. des côtes d’Armor.","prive":false,"img":"","alt":""},{"cat":"sculpture","lieu":"Quimper","dep":"29","desc":"Cathédrale, Sainte Barbe et Groupe de Saint Yves en bois polychrome.","ctrl":"Contrôle scientifique et technique : Madame Isabelle Gargadennec, conservatrice en chef A.O.A. du Finistère et de la DRAC de Rennes.","prive":false,"img":"img/r-quimper-0.webp","alt":"Quimper : Cathédrale, Sainte Barbe et Groupe de Saint Yves en bois polychrome"},{"cat":"sculpture","lieu":"Ploemeur","dep":"56","desc":"Église Saint Pierre, Saint Pierre, en tuffeau.","ctrl":"Contrôle scientifique et technique : Monsieur Diégo Mens, conservateur A.O.A. du Morbihan.","prive":false,"img":"img/r-ploemeur2.webp","alt":"Ploemeur : Église Saint Pierre, Saint Pierre, en tuffeau"},{"cat":"sculpture","lieu":"Moréac","dep":"56","desc":"Église Saint-Cyr, retable majeur en pierre blanche avec des colonnes en marbre et deux retables latéraux en pierre.","ctrl":"Contrôle technique et scientifique : DRAC de Bretagne.","prive":false,"img":"","alt":""},{"cat":"sculpture","lieu":"Le Faouët","dep":"56","desc":"Chapelle Saint-Fiacre, niche de la statue de Saint Fiacre.","ctrl":"Contrôle scientifique et technique : DRAC de Bretagne.","prive":false,"img":"img/r-le-faouet2.webp","alt":"Le Faouët : Chapelle Saint-Fiacre, niche de la statue de Saint Fiacre"},{"cat":"sculpture","lieu":"Bréal-sous-Montfort","dep":"35","desc":"Église Saint-Malo, retables latéraux \"type lavallois\" en tuffeau polychrome.","ctrl":"Contrôle scientifique et technique : Madame Christine Jablonski, C.R.M.H., DRAC Bretagne - Rennes.","prive":false,"img":"img/r-breal2.webp","alt":"Bréal-sous-Montfort : Église Saint-Malo, retables latéraux \"type lavallois\" en tuffeau polychrome"},{"cat":"sculpture","lieu":"Drouges","dep":"35","desc":"Église, ensemble de trois retables en tuffeau polychrome.","ctrl":"Contrôle scientifique et technique : Madame Christine Jablonski, C.R.M.H., DRAC de Bretagne.","prive":false,"img":"img/r-drouges-0.webp","alt":"Drouges : Église, ensemble de trois retables en tuffeau polychrome"},{"cat":"etude","lieu":"Locronan","dep":"29","desc":"Église, retable du rosaire, étude préalable à la restauration.","ctrl":"Contrôle scientifique et technique : Mme Cécile Oulhen, C.R.M.H., DRAC de Bretagne et Mme Isabelle Gargadennec, conservatrice en chef. C.A.O.A. du Finistère.","prive":false,"img":"img/r-locronan-0.webp","alt":"Locronan : Église, retable du rosaire, étude préalable à la restauration"},{"cat":"etude","lieu":"Le Vivier-sur-Mer","dep":"35","desc":"Église Saint-Nicolas, retable nord, retable central, retable sud et statuaire, étude préalable à la restauration, en bois polychrome.","ctrl":"Contrôle scientifique et technique : Madame Christine Jablonski, C.R.M.H., DRAC de Bretagne et Monsieur Denis Chambet, conservateur A.O.A. de Rennes.","prive":false,"img":"img/r-le-vivier-0.webp","alt":"Le Vivier-sur-Mer : Église Saint-Nicolas, retable nord, retable central, retable sud et statuaire, étude préalable à la restauration, en bois polychrome"},{"cat":"etude","lieu":"Brec'h","dep":"56","desc":"Chapelle Saint-Quirin, retable majeur en bois polychrome et statuaire en terre cuite, étude préalable à la restauration.","ctrl":"Contrôle scientifique et technique : Madame Christine Jablonski, C.R.M.H., DRAC de Bretagne.","prive":false,"img":"img/r-brech-0.webp","alt":"Brec'h : Chapelle Saint-Quirin, retable majeur en bois polychrome et statuaire en terre cuite, étude préalable à la restauration"},{"cat":"etude","lieu":"Châteaulin","dep":"29","desc":"Chapelle de Kerluan, étude stratigraphique de la vierge à l'enfant en pierre anciennement polychrome, proposition restitution colorée des témoins existants.","ctrl":"Contrôle scientifique et technique : Madame Isabelle Gargadennec, conservatrice en chef des A.O.A. du Finistère.","prive":false,"img":"img/r-chateaulin2.webp","alt":"Châteaulin : Chapelle de Kerluan, étude stratigraphique de la vierge à l'enfant en pierre anciennement polychrome, proposition restitution colorée des témoins existants"},{"cat":"etude","lieu":"Servon","dep":"50","desc":"Église, voûte lambrissée historiée, étude préalable.","ctrl":"Contrôle scientifique et technique : Madame Pauline Lucet, C.R.M.H., DRAC de Caen.","prive":false,"img":"img/r-servon-0.webp","alt":"Servon : Église, voûte lambrissée historiée, étude préalable"}];
+const CATS = {menuiserie:{n:'Menuiserie',c:'var(--chene)'},polychromie:{n:'Polychromie-dorure',c:'var(--vermillon)'},sculpture:{n:'Sculpture',c:'var(--craie)'},etude:{n:'Étude préalable',c:'var(--or)'}};
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+
+/* menu */
+const mb = $('.menu-btn'), nav = $('#nav');
+mb.addEventListener('click', () => { const o = mb.getAttribute('aria-expanded') !== 'true'; mb.setAttribute('aria-expanded', o); nav.classList.toggle('ouvert', o); mb.textContent = o ? 'Fermer' : 'Menu'; });
+nav.addEventListener('click', e => { if (e.target.closest('a')) { mb.setAttribute('aria-expanded', 'false'); nav.classList.remove('ouvert'); mb.textContent = 'Menu'; } });
+
+/* photo annotée */
+function repere(n, defiler) {
+  $$('[data-n]').forEach(b => { if (b.matches('.repere,.reperes button')) b.setAttribute('aria-pressed', b.dataset.n === String(n)); });
+  $$('.zone').forEach(z => z.classList.toggle('on', z.dataset.z === String(n)));
+  if (defiler) {
+    const bande = $('.bande'), r = $('.repere[data-n="' + n + '"]');
+    if (bande.scrollWidth > bande.clientWidth) bande.scrollTo({ left: r.offsetLeft - bande.clientWidth / 2, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+  }
+}
+$$('.repere').forEach(b => b.addEventListener('click', () => repere(b.dataset.n, false)));
+$$('.reperes button').forEach(b => b.addEventListener('click', () => repere(b.dataset.n, true)));
+repere(1, false);
+
+/* carte des chantiers */
+const pins = $$('.pin'), deps = $$('.dep');
+let filtre = new Set(Object.keys(CATS)), vus = REFS.map((r, i) => i), cur = REFS.findIndex(r => r.lieu === 'Saint-Ségal');
+$$('.cles .n').forEach(s => s.textContent = REFS.filter(r => r.cat === s.dataset.n).length);
+const sel = $('#f-choix');
+function remplirChoix() {
+  sel.innerHTML = '';
+  vus.forEach(i => { const r = REFS[i]; const o = document.createElement('option'); o.value = i; o.textContent = r.lieu + (r.prive ? '' : ' (' + r.dep + ')') + ', ' + CATS[r.cat].n.toLowerCase(); sel.appendChild(o); });
+}
+function montrer(i, focusPin) {
+  cur = i; const r = REFS[i];
+  const im = $('#f-img'); im.hidden = !r.img; $('#f-vide').hidden = !!r.img; if (r.img) { im.src = r.img; im.alt = r.alt; } else { im.removeAttribute('src'); im.alt = ''; }
+  $('#f-pt').style.background = CATS[r.cat].c; $('#f-cat').textContent = CATS[r.cat].n;
+  $('#f-lieu').textContent = r.lieu + (r.prive ? '' : ' (' + r.dep + ')');
+  $('#f-desc').textContent = r.desc; $('#f-ctrl').textContent = r.ctrl; $('#f-ctrl').hidden = !r.ctrl;
+  $('#f-pos').textContent = (vus.indexOf(i) + 1) + ' sur ' + vus.length;
+  pins.forEach(p => p.classList.toggle('actif', p.dataset.i.split(',').includes(String(i))));
+  deps.forEach(d => d.classList.toggle('hi', !!r.prive && d.dataset.code === r.dep));
+  sel.value = i;
+  if (focusPin) { const p = pins.find(p => p.dataset.i.split(',').includes(String(i))); if (p) p.focus(); }
+}
+function pas(d) { const k = vus.indexOf(cur); montrer(vus[(k + d + vus.length) % vus.length]); }
+$('#f-prec').addEventListener('click', () => pas(-1));
+$('#f-suiv').addEventListener('click', () => pas(1));
+sel.addEventListener('change', () => montrer(+sel.value));
+pins.forEach(p => {
+  const go = () => { const ids = p.dataset.i.split(',').map(Number).filter(i => vus.includes(i)); if (!ids.length) return; const k = ids.indexOf(cur); montrer(ids[(k + 1) % ids.length]); };
+  p.addEventListener('click', go);
+  p.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+});
+$('#mirambeau').addEventListener('click', () => { const i = REFS.findIndex(r => r.lieu === 'Mirambeau'); if (!vus.includes(i)) { filtre = new Set(Object.keys(CATS)); appliquer(); } montrer(i); });
+function appliquer() {
+  $$('.cle').forEach(b => b.setAttribute('aria-pressed', filtre.has(b.dataset.cat)));
+  vus = REFS.map((r, i) => i).filter(i => filtre.has(REFS[i].cat));
+  pins.forEach(p => { const ok = p.dataset.i.split(',').some(i => vus.includes(+i)); p.classList.toggle('off', !ok); p.setAttribute('tabindex', ok ? '0' : '-1'); });
+  remplirChoix();
+  montrer(vus.includes(cur) ? cur : vus[0]);
+}
+$$('.cle').forEach(b => b.addEventListener('click', () => {
+  const c = b.dataset.cat;
+  if (filtre.has(c) && filtre.size === 1) return;
+  filtre.has(c) ? filtre.delete(c) : filtre.add(c);
+  appliquer();
+}));
+appliquer();
+
+/* formulaire */
+const form = $('#form'), err = $('#erreur');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const manque = [];
+  const qui = form.querySelector('input[name=qui]:checked');
+  const champs = [['#f-objet', "l'objet"], ['#f-msg', 'votre message'], ['#f-nom', 'votre nom'], ['#f-mail', 'votre e-mail']];
+  $$('#form [aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
+  if (!qui) manque.push('qui vous êtes');
+  champs.forEach(([s, n]) => { const el = $(s); const ok = s === '#f-mail' ? /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()) : el.value.trim(); if (!ok) { manque.push(n); el.setAttribute('aria-invalid', 'true'); } });
+  if (manque.length) {
+    err.hidden = false; err.textContent = 'Il manque : ' + manque.join(', ') + '.';
+    (qui ? form.querySelector('[aria-invalid="true"]') : form.querySelector('input[name=qui]')).focus();
+    return;
+  }
+  err.hidden = true;
+  const m = $('#merci');
+  m.textContent = 'Merci, ' + $('#f-nom').value.trim() + '. Sur le vrai site, votre demande arrive directement à l’atelier de Pluméliau-Bieuzy.';
+  form.hidden = true; m.hidden = false; m.focus();
+});
+</script>
+</body>
+</html>
