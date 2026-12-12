@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tannerie Arnal, cuirs de bovins tannés en Aveyron depuis 1880 (concept)</title>
+<meta name="description" content="Tannage végétal, minéral et combiné au Monastère (Aveyron) : cuirs pour la sellerie, la bourrellerie, la maroquinerie, la chaussure et les usages techniques. Fiches techniques et demande d'échantillons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,500;0,600;0,700;1,500&family=Familjen+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fonce:#1E1612; --croute:#33251E; --croute2:#46342A; --naturel:#D7BC96; --fauve:#B4703A; --vert:#2E8B45;
+  --wetblue:#56707E; --papier:#F1F0EC; --blanc:#FBFAF8; --encre:#1B1714; --gris:#6A625C; --filet:rgba(27,23,20,.15); --filet-c:rgba(241,240,236,.16);
+  --u:18px; --nomh:66px; --serif:'Besley',Georgia,serif; --sans:'Familjen Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--papier);color:var(--encre);font-family:var(--sans);font-size:17px;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0;line-height:1.1}
+p{margin:0}
+button{font:inherit;color:inherit}
+.cadre{max-width:1260px;margin:0 auto;padding:0 32px}
+.saut{position:absolute;left:-9999px;top:0;background:var(--encre);color:var(--blanc);padding:10px 16px;z-index:60}
+.saut:focus{left:12px;top:12px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:2px solid var(--fauve);outline-offset:3px}
+
+/* tête */
+.tete{background:var(--blanc);border-bottom:1px solid var(--filet);position:sticky;top:0;z-index:40}
+.tete-in{display:flex;align-items:center;gap:30px;min-height:76px}
+.logo img{height:56px;width:auto}
+.nav{display:flex;gap:26px;margin-left:auto;font-weight:500;font-size:16px}
+.nav a{text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-bottom-color:var(--vert)}
+.panier-btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 16px;border-radius:999px;background:var(--fonce);color:var(--blanc);text-decoration:none;font-weight:600;font-size:15.5px;white-space:nowrap}
+.panier-btn .n{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:12px;background:var(--vert);color:#fff;font-size:13.5px;padding:0 6px}
+.menu-btn{display:none;background:none;border:1.5px solid var(--encre);border-radius:999px;padding:10px 16px;font-weight:600;cursor:pointer}
+
+/* ouverture */
+.ouverture{background:var(--fonce);color:var(--papier);padding:76px 0 0;overflow:hidden}
+.ouv-grille{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px;align-items:center}
+.ouverture h1{font-size:clamp(38px,4.1vw,60px);font-weight:600;letter-spacing:-.015em;max-width:17ch}
+.ouv-texte{padding-bottom:64px}
+.ouv-texte p{margin-top:24px;font-size:19px;color:#D9D0C6;max-width:46ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;font-weight:600;font-size:16.5px;text-decoration:none;border:1.5px solid currentColor;cursor:pointer;background:transparent}
+.btn.plein{background:var(--vert);border-color:var(--vert);color:#fff}
+.btn.plein:hover{background:#277A3C;border-color:#277A3C}
+.btn.clair:hover{background:var(--papier);color:var(--fonce)}
+.chiffres{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 24px;margin:44px 0 0;padding:22px 0 0;border-top:1px solid var(--filet-c)}
+.chiffres div{display:flex;flex-direction:column}
+.chiffres dt{font:600 23px/1.1 var(--serif);color:#fff;white-space:nowrap}
+.chiffres dd{margin:4px 0 0;font-size:14.5px;color:#B9AEA4;line-height:1.35}
+.peaux{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;align-items:start;padding-bottom:64px}
+.peaux figure{margin:0}
+.peaux img{width:100%;aspect-ratio:3/5;object-fit:cover;border-radius:3px}
+.peaux figure:nth-child(2){margin-top:56px}
+.peaux figure:nth-child(3){margin-top:112px}
+.peaux figcaption{font-size:13.5px;color:#B9AEA4;padding:8px 0 14px;line-height:1.35}
+
+/* nuancier */
+.section{padding:100px 0}
+.titre{font-size:clamp(32px,3.4vw,48px);max-width:20ch}
+.chapo{font-size:18.5px;color:var(--gris);max-width:60ch;margin-top:16px}
+.filtres{display:flex;flex-wrap:wrap;gap:18px 34px;margin-top:40px;align-items:flex-start}
+.groupe{border:0;margin:0;padding:0;min-width:0}
+.groupe legend{font-weight:600;font-size:14.5px;color:var(--gris);margin-bottom:8px;padding:0}
+.puces{display:flex;flex-wrap:wrap;gap:8px}
+.puce{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #B9B3AC;background:var(--blanc);font-weight:500;font-size:15.5px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.puce[aria-pressed="true"]{background:var(--fonce);border-color:var(--fonce);color:#fff}
+.puce .pt{width:11px;height:11px;border-radius:50%}
+.banc{margin-top:34px;background:var(--fonce);border-radius:6px;padding:24px 20px 16px;color:var(--papier);position:relative}
+.banc-tete{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;font-size:14.5px;color:#B9AEA4}
+.banc-tete b{color:#fff;font-weight:600;font-size:16px}
+.banc-zone{display:flex;gap:0;margin-top:18px;align-items:stretch}
+.regle{flex:none;width:40px;height:calc(6 * var(--u));position:relative;border-right:1.5px solid #8F8379;align-self:flex-end;margin-bottom:var(--nomh)}
+.regle span{position:absolute;right:0;width:8px;height:0;border-top:1.5px solid #8F8379;font-size:12px;color:#B9AEA4}
+.regle span::before{content:attr(data-mm);position:absolute;right:12px;top:-9px}
+.regle span.demi{width:4px}
+.regle span.demi::before{content:none}
+.tranches{display:flex;gap:3px;overflow-x:auto;padding:0 0 0 8px;scrollbar-width:thin;overscroll-behavior-x:contain;flex:1;min-width:0;align-items:flex-end;min-height:calc(6 * var(--u) + var(--nomh))}
+.tranche{position:relative;flex:none;width:50px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:0;background:none;border:0;padding:0 0 0;cursor:pointer;color:#D9D0C6;border-radius:4px}
+.tranche .bars{display:flex;gap:3px;align-items:flex-end;height:calc(6 * var(--u))}
+.tranche .bar{width:18px;height:calc(var(--max) * var(--u));border-radius:2px 2px 0 0;position:relative;background:var(--c);box-shadow:inset 0 3px 0 rgba(255,255,255,.28)}
+.tranche .bar::after{content:"";position:absolute;left:0;right:0;top:0;height:calc((var(--max) - var(--min)) * var(--u));background:repeating-linear-gradient(45deg,rgba(255,255,255,.28) 0 3px,transparent 3px 6px);border-radius:2px 2px 0 0}
+.tranche .nom{display:block;height:var(--nomh);padding-top:8px;font-size:11.5px;line-height:1.2;text-align:center;width:100%;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}
+.tranche:hover .nom{color:#fff}
+.tranche[aria-pressed="true"]{background:rgba(255,255,255,.08)}
+.tranche[aria-pressed="true"] .nom{color:#fff;font-weight:600}
+.tranche[aria-pressed="true"] .bar{outline:2px solid #fff;outline-offset:2px}
+.tranche[hidden]{display:none}
+.vide{padding:40px 0;color:#B9AEA4}
+.glisse{display:none;margin-top:8px;font-size:13.5px;color:#B9AEA4}
+.legende{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:10px;padding-top:12px;border-top:1px solid var(--filet-c);font-size:13.5px;color:#B9AEA4}
+.legende span{display:inline-flex;align-items:center;gap:8px}
+.legende i{width:14px;height:14px;border-radius:2px;display:inline-block}
+.legende i.plage{background:repeating-linear-gradient(45deg,#8F8379 0 3px,transparent 3px 6px);border:1px solid #8F8379}
+.c-vegetal{--c:#C79763}.c-mineral{--c:var(--wetblue)}.c-double{--c:linear-gradient(90deg,var(--wetblue) 0 50%,#C79763 50%)}
+.fiche{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;margin-top:34px;align-items:start}
+.galerie-grande{aspect-ratio:3/4;background:#DAD5CE;border-radius:4px;overflow:hidden;position:relative}
+.galerie-grande img{width:100%;height:100%;object-fit:cover}
+.galerie-grande .lab{position:absolute;left:12px;bottom:12px;background:rgba(30,22,18,.82);color:#fff;font-size:14px;padding:5px 11px;border-radius:999px}
+.vignettes{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.vignettes button{width:68px;height:68px;padding:0;border:2px solid transparent;border-radius:4px;overflow:hidden;cursor:pointer;background:#DAD5CE}
+.vignettes button[aria-pressed="true"]{border-color:var(--fonce)}
+.vignettes img{width:100%;height:100%;object-fit:cover}
+.f-tag{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:500;color:var(--gris)}
+.f-tag i{width:12px;height:12px;border-radius:2px;background:var(--c)}
+.fiche h3{font-size:clamp(30px,2.8vw,40px);margin-top:10px}
+.f-usages{margin-top:8px;font-size:15.5px;color:var(--gris)}
+.f-desc{margin-top:16px;font-size:17.5px;max-width:58ch}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin:24px 0 0;border-top:1px solid var(--filet)}
+.specs div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--filet);font-size:15.5px}
+.specs dt{color:var(--gris)}
+.specs dd{margin:0;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.couleurs{margin-top:22px}
+.couleurs h4{margin:0;font-size:15px;font-weight:600}
+.couleurs ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.couleurs li{padding:6px 13px;border-radius:999px;background:var(--blanc);border:1px solid var(--filet);font-size:15px}
+.couleurs p{margin-top:10px;font-size:14.5px;color:var(--gris)}
+.f-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
+.btn.sombre{background:var(--fonce);border-color:var(--fonce);color:#fff}
+.btn.sombre[aria-pressed="true"]{background:var(--blanc);color:var(--fonce)}
+.f-note{font-size:14.5px;color:var(--gris)}
+
+/* fabrication */
+.fabrication{background:var(--croute);color:var(--papier)}
+.fabrication .chapo{color:#CFC4B9}
+.etapes{list-style:none;margin:52px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.etapes img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:3px}
+.etapes .num{display:block;font:600 15px/1 var(--sans);color:var(--naturel);margin-top:16px}
+.etapes h3{font-size:21px;margin-top:8px;color:#fff}
+.etapes p{margin-top:8px;font-size:15px;line-height:1.5;color:#CFC4B9}
+
+/* histoire */
+.histoire{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:start}
+.hist-photos{position:sticky;top:110px;display:grid;gap:14px}
+.hist-photos figure{margin:0}
+.hist-photos figcaption{font-size:14px;color:var(--gris);margin-top:8px}
+.frise{list-style:none;margin:36px 0 0;padding:0}
+.frise li{display:grid;grid-template-columns:140px 1fr;gap:22px;padding:20px 0;border-top:1px solid var(--filet)}
+.frise b{font:600 24px/1.2 var(--serif);font-variant-numeric:lining-nums}
+.frise p{font-size:16.5px}
+.label-epv{margin-top:28px;padding:20px 22px;background:var(--blanc);border-left:4px solid var(--vert);font-size:16.5px}
+
+/* contact */
+.contact{background:var(--blanc);border-top:1px solid var(--filet)}
+.contact-grille{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:64px}
+form{margin-top:34px}
+.selection{border:1.5px dashed #B9B3AC;border-radius:6px;padding:16px 18px;margin-bottom:22px}
+.selection h3{font:600 16px/1.3 var(--sans)}
+.selection ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.selection li{display:inline-flex;align-items:center;gap:6px;padding:0 4px 0 13px;min-height:40px;border-radius:999px;background:var(--papier);font-size:15px}
+.selection li button{width:34px;height:34px;border-radius:50%;border:0;background:none;cursor:pointer;font-size:18px;line-height:1}
+.selection li button:hover{background:#E2DED8}
+.selection .rien{font-size:15px;color:var(--gris);margin-top:6px}
+.champs{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.champ{display:flex;flex-direction:column;gap:7px}
+.champ.large{grid-column:1/-1}
+.champ label,.champ legend{font-weight:600;font-size:15px}
+.champ .aide{font-size:13.5px;color:var(--gris);font-weight:400}
+.champ input,.champ select,.champ textarea{font:400 16.5px/1.4 var(--sans);color:var(--encre);background:#fff;border:1.5px solid #A8A19A;border-radius:4px;padding:12px 13px;min-height:50px;width:100%}
+.champ textarea{min-height:120px;resize:vertical}
+.champ input:focus,.champ select:focus,.champ textarea:focus{border-color:var(--fonce);outline:2px solid var(--fonce);outline-offset:0}
+.champ [aria-invalid="true"]{border-color:#A3361F}
+fieldset.champ{border:0;margin:0;padding:0}
+.radios{display:flex;flex-wrap:wrap;gap:8px}
+.radios label{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 15px;border:1.5px solid #A8A19A;border-radius:999px;background:#fff;font-weight:500;font-size:15px;cursor:pointer}
+.radios input{width:18px;height:18px;min-height:0;margin:0;accent-color:var(--vert)}
+.radios label:has(input:checked){border-color:var(--fonce);background:#ECE8E2}
+.envoi{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:24px}
+.erreur{font-weight:500;font-size:15px;color:#A3361F}
+.merci{margin-top:34px;padding:26px;background:#E8F1EA;border-left:4px solid var(--vert);font-size:18.5px}
+.coord{font-size:16px}
+.coord h3{font:600 17px/1.3 var(--sans);margin-top:24px}
+.coord h3:first-child{margin-top:0}
+.coord p{margin-top:6px}
+
+.pied{background:var(--fonce);color:#C9BFB5;padding:38px 0;font-size:14.5px}
+.pied-in{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.pied strong{color:#fff;font-weight:600}
+
+@media (max-width:1100px){
+  .etapes{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 18px}
+  .chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .cadre{padding:0 20px}
+  .tete-in{min-height:66px;gap:12px}
+  .logo img{height:46px}
+  .menu-btn{display:block;margin-left:auto}
+  .nav{display:none;position:absolute;left:0;right:0;top:66px;background:var(--blanc);flex-direction:column;gap:0;padding:6px 20px 16px;border-bottom:1px solid var(--filet)}
+  .nav.ouvert{display:flex}
+  .nav a{padding:15px 0;border-bottom:1px solid var(--filet)}
+  .panier-btn{padding:0 12px;font-size:14.5px;gap:8px;min-height:44px}
+  .ouverture{padding-top:44px}
+  .ouv-grille{grid-template-columns:1fr;gap:10px}
+  .ouv-texte{padding-bottom:8px}
+  .ouv-texte p{font-size:17.5px}
+  .peaux{gap:8px;margin-top:30px;padding-bottom:40px}
+  .peaux img{aspect-ratio:3/4}
+  .peaux figure:nth-child(2){margin-top:24px}
+  .peaux figure:nth-child(3){margin-top:48px}
+  .peaux figcaption{font-size:12.5px}
+  .section{padding:70px 0}
+  .filtres{gap:16px}
+  .banc{padding:20px 12px 14px;margin-left:-8px;margin-right:-8px}
+  .regle{width:34px}
+  .glisse{display:block}
+  .fiche{grid-template-columns:1fr;gap:26px}
+  .galerie-grande{aspect-ratio:4/3}
+  .specs{grid-template-columns:1fr}
+  .etapes{grid-template-columns:1fr 1fr;gap:28px 14px}
+  .etapes h3{font-size:19px}
+  .histoire{grid-template-columns:1fr;gap:30px}
+  .hist-photos{position:static;grid-template-columns:1fr 1fr}
+  .hist-photos figure:first-child{grid-column:1/-1}
+  .frise li{grid-template-columns:1fr;gap:6px}
+  .contact-grille{grid-template-columns:1fr;gap:44px}
+  .champs{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .chiffres dt{font-size:22px}
+  .pied-in{flex-direction:column}
+}
+</style>
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<header class="tete">
+  <div class="cadre tete-in">
+    <a class="logo" href="#haut" aria-label="Tannerie Arnal, accueil"><img src="img/logo.png" width="143" height="140" alt="Tannerie Arnal, depuis 1880"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-menu>Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#cuirs">Nos cuirs</a>
+      <a href="#fabrication">Fabrication</a>
+      <a href="#histoire">Histoire</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="panier-btn" href="#contact" id="panier-btn"><span class="txt">Échantillons</span><span class="n" id="panier-n" aria-label="cuirs sélectionnés">0</span></a>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="ouverture" id="haut" aria-labelledby="titre">
+  <div class="cadre ouv-grille">
+    <div class="ouv-texte">
+      <h1 id="titre">Cuirs de bovins tannés au Monastère, en Aveyron, depuis 1880.</h1>
+      <p>Tannage végétal, minéral ou combiné, sur un même site : des cuirs pour la sellerie et la bourrellerie, la maroquinerie, la chaussure et les usages techniques. Indiquez-nous votre besoin, nous vous proposons le cuir adapté.</p>
+      <div class="actions">
+        <a class="btn plein" href="#cuirs">Choisir un cuir</a>
+        <a class="btn clair" href="#contact">Demander des échantillons</a>
+      </div>
+      <dl class="chiffres">
+        <div><dt>1880</dt><dd>fondation par Auguste Arnal</dd></div>
+        <div><dt>3 tannages</dt><dd>végétal, minéral et combiné</dd></div>
+        <div><dt>21 cuirs</dt><dd>avec fiche technique</dd></div>
+        <div><dt>EPV</dt><dd>Entreprise du Patrimoine Vivant depuis 2015</dd></div>
+      </dl>
+    </div>
+    <div class="peaux">
+      <figure><img src="img/h-peaux.webp" width="600" height="800" alt="Peaux de cuir naturel suspendues dans l'atelier."><figcaption>Peaux en atelier</figcaption></figure>
+      <figure><img src="img/h-etrivieres.webp" width="600" height="800" alt="Bandes de cuir épais pour étrivières, empilées."><figcaption>Étrivières</figcaption></figure>
+      <figure><img src="img/h-sellier.webp" width="600" height="800" alt="Mains d'un sellier travaillant une selle en cuir noir."><figcaption>Chez le sellier</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="cuirs" aria-labelledby="cuirs-titre">
+  <div class="cadre">
+    <h2 class="titre" id="cuirs-titre">Choisissez votre cuir, épaisseur comprise</h2>
+    <p class="chapo">Chaque cuir est montré par sa tranche, du plus fin au plus épais : la hauteur correspond à son épaisseur standard. Filtrez par métier ou par tannage, ouvrez la fiche technique, puis ajoutez les cuirs qui vous intéressent à votre demande d'échantillons.</p>
+
+    <div class="filtres">
+      <fieldset class="groupe">
+        <legend>Votre métier</legend>
+        <div class="puces" data-filtre="usage">
+          <button class="puce" type="button" data-v="" aria-pressed="true">Tous</button>
+          <button class="puce" type="button" data-v="sellerie" aria-pressed="false">Sellerie et bourrellerie</button>
+          <button class="puce" type="button" data-v="maroquinerie" aria-pressed="false">Maroquinerie</button>
+          <button class="puce" type="button" data-v="chaussure" aria-pressed="false">Chaussure</button>
+          <button class="puce" type="button" data-v="technique" aria-pressed="false">Cuirs techniques</button>
+        </div>
+      </fieldset>
+      <fieldset class="groupe">
+        <legend>Tannage</legend>
+        <div class="puces" data-filtre="tan">
+          <button class="puce" type="button" data-v="" aria-pressed="true">Tous</button>
+          <button class="puce c-vegetal" type="button" data-v="vegetal" aria-pressed="false"><span class="pt" style="background:var(--c)"></span>Végétal</button>
+          <button class="puce c-mineral" type="button" data-v="mineral" aria-pressed="false"><span class="pt" style="background:var(--c)"></span>Minéral</button>
+          <button class="puce c-double" type="button" data-v="double" aria-pressed="false"><span class="pt" style="background:var(--c)"></span>Double tannage</button>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="banc">
+      <div class="banc-tete"><span><b id="compte">21 cuirs</b> affichés</span><span>Épaisseur standard, règle en millimètres</span></div>
+      <div class="banc-zone">
+        <div class="regle" aria-hidden="true"><span data-mm="0" style="bottom:calc(0 * var(--u))"></span><span class="demi" style="bottom:calc(0.5 * var(--u))"></span><span data-mm="1" style="bottom:calc(1 * var(--u))"></span><span class="demi" style="bottom:calc(1.5 * var(--u))"></span><span data-mm="2" style="bottom:calc(2 * var(--u))"></span><span class="demi" style="bottom:calc(2.5 * var(--u))"></span><span data-mm="3" style="bottom:calc(3 * var(--u))"></span><span class="demi" style="bottom:calc(3.5 * var(--u))"></span><span data-mm="4" style="bottom:calc(4 * var(--u))"></span><span class="demi" style="bottom:calc(4.5 * var(--u))"></span><span data-mm="5" style="bottom:calc(5 * var(--u))"></span><span class="demi" style="bottom:calc(5.5 * var(--u))"></span><span data-mm="6" style="bottom:calc(6 * var(--u))"></span></div>
+        <div class="tranches" id="tranches" role="group" aria-label="Choisir un cuir"><button class="tranche c-mineral" type="button" data-id="peau-doublure" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:1.2;--max:1.4"></span><span class="bar" style="--min:1.4;--max:1.6"></span></span><span class="nom">Peau doublure</span><span class="vh">, 1,2 à 1,4 mm et 1,4 à 1,6 mm</span></button><button class="tranche c-vegetal" type="button" data-id="peau-doublure-biotan" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:1.2;--max:1.4"></span><span class="bar" style="--min:1.4;--max:1.6"></span></span><span class="nom">Peau doublure Biotan</span><span class="vh">, 1,2 à 1,4 mm et 1,4 à 1,6 mm</span></button><button class="tranche c-vegetal" type="button" data-id="bande-1-2-nourri" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:1.5;--max:1.8"></span></span><span class="nom">Bande 1/2 nourri</span><span class="vh">, 1,5 à 1,8 mm</span></button><button class="tranche c-vegetal" type="button" data-id="bande-1-4-nourri" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:1.5;--max:2.0"></span></span><span class="nom">Bande 1/4 nourri</span><span class="vh">, 1,5 à 2,0 mm</span></button><button class="tranche c-mineral" type="button" data-id="peau-thea" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:2.0;--max:2.2"></span></span><span class="nom">Peau Théa</span><span class="vh">, 2,0 à 2,2 mm</span></button><button class="tranche c-mineral" type="button" data-id="bande-rodanil" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:2.1;--max:2.3"></span></span><span class="nom">Bande Rodanil</span><span class="vh">, 2,1 à 2,3 mm</span></button><button class="tranche c-mineral" type="button" data-id="bande-rodanil-metallisee" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:2.1;--max:2.3"></span></span><span class="nom">Bande Rodanil métallisée</span><span class="vh">, 2,1 à 2,3 mm</span></button><button class="tranche c-vegetal" type="button" data-id="bande-bioft" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:2.2;--max:2.4"></span></span><span class="nom">Bande Bioft</span><span class="vh">, 2,2 à 2,4 mm</span></button><button class="tranche c-vegetal" type="button" data-id="collet-sellerie" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:3.0;--max:3.5"></span></span><span class="nom">Collet sellerie</span><span class="vh">, 3,0 à 3,5 mm</span></button><button class="tranche c-vegetal" type="button" data-id="croupon-renfort" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:1.4;--max:1.6"></span><span class="bar" style="--min:3.4;--max:3.6"></span></span><span class="nom">Croupon renfort</span><span class="vh">, 1,4 à 1,6 mm et 3,4 à 3,6 mm</span></button><button class="tranche c-vegetal" type="button" data-id="1-2-dosset-1-4-nourri" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:3.5;--max:4.0"></span></span><span class="nom">1/2 dosset 1/4 nourri</span><span class="vh">, 3,5 à 4,0 mm</span></button><button class="tranche c-vegetal" type="button" data-id="collet-semelle" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:3.5;--max:4.0"></span></span><span class="nom">Collet semelle</span><span class="vh">, 3,5 à 4,0 mm</span></button><button class="tranche c-double" type="button" data-id="croupon-chromydra" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:2.8;--max:3.0"></span><span class="bar" style="--min:3.8;--max:4.0"></span></span><span class="nom">Croupon Chromydra</span><span class="vh">, 2,8 à 3,0 mm et 3,8 à 4,0 mm</span></button><button class="tranche c-vegetal" type="button" data-id="dosset-a-mouler" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:3.5;--max:4.0"></span></span><span class="nom">Dosset à mouler</span><span class="vh">, 3,5 à 4,0 mm</span></button><button class="tranche c-vegetal" type="button" data-id="1-2-croupon-renfort" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:4.3;--max:4.5"></span></span><span class="nom">1/2 croupon renfort</span><span class="vh">, 4,3 à 4,5 mm</span></button><button class="tranche c-vegetal" type="button" data-id="1-2-croupon-sellerie" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:4.0;--max:4.5"></span></span><span class="nom">1/2 croupon sellerie</span><span class="vh">, 4,0 à 4,5 mm</span></button><button class="tranche c-vegetal" type="button" data-id="1-2-dosset-sellerie" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:4.0;--max:4.5"></span></span><span class="nom">1/2 dosset sellerie</span><span class="vh">, 4,0 à 4,5 mm</span></button><button class="tranche c-mineral" type="button" data-id="1-2-dosset-bourrellerie" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:4.5;--max:5.0"></span></span><span class="nom">1/2 dosset bourrellerie</span><span class="vh">, 4,5 à 5,0 mm</span></button><button class="tranche c-mineral" type="button" data-id="collet-bourrellerie" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:4.5;--max:5.0"></span></span><span class="nom">Collet bourrellerie</span><span class="vh">, 4,5 à 5,0 mm</span></button><button class="tranche c-mineral" type="button" data-id="collet-chrome-auroch" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:4.5;--max:5.0"></span></span><span class="nom">Collet chrome « Auroch »</span><span class="vh">, 4,5 à 5,0 mm</span></button><button class="tranche c-mineral" type="button" data-id="1-2-croupon-pre-etire" aria-pressed="false"><span class="bars" aria-hidden="true"><span class="bar" style="--min:4.5;--max:5.0"></span><span class="bar" style="--min:5.0;--max:5.5"></span></span><span class="nom">1/2 croupon pré-étiré</span><span class="vh">, 4,5 à 5,0 mm et 5,0 à 5,5 mm</span></button></div>
+      </div>
+      <p class="glisse" aria-hidden="true">Faites glisser pour voir tous les cuirs.</p>
+      <p class="vide" id="vide" hidden>Aucun cuir ne correspond à ces deux filtres. Choisissez un autre tannage ou un autre métier.</p>
+      <div class="legende" aria-hidden="true"><span><i style="background:#C79763"></i>Végétal</span><span><i style="background:var(--wetblue)"></i>Minéral</span><span><i style="background:linear-gradient(90deg,var(--wetblue) 0 50%,#C79763 50%)"></i>Double tannage</span><span><i class="plage"></i>Plage d'épaisseur (mini à maxi)</span></div>
+    </div>
+
+    <article class="fiche" id="fiche" aria-live="polite" aria-labelledby="f-nom">
+      <div>
+        <div class="galerie-grande"><img id="f-photo" src="img/p-1-2-croupon-pre-etire-1.webp" width="480" height="640" alt=""><span class="lab" id="f-lab" hidden></span></div>
+        <div class="vignettes" id="f-vign" role="group" aria-label="Autres photos de ce cuir"></div>
+      </div>
+      <div>
+        <span class="f-tag" id="f-tag"><i></i><span></span></span>
+        <h3 id="f-nom"></h3>
+        <p class="f-usages" id="f-usages"></p>
+        <p class="f-desc" id="f-desc"></p>
+        <dl class="specs" id="f-specs"></dl>
+        <div class="couleurs">
+          <h4>Couleurs</h4>
+          <ul id="f-coul"></ul>
+          <p>Pour toute autre couleur, contactez notre service commercial.</p>
+        </div>
+        <div class="f-actions">
+          <button class="btn sombre" type="button" id="f-ajout" aria-pressed="false">Ajouter aux échantillons</button>
+          <a class="f-note" href="#contact" id="f-voir">Voir ma demande</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section fabrication" id="fabrication" aria-labelledby="fab-titre">
+  <div class="cadre">
+    <h2 class="titre" id="fab-titre">De la peau brute au cuir, en six étapes</h2>
+    <p class="chapo">Le tannage transforme les peaux issues de l'industrie agro-alimentaire en un matériau durable. À la Tannerie Arnal, chaque cuir passe par les mêmes étapes.</p>
+    <ol class="etapes">
+      <li><img src="img/e-triage.webp" width="600" height="800" alt="Peaux brutes empilées avant le tri." loading="lazy"><span class="num">Étape 1</span><h3>Le triage</h3><p>On tanne ensemble des peaux semblables en poids et en caractéristiques, pour un tannage homogène.</p></li>
+      <li><img src="img/e-riviere.webp" width="600" height="800" alt="Peau humide étalée après le travail de rivière." loading="lazy"><span class="num">Étape 2</span><h3>Le travail de rivière</h3><p>Trempe, épilage, pelanage, écharnage : la peau est nettoyée et préparée pour recevoir les tanins.</p></li>
+      <li><img src="img/e-tannage.webp" width="600" height="800" alt="Ouverture d'un foulon de tannage en bois." loading="lazy"><span class="num">Étape 3</span><h3>Le tannage</h3><p>Dans les foulons, la peau devient imputrescible et résistante : elle devient cuir.</p></li>
+      <li><img src="img/e-corroyage.webp" width="600" height="800" alt="Opérateurs étalant des cuirs sur une machine de corroyage." loading="lazy"><span class="num">Étape 4</span><h3>Le corroyage</h3><p>En humide puis en sec, l'opérateur ajuste la main de chaque cuir pour obtenir un lot homogène.</p></li>
+      <li><img src="img/e-finition.webp" width="600" height="800" alt="Cuir passant dans une presse de finition." loading="lazy"><span class="num">Étape 5</span><h3>La finition</h3><p>Agents nourrissants et actions mécaniques donnent au cuir son rendu final, selon l'usage prévu.</p></li>
+      <li><img src="img/e-magasin.webp" width="600" height="800" alt="Rouleaux de cuir rouge au magasin." loading="lazy"><span class="num">Étape 6</span><h3>Le magasin</h3><p>Choix final, mesure de la surface, conditionnement et expédition vers les ateliers.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="histoire" aria-labelledby="hist-titre">
+  <div class="cadre histoire">
+    <div class="hist-photos">
+      <figure><img src="img/h-atelier.webp" width="1200" height="870" alt="Photographie ancienne en noir et blanc d'ouvriers dans l'atelier de la tannerie." loading="lazy"><figcaption>L'atelier, photographie d'archive.</figcaption></figure>
+      <figure><img src="img/t-village.webp" width="553" height="347" alt="Carte postale ancienne du Monastère-sous-Rodez, vue générale." loading="lazy"><figcaption>Le Monastère-sous-Rodez, carte postale ancienne.</figcaption></figure>
+      <figure><img src="img/t-historique.webp" width="600" height="458" alt="Photographie ancienne des bâtiments de la tannerie au bord de l'Aveyron." loading="lazy"><figcaption>Les bâtiments au bord de l'Aveyron.</figcaption></figure>
+    </div>
+    <div>
+      <h2 class="titre" id="hist-titre">Plus de 140 ans au bord de l'Aveyron</h2>
+      <p class="chapo">D'une tannerie artisanale de bourrellerie à l'un des rares fabricants européens qui maîtrisent tous les types de tannage sur un même site.</p>
+      <ol class="frise">
+        <li><b>1880</b><p>Auguste Arnal acquiert au Monastère-sous-Rodez une tannerie artisanale d'environ 12 à 15 personnes, qui fabrique du cuir pour la bourrellerie et le harnachement.</p></li>
+        <li><b>1919</b><p>La tannerie s'agrandit, avec deux locaux de part et d'autre de l'Aveyron et une vingtaine d'ouvriers.</p></li>
+        <li><b>1938</b><p>L'activité s'installe dans les locaux de l'ancienne filature de l'abbaye, au Monastère.</p></li>
+        <li><b>Années 1950</b><p>Avec la mécanisation de l'agriculture, la tannerie devient l'un des spécialistes français du cuir de bovin tanné au chrome souple.</p></li>
+        <li><b>Années 1960</b><p>Cuirs minces et souples pour la chaussure, puis la maroquinerie et l'ameublement. Extension de plus de 5000 m² sur les berges de l'Aveyron.</p></li>
+        <li><b>1965</b><p>François Arnal développe la sellerie équestre : cuirs à siège et à quartier, cuirs pré-étirés. Les cuirs Arnal partent à l'export sur tous les continents.</p></li>
+        <li><b>2005</b><p>La société quitte le giron familial et poursuit son activité.</p></li>
+        <li><b>2015</b><p>Label Entreprise du Patrimoine Vivant.</p></li>
+      </ol>
+      <p class="label-epv">La tannerie est présente sur de nombreux salons professionnels en France et à l'étranger, jusqu'à la Tokyo Leather Fair, aux côtés de sa société sœur, la mégisserie Alran.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact" aria-labelledby="contact-titre">
+  <div class="cadre contact-grille">
+    <div>
+      <h2 class="titre" id="contact-titre">Demander des échantillons ou un devis</h2>
+      <p class="chapo">Dites-nous ce que vous fabriquez. Le service commercial vous répond avec le cuir, l'épaisseur et la couleur adaptés.</p>
+      <form id="form" novalidate>
+        <div class="selection" id="selection">
+          <h3>Cuirs sélectionnés</h3>
+          <ul id="sel-liste"></ul>
+          <p class="rien" id="sel-rien">Aucun cuir pour l'instant. Ajoutez-en depuis les fiches, ou décrivez simplement votre besoin.</p>
+        </div>
+        <div class="champs">
+          <fieldset class="champ large">
+            <legend>Vous êtes</legend>
+            <div class="radios">
+              <label><input type="radio" name="qui" value="sellier" required> Sellier ou bourrelier</label>
+              <label><input type="radio" name="qui" value="maroquinier"> Maroquinier</label>
+              <label><input type="radio" name="qui" value="chausseur"> Bottier ou fabricant de chaussures</label>
+              <label><input type="radio" name="qui" value="marque"> Marque ou créateur</label>
+              <label><input type="radio" name="qui" value="industrie"> Atelier ou industrie</label>
+            </div>
+          </fieldset>
+          <div class="champ">
+            <label for="c-volume">Volume envisagé</label>
+            <select id="c-volume">
+              <option>Échantillons seulement</option>
+              <option>Quelques peaux</option>
+              <option>Production régulière</option>
+            </select>
+          </div>
+          <div class="champ">
+            <label for="c-pays">Pays</label>
+            <input id="c-pays" type="text" autocomplete="country-name" value="France">
+          </div>
+          <div class="champ large">
+            <label for="c-msg">Votre projet</label>
+            <textarea id="c-msg" required aria-describedby="c-msg-aide"></textarea>
+            <span class="aide" id="c-msg-aide">Ce que vous fabriquez, l'épaisseur et la couleur souhaitées, un délai éventuel.</span>
+          </div>
+          <div class="champ">
+            <label for="c-nom">Nom</label>
+            <input id="c-nom" type="text" autocomplete="name" required>
+          </div>
+          <div class="champ">
+            <label for="c-ent">Atelier ou entreprise <span class="aide">(facultatif)</span></label>
+            <input id="c-ent" type="text" autocomplete="organization">
+          </div>
+          <div class="champ">
+            <label for="c-mail">E-mail</label>
+            <input id="c-mail" type="email" autocomplete="email" required>
+          </div>
+          <div class="champ">
+            <label for="c-tel">Téléphone <span class="aide">(facultatif)</span></label>
+            <input id="c-tel" type="tel" autocomplete="tel">
+          </div>
+        </div>
+        <div class="envoi">
+          <button class="btn plein" type="submit">Envoyer la demande</button>
+          <p class="erreur" id="erreur" role="alert" hidden></p>
+        </div>
+      </form>
+      <p class="merci" id="merci" tabindex="-1" data-ok hidden></p>
+    </div>
+    <aside class="coord" aria-label="Coordonnées">
+      <h3>Tannerie Arnal S.A.S.</h3>
+      <p>27 avenue de l'Abbaye<br>12000 Le Monastère, France</p>
+      <h3>Téléphone</h3>
+      <p><a href="tel:+33565670066">+33 (0)5 65 67 00 66</a></p>
+      <h3>Service commercial</h3>
+      <p><a href="mailto:ventes@tannerie-arnal.fr">ventes@tannerie-arnal.fr</a></p>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="cadre pied-in">
+    <p><strong>Tannerie Arnal</strong>, cuirs de bovins tannés au Monastère depuis 1880. Photos : Tannerie Arnal.</p>
+    <p>Concept de site sur mesure pour la Tannerie Arnal, par Sebbe.</p>
+  </div>
+</footer>
+
+<script>
+const ART = [{"id": "peau-doublure", "nom": "Peau doublure", "usages": ["chaussure"], "desc": "Ce cuir en tannage minéral est proposé en peau entière et comme son nom l’indique il est particulièrement recommandé pour vos doublures de chaussures, de par sa finesse et sa qualité. Nous vous le proposons en 4 couleurs pour réaliser des pièces personnalisées et répondant à vos envies de création.", "tannage": "Minéral", "teinture": "Tranchée", "finition": "Aniline", "espece": "Jeune bovin", "origine": "Europe", "force": "1,2 / 1,4 mm et 1,4 / 1,6 mm", "surface": "4 m²", "gabarit": "220 x 180 cm", "couleurs": ["fauve", "jaune paille", "naturel", "rose"], "tan": "mineral", "photos": [{"src": "img/p-peau-doublure-1.webp", "w": 480, "h": 360, "c": "fauve"}, {"src": "img/p-peau-doublure-2.webp", "w": 480, "h": 360, "c": "jaune paille"}, {"src": "img/p-peau-doublure-3.webp", "w": 480, "h": 360, "c": "naturel"}]}, {"id": "peau-doublure-biotan", "nom": "Peau doublure Biotan", "usages": ["chaussure"], "desc": "Cet article en tannage végétal est proposé en bande et est particulièrement adapté pour les doublures de par sa finesse et sa qualité, adaptées à cet usage.", "tannage": "Végétal", "teinture": "Tranchée", "finition": "Semi-aniline", "espece": "Jeune bovin", "origine": "Europe", "force": "1,2 / 1,4 mm et 1,4 / 1,6 mm", "surface": "4 m²", "gabarit": "220 x 180 cm", "couleurs": ["fauve"], "tan": "vegetal", "photos": [{"src": "img/p-peau-doublure-biotan-1.webp", "w": 480, "h": 640, "c": ""}]}, {"id": "bande-1-2-nourri", "nom": "Bande 1/2 nourri", "usages": ["technique"], "desc": "Les bandes de cuir que nous vous proposons ici sont en tannage végétal, sans teinture mais avec une finition « 1/2 nourri ». Il peut également être destiné aux articles orthopédiques et techniques.", "tannage": "Végétal", "teinture": "Pas de teinture", "finition": "1/2 nourri", "espece": "Jeune bovin", "origine": "Europe", "force": "1,5 / 1,8 mm", "surface": "2,3 m²", "gabarit": "250 x 90 cm", "couleurs": ["naturel"], "tan": "vegetal", "photos": [{"src": "img/p-bande-1-2-nourri-1.webp", "w": 480, "h": 360, "c": ""}]}, {"id": "bande-1-4-nourri", "nom": "Bande 1/4 nourri", "usages": ["technique"], "desc": "Les bandes de cuir que nous vous proposons ici sont en tannage végétal, sans teinture mais avec une finition « 1/4 nourri ». Il peut également être destiné aux articles orthopédiques et techniques.", "tannage": "Végétal", "teinture": "Pas de teinture", "finition": "1/4 nourri", "espece": "Jeune bovin", "origine": "Europe", "force": "1,5 / 2,0 mm", "surface": "2,3 m²", "gabarit": "250 x 90 cm", "couleurs": ["naturel"], "tan": "vegetal", "photos": [{"src": "img/p-bande-1-4-nourri-1.webp", "w": 480, "h": 360, "c": ""}]}, {"id": "peau-thea", "nom": "Peau Théa", "usages": ["sellerie", "maroquinerie"], "desc": "Cet article existe en peau entière et est particulièrement destiné pour le siège et les panneaux des selles équestres. Son toucher doux et rond a tout le prêtant nécessaire pour le siège. Il est également idéal pour la maroquinerie et les accessoires.", "tannage": "Minéral", "teinture": "Tranchée", "finition": "Aniline", "espece": "Jeune bovin ou veau", "origine": "Europe", "force": "2,0 / 2,2 mm", "surface": "4 m²", "gabarit": "220 x 180 cm", "couleurs": ["châtaigne", "noir", "tabac", "ébène"], "tan": "mineral", "photos": [{"src": "img/p-peau-thea-1.webp", "w": 480, "h": 640, "c": "noir"}, {"src": "img/p-peau-thea-2.webp", "w": 480, "h": 640, "c": ""}, {"src": "img/p-peau-thea-3.webp", "w": 480, "h": 640, "c": ""}]}, {"id": "bande-rodanil", "nom": "Bande Rodanil", "usages": ["maroquinerie", "chaussure"], "desc": "Avec un toucher doux et une main moelleuse, cet article de haute qualité en bande est proposé en tannage minéral, aniline non-foulonné afin de garder la qualité de son grain lisse.", "tannage": "Minéral", "teinture": "Tranchée", "finition": "Aniline", "espece": "Jeune bovin", "origine": "Europe", "force": "2,1 / 2,3 mm", "surface": "2 m²", "gabarit": "220 x 90 cm", "couleurs": ["fauve", "moka", "noir", "rouge"], "tan": "mineral", "photos": [{"src": "img/p-bande-rodanil-1.webp", "w": 480, "h": 640, "c": "noir"}, {"src": "img/p-bande-rodanil-2.webp", "w": 480, "h": 640, "c": "rouge"}, {"src": "img/p-bande-rodanil-3.webp", "w": 480, "h": 640, "c": ""}, {"src": "img/p-bande-rodanil-4.webp", "w": 480, "h": 640, "c": ""}]}, {"id": "bande-rodanil-metallisee", "nom": "Bande Rodanil métallisée", "usages": ["maroquinerie", "chaussure"], "desc": "Comme la bande Rodanil précédente, cet article de haute qualité allie la brillance du métallisé avec un toucher doux et une main moelleuse. Il est proposé en tannage minéral, aniline non-foulonné.", "tannage": "Minéral", "teinture": "Tranchée", "finition": "Aniline", "espece": "Jeune bovin", "origine": "Europe", "force": "2,1 / 2,3 mm", "surface": "2 m²", "gabarit": "220 x 90 cm", "couleurs": ["argent", "platine"], "tan": "mineral", "photos": [{"src": "img/p-bande-rodanil-metallisee-1.webp", "w": 480, "h": 360, "c": "argent"}, {"src": "img/p-bande-rodanil-metallisee-2.webp", "w": 480, "h": 360, "c": "platine"}]}, {"id": "bande-bioft", "nom": "Bande Bioft", "usages": ["maroquinerie", "chaussure"], "desc": "La bande bioft est un cuir proposé en bande tannée végétal pour lesquelles nous pouvons vous proposer plusieurs finitions. Son format et son toucher vous permettent de créer vos articles de petite maroquinerie, accessoires et bagagerie. Il peut également être utilisé dans la réalisation de chaussures.", "tannage": "Végétal", "teinture": "Tranchée", "finition": "Plusieurs finitions", "espece": "Jeune bovin", "origine": "Europe", "force": "2,2 / 2,4 mm", "surface": "2,3 m²", "gabarit": "250 x 90 cm", "couleurs": ["bleu", "camargue", "cuba libre", "expresso", "noir", "pain brûlé", "rock noyer", "rouge", "vert olive", "vert sapin"], "tan": "vegetal", "photos": [{"src": "img/p-bande-bioft-1.webp", "w": 480, "h": 640, "c": "bleu"}, {"src": "img/p-bande-bioft-2.webp", "w": 480, "h": 640, "c": "cuba libre"}, {"src": "img/p-bande-bioft-3.webp", "w": 480, "h": 640, "c": "noir"}, {"src": "img/p-bande-bioft-4.webp", "w": 480, "h": 640, "c": "pain brûlé"}, {"src": "img/p-bande-bioft-5.webp", "w": 480, "h": 640, "c": "rouge"}, {"src": "img/p-bande-bioft-6.webp", "w": 480, "h": 640, "c": "vert sapin"}]}, {"id": "collet-sellerie", "nom": "Collet sellerie", "usages": ["sellerie", "maroquinerie"], "desc": "Ce cuir en tannage végétal vous est proposé dans plusieurs finitions : envers encollé ou bien avec un effet pelucheux.", "tannage": "Végétal", "teinture": "Tranchée", "finition": "Plusieurs finitions disponibles", "espece": "Jeune bovin", "origine": "Europe", "force": "3,0 / 3,5 mm", "surface": "1,1 m²", "gabarit": "130 x 80 cm", "couleurs": ["chêne", "naturel", "noir", "rouge", "tabac", "ébène"], "tan": "vegetal", "photos": [{"src": "img/p-collet-sellerie-1.webp", "w": 480, "h": 640, "c": "chêne"}, {"src": "img/p-collet-sellerie-2.webp", "w": 480, "h": 640, "c": "ébène"}, {"src": "img/p-collet-sellerie-3.webp", "w": 480, "h": 640, "c": "naturel"}, {"src": "img/p-collet-sellerie-4.webp", "w": 480, "h": 640, "c": "noir"}, {"src": "img/p-collet-sellerie-5.webp", "w": 480, "h": 640, "c": "rouge"}, {"src": "img/p-collet-sellerie-6.webp", "w": 480, "h": 640, "c": "tabac"}]}, {"id": "croupon-renfort", "nom": "Croupon renfort", "usages": ["maroquinerie", "technique"], "desc": "Ce cuir en tannage végétal, est destiné à la réalisation de tous vos accessoires de maroquinerie. En effet, il vous est proposé sans teinture et sans finition, naturel et « brut ». Il peut également être utilisé pour des articles techniques.", "tannage": "Végétal", "teinture": "Pas de teinture", "finition": "Sans finition", "espece": "Jeune bovin", "origine": "Europe", "force": "1,4 / 1,6 mm et 3,4 / 3,6 mm", "surface": "2 m²", "gabarit": "120 x 160 cm", "couleurs": ["naturel"], "tan": "vegetal", "photos": [{"src": "img/p-croupon-renfort-1.webp", "w": 480, "h": 640, "c": ""}]}, {"id": "1-2-dosset-1-4-nourri", "nom": "1/2 dosset 1/4 nourri", "usages": ["technique"], "desc": "Ce cuir en tannage végétal, vous est proposé sans teinture mais avec une finition « 1/4 nourri ». Il est destiné aux articles orthopédiques et techniques.", "tannage": "Végétal", "teinture": "Pas de teinture", "finition": "1/4 nourri", "espece": "Jeune bovin", "origine": "Europe", "force": "3,5 / 4,0 mm", "surface": "1,5 m²", "gabarit": "190 x 80 cm", "couleurs": ["naturel"], "tan": "vegetal", "photos": [{"src": "img/p-1-2-dosset-1-4-nourri-1.webp", "w": 480, "h": 360, "c": ""}]}, {"id": "collet-semelle", "nom": "Collet semelle", "usages": ["maroquinerie", "chaussure", "technique"], "desc": "Notre collet semelle a toute la fermeté nécessaire pour la réalisation d’accessoires de maroquinerie et de bagagerie. Ce cuir non-teinté offre toute la beauté de sa couleur naturelle. Vous le retrouverez également dans notre section « cuirs chaussure » pour les premières.", "tannage": "Végétal", "teinture": "Pas de teinture", "finition": "Plusieurs finitions", "espece": "Jeune bovin", "origine": "Europe", "force": "3,5 / 4,0 mm", "surface": "1,1 m²", "gabarit": "80 x 130 cm", "couleurs": ["naturel"], "tan": "vegetal", "photos": [{"src": "img/p-collet-semelle-1.webp", "w": 480, "h": 360, "c": ""}]}, {"id": "croupon-chromydra", "nom": "Croupon Chromydra", "usages": ["sellerie", "maroquinerie", "chaussure"], "desc": "La souplesse et le toucher cireux de ce cuir « croupon chromydra » en font le produit idéal pour les quartiers de selle.", "tannage": "Double tannage chrome / végétal", "teinture": "Tranchée et nourriture à air chaud", "finition": "Aniline", "espece": "Taureau", "origine": "Europe", "force": "2,8 / 3,0 mm et 3,8 / 4,0 mm", "surface": "2 m²", "gabarit": "140 x 140 cm", "couleurs": ["café", "kaki", "naturel", "noir"], "tan": "double", "photos": [{"src": "img/p-croupon-chromydra-1.webp", "w": 480, "h": 640, "c": "café"}, {"src": "img/p-croupon-chromydra-2.webp", "w": 480, "h": 640, "c": "naturel"}, {"src": "img/p-croupon-chromydra-3.webp", "w": 480, "h": 640, "c": "noir"}]}, {"id": "dosset-a-mouler", "nom": "Dosset à mouler", "usages": ["technique"], "desc": "Ce cuir en tannage végétal est destiné à la création d’articles orthopédiques et vous est proposé en différentes finitions selon votre usage final. Il est disponible en dosset entier.", "tannage": "Végétal", "teinture": "Pas de teinture", "finition": "Plusieurs finitions", "espece": "Jeune bovin", "origine": "Europe", "force": "3,5 / 4,0 mm", "surface": "3 m²", "gabarit": "200 x 150 cm", "couleurs": ["naturel"], "tan": "vegetal", "photos": [{"src": "img/p-dosset-a-mouler-1.webp", "w": 480, "h": 360, "c": ""}]}, {"id": "1-2-croupon-renfort", "nom": "1/2 croupon renfort", "usages": ["maroquinerie", "technique"], "desc": "Ce cuir en tannage végétal a bien évidemment toutes les qualités de son « grand frère » le croupon renfort, dans un format plus petit et avec une force standard supérieure. Destiné à la réalisation de tous vos accessoires de maroquinerie, il vous est proposé sans teinture et sans finition, naturel et « brut ». Il peut aussi évidemment être utilisé pour des articles techniques.", "tannage": "Végétal", "teinture": "Pas de teinture", "finition": "Sans finition", "espece": "Jeune bovin", "origine": "Europe", "force": "4,3 / 4,5 mm", "surface": "1 m²", "gabarit": "130 x 80 cm", "couleurs": ["naturel"], "tan": "vegetal", "photos": [{"src": "img/p-1-2-croupon-renfort-1.webp", "w": 480, "h": 640, "c": ""}]}, {"id": "1-2-croupon-sellerie", "nom": "1/2 croupon sellerie", "usages": ["sellerie", "maroquinerie"], "desc": "Nos 1/2 croupons sellerie sont des cuirs en tannage végétal et vous sont proposés dans plusieurs finitions : l’envers peut être soit encollé soit avec un effet pelucheux. Ce cuir est idéal pour les articles de sellerie, et notamment les quartiers. Il peut aussi être utilisé pour réaliser de la bagagerie et des accessoires de maroquinerie.", "tannage": "Végétal", "teinture": "Tranchée", "finition": "Plusieurs finitions disponibles", "espece": "Jeune bovin", "origine": "Europe", "force": "4,0 / 4,5 mm", "surface": "1 m²", "gabarit": "130 x 80 cm", "couleurs": ["chêne", "noir", "tabac", "ébène"], "tan": "vegetal", "photos": [{"src": "img/p-1-2-croupon-sellerie-1.webp", "w": 480, "h": 640, "c": "noir"}, {"src": "img/p-1-2-croupon-sellerie-2.webp", "w": 480, "h": 640, "c": ""}, {"src": "img/p-1-2-croupon-sellerie-3.webp", "w": 480, "h": 640, "c": ""}, {"src": "img/p-1-2-croupon-sellerie-4.webp", "w": 480, "h": 640, "c": ""}]}, {"id": "1-2-dosset-sellerie", "nom": "1/2 dosset sellerie", "usages": ["sellerie", "maroquinerie"], "desc": "Ce cuir en tannage végétal vous est proposé dans plusieurs finitions vous permettant notamment de réaliser tous vos articles de briderie. L’envers peut être soit encollé soit avec un effet pelucheux. Nos 1/2 dossets sont également l’idéal pour toutes vos réalisations de sellerie, accessoires et maroquinerie.", "tannage": "Végétal", "teinture": "Tranchée", "finition": "Plusieurs finitions disponibles", "espece": "Jeune bovin", "origine": "Europe", "force": "4,0 / 4,5 mm", "surface": "1,5 m²", "gabarit": "190 x 80 cm", "couleurs": ["chêne", "noir", "tabac", "ébène"], "tan": "vegetal", "photos": [{"src": "img/p-1-2-dosset-sellerie-1.webp", "w": 480, "h": 640, "c": "chêne"}, {"src": "img/p-1-2-dosset-sellerie-2.webp", "w": 480, "h": 640, "c": "ébène"}, {"src": "img/p-1-2-dosset-sellerie-3.webp", "w": 480, "h": 640, "c": "noir"}, {"src": "img/p-1-2-dosset-sellerie-4.webp", "w": 480, "h": 640, "c": "tabac"}]}, {"id": "1-2-dosset-bourrellerie", "nom": "1/2 dosset bourrellerie", "usages": ["sellerie", "technique"], "desc": "La bourrellerie est le métier historique de la Tannerie Arnal. Les articles de bourrellerie sont disponibles en collet, demi-dosset et flanc. Idéal pour vos besoins en harnachement, cuirs techniques et orthopédie, il est aussi recommandé pour les colliers des cloches de vache.", "tannage": "Minéral", "teinture": "Tranchée", "finition": "Aniline", "espece": "Taureau", "origine": "Europe", "force": "4,5 / 5,0 mm", "surface": "2 m²", "gabarit": "230 x 90 cm", "couleurs": ["burley", "chêne", "naturel", "noir"], "tan": "mineral", "photos": [{"src": "img/p-1-2-dosset-bourrellerie-1.webp", "w": 480, "h": 640, "c": ""}, {"src": "img/p-1-2-dosset-bourrellerie-2.webp", "w": 480, "h": 640, "c": ""}, {"src": "img/p-1-2-dosset-bourrellerie-3.webp", "w": 480, "h": 640, "c": ""}, {"src": "img/p-1-2-dosset-bourrellerie-4.webp", "w": 480, "h": 640, "c": ""}]}, {"id": "collet-bourrellerie", "nom": "Collet bourrellerie", "usages": ["sellerie", "technique"], "desc": "La bourrellerie est le métier historique de la Tannerie Arnal. Les articles de bourrellerie sont disponibles en collet, demi-dosset et flanc. Idéal pour vos besoins en harnachement.", "tannage": "Minéral", "teinture": "Tranchée", "finition": "Aniline", "espece": "Taureau", "origine": "Europe", "force": "4,5 / 5,0 mm", "surface": "1,1 m²", "gabarit": "160 x 70 cm", "couleurs": ["burley", "chêne", "naturel", "noir"], "tan": "mineral", "photos": [{"src": "img/p-collet-bourrellerie-1.webp", "w": 480, "h": 640, "c": ""}, {"src": "img/p-collet-bourrellerie-2.webp", "w": 480, "h": 640, "c": ""}, {"src": "img/p-collet-bourrellerie-3.webp", "w": 480, "h": 640, "c": ""}, {"src": "img/p-collet-bourrellerie-4.webp", "w": 480, "h": 640, "c": ""}]}, {"id": "collet-chrome-auroch", "nom": "Collet chrome « Auroch »", "usages": ["sellerie", "maroquinerie"], "desc": "Ce cuir exceptionnel offre un grain crispé naturel très fort et souligne les rides naturelles du collet.", "tannage": "Minéral", "teinture": "Tranchée", "finition": "Aniline ou pigmentée", "espece": "Taureau extra-lourd", "origine": "Europe", "force": "4,5 / 5,0 mm", "surface": "entre 0,6 et 1,2 m²", "gabarit": "160 x 70 cm", "couleurs": ["malt", "noir"], "tan": "mineral", "photos": [{"src": "img/p-collet-chrome-auroch-1.webp", "w": 480, "h": 640, "c": "malt"}, {"src": "img/p-collet-chrome-auroch-2.webp", "w": 480, "h": 640, "c": "noir"}]}, {"id": "1-2-croupon-pre-etire", "nom": "1/2 croupon pré-étiré", "usages": ["sellerie"], "desc": "Cet article est la spécialité de la Tannerie Arnal et est utilisé pour les étrivières et les contre-sanglons.", "tannage": "Minéral", "teinture": "Tranchée", "finition": "Aniline", "espece": "Taureau extra-lourd", "origine": "Europe", "force": "4,5 / 5,0 mm et 5,0 / 5,5 mm", "surface": "1,3 m²", "gabarit": "160 x 80 cm", "couleurs": ["burley", "chêne", "noir"], "tan": "mineral", "photos": [{"src": "img/p-1-2-croupon-pre-etire-1.webp", "w": 480, "h": 640, "c": "chêne"}, {"src": "img/p-1-2-croupon-pre-etire-2.webp", "w": 480, "h": 640, "c": "noir"}, {"src": "img/p-1-2-croupon-pre-etire-3.webp", "w": 480, "h": 640, "c": ""}]}];
+const TAN = {vegetal:'Tannage végétal', mineral:'Tannage minéral', double:'Double tannage chrome et végétal'};
+const USG = {sellerie:'sellerie et bourrellerie', maroquinerie:'maroquinerie', chaussure:'chaussure', technique:'cuirs techniques'};
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const fmt = n => String(n).replace('.', ',');
+
+/* menu */
+const mb = $('.menu-btn'), nav = $('#nav');
+mb.addEventListener('click', () => { const o = mb.getAttribute('aria-expanded') !== 'true'; mb.setAttribute('aria-expanded', o); nav.classList.toggle('ouvert', o); mb.textContent = o ? 'Fermer' : 'Menu'; });
+nav.addEventListener('click', e => { if (e.target.closest('a')) { mb.setAttribute('aria-expanded', 'false'); nav.classList.remove('ouvert'); mb.textContent = 'Menu'; } });
+
+/* panier d'échantillons */
+const panier = [];
+function majPanier() {
+  $('#panier-n').textContent = panier.length;
+  const ul = $('#sel-liste'); ul.innerHTML = '';
+  panier.forEach(id => {
+    const a = ART.find(x => x.id === id), li = document.createElement('li'), b = document.createElement('button');
+    li.append(a.nom); b.type = 'button'; b.textContent = '×'; b.setAttribute('aria-label', 'Retirer ' + a.nom); b.addEventListener('click', () => basculer(id)); li.append(b); ul.append(li);
+  });
+  $('#sel-rien').hidden = panier.length > 0;
+  const f = $('#f-ajout'), dans = panier.includes(cur);
+  f.setAttribute('aria-pressed', dans); f.textContent = dans ? 'Retirer des échantillons' : 'Ajouter aux échantillons';
+}
+function basculer(id) { const i = panier.indexOf(id); i < 0 ? panier.push(id) : panier.splice(i, 1); majPanier(); }
+
+/* nuancier */
+let fu = '', ft = '', cur = '1-2-croupon-pre-etire';
+const tr = $$('.tranche');
+function montrer(id) {
+  cur = id; const a = ART.find(x => x.id === id);
+  tr.forEach(t => t.setAttribute('aria-pressed', t.dataset.id === id));
+  const tag = $('#f-tag'); tag.className = 'f-tag c-' + a.tan; tag.querySelector('span').textContent = TAN[a.tan];
+  $('#f-nom').textContent = a.nom;
+  $('#f-usages').textContent = 'Pour : ' + a.usages.map(u => USG[u]).join(', ');
+  $('#f-desc').textContent = a.desc;
+  const sp = [['Tannage', a.tannage], ['Teinture', a.teinture], ['Finition', a.finition], ['Espèce', a.espece], ['Origine', a.origine], ['Épaisseur standard', a.force], ['Surface moyenne', a.surface], ['Gabarit moyen', a.gabarit]];
+  $('#f-specs').innerHTML = ''; sp.forEach(([k, v]) => { const d = document.createElement('div'), t = document.createElement('dt'), dd = document.createElement('dd'); t.textContent = k; dd.textContent = v; d.append(t, dd); $('#f-specs').append(d); });
+  $('#f-coul').innerHTML = ''; a.couleurs.forEach(c => { const li = document.createElement('li'); li.textContent = c; $('#f-coul').append(li); });
+  const v = $('#f-vign'); v.innerHTML = '';
+  a.photos.forEach((p, i) => {
+    const b = document.createElement('button'), im = document.createElement('img');
+    b.type = 'button'; b.setAttribute('aria-label', 'Photo ' + (i + 1) + (p.c ? ', ' + p.c : '')); im.src = p.src; im.alt = ''; im.width = 68; im.height = 68; im.loading = 'lazy';
+    b.append(im); b.addEventListener('click', () => photo(a, i)); v.append(b);
+  });
+  v.hidden = a.photos.length < 2;
+  photo(a, 0); majPanier();
+}
+function photo(a, i) {
+  const p = a.photos[i], im = $('#f-photo');
+  im.src = p.src; im.width = p.w; im.height = p.h; im.alt = a.nom + (p.c ? ', coloris ' + p.c : '') + ', photo de la Tannerie Arnal';
+  const l = $('#f-lab'); l.hidden = !p.c; l.textContent = p.c;
+  $$('#f-vign button').forEach((b, k) => b.setAttribute('aria-pressed', k === i));
+}
+function filtrer() {
+  let n = 0;
+  tr.forEach(t => { const a = ART.find(x => x.id === t.dataset.id); const ok = (!fu || a.usages.includes(fu)) && (!ft || a.tan === ft); t.hidden = !ok; if (ok) n++; });
+  $('#compte').textContent = n + (n > 1 ? ' cuirs' : ' cuir');
+  $('#vide').hidden = n > 0; $('#tranches').hidden = n === 0;
+  const vis = tr.filter(t => !t.hidden);
+  if (vis.length && !vis.some(t => t.dataset.id === cur)) montrer(vis[0].dataset.id);
+}
+$$('[data-filtre]').forEach(g => g.addEventListener('click', e => {
+  const b = e.target.closest('.puce'); if (!b) return;
+  g.querySelectorAll('.puce').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (g.dataset.filtre === 'usage') fu = b.dataset.v; else ft = b.dataset.v;
+  filtrer();
+}));
+tr.forEach(t => t.addEventListener('click', () => montrer(t.dataset.id)));
+$('#f-ajout').addEventListener('click', () => basculer(cur));
+montrer(cur);
+
+/* formulaire */
+const form = $('#form'), err = $('#erreur');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const manque = [], qui = form.querySelector('input[name=qui]:checked');
+  $$('#form [aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
+  if (!qui) manque.push('qui vous êtes');
+  [['#c-msg', 'votre projet'], ['#c-nom', 'votre nom'], ['#c-mail', 'votre e-mail']].forEach(([s, n]) => {
+    const el = $(s); const ok = s === '#c-mail' ? /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()) : el.value.trim();
+    if (!ok) { manque.push(n); el.setAttribute('aria-invalid', 'true'); }
+  });
+  if (manque.length) { err.hidden = false; err.textContent = 'Il manque : ' + manque.join(', ') + '.'; (qui ? form.querySelector('[aria-invalid="true"]') : form.querySelector('input[name=qui]')).focus(); return; }
+  err.hidden = true;
+  const m = $('#merci'), noms = panier.map(id => ART.find(x => x.id === id).nom);
+  m.textContent = 'Merci, ' + $('#c-nom').value.trim() + '. ' + (noms.length ? 'Votre demande pour ' + noms.join(', ') + ' est prête. ' : '') + 'Sur le vrai site, elle arrive directement au service commercial de la tannerie.';
+  form.hidden = true; m.hidden = false; m.focus();
+});
+</script>
+</body>
+</html>
