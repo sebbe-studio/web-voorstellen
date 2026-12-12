@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Fonderie de Bronze Lauragaise, fonderie d'art à la cire perdue à Blan (Tarn)</title>
+<meta name="description" content="Fonderie d'art à la cire perdue depuis 1979, Entreprise du Patrimoine Vivant : fonte de sculptures et éditions d'artistes, 242 bronzes de collection, œuvres monumentales, restaurations, trophées et médailles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--patine:#2B1D14;--patine-2:#3B2919;--bronze:#C08A48;--bronze-f:#87561F;--platre:#ECEAE5;--platre-2:#E1DED7;--blanc:#fff;--encre:#211A15;--gris:#665C53;--trait:#D6D1C8;--fusion:#E8752A}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--encre);background:var(--blanc)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--bronze-f)}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;margin:0;letter-spacing:-.005em}
+h2{font-size:clamp(32px,4.2vw,52px);line-height:1.06}
+h3{font-size:22px;line-height:1.2}
+p{margin:0 0 1em}
+.w{max-width:1240px;margin:0 auto;padding:0 32px}
+.lead{font-size:19px;line-height:1.55;max-width:62ch;color:var(--gris)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;font:600 16px/1 "Hanken Grotesk",sans-serif;text-decoration:none;border:1.5px solid currentColor;border-radius:2px;cursor:pointer;background:none;color:inherit}
+.btn-p{background:var(--bronze);border-color:var(--bronze);color:var(--patine)}
+.btn-p:hover{background:#d39a55;border-color:#d39a55}
+:focus-visible{outline:3px solid var(--fusion);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.tete{position:sticky;top:0;z-index:30;background:var(--blanc);border-bottom:1px solid var(--trait)}
+.tete .w{display:flex;align-items:center;gap:28px;height:78px}
+.marque{display:flex;align-items:center;gap:14px;text-decoration:none}
+.marque img{width:128px}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{color:var(--encre);text-decoration:none;font-weight:500;font-size:16px}
+.nav a:hover{color:var(--bronze-f)}
+.tel{font-weight:600;color:var(--encre);text-decoration:none;white-space:nowrap}
+.tete .btn{padding:11px 16px;font-size:15px;background:var(--patine);border-color:var(--patine);color:#fff}
+.burger{display:none;margin-left:auto;width:46px;height:46px;border:1px solid var(--trait);background:none;border-radius:2px;cursor:pointer;position:relative}
+.burger span,.burger span::before,.burger span::after{position:absolute;left:12px;width:20px;height:2px;background:var(--encre);content:"";transition:transform .2s}
+.burger span{top:22px}.burger span::before{left:0;top:-6px}.burger span::after{left:0;top:6px}
+.burger[aria-expanded=true] span{background:transparent}
+.burger[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+#menu-m{display:none}
+
+/* hero */
+.ouv{background:var(--patine);color:#F3EEE8;overflow:hidden}
+.ouv .w{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:64px;padding-top:64px;padding-bottom:0;align-items:end}
+.ouv .lieu{display:flex;align-items:center;gap:14px;font-size:15px;color:#CDBFAE;margin-bottom:26px}
+.ouv .lieu img{width:76px;background:#fff;padding:4px 6px;border-radius:2px}
+.ouv h1{font-size:clamp(46px,6.4vw,88px);line-height:.98;max-width:12ch}
+.ouv .chap{font-size:20px;line-height:1.5;color:#DDD2C4;max-width:52ch;margin:28px 0 32px}
+.ouv .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:56px}
+.ouv .ctas .btn:not(.btn-p){color:#F3EEE8}
+.portes{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #5A4430}
+.portes a{display:block;padding:22px 24px 30px 0;color:#F3EEE8;text-decoration:none;border-right:1px solid #5A4430;margin-right:24px}
+.portes a:last-child{border-right:0;margin-right:0}
+.portes b{display:block;font-family:Gloock,serif;font-weight:400;font-size:24px;line-height:1.15;margin-bottom:8px;color:var(--bronze)}
+.portes span{font-size:15.5px;line-height:1.5;color:#CDBFAE}
+.portes a:hover b{color:#E3AC66}
+.coulee{position:relative;margin:0;align-self:stretch;display:flex;flex-direction:column;justify-content:flex-end}
+.coulee img{width:100%;height:auto;aspect-ratio:343/590;object-fit:cover}
+.coulee figcaption{font-size:13.5px;color:#B5A694;padding:10px 0 18px}
+@media (prefers-reduced-motion:no-preference){
+ .ouv h1,.ouv .chap,.ouv .ctas{animation:monte .9s cubic-bezier(.2,.7,.2,1) both}
+ .ouv .chap{animation-delay:.12s}.ouv .ctas{animation-delay:.22s}
+ .coulee img{animation:lueur 1.4s ease-out both}
+ @keyframes monte{from{opacity:0;transform:translateY(14px)}}
+ @keyframes lueur{from{opacity:0;filter:brightness(.4)}}
+}
+
+/* fonderie */
+.fonderie{background:var(--platre);padding:104px 0}
+.fonderie .haut{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:64px;align-items:start}
+.fonderie h2{max-width:14ch;margin-bottom:22px}
+.equipe{margin:0}
+.equipe figcaption{font-size:14px;color:var(--gris);margin-top:10px}
+.metiers{list-style:none;padding:0;margin:72px 0 0;display:grid;grid-template-columns:repeat(5,1fr);border-top:2px solid var(--encre)}
+.metiers li{padding:22px 22px 8px 0;counter-increment:m;position:relative}
+.metiers li+li{padding-left:22px;border-left:1px solid var(--trait)}
+.metiers li::before{content:counter(m);font-family:Gloock,serif;font-size:15px;color:var(--bronze-f);display:block;margin-bottom:10px}
+.metiers h3{font-size:21px;margin-bottom:8px}
+.metiers p{font-size:15.5px;line-height:1.55;color:var(--gris);margin:0}
+.atelier{display:grid;grid-template-columns:321fr 760fr 760fr;gap:12px;margin-top:44px}
+.atelier figure{margin:0;background:#d9d4cc}
+.atelier img{width:100%;height:100%;object-fit:cover;aspect-ratio:auto}
+.atelier .a1 img{aspect-ratio:321/396}
+.atelier .a2,.atelier .a3{display:grid}
+.atelier .a2 img,.atelier .a3 img{height:100%}
+
+/* sculpteurs */
+.sculpteurs{padding:104px 0 96px}
+.sculpteurs .haut{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}
+.sculpteurs h2{max-width:15ch}
+.tirages{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:28px;border-top:1px solid var(--trait)}
+.tirages div{padding:20px 24px 0 0}
+.tirages div+div{padding-left:24px;border-left:1px solid var(--trait)}
+.tirages h3{font-size:20px;margin-bottom:6px}
+.tirages p{font-size:15.5px;color:var(--gris)}
+.oeuvres{display:flex;gap:16px;overflow-x:auto;padding:0 0 18px;margin:48px 0 0;scroll-snap-type:x mandatory}
+.oeuvres figure{margin:0;flex:0 0 238px;scroll-snap-align:start}
+.oeuvres img{width:238px;height:290px;object-fit:cover;background:#f2f1ee}
+.oeuvres figcaption{font-size:14.5px;line-height:1.35;margin-top:10px}
+.oeuvres figcaption i{display:block;font-style:normal;font-family:Gloock,serif;font-size:18px}
+.oeuvres figcaption span{color:var(--gris)}
+.sculpteurs .suite{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:22px}
+.sculpteurs .suite p{margin:0;color:var(--gris);font-size:15.5px;max-width:60ch}
+
+/* collection */
+.collection{background:var(--platre);padding:104px 0 120px}
+.col-tete{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:56px;align-items:end;margin-bottom:40px}
+.col-tete h2{max-width:16ch}
+.col-tete .lead{margin:0}
+.familles{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.familles button{font:500 15.5px/1 "Hanken Grotesk",sans-serif;padding:11px 16px;border:1.5px solid var(--encre);background:none;border-radius:40px;cursor:pointer;color:var(--encre)}
+.familles button[aria-pressed=true]{background:var(--encre);color:#fff}
+.familles small{font-size:13px;opacity:.7;margin-left:4px}
+.col-corps{display:grid;grid-template-columns:250px minmax(0,1fr);gap:40px;align-items:start}
+.index{position:sticky;top:102px;max-height:calc(100vh - 124px);overflow:auto;padding-right:6px}
+.index label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.champ{width:100%;font:16px "Hanken Grotesk",sans-serif;padding:11px 12px;border:1.5px solid var(--encre);border-radius:2px;background:#fff;color:var(--encre)}
+.index .bloc{margin-bottom:22px}
+.index h3{font-size:19px;margin:0 0 8px}
+.sculpteurs-l{list-style:none;margin:0;padding:0}
+.sculpteurs-l button{display:flex;width:100%;align-items:baseline;gap:6px;background:none;border:0;padding:4px 0;font:15px/1.35 "Hanken Grotesk",sans-serif;color:var(--encre);cursor:pointer;text-align:left}
+.sculpteurs-l button::after{content:"";flex:1;order:1;border-bottom:1px dotted #a49a8e;transform:translateY(-4px)}
+.sculpteurs-l button span{order:2;color:var(--gris);font-variant-numeric:tabular-nums}
+.sculpteurs-l button[aria-pressed=true]{color:var(--bronze-f);font-weight:700}
+.sculpteurs-l button:hover{color:var(--bronze-f)}
+.sel-m{display:none}
+.etat{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:18px;font-size:15px;color:var(--gris)}
+.etat button{background:none;border:0;font:inherit;color:var(--bronze-f);text-decoration:underline;cursor:pointer;padding:0}
+.grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--platre-2);border:2px solid var(--platre-2)}
+.fiche{background:#fff;padding:18px 18px 20px;display:flex;flex-direction:column}
+.fiche .vis{position:relative;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;background:#F6F5F2;margin-bottom:16px;overflow:hidden}
+.fiche .vis img{position:absolute;left:8%;top:8%;width:84%;height:84%;object-fit:contain}
+.fiche .vis b{font-family:Gloock,serif;font-weight:400;font-size:30px;color:#B3AA9E;text-align:center;line-height:1.2}
+.fiche .vis b small{display:block;font:500 13px "Hanken Grotesk",sans-serif;color:var(--gris);margin-top:6px}
+.fiche h3{font-size:20px;line-height:1.2;margin-bottom:4px}
+.fiche .qui{font-size:15px;color:var(--encre);margin:0}
+.fiche .det{font-size:13.5px;color:var(--gris);margin:4px 0 14px}
+.fiche .bas{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.fiche .prix{font-weight:700;font-size:17px;font-variant-numeric:tabular-nums}
+.fiche .prix small{font-weight:500;font-size:12.5px;color:var(--gris);margin-left:3px}
+.ajout{font:600 14px/1 "Hanken Grotesk",sans-serif;padding:10px 12px;border:1.5px solid var(--encre);background:#fff;border-radius:2px;cursor:pointer;color:var(--encre);white-space:nowrap}
+.ajout[aria-pressed=true]{background:var(--patine);border-color:var(--patine);color:#fff}
+.plus{display:flex;justify-content:center;margin-top:28px}
+.plus .btn{background:#fff}
+.vide{background:#fff;padding:48px 24px;grid-column:1/-1;text-align:center;color:var(--gris)}
+.note-prix{font-size:14px;color:var(--gris);margin-top:22px;max-width:80ch}
+.panier{position:fixed;left:50%;bottom:18px;transform:translate(-50%,140%);z-index:40;background:var(--patine);color:#F3EEE8;display:flex;align-items:center;gap:18px;padding:12px 12px 12px 20px;border-radius:3px;box-shadow:0 10px 30px rgba(43,29,20,.35);transition:transform .35s cubic-bezier(.2,.7,.2,1);max-width:calc(100% - 24px)}
+.panier.vu{transform:translate(-50%,0)}
+.panier p{margin:0;font-size:15.5px}
+.panier p b{color:var(--bronze)}
+.panier .btn{padding:11px 16px;font-size:15px}
+
+/* commandes */
+.commandes{background:var(--patine);color:#F3EEE8;padding:104px 0}
+.commandes .haut{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:end;margin-bottom:48px}
+.commandes .lead{color:#D6CABB;margin:0}
+.mosaique{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:280px;gap:12px}
+.mosaique figure{margin:0;position:relative;overflow:hidden;background:#3a2a1e}
+.mosaique figure.g{grid-row:span 2;grid-column:span 2}
+.mosaique figure.l{grid-column:span 2}
+.mosaique img{width:100%;height:100%;object-fit:cover}
+.mosaique figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(20,13,8,.88));font-size:14.5px;line-height:1.35;color:#F3EEE8}
+.mosaique figcaption b{display:block;font-family:Gloock,serif;font-weight:400;font-size:19px}
+.commandes .suite{margin-top:40px;display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.commandes .suite p{margin:0;color:#CDBFAE;max-width:60ch}
+
+/* trophées */
+.trophees{padding:104px 0}
+.trophees .haut{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;margin-bottom:44px}
+.tr-corps{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);gap:40px;align-items:start}
+.molieres{margin:0}
+.molieres figcaption,.palmares figcaption{font-size:14px;color:var(--gris);margin-top:10px}
+.palmares{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.palmares figure{margin:0}
+.palmares img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.medailles{margin-top:56px;border-top:2px solid var(--encre);padding-top:28px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);gap:40px;align-items:center}
+.medailles ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.medailles li{text-align:center;font-size:14.5px;line-height:1.35}
+.medailles li img{border-radius:50%;aspect-ratio:1/1;object-fit:cover;margin-bottom:10px;width:100%}
+.medailles li b{display:block;font-family:Gloock,serif;font-weight:400;font-size:17px}
+.funeraire{margin-top:40px;font-size:15.5px;color:var(--gris);max-width:75ch}
+
+/* contact */
+.contact{background:var(--platre);padding:104px 0}
+.contact .grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:64px;align-items:start}
+.contact h2{margin-bottom:16px}
+form{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.l{grid-column:1/-1}
+.f label{font-weight:600;font-size:15px}
+.f input,.f select,.f textarea{font:16px "Hanken Grotesk",sans-serif;padding:12px 13px;border:1.5px solid #8F857A;border-radius:2px;background:#fff;color:var(--encre)}
+.f textarea{min-height:140px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--encre);outline:3px solid rgba(232,117,42,.35);outline-offset:0}
+.f small{color:var(--gris);font-size:13.5px}
+.envoi{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:18px}
+.envoi .btn{background:var(--patine);border-color:var(--patine);color:#fff}
+.envoi p{margin:0;font-size:14px;color:var(--gris);max-width:44ch}
+#merci{grid-column:1/-1;display:none;margin:0;padding:16px 18px;background:#fff;border-left:4px solid var(--bronze);font-weight:600}
+#merci.vu{display:block}
+.coord{background:var(--patine);color:#F3EEE8;padding:32px}
+.coord h3{font-size:24px;margin-bottom:14px}
+.coord p{color:#D6CABB;font-size:16px}
+.coord a{color:#F3EEE8}
+.coord .gros{font-family:Gloock,serif;font-size:28px;text-decoration:none;display:inline-block;margin:4px 0 2px;color:var(--bronze)}
+.coord hr{border:0;border-top:1px solid #5A4430;margin:22px 0}
+.coord ul{margin:0;padding:0;list-style:none;font-size:15.5px}
+.coord li{padding:5px 0}
+
+/* pied */
+.pied{background:#1E140D;color:#BFB1A0;padding:48px 0 40px;font-size:15px}
+.pied .w{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:flex-start}
+.pied a{color:#E7DCCD}
+.pied .note{flex-basis:100%;border-top:1px solid #3B2B1F;padding-top:20px;font-size:14px;color:#9C8E7E}
+
+/* responsive */
+@media (max-width:1100px){
+ .nav{gap:18px}.tel{display:none}
+ .col-corps{grid-template-columns:210px minmax(0,1fr);gap:28px}
+ .grille{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:960px){
+ .nav,.tete .btn{display:none}
+ .burger{display:block}
+ #menu-m.ouvert{display:block;position:absolute;left:0;right:0;top:78px;background:#fff;border-bottom:1px solid var(--trait);padding:8px 24px 22px}
+ #menu-m a{display:block;padding:13px 0;font-size:18px;color:var(--encre);text-decoration:none;border-bottom:1px solid var(--platre-2)}
+ #menu-m a.btn{display:inline-flex;margin-top:16px;border:0;background:var(--patine);color:#fff;padding:14px 20px}
+ .ouv .w{grid-template-columns:1fr;gap:0;padding-top:44px}
+ .coulee{display:none}
+ .fonderie .haut,.sculpteurs .haut,.col-tete,.commandes .haut,.trophees .haut,.tr-corps,.medailles,.contact .grid{grid-template-columns:1fr;gap:32px}
+ .metiers{grid-template-columns:1fr 1fr}
+ .metiers li,.metiers li+li{padding:18px 18px 18px 0;border-left:0;border-bottom:1px solid var(--trait)}
+ .col-corps{grid-template-columns:1fr}
+ .index{position:static;max-height:none;overflow:visible;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+ .index .bloc{margin:0}
+ .sculpteurs-l,.index h3{display:none}
+ .sel-m{display:block}
+ .mosaique{grid-template-columns:1fr 1fr;grid-auto-rows:220px}
+}
+@media (max-width:640px){
+ body{font-size:16.5px}
+ .w{padding:0 20px}
+ .tete .w{height:66px}
+ .marque img{width:104px}
+ #menu-m.ouvert{top:66px}
+ .ouv h1{font-size:44px}
+ .ouv .chap{font-size:18px}
+ .portes{grid-template-columns:1fr}
+ .portes a{border-right:0;margin-right:0;border-bottom:1px solid #5A4430;padding:18px 0 20px}
+ .portes a:last-child{border-bottom:0}
+ .fonderie,.sculpteurs,.collection,.commandes,.trophees,.contact{padding:72px 0}
+ .metiers{grid-template-columns:1fr}
+ .atelier{grid-template-columns:1fr 1fr}
+ .atelier .a1{grid-row:span 2}
+ .atelier .a1 img{height:100%}
+ .tirages{grid-template-columns:1fr}
+ .tirages div+div{padding-left:0;border-left:0;border-top:1px solid var(--trait);margin-top:16px}
+ .oeuvres{margin-top:32px}
+ .oeuvres figure{flex-basis:200px}.oeuvres img{width:200px;height:244px}
+ .index{grid-template-columns:1fr}
+ .grille{grid-template-columns:1fr 1fr}
+ .fiche{padding:12px 12px 14px}
+ .fiche h3{font-size:17px}
+ .fiche .qui{font-size:14px}
+ .fiche .bas{flex-direction:column;align-items:stretch;gap:8px}
+ .ajout{padding:10px 8px;font-size:13.5px}
+ .fiche .vis b{font-size:22px}
+ .mosaique{grid-template-columns:1fr;grid-auto-rows:260px}
+ .mosaique figure.g,.mosaique figure.l{grid-column:auto;grid-row:span 1}
+ .palmares{grid-template-columns:1fr 1fr}
+ .medailles ul{grid-template-columns:1fr 1fr}
+ form{grid-template-columns:1fr}
+ .coord{padding:24px}
+ .panier{left:12px;right:12px;transform:translateY(140%);gap:12px;padding:10px 10px 10px 14px}
+ .panier.vu{transform:translateY(0)}
+ .panier p{font-size:14px}
+}
+</style>
+</head>
+<body>
+
+<header class="tete">
+ <div class="w">
+  <a class="marque" href="#haut" aria-label="Fonderie de Bronze Lauragaise, accueil"><img src="img/logo-fbl.png" alt="Fonderie de Bronze Lauragaise" width="280" height="125"></a>
+  <nav class="nav" aria-label="Navigation principale">
+   <a href="#fonderie">La fonderie</a>
+   <a href="#sculpteurs">Sculpteurs</a>
+   <a href="#collection">Collection</a>
+   <a href="#commandes">Monuments</a>
+   <a href="#trophees">Trophées</a>
+  </nav>
+  <a class="tel" href="tel:+33563752286">05 63 75 22 86</a>
+  <a class="btn" href="#contact">Demander un devis</a>
+  <button class="burger" type="button" data-menu aria-expanded="false" aria-controls="menu-m" aria-label="Ouvrir le menu"><span></span></button>
+ </div>
+ <nav id="menu-m" aria-label="Menu mobile">
+  <a href="#fonderie">La fonderie</a>
+  <a href="#sculpteurs">Sculpteurs</a>
+  <a href="#collection">Collection</a>
+  <a href="#commandes">Monuments</a>
+  <a href="#trophees">Trophées et médailles</a>
+  <a href="tel:+33563752286">05 63 75 22 86</a>
+  <a class="btn" href="#contact">Demander un devis</a>
+ </nav>
+</header>
+
+<main id="haut">
+<section class="ouv">
+ <div class="w">
+  <div>
+   <p class="lieu"><img src="img/logo-epv.png" alt="Entreprise du Patrimoine Vivant" width="170" height="79">Fonderie d'art à Blan, dans le Tarn, près de Revel</p>
+   <h1>Fondeurs d'art à la cire perdue, depuis 1979.</h1>
+   <p class="chap">Huit personnes mènent chaque bronze de l'empreinte à la patine : sculptures et éditions d'artistes, plus de 300 modèles anciens, monuments jusqu'à 5 mètres, trophées et médailles.</p>
+   <div class="ctas">
+    <a class="btn btn-p" href="#contact">Parler de votre projet</a>
+    <a class="btn" href="#collection">Voir la collection</a>
+   </div>
+   <div class="portes">
+    <a href="#sculpteurs"><b>Vous êtes sculpteur</b><span>Fonte de vos œuvres en pièce unique ou en édition numérotée, avec un atelier pour reprendre vos cires.</span></a>
+    <a href="#collection"><b>Vous cherchez un bronze</b><span>242 modèles d'après Mène, Barye, Moreau ou Moigniez, avec les prix atelier 2026.</span></a>
+    <a href="#commandes"><b>Ville, armée, entreprise</b><span>Monuments jusqu'à 5 mètres, restaurations, trophées et médailles sur mesure.</span></a>
+   </div>
+  </div>
+  <figure class="coulee">
+   <img src="img/coulee.webp" alt="Bronze en fusion versé depuis le creuset dans un moule" width="343" height="590">
+   <figcaption>La coulée du bronze</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="fonderie" id="fonderie">
+ <div class="w">
+  <div class="haut">
+   <div>
+    <h2>Cinq métiers sous un même toit</h2>
+    <p class="lead">Fondée en 1979, la Fonderie de Bronze Lauragaise est l'une des dernières en France à perpétuer la tradition des fondeurs d'art à la cire perdue « haut de gamme ». Installée dans le Tarn pour fournir des ornements aux fabricants de meubles, elle reproduit depuis les années 80 les bronzes des XVIIIe et XIXe siècles, puis s'est ouverte aux artistes contemporains.</p>
+    <p class="lead">Elle détient le label Entreprise du Patrimoine Vivant, la marque de l'État pour les savoir-faire d'excellence.</p>
+   </div>
+   <figure class="equipe">
+    <img src="img/equipe.webp" alt="Les huit membres de l'équipe de la fonderie, en tenue d'atelier, devant une haie" width="1400" height="892" loading="lazy">
+    <figcaption>L'équipe de la fonderie, carte de vœux 2025.</figcaption>
+   </figure>
+  </div>
+  <ol class="metiers">
+   <li><h3>Moulage</h3><p>L'empreinte de l'œuvre est prise dans un moule en élastomère.</p></li>
+   <li><h3>Cire</h3><p>Une épreuve en cire est tirée du moule puis retouchée, par l'atelier ou par l'artiste.</p></li>
+   <li><h3>Enrobage</h3><p>La cire est prise dans un moule réfractaire. Elle fond et laisse sa place au bronze.</p></li>
+   <li><h3>Ciselure</h3><p>Le bronze brut est repris jusqu'à retrouver le modelé de l'original.</p></li>
+   <li><h3>Patine</h3><p>La couleur est montée au chalumeau et au pinceau, en dialogue avec l'artiste.</p></li>
+  </ol>
+  <div class="atelier">
+   <figure class="a1"><img src="img/cire.webp" alt="Épreuve en cire verte d'une sculpture, posée sur un plateau" width="321" height="396" loading="lazy"></figure>
+   <figure class="a2"><img src="img/chalumeau.webp" alt="Patine au chalumeau sur une pièce" width="760" height="239" loading="lazy"></figure>
+   <figure class="a3"><img src="img/pinceaux.webp" alt="Pinceaux de patineur dans un pot" width="759" height="404" loading="lazy"></figure>
+  </div>
+ </div>
+</section>
+
+<section class="sculpteurs" id="sculpteurs">
+ <div class="w">
+  <div class="haut">
+   <h2>Votre œuvre, fondue avec vous</h2>
+   <div>
+    <p class="lead">Un atelier est mis à la disposition des artistes pour retravailler leurs cires. La ciselure et la patine sont des moments d'écoute avec l'équipe : c'est là que vous finalisez la pièce, au niveau de qualité que vous exigez.</p>
+    <div class="tirages">
+     <div><h3>Édition</h3><p>Le moule en élastomère est pris sur votre maître-modèle. Chaque bronze porte le cachet d'éditeur de la fonderie.</p></div>
+     <div><h3>Multiples</h3><p>Tirage limité par l'artiste ou ses ayants droit, de 20 à 150 exemplaires selon les usages. Le numéro est inscrit sur le bronze.</p></div>
+    </div>
+   </div>
+  </div>
+  <div class="oeuvres" tabindex="0" aria-label="Sculptures contemporaines présentées par la fonderie">
+  <figure><img src="img/heron.webp" alt="Héron stylisé en bronze sur une tige" width="640" height="640" loading="lazy"><figcaption><i>Le héron</i><span>Bernard Vié</span></figcaption></figure>
+  <figure><img src="img/obhejane.webp" alt="Tête de rhinocéros en bronze" width="640" height="640" loading="lazy"><figcaption><i>Obhejane</i><span>François Vandenberghe</span></figcaption></figure>
+  <figure><img src="img/dromadaire.webp" alt="Dromadaire en bronze à patine claire" width="640" height="640" loading="lazy"><figcaption><i>Le dromadaire</i><span>Jean-Paul Gourdon</span></figcaption></figure>
+  <figure><img src="img/triboulet.webp" alt="Bouffon en bronze polychrome" width="640" height="640" loading="lazy"><figcaption><i>Triboulet</i><span>Yvette Lamoureux</span></figcaption></figure>
+  <figure><img src="img/appel-des-airs.webp" alt="Figure ailée en bronze" width="640" height="640" loading="lazy"><figcaption><i>L'appel des airs</i><span>Brigitte Auvergne</span></figcaption></figure>
+  <figure><img src="img/tribu.webp" alt="Buste en bronze à patine sombre" width="640" height="759" loading="lazy"><figcaption><i>Tribu IV</i><span>Jean-Paul Mestres</span></figcaption></figure>
+  <figure><img src="img/insouciance.webp" alt="Danseur en bronze doré" width="640" height="781" loading="lazy"><figcaption><i>Insouciance</i><span>Gilles Charrière</span></figcaption></figure>
+  <figure><img src="img/kamboge.webp" alt="Figure ovoïde en bronze à patine dorée" width="640" height="640" loading="lazy"><figcaption><i>Kamboge</i><span>Sophie Gérault</span></figcaption></figure>
+  </div>
+  <div class="suite">
+   <a class="btn" href="#contact" data-projet="Fondre une œuvre (pièce unique ou édition)">Faire fondre une œuvre</a>
+   <p>La fonderie représente aussi certains de ses artistes dans des salons à thème.</p>
+  </div>
+ </div>
+</section>
+
+<section class="collection" id="collection">
+ <div class="w">
+  <div class="col-tete">
+   <h2>242 bronzes d'après Mène, Barye, Moreau et soixante autres</h2>
+   <p class="lead">Des reproductions tirées de bronzes anciens des XVIIIe et XIXe siècles, obtenus auprès de clients et de marchands d'art pour prendre l'empreinte. Ajoutez les modèles qui vous intéressent à votre demande&nbsp;: la fonderie vous répond avec les délais et la patine.</p>
+  </div>
+  <div class="familles" role="group" aria-label="Familles">
+   <button type="button" data-f="" aria-pressed="true">Tout <small>242</small></button>
+   <button type="button" data-f="Chevaux" aria-pressed="false">Chevaux <small>47</small></button>
+   <button type="button" data-f="Chiens" aria-pressed="false">Chiens <small>36</small></button>
+   <button type="button" data-f="Animaux" aria-pressed="false">Animaux <small>86</small></button>
+   <button type="button" data-f="Personnages" aria-pressed="false">Personnages <small>73</small></button>
+  </div>
+  <div class="col-corps">
+   <aside class="index" aria-label="Filtres de la collection">
+    <div class="bloc"><label for="q">Chercher un titre ou une référence</label><input class="champ" id="q" type="search" placeholder="jockey, levrette, PE091…" autocomplete="off"></div>
+    <div class="bloc"><label for="tri">Trier</label><select class="champ" id="tri"><option value="cat">Ordre du catalogue</option><option value="asc">Prix croissant</option><option value="desc">Prix décroissant</option></select></div>
+    <div class="bloc sel-m"><label for="sc-m">Sculpteur</label><select class="champ" id="sc-m"><option value="">Tous les sculpteurs</option></select></div>
+    <div class="bloc"><h3>Index des sculpteurs</h3><ul class="sculpteurs-l" id="sc-l"></ul></div>
+   </aside>
+   <div>
+    <div class="etat" aria-live="polite"><span id="compte"></span><button type="button" id="raz" hidden>Effacer les filtres</button></div>
+    <div class="grille" id="grille"></div>
+    <div class="plus"><button class="btn" type="button" id="voir-plus">Afficher plus de bronzes</button></div>
+    <p class="note-prix">Prix directs atelier, tarifs 2026, TTC, port en sus. Titres, références et dimensions repris des catalogues de la fonderie. Le même modèle existe parfois en grand, petit ou moyen modèle.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="commandes" id="commandes">
+ <div class="w">
+  <div class="haut">
+   <h2>Monuments, commandes publiques et restaurations</h2>
+   <p class="lead">Depuis plus de vingt ans, la fonderie étudie avec vous des sculptures jusqu'à 5 mètres de haut. L'impression 3D permet de partir d'une œuvre initiale de 30 à 70 cm. Elle restaure aussi des monuments publics ou privés.</p>
+  </div>
+  <div class="mosaique">
+   <figure class="g"><img src="img/demineur.webp" alt="Statue en bronze d'un démineur agenouillé, devant une caserne" width="750" height="750" loading="lazy"><figcaption><b>Le démineur de l'espoir</b>17e RGP de Montauban, avec la sculptrice Madeleine Tézenas</figcaption></figure>
+   <figure><img src="img/riquet.webp" alt="Statue de Paul Riquet assis sur un portique, dans une allée" width="750" height="750" loading="lazy"><figcaption><b>Paul Riquet</b>Revel, avec le sculpteur Emmanuel Michel</figcaption></figure>
+   <figure><img src="img/villefranche.webp" alt="Monument aux morts en bronze dans la cour de la fonderie" width="750" height="750" loading="lazy"><figcaption><b>Monument aux morts</b>Villefranche-de-Lauragais, restauration d'un monument de 4,5 m</figcaption></figure>
+   <figure><img src="img/freche.webp" alt="Statue de Georges Frêche inaugurée devant la foule" width="750" height="750" loading="lazy"><figcaption><b>Georges Frêche</b>Montpellier</figcaption></figure>
+   <figure><img src="img/tholose.webp" alt="Statue dorée de Dame Tholose au sommet d'une colonne" width="750" height="750" loading="lazy"><figcaption><b>Dame Tholose</b>Halle aux grains, Toulouse</figcaption></figure>
+   <figure class="l"><img src="img/grande-combe.webp" alt="Groupe sculpté en bronze en restauration dans l'atelier" width="750" height="750" loading="lazy"><figcaption><b>Monument aux morts</b>La Grand-Combe (Gard), restauration</figcaption></figure>
+   <figure class="l"><img src="img/light-play.webp" alt="Grande sphère en bronze doré en cours de montage dans l'atelier" width="750" height="750" loading="lazy"><figcaption><b>Light &amp; Play</b>Genève</figcaption></figure>
+  </div>
+  <div class="suite">
+   <a class="btn btn-p" href="#contact" data-projet="Une œuvre monumentale">Étudier un monument</a>
+   <p>Envoyez une photo de la maquette ou du monument à restaurer : la fonderie étudie le projet avec vous.</p>
+  </div>
+ </div>
+</section>
+
+<section class="trophees" id="trophees">
+ <div class="w">
+  <div class="haut">
+   <h2>Trophées et médailles sur mesure</h2>
+   <p class="lead">Quel que soit votre domaine, la fonderie réalise la sculpture ou le trophée que vous souhaitez, et vous met en contact avec des artistes pour le créer.</p>
+  </div>
+  <div class="tr-corps">
+   <figure class="molieres"><img src="img/molieres.webp" alt="Rangées de trophées des Molières, bustes de Molière en métal poli sur socle" width="700" height="931" loading="lazy"><figcaption>Les trophées des Molières.</figcaption></figure>
+   <div>
+    <div class="palmares">
+     <figure><img src="img/nymphes.webp" alt="Nymphe d'or, statuette dorée assise" width="700" height="700" loading="lazy"><figcaption>Nymphes d'Or, Festival de Télévision de Monte-Carlo</figcaption></figure>
+     <figure><img src="img/nougaro.webp" alt="Trophée Nougaro, silhouette en bronze levant un bras" width="560" height="560" loading="lazy"><figcaption>Trophée Nougaro</figcaption></figure>
+     <figure><img src="img/hri.webp" alt="Trophée HRI, chevaux en bronze au galop" width="560" height="560" loading="lazy"><figcaption>Trophée HRI</figcaption></figure>
+    </div>
+    <p class="funeraire">La fonderie a aussi réalisé le trophée du vainqueur du Grand Prix d'Amérique et le trophée EPNER.</p>
+   </div>
+  </div>
+  <div class="medailles">
+   <div>
+    <h3>Médailles en bronze ou en laiton</h3>
+    <p class="lead" style="font-size:17px;margin-top:10px">De toutes tailles, à partir d'un modèle existant, d'une photo, d'un schéma ou d'un simple dessin. Particulier ou professionnel, vous suivez la fabrication pas à pas.</p>
+   </div>
+   <ul>
+    <li><img src="img/laperouse.webp" alt="Médaillon de Lapérouse en bronze" width="560" height="560" loading="lazy"><b>Lapérouse</b>67 cm de diamètre</li>
+    <li><img src="img/lavaur.webp" alt="Médaille de la mairie de Lavaur" width="560" height="560" loading="lazy"><b>Ville de Lavaur</b>bronze</li>
+    <li><img src="img/justes.webp" alt="Médaille des Justes en bronze" width="560" height="560" loading="lazy"><b>Les Justes</b>bronze</li>
+    <li><img src="img/pomport.webp" alt="Médaille de Pomport, patine antique" width="560" height="560" loading="lazy"><b>Pomport</b>patine antique</li>
+   </ul>
+  </div>
+  <p class="funeraire">Avec Art Funéraire Création, des artistes associés à la fonderie créent des urnes et des sculptures funéraires en bronze, toutes numérotées.</p>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="w grid">
+  <div>
+   <h2>Parlons de votre bronze</h2>
+   <p class="lead">Une œuvre à fondre, un modèle de la collection, un monument ou une série de trophées : décrivez le projet, la fonderie vous rappelle.</p>
+   <form id="form" novalidate>
+    <div class="f"><label for="f-qui">Vous êtes</label>
+     <select id="f-qui" name="qui"><option>Sculpteur ou sculptrice</option><option>Particulier ou collectionneur</option><option>Galerie ou marchand d'art</option><option>Collectivité ou institution</option><option>Entreprise ou organisateur d'événement</option></select></div>
+    <div class="f"><label for="f-projet">Votre projet</label>
+     <select id="f-projet" name="projet"><option>Fondre une œuvre (pièce unique ou édition)</option><option>Un bronze de la collection</option><option>Une œuvre monumentale</option><option>Une restauration</option><option>Des trophées</option><option>Des médailles</option><option>Art funéraire</option></select></div>
+    <div class="f"><label for="f-taille">Hauteur envisagée</label>
+     <select id="f-taille" name="taille"><option>Je ne sais pas encore</option><option>Moins de 30 cm</option><option>De 30 à 70 cm</option><option>De 70 cm à 2 m</option><option>Plus de 2 m</option></select></div>
+    <div class="f"><label for="f-nb">Nombre d'exemplaires</label>
+     <select id="f-nb" name="nb"><option>Une pièce</option><option>2 à 8</option><option>8 à 20</option><option>20 à 150</option><option>Plus de 150</option></select></div>
+    <div class="f"><label for="f-nom">Nom *</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+    <div class="f"><label for="f-mail">E-mail *</label><input id="f-mail" name="mail" type="email" autocomplete="email" required></div>
+    <div class="f"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+    <div class="f"><label for="f-quand">Échéance souhaitée</label><input id="f-quand" name="quand" placeholder="ex. inauguration en juin"></div>
+    <div class="f l"><label for="f-msg">Votre projet en quelques lignes</label><textarea id="f-msg" name="msg" placeholder="Matière du modèle, dimensions, patine souhaitée, lieu d'installation…"></textarea></div>
+    <div class="f l"><label for="f-photo">Photo de l'œuvre ou du modèle</label><input id="f-photo" name="photo" type="file" accept="image/*,.pdf" multiple><small>Facultatif. Une photo de face et une de profil suffisent pour un premier avis.</small></div>
+    <div class="envoi"><button class="btn" type="submit">Envoyer ma demande</button><p>Vos coordonnées servent uniquement à répondre à cette demande.</p></div>
+    <p id="merci" data-ok role="status"></p>
+   </form>
+  </div>
+  <aside class="coord">
+   <h3>Fonderie de Bronze Lauragaise</h3>
+   <p>9 rue Clos des Rieux<br>81700 Blan</p>
+   <a class="gros" href="tel:+33563752286">05 63 75 22 86</a><br>
+   <a href="mailto:fonderie.bronze@wanadoo.fr">fonderie.bronze@wanadoo.fr</a>
+   <hr>
+   <p>Le showroom présente des œuvres de tous les styles, du XVIIIe siècle au contemporain. Les artistes y repèrent les patines et y trouvent de l'inspiration.</p>
+   <hr>
+   <ul>
+    <li><a href="https://www.fonderie-lauragaise.com/sites/default/files/pictures/catalogues/fichiers/fonderie-de-bronze-lauragaise-catalogue-des-chevaux_0.pdf">Catalogue des chevaux (PDF)</a></li>
+    <li><a href="https://www.fonderie-lauragaise.com/sites/default/files/pictures/catalogues/fichiers/fonderie-de-bronze-lauragaise-catalogue-des-animaux.pdf">Catalogue des animaux (PDF)</a></li>
+    <li><a href="https://www.fonderie-lauragaise.com/sites/default/files/pictures/catalogues/fichiers/fonderie-de-bronze-lauragaise-catalogue-des-personnages.pdf">Catalogue des personnages (PDF)</a></li>
+   </ul>
+  </aside>
+ </div>
+</section>
+</main>
+
+<div class="panier" id="panier" aria-live="polite">
+ <p id="panier-t"></p>
+ <a class="btn btn-p" href="#contact" id="panier-go">Envoyer ma demande</a>
+</div>
+
+<footer class="pied">
+ <div class="w">
+  <div><img src="img/logo-fbl.png" alt="Fonderie de Bronze Lauragaise" width="140" height="63" style="background:#fff;padding:6px 8px;width:140px"></div>
+  <p>9 rue Clos des Rieux, 81700 Blan<br><a href="tel:+33563752286">05 63 75 22 86</a><br><a href="mailto:fonderie.bronze@wanadoo.fr">fonderie.bronze@wanadoo.fr</a></p>
+  <p>Fonderie d'art à la cire perdue depuis 1979<br>Entreprise du Patrimoine Vivant</p>
+  <p class="note">Concept de site sur mesure pour la Fonderie de Bronze Lauragaise, par Sebbe. Textes, photos et prix repris de fonderie-lauragaise.com et des catalogues et tarifs 2026 de la fonderie.</p>
+ </div>
+</footer>
+
+<script>
+var COL=[{"r":"CH01","t":"Le jockey","s":"Mène","f":"Chevaux","z":"","d":"40 × 40","p":2582,"i":1},{"r":"CH02","t":"Le jockey « Avant la course »","s":"Moigniez","f":"Chevaux","z":"","d":"39 × 28","p":1724,"i":1},{"r":"CH03","t":"Accolade","s":"Delabrière","f":"Chevaux","z":"","d":"37 × 23","p":2059,"i":1},{"r":"CH04","t":"Le vainqueur","s":"Mène","f":"Chevaux","z":"","d":"35 × 42","p":3196,"i":1},{"r":"CH05","t":"Accolade","s":"Barye et Valton","f":"Chevaux","z":"","d":"42 × 50","p":3467,"i":1},{"r":"CH06","t":"Cheval et chien","s":"Lenordez","f":"Chevaux","z":"","d":"35 × 28","p":1782,"i":1},{"r":"CH07","t":"Cheval fourche","s":"Lenordez","f":"Chevaux","z":"","d":"24 × 18","p":684,"i":1},{"r":"CH08","t":"Jument anglaise","s":"Mène","f":"Chevaux","z":"","d":"35 × 31","p":1607,"i":1},{"r":"CH09","t":"Cheval de course","s":"Moigniez","f":"Chevaux","z":"","d":"39 × 28","p":1575,"i":1},{"r":"CH10","t":"Jument normande","s":"Mène","f":"Chevaux","z":"","d":"50 × 43","p":2673,"i":1},{"r":"CH11","t":"Cheval + personnages","s":"Leduc","f":"Chevaux","z":"","d":"60 × 60","p":8799,"i":1},{"r":"CH12","t":"Cheval barrière","s":"Mène","f":"Chevaux","z":"Grand modèle","d":"30 × 42","p":1711,"i":1},{"r":"CH14","t":"Jument","s":"Isidore Bonheur","f":"Chevaux","z":"","d":"31 × 21,5","p":1136,"i":1},{"r":"CH15","t":"Cheval","s":"Mène","f":"Chevaux","z":"Grand modèle","d":"35 × 28,5","p":1607,"i":1},{"r":"CH16","t":"Étalon","s":"Isidore Bonheur","f":"Chevaux","z":"Petit modèle","d":"14,5 × 16,5","p":620,"i":1},{"r":"CH17","t":"Cheval selle","s":"Isidore Bonheur","f":"Chevaux","z":"","d":"41 × 32,5","p":1956,"i":1},{"r":"CH18","t":"Bourricaire espagnol","s":"Isidore Bonheur","f":"Chevaux","z":"","d":"35 × 37,5","p":1930,"i":1},{"r":"CH19","t":"Cheval libre","s":"Mène","f":"Chevaux","z":"Grand modèle","d":"49 × 40","p":2395,"i":0},{"r":"CH20","t":"Cheval libre","s":"Mène","f":"Chevaux","z":"Petit modèle","d":"37 × 31","p":1717,"i":1},{"r":"CH21","t":"Cheval n° 2","s":"Mène","f":"Chevaux","z":"Grand modèle","d":"","p":1498,"i":0},{"r":"CH22","t":"Cheval n° 2","s":"Mène","f":"Chevaux","z":"Petit modèle","d":"23 × 19","p":678,"i":0},{"r":"CH23","t":"Cheval palmier","s":"Mène","f":"Chevaux","z":"","d":"30 × 40","p":1601,"i":1},{"r":"CH24","t":"Cheval selle","s":"W. Good","f":"Chevaux","z":"","d":"24 × 25","p":1085,"i":1},{"r":"CH25","t":"Une question d'amour-propre","s":"","f":"Chevaux","z":"","d":"26,5 × 25","p":1808,"i":1},{"r":"CH26","t":"Cheval seul","s":"Delabrière","f":"Chevaux","z":"","d":"30 × 25","p":1343,"i":0},{"r":"CH27","t":"Cheval","s":"Isidore Bonheur","f":"Chevaux","z":"Petit modèle","d":"18 × 16,5","p":646,"i":1},{"r":"CH28","t":"Le jockey « Retour au pesage »","s":"Moigniez","f":"Chevaux","z":"","d":"33 × 31","p":1769,"i":1},{"r":"CH29","t":"Cheval turc","s":"Barye","f":"Chevaux","z":"Grand modèle","d":"28 × 30","p":1414,"i":1},{"r":"CH30","t":"Cheval de course","s":"Mène","f":"Chevaux","z":"","d":"42 × 29","p":2208,"i":1},{"r":"CH31","t":"Jockey","s":"Comolera","f":"Chevaux","z":"","d":"49 × 36","p":2789,"i":0},{"r":"CH32","t":"Cheval selle","s":"Moigniez","f":"Chevaux","z":"","d":"36 × 28,5","p":1575,"i":1},{"r":"CH33","t":"Cheval de course","s":"Comolera","f":"Chevaux","z":"","d":"50 × 42","p":2305,"i":1},{"r":"CH34","t":"Chevaux de mer","s":"Frémiet","f":"Chevaux","z":"","d":"24 × 21","p":1575,"i":1},{"r":"CH35","t":"Poulinière","s":"Delabrière","f":"Chevaux","z":"","d":"35 × 25","p":2221,"i":1},{"r":"CH38","t":"Poulinière cabrée","s":"Mène","f":"Chevaux","z":"Grand modèle","d":"35 × 40","p":2595,"i":1},{"r":"CH39","t":"Poulinière cabrée","s":"Mène","f":"Chevaux","z":"Petit modèle","d":"12,4 × 11","p":1265,"i":1},{"r":"CH41","t":"Statue équestre","s":"Barye fils","f":"Chevaux","z":"","d":"60 × 45","p":7935,"i":1},{"r":"CH42","t":"Accolade","s":"Mène","f":"Chevaux","z":"Miniature","d":"12 × 7","p":594,"i":1},{"r":"CH43","t":"Cheval libre","s":"Mène","f":"Chevaux","z":"Miniature","d":"9 × 6","p":342,"i":1},{"r":"CH44","t":"Cheval barrière","s":"Mène","f":"Chevaux","z":"Miniature","d":"8 × 6,5","p":336,"i":1},{"r":"CH45","t":"Poulinière","s":"Isidore Bonheur","f":"Chevaux","z":"","d":"30 × 19","p":1704,"i":1},{"r":"CH47","t":"Cheval écorché","s":"Géricault","f":"Chevaux","z":"","d":"23 × 22","p":962,"i":1},{"r":"CH48","t":"Poulinière panier","s":"Mène","f":"Chevaux","z":"Miniature","d":"14 × 7,5","p":613,"i":1},{"r":"CH49","t":"Cavalier tartare","s":"Barye","f":"Chevaux","z":"","d":"35 × 29","p":1930,"i":1},{"r":"CH51","t":"Cheval arabe selle","s":"Gechter","f":"Chevaux","z":"","d":"23 × 19","p":529,"i":1},{"r":"CH52","t":"Fauconnier arabe","s":"Mène","f":"Chevaux","z":"","d":"80 × 57","p":9451,"i":1},{"r":"CH53","t":"Accolade","s":"Mène","f":"Chevaux","z":"","d":"52 × 32","p":3402,"i":1},{"r":"CHI002","t":"Basset","s":"Barye","f":"Chiens","z":"","d":"20 × 13","p":671,"i":1},{"r":"CHI003","t":"Chien braque","s":"Lemaître","f":"Chiens","z":"","d":"35,5 × 26","p":1220,"i":1},{"r":"CHI004","t":"Basset","s":"Moigniez","f":"Chiens","z":"","d":"36 × 20","p":1246,"i":1},{"r":"CHI005","t":"Chien de chasse au lapin","s":"Moigniez","f":"Chiens","z":"","d":"32 × 19","p":1478,"i":1},{"r":"CHI006","t":"Chien de chasse au lapin","s":"Moigniez","f":"Chiens","z":"Petit modèle","d":"13 × 7,5","p":484,"i":1},{"r":"CHI007","t":"Chien black","s":"Jacquemard","f":"Chiens","z":"Petit modèle","d":"10 × 6","p":349,"i":1},{"r":"CHI008","t":"Chien au canard","s":"Mène","f":"Chiens","z":"","d":"18 × 13","p":775,"i":1},{"r":"CHI009","t":"Chien braque « Down »","s":"Lemaître","f":"Chiens","z":"","d":"20 × 9,5","p":997,"i":1},{"r":"CHI012","t":"Chien","s":"Dubucand","f":"Chiens","z":"Petit modèle","d":"17 × 9,5","p":439,"i":1},{"r":"CHI013","t":"Chien épagneul","s":"Moigniez","f":"Chiens","z":"","d":"26 × 22","p":994,"i":1},{"r":"CHI014","t":"Chien et bécasse","s":"Delabrière","f":"Chiens","z":"","d":"16 × 16","p":691,"i":1},{"r":"CHI015","t":"Chien et faisan","s":"Moigniez","f":"Chiens","z":"","d":"50 × 45","p":2989,"i":1},{"r":"CHI018","t":"Chien n° 3","s":"Mène","f":"Chiens","z":"","d":"32 × 22","p":904,"i":1},{"r":"CHI021","t":"Chien tête tournée","s":"Mène","f":"Chiens","z":"","d":"","p":691,"i":0},{"r":"CHI025","t":"Chien n° 2","s":"Dubucand","f":"Chiens","z":"","d":"25 × 15","p":852,"i":1},{"r":"CHI026","t":"Tableau de chasse","s":"Mène","f":"Chiens","z":"","d":"35 × 30","p":1672,"i":1},{"r":"CHI028","t":"Groupe de chiens","s":"Moigniez","f":"Chiens","z":"","d":"36 × 21","p":1769,"i":1},{"r":"CHI029","t":"Groupe de chiens","s":"Valton","f":"Chiens","z":"","d":"35 × 27","p":1640,"i":1},{"r":"CHI030","t":"Levrette à la mouche","s":"Barye fils","f":"Chiens","z":"","d":"30 × 27","p":1227,"i":1},{"r":"CHI031","t":"Levrette assise","s":"Barye","f":"Chiens","z":"","d":"16,5 × 9","p":516,"i":1},{"r":"CHI032","t":"Levrette","s":"Chemin","f":"Chiens","z":"","d":"20 × 15","p":646,"i":1},{"r":"CHI034","t":"Levrette et pékinois","s":"Mène","f":"Chiens","z":"","d":"24 × 15","p":904,"i":1},{"r":"CHI035","t":"Levrette seule","s":"Mène","f":"Chiens","z":"","d":"16 × 14","p":639,"i":1},{"r":"CHI037","t":"Chien assis au lièvre","s":"Barye","f":"Chiens","z":"","d":"23 × 22","p":962,"i":1},{"r":"CHI040","t":"Couple de levrettes à la balle","s":"Mène","f":"Chiens","z":"","d":"23 × 15","p":1052,"i":1},{"r":"CHI041","t":"Couple chiens au poteau","s":"Delabrière","f":"Chiens","z":"","d":"","p":3551,"i":0},{"r":"CHI042","t":"Épagneul à la feuille","s":"Mène","f":"Chiens","z":"","d":"31 × 22","p":1227,"i":1},{"r":"CHI045","t":"Chien à la caille","s":"Gélibert","f":"Chiens","z":"","d":"45 × 24","p":2053,"i":1},{"r":"CHI046","t":"Chien assis au poteau","s":"Richard","f":"Chiens","z":"","d":"28 × 14","p":1259,"i":1},{"r":"CHI047","t":"Levrette à l'éventail","s":"Mène","f":"Chiens","z":"","d":"17 × 14","p":717,"i":1},{"r":"CHI048","t":"Couple de chiens et perdrix","s":"Mène","f":"Chiens","z":"","d":"","p":2066,"i":0},{"r":"CHI049","t":"Groupe de chiens Saint-Hubert","s":"Cain","f":"Chiens","z":"","d":"44 × 36","p":2647,"i":1},{"r":"CHI050","t":"Épagneul français","s":"Mène","f":"Chiens","z":"","d":"32 × 16","p":981,"i":1},{"r":"CHI051","t":"Groupe de chiens au repos","s":"Mène","f":"Chiens","z":"","d":"45 × 25","p":2408,"i":1},{"r":"CHI052","t":"Chien et faisan","s":"Dubucand","f":"Chiens","z":"","d":"35 × 23","p":1440,"i":1},{"r":"CHI053","t":"Levrette apportant un lièvre","s":"Barye","f":"Chiens","z":"","d":"45 × 28","p":1704,"i":1},{"r":"DI001","t":"Biche et faon","s":"Moigniez","f":"Animaux","z":"Petit modèle","d":"18,5 × 12","p":1214,"i":1},{"r":"DI002","t":"Couple de cerfs","s":"Mène","f":"Animaux","z":"Petit modèle","d":"18 × 13","p":1026,"i":0},{"r":"DI003","t":"Couple de cerfs","s":"Masson","f":"Animaux","z":"Grand modèle","d":"46 × 67","p":3454,"i":1},{"r":"DI004","t":"Léopard bas-relief","s":"Barye","f":"Animaux","z":"","d":"","p":207,"i":0},{"r":"DI005","t":"Panthère bas-relief","s":"Barye","f":"Animaux","z":"","d":"","p":207,"i":0},{"r":"DI006","t":"Buffle et tigres","s":"","f":"Animaux","z":"","d":"47 × 25","p":3176,"i":1},{"r":"DI007","t":"Petit faon","s":"","f":"Animaux","z":"","d":"13,5 × 9,5","p":452,"i":1},{"r":"DI008","t":"Cerf au brame","s":"Valton et Heizler","f":"Animaux","z":"","d":"50 × 35","p":3447,"i":0},{"r":"DI009","t":"Cerf","s":"Barye","f":"Animaux","z":"Grand modèle","d":"49 × 49","p":2253,"i":1},{"r":"DI010","t":"Cerf à la branche","s":"Mène","f":"Animaux","z":"","d":"39 × 35","p":1640,"i":1},{"r":"DI011","t":"Chat","s":"Barye","f":"Animaux","z":"","d":"9 × 8","p":219,"i":0},{"r":"DI012","t":"Chat","s":"Frémiet","f":"Animaux","z":"","d":"7,5 × 7","p":219,"i":1},{"r":"DI013","t":"Couple de cerfs","s":"Dubucand","f":"Animaux","z":"","d":"31 × 3","p":1846,"i":1},{"r":"DI014","t":"Moineau","s":"Comolera","f":"Animaux","z":"","d":"15 ×  12","p":762,"i":1},{"r":"DI015","t":"Cerf et biche","s":"Moigniez","f":"Animaux","z":"","d":"30 × 38","p":2066,"i":1},{"r":"DI016","t":"Cerf et chien","s":"Delabrière","f":"Animaux","z":"","d":"35 × 42","p":1866,"i":1},{"r":"DI017","t":"Coq","s":"Drouot","f":"Animaux","z":"","d":"15,5 × 11","p":562,"i":1},{"r":"DI018","t":"Dromadaire","s":"Barye","f":"Animaux","z":"","d":"20 × 25","p":1007,"i":1},{"r":"DI019","t":"Coq sur pied","s":"","f":"Animaux","z":"","d":"15,5 × 11","p":510,"i":1},{"r":"DI020","t":"Éléphant","s":"Barye","f":"Animaux","z":"","d":"14 × 18","p":697,"i":1},{"r":"DI021","t":"Famille de bécasses","s":"Dubucand","f":"Animaux","z":"","d":"37 × 40","p":3286,"i":1},{"r":"DI022","t":"Famille de canards","s":"Mène","f":"Animaux","z":"","d":"9 × 15","p":529,"i":1},{"r":"DI023","t":"Lièvre","s":"Mène","f":"Animaux","z":"","d":"12 × 8,5","p":452,"i":1},{"r":"DI024","t":"Lapin oreilles couchées","s":"Barye","f":"Animaux","z":"","d":"7 × 5","p":181,"i":1},{"r":"DI025","t":"Lièvre assis","s":"Barye","f":"Animaux","z":"","d":"8 × 4","p":187,"i":1},{"r":"DI026","t":"Lièvre sur terrasse","s":"Barye","f":"Animaux","z":"","d":"14 × 11","p":452,"i":1},{"r":"DI027","t":"Lapin oreilles dressées","s":"Barye","f":"Animaux","z":"","d":"15 × 13,5","p":181,"i":1},{"r":"DI028","t":"Isard","s":"Dubucand","f":"Animaux","z":"Petit modèle","d":"10,5 × 9","p":394,"i":1},{"r":"DI029","t":"Renard","s":"Moigniez","f":"Animaux","z":"Petit modèle","d":"6 × 3,4","p":123,"i":0},{"r":"DI030","t":"Bécassine et petite grenouille","s":"Dubucand","f":"Animaux","z":"","d":"26 × 20","p":1524,"i":1},{"r":"DI031","t":"Bécassine et grenouille sautant","s":"Dubucand","f":"Animaux","z":"","d":"21,5 × 25","p":1678,"i":1},{"r":"DI032","t":"Jaguar qui marche","s":"Barye","f":"Animaux","z":"","d":"21 × 12","p":626,"i":1},{"r":"DI033","t":"Jaguar debout","s":"Barye","f":"Animaux","z":"","d":"20 × 12,5","p":671,"i":1},{"r":"DI034","t":"Ours","s":"Barye","f":"Animaux","z":"","d":"10 × 12","p":407,"i":1},{"r":"DI035","t":"Panthère","s":"Pompon","f":"Animaux","z":"","d":"16,5 × 10,5","p":510,"i":1},{"r":"DI036","t":"Perdrix","s":"Pautrot","f":"Animaux","z":"","d":"30 × 25","p":1511,"i":0},{"r":"DI037","t":"Perdrix et ses petits","s":"Moigniez","f":"Animaux","z":"","d":"18 × 14","p":910,"i":1},{"r":"DI039","t":"Coq ailes ouvertes sur socle","s":"","f":"Animaux","z":"","d":"10 ×12","p":504,"i":1},{"r":"DI040","t":"Poule naine","s":"","f":"Animaux","z":"","d":"","p":219,"i":1},{"r":"DI041","t":"Poule sur pied","s":"","f":"Animaux","z":"","d":"11 × 10","p":349,"i":1},{"r":"DI042","t":"Rats et œuf","s":"","f":"Animaux","z":"","d":"14 × 8","p":549,"i":1},{"r":"DI043","t":"Rat sur livre","s":"","f":"Animaux","z":"","d":"7 × 4,5","p":181,"i":0},{"r":"DI044","t":"Ours dans l'auge","s":"Barye","f":"Animaux","z":"","d":"13 × 11","p":594,"i":1},{"r":"DI045","t":"Renard","s":"Chemin","f":"Animaux","z":"","d":"18 × 10","p":516,"i":1},{"r":"DI046","t":"Sanglier pris par 4 chiens","s":"Mène","f":"Animaux","z":"","d":"47 × 26","p":3680,"i":1},{"r":"DI047","t":"Sanglier","s":"Barye","f":"Animaux","z":"","d":"10 × 13","p":439,"i":1},{"r":"DI048","t":"Ours","s":"Barye","f":"Animaux","z":"Grand modèle","d":"","p":717,"i":0},{"r":"DI049","t":"Sanglier solitaire","s":"Moigniez","f":"Animaux","z":"","d":"37 × 25","p":2130,"i":1},{"r":"DI050","t":"Renard et faisan","s":"Truffot","f":"Animaux","z":"","d":"60 × 39","p":3596,"i":0},{"r":"DI051","t":"Scène de chasse","s":"Henry","f":"Animaux","z":"","d":"","p":291,"i":0},{"r":"DI052","t":"Cerf","s":"Dubucand","f":"Animaux","z":"Petit modèle","d":"30 × 22","p":1072,"i":1},{"r":"DI053","t":"Taureau","s":"Barye","f":"Animaux","z":"Petit modèle","d":"12,5 × 5","p":613,"i":1},{"r":"DI054","t":"Taureau","s":"Vidal l'Aveugle","f":"Animaux","z":"","d":"45 × 34","p":2627,"i":0},{"r":"DI056","t":"Taureau","s":"Isidore Bonheur","f":"Animaux","z":"Moyen modèle","d":"25 × 13","p":875,"i":1},{"r":"DI057","t":"Taureau","s":"Rosa Bonheur","f":"Animaux","z":"","d":"20 × 15","p":859,"i":1},{"r":"DI058","t":"Tigre et gavial","s":"Barye","f":"Animaux","z":"","d":"51 × 20","p":2453,"i":1},{"r":"DI059","t":"Vache et son veau","s":"Mène","f":"Animaux","z":"","d":"33 × 23","p":1769,"i":1},{"r":"DI060","t":"Isard","s":"Dubucand","f":"Animaux","z":"Grand modèle","d":"29 × 16","p":988,"i":1},{"r":"DI061","t":"Couple de lièvres","s":"Dubucand","f":"Animaux","z":"","d":"","p":510,"i":0},{"r":"DI062","t":"Cerf","s":"Barye","f":"Animaux","z":"Petit modèle","d":"","p":788,"i":0},{"r":"DI063","t":"Coq","s":"Cain","f":"Animaux","z":"","d":"16 × 8","p":504,"i":1},{"r":"DI064","t":"Lapins panier","s":"Mène","f":"Animaux","z":"","d":"14 × 8","p":562,"i":1},{"r":"DI065","t":"Cerf","s":"Masson","f":"Animaux","z":"Petit modèle","d":"15 × 13,5","p":788,"i":1},{"r":"DI066","t":"Lion","s":"Barye","f":"Animaux","z":"Petit modèle","d":"12 × 14","p":549,"i":1},{"r":"DI067","t":"Lionne sur rocher","s":"Valton","f":"Animaux","z":"","d":"15 × 23","p":723,"i":1},{"r":"DI068","t":"Panthère de Tunis","s":"Barye","f":"Animaux","z":"","d":"20 × 9,5","p":599,"i":1},{"r":"DI070","t":"Faisan","s":"Bureau","f":"Animaux","z":"","d":"28 × 28","p":1001,"i":1},{"r":"DI072","t":"Sanglier","s":"Mène","f":"Animaux","z":"","d":"36 × 21","p":1711,"i":1},{"r":"DI073","t":"Alouette","s":"Moigniez","f":"Animaux","z":"","d":"15 × 12","p":652,"i":1},{"r":"DI074","t":"Âne","s":"Cain","f":"Animaux","z":"","d":"17,5 × 16,5","p":620,"i":1},{"r":"DI075","t":"Faisan et belette","s":"Moigniez","f":"Animaux","z":"","d":"50 × 54","p":3318,"i":1},{"r":"DI076","t":"Vache","s":"Bonheur","f":"Animaux","z":"Petit modèle","d":"","p":439,"i":0},{"r":"DI077","t":"Combat de cerfs","s":"Mène","f":"Animaux","z":"","d":"56 × 28","p":3919,"i":1},{"r":"DI078","t":"Basse-cour","s":"","f":"Animaux","z":"","d":"9 × 7","p":613,"i":1},{"r":"DI081","t":"Chat","s":"Isidore Bonheur","f":"Animaux","z":"","d":"5 × 4,5","p":168,"i":1},{"r":"DI082","t":"Bélier mérinos","s":"Mène","f":"Animaux","z":"","d":"24 × 22","p":1123,"i":0},{"r":"DI083","t":"Perdrix","s":"Delabrière","f":"Animaux","z":"","d":"23 × 22","p":1833,"i":0},{"r":"DI089","t":"Canard","s":"Mène","f":"Animaux","z":"Petit modèle","d":"9 × 7","p":258,"i":1},{"r":"DI090","t":"Brebis et son agneau","s":"Mène","f":"Animaux","z":"","d":"15 × 23","p":1097,"i":1},{"r":"DI091","t":"Sanglier","s":"Masson","f":"Animaux","z":"","d":"21 × 11","p":620,"i":1},{"r":"DI092","t":"Couple de cailles à l'épi","s":"Moigniez","f":"Animaux","z":"","d":"18 × 22","p":1543,"i":1},{"r":"DI093","t":"Famille de perdrix","s":"Dubucand","f":"Animaux","z":"","d":"38 × 38","p":2815,"i":1},{"r":"DI094","t":"Perdrix et son poussin","s":"Pautrot","f":"Animaux","z":"","d":"24 × 19","p":1511,"i":1},{"r":"DI095","t":"Cerf","s":"Masson","f":"Animaux","z":"Grand modèle","d":"63 × 35","p":2369,"i":1},{"r":"DI096","t":"Famille de cerfs","s":"Masson","f":"Animaux","z":"Grand modèle","d":"37 × 35","p":2711,"i":1},{"r":"DI097","t":"Perdreau seul","s":"Delabrière","f":"Animaux","z":"","d":"30 × 21 × 11","p":1069,"i":0},{"r":"PE001","t":"Angelot le messager","s":"Moreau","f":"Personnages","z":"","d":"49 × 17","p":2569,"i":1},{"r":"PE006","t":"Angelot feuille de vigne","s":"Moreau","f":"Personnages","z":"","d":"21 × 14","p":742,"i":1},{"r":"PE007","t":"Angelot panier","s":"Moreau","f":"Personnages","z":"","d":"70 × 33","p":4926,"i":1},{"r":"PE008","t":"Angelot source","s":"Moreau","f":"Personnages","z":"","d":"24 × 13","p":1239,"i":1},{"r":"PE010","t":"Arlequin","s":"Marioton","f":"Personnages","z":"","d":"37 × 15","p":1252,"i":1},{"r":"PE011","t":"Arlequin","s":"Perzinska","f":"Personnages","z":"","d":"37 × 15","p":1252,"i":1},{"r":"PE017","t":"Buste belge","s":"Van der Straeten","f":"Personnages","z":"","d":"","p":729,"i":0},{"r":"PE020","t":"Buste de femme","s":"H. Moreau","f":"Personnages","z":"","d":"","p":2105,"i":0},{"r":"PE022","t":"Buste de Napoléon","s":"","f":"Personnages","z":"","d":"","p":826,"i":0},{"r":"PE023","t":"Buste de femme au chat","s":"Forestay","f":"Personnages","z":"","d":"","p":1375,"i":0},{"r":"PE024","t":"Buste de femme au pigeon","s":"Moreau","f":"Personnages","z":"","d":"","p":4719,"i":0},{"r":"PE026","t":"Couple angelots flûte et tambour","s":"","f":"Personnages","z":"","d":"","p":807,"i":0},{"r":"PE030","t":"Couple de musiciens","s":"Moreau","f":"Personnages","z":"","d":"","p":1743,"i":0},{"r":"PE031","t":"Couple d'enfants","s":"Pilet","f":"Personnages","z":"","d":"","p":1543,"i":0},{"r":"PE034","t":"Danseuse n° 2 avec nattes","s":"","f":"Personnages","z":"","d":"53 × 18","p":1672,"i":1},{"r":"PE035","t":"Danseuse n° 3 sur pointe des pieds","s":"","f":"Personnages","z":"","d":"43 × 20","p":1323,"i":1},{"r":"PE036","t":"Danseuse n° 4 assise sur un genou","s":"","f":"Personnages","z":"","d":"32 × 10","p":1278,"i":1},{"r":"PE051","t":"Femme au papillon","s":"Mathurin Moreau","f":"Personnages","z":"","d":"73 × 21","p":4751,"i":1},{"r":"PE052","t":"Femme à la rose","s":"","f":"Personnages","z":"","d":"23,5 × 8","p":420,"i":1},{"r":"PE061","t":"Femme nue assise 1930","s":"","f":"Personnages","z":"","d":"18 × 14","p":813,"i":1},{"r":"PE062","t":"Fauconnier arabe à pied","s":"Mène","f":"Personnages","z":"","d":"53 × 18","p":2679,"i":1},{"r":"PE069","t":"Femme grappe de raisins","s":"Clodion","f":"Personnages","z":"","d":"","p":1291,"i":0},{"r":"PE070","t":"Femme à la mouche","s":"Moreau","f":"Personnages","z":"","d":"47 × 21","p":2221,"i":1},{"r":"PE071","t":"Femme nue allongée","s":"","f":"Personnages","z":"","d":"23,5 × 8","p":452,"i":1},{"r":"PE072","t":"Femme nue assise sur son talon","s":"","f":"Personnages","z":"","d":"21 × 10","p":813,"i":1},{"r":"PE073","t":"Couple au parapluie","s":"Moreau","f":"Personnages","z":"","d":"42 × 10","p":2544,"i":1},{"r":"PE080","t":"Fillette à la chaise","s":"","f":"Personnages","z":"","d":"31 × 7,5","p":884,"i":1},{"r":"PE083","t":"Harmonie","s":"Moreau","f":"Personnages","z":"","d":"53 × 23","p":2376,"i":1},{"r":"PE087","t":"Jeune mère","s":"Bruchon","f":"Personnages","z":"","d":"","p":2247,"i":0},{"r":"PE091","t":"Cosette","s":"Moreau","f":"Personnages","z":"","d":"50 × 18","p":2221,"i":1},{"r":"PE092","t":"Le printemps","s":"Moreau","f":"Personnages","z":"","d":"77 × 34","p":4771,"i":1},{"r":"PE093","t":"Mousquetaire","s":"Carrier-Belleuse","f":"Personnages","z":"","d":"90 × 30","p":8321,"i":1},{"r":"PE095","t":"Orientaliste femme","s":"Le Bourgeois","f":"Personnages","z":"","d":"56 × 27","p":2014,"i":1},{"r":"PE098","t":"Orientaliste homme","s":"Debut","f":"Personnages","z":"Grand modèle","d":"60 × 23","p":2518,"i":1},{"r":"PE101","t":"Perle","s":"Moreau","f":"Personnages","z":"","d":"68 × 27","p":2653,"i":1},{"r":"PE103","t":"Piqueur et ses chiens","s":"Lecourtier","f":"Personnages","z":"Grand modèle","d":"78 × 42","p":7902,"i":0},{"r":"PE104","t":"Piqueur et ses chiens","s":"Lecourtier","f":"Personnages","z":"Petit modèle","d":"55 × 20","p":4080,"i":0},{"r":"PE107","t":"Punition récompense","s":"Moreau","f":"Personnages","z":"","d":"29 × 11","p":1633,"i":1},{"r":"PE108","t":"Ratapoil","s":"Daumier","f":"Personnages","z":"","d":"50 × 17","p":1743,"i":1},{"r":"PE111","t":"Saute mouton","s":"Barye fils","f":"Personnages","z":"","d":"18 × 8","p":426,"i":1},{"r":"PE112","t":"Secret","s":"Moreau","f":"Personnages","z":"","d":"66 × 32","p":5558,"i":1},{"r":"PE113","t":"Sirène","s":"","f":"Personnages","z":"","d":"22 × 8","p":336,"i":1},{"r":"PE114","t":"Terrassier","s":"Dalou","f":"Personnages","z":"","d":"19 × 8,5","p":529,"i":1},{"r":"PE116","t":"Groupe d'enfants","s":"Clodion","f":"Personnages","z":"","d":"20 × 20","p":1762,"i":1},{"r":"PE117","t":"Vase","s":"Raniery","f":"Personnages","z":"Grand modèle","d":"55 × 25","p":2918,"i":1},{"r":"PE118","t":"Vases femme (la paire)","s":"Moreau","f":"Personnages","z":"","d":"39 × 27","p":4138,"i":1},{"r":"PE127","t":"Angelot Bacchus","s":"","f":"Personnages","z":"","d":"15,5 × 7,5","p":452,"i":1},{"r":"PE129","t":"Femme à la lyre","s":"Moreau","f":"Personnages","z":"","d":"45 × 16","p":2169,"i":1},{"r":"PE131","t":"Femme aux marrons","s":"Moreau","f":"Personnages","z":"","d":"","p":1504,"i":0},{"r":"PE133","t":"Piqueur","s":"Morris","f":"Personnages","z":"Petit modèle","d":"23 × 17","p":1356,"i":1},{"r":"PE135","t":"Perle assise","s":"Moreau","f":"Personnages","z":"","d":"55 × 18","p":2563,"i":1},{"r":"PE136","t":"Diane chasseresse","s":"Aizelin","f":"Personnages","z":"","d":"80 × 35","p":6991,"i":1},{"r":"PE137","t":"Angelot à la cruche","s":"Moreau","f":"Personnages","z":"","d":"","p":820,"i":0},{"r":"PE140","t":"La musicienne","s":"Moreau","f":"Personnages","z":"","d":"43 × 17","p":2266,"i":1},{"r":"PE141","t":"Femme peintre","s":"Dubut","f":"Personnages","z":"","d":"57 × 28","p":2550,"i":1},{"r":"PE142","t":"L'hiver","s":"Houdon","f":"Personnages","z":"","d":"73 × 22","p":2847,"i":1},{"r":"PE143","t":"Amour et vérité","s":"Moreau","f":"Personnages","z":"","d":"43 × 19","p":2408,"i":1},{"r":"PE147","t":"Femme Flora","s":"","f":"Personnages","z":"","d":"45 × 23","p":1885,"i":1},{"r":"PE148","t":"Amour désarmé","s":"Moreau","f":"Personnages","z":"","d":"","p":1827,"i":0},{"r":"PE151","t":"Angelot au bouclier","s":"Moreau","f":"Personnages","z":"","d":"36 × 15","p":1614,"i":1},{"r":"PE152","t":"La leçon de danse","s":"Gaudez","f":"Personnages","z":"","d":"58 × 28","p":6385,"i":1},{"r":"PE153","t":"Futur artiste","s":"Plé","f":"Personnages","z":"","d":"31 × 13","p":1427,"i":1},{"r":"PE154","t":"Angelot au flambeau","s":"Moreau","f":"Personnages","z":"","d":"58 × 17","p":1788,"i":1},{"r":"PE155","t":"Angelot","s":"Louchet","f":"Personnages","z":"","d":"","p":400,"i":0},{"r":"PE156","t":"Amazone sur âne","s":"Bruyneel","f":"Personnages","z":"","d":"36 × 28","p":1549,"i":1},{"r":"PE159","t":"Le chanteur florentin","s":"Dubois","f":"Personnages","z":"","d":"53 × 18","p":2899,"i":1},{"r":"PE160","t":"La source","s":"Falguière","f":"Personnages","z":"","d":"40 × 13","p":1362,"i":1},{"r":"PE161","t":"Le vainqueur au combat de coq","s":"Falguière","f":"Personnages","z":"","d":"78 × 42","p":2879,"i":1},{"r":"PE162","t":"La jeune fermière","s":"Bouret","f":"Personnages","z":"","d":"39 × 15","p":1433,"i":1},{"r":"PE163","t":"La botteleuse","s":"Dalou","f":"Personnages","z":"","d":"10 × 10","p":536,"i":1},{"r":"PE164","t":"La Vénus de Milo","s":"","f":"Personnages","z":"","d":"","p":6785,"i":0},{"r":"PE165","t":"Amazone","s":"C. de Ruillé","f":"Personnages","z":"","d":"35 × 22","p":1698,"i":1},{"r":"PE166","t":"Le sourire de l'enfant","s":"Carpeaux","f":"Personnages","z":"","d":"","p":1650,"i":0}];
+(function(){
+ // menu
+ var b=document.querySelector('[data-menu]'),m=document.getElementById('menu-m');
+ b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));m.classList.toggle('ouvert',!o);b.setAttribute('aria-label',o?'Ouvrir le menu':'Fermer le menu')});
+ m.addEventListener('click',function(e){if(e.target.tagName==='A'){b.setAttribute('aria-expanded','false');m.classList.remove('ouvert')}});
+
+ // collection
+ var euro=function(n){return n.toLocaleString('fr-FR')+' €'};
+ var norm=function(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()};
+ var PAS=innerWidth<640?12:24,etat={f:'',s:'',q:'',tri:'cat',n:PAS},choix=[];
+ var grille=document.getElementById('grille'),compte=document.getElementById('compte'),plus=document.getElementById('voir-plus'),raz=document.getElementById('raz');
+ var scL=document.getElementById('sc-l'),scM=document.getElementById('sc-m');
+ var cpt={};COL.forEach(function(o){if(o.s)cpt[o.s]=(cpt[o.s]||0)+1});
+ Object.keys(cpt).sort(function(a,b){return norm(a.replace(/^(Isidore|Rosa|Mathurin|H\.|W\.|C\. de) /,'')).localeCompare(norm(b.replace(/^(Isidore|Rosa|Mathurin|H\.|W\.|C\. de) /,'')))}).forEach(function(s){
+  var li=document.createElement('li'),bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-pressed','false');bt.dataset.s=s;bt.innerHTML=s+'<span>'+cpt[s]+'</span>';li.appendChild(bt);scL.appendChild(li);
+  var op=document.createElement('option');op.value=s;op.textContent=s+' ('+cpt[s]+')';scM.appendChild(op);
+ });
+ function liste(){
+  var q=norm(etat.q.trim());
+  var r=COL.filter(function(o){return(!etat.f||o.f===etat.f)&&(!etat.s||o.s===etat.s)&&(!q||norm(o.t+' '+o.s+' '+o.r).indexOf(q)>-1)});
+  if(etat.tri==='asc')r=r.slice().sort(function(a,b){return a.p-b.p});
+  if(etat.tri==='desc')r=r.slice().sort(function(a,b){return b.p-a.p});
+  return r;
+ }
+ function fiche(o){
+  var d=document.createElement('article');d.className='fiche';
+  var pris=choix.indexOf(o.r)>-1;
+  d.innerHTML='<div class="vis">'+(o.i?'<img src="img/c/'+o.r+'.webp" alt="'+o.t.replace(/"/g,'&quot;')+(o.s?', d\'après '+o.s:'')+'" loading="lazy">':'<b>'+o.r+'<small>photo sur demande</small></b>')+'</div>'+
+   '<h3>'+o.t+'</h3><p class="qui">'+(o.s?'d\'après '+o.s:'sculpteur non précisé')+'</p>'+
+   '<p class="det">Réf. '+o.r+(o.z?', '+o.z.toLowerCase():'')+(o.d?', '+o.d+' cm':'')+'</p>'+
+   '<div class="bas"><span class="prix">'+euro(o.p)+'<small>TTC</small></span><button type="button" class="ajout" data-r="'+o.r+'" aria-pressed="'+pris+'">'+(pris?'Dans ma demande':'Ajouter à ma demande')+'</button></div>';
+  return d;
+ }
+ function rendre(){
+  var r=liste();grille.innerHTML='';
+  if(!r.length){grille.innerHTML='<p class="vide">Aucun bronze ne correspond. Essayez un autre mot, ou écrivez à la fonderie&nbsp;: la collection compte plus de 300 modèles.</p>'}
+  r.slice(0,etat.n).forEach(function(o){grille.appendChild(fiche(o))});
+  compte.textContent=Math.min(etat.n,r.length)+' sur '+r.length+' bronze'+(r.length>1?'s':'')+(etat.s?' d\'après '+etat.s:'');
+  plus.hidden=r.length<=etat.n;
+  raz.hidden=!(etat.f||etat.s||etat.q);
+ }
+ document.querySelectorAll('.familles button').forEach(function(bt){bt.addEventListener('click',function(){
+  document.querySelectorAll('.familles button').forEach(function(x){x.setAttribute('aria-pressed',String(x===bt))});etat.f=bt.dataset.f;etat.n=PAS;rendre()})});
+ function choisirSc(s){etat.s=s;etat.n=PAS;scM.value=s;scL.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.s===s))});rendre()}
+ scL.addEventListener('click',function(e){var bt=e.target.closest('button');if(bt)choisirSc(etat.s===bt.dataset.s?'':bt.dataset.s)});
+ scM.addEventListener('change',function(){choisirSc(scM.value)});
+ var tq;document.getElementById('q').addEventListener('input',function(e){clearTimeout(tq);tq=setTimeout(function(){etat.q=e.target.value;etat.n=PAS;rendre()},120)});
+ document.getElementById('tri').addEventListener('change',function(e){etat.tri=e.target.value;rendre()});
+ plus.addEventListener('click',function(){etat.n+=PAS;rendre()});
+ raz.addEventListener('click',function(){etat.f='';etat.q='';document.getElementById('q').value='';document.querySelectorAll('.familles button').forEach(function(x,i){x.setAttribute('aria-pressed',String(i===0))});choisirSc('')});
+
+ // demande
+ var panier=document.getElementById('panier'),pt=document.getElementById('panier-t'),msg=document.getElementById('f-msg'),projet=document.getElementById('f-projet');
+ function majPanier(){
+  var items=COL.filter(function(o){return choix.indexOf(o.r)>-1}),tot=items.reduce(function(a,o){return a+o.p},0);
+  panier.classList.toggle('vu',items.length>0);
+  pt.innerHTML='Ma demande&nbsp;: <b>'+items.length+' bronze'+(items.length>1?'s':'')+'</b>, '+euro(tot)+' TTC hors port';
+ }
+ grille.addEventListener('click',function(e){var bt=e.target.closest('.ajout');if(!bt)return;var r=bt.dataset.r,i=choix.indexOf(r);
+  if(i>-1)choix.splice(i,1);else choix.push(r);
+  var pris=i<0;bt.setAttribute('aria-pressed',String(pris));bt.textContent=pris?'Dans ma demande':'Ajouter à ma demande';majPanier()});
+ document.getElementById('panier-go').addEventListener('click',function(){
+  var items=COL.filter(function(o){return choix.indexOf(o.r)>-1});
+  projet.value='Un bronze de la collection';
+  msg.value='Bonjour,\nJe suis intéressé(e) par :\n'+items.map(function(o){return'- '+o.r+' '+o.t+(o.s?' ('+o.s+')':'')+', '+euro(o.p)+' TTC'}).join('\n')+'\n\nPouvez-vous m\'indiquer les délais, les patines possibles et le port vers : ';
+  panier.classList.remove('vu');
+ });
+ document.querySelectorAll('[data-projet]').forEach(function(a){a.addEventListener('click',function(){projet.value=a.dataset.projet})});
+ rendre();
+
+ // formulaire
+ var form=document.getElementById('form'),ok=document.getElementById('merci');
+ form.addEventListener('submit',function(e){e.preventDefault();
+  var nom=form.nom.value.trim(),mail=form.mail.value.trim();
+  ok.classList.add('vu');
+  if(!nom||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)){ok.textContent='Indiquez votre nom et une adresse e-mail valide pour que la fonderie puisse vous répondre.';(nom?form.mail:form.nom).focus();return}
+  ok.textContent='Merci, '+nom+'. Sur le vrai site, votre demande arrive directement à la fonderie, qui vous recontacte pour en parler.';
+ });
+})();
+</script>
+</body>
+</html>
