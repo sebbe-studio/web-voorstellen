@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ébénisterie Michel Jamet, conservation-restauration de mobilier, Paris</title>
+<meta name="description" content="Atelier parisien de conservation-restauration de mobilier et d'objets d'art depuis 1977 : marqueterie Boulle, mobilier Louis XVI, design du XXe siècle. Meilleur Ouvrier de France 2018.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mur:#F2F3F1;--blanc:#FFFFFF;--filet:#D7DAD7;--encre:#16181B;--gris:#565B62;
+  --porte:#62B6D6;--porte-f:#1C6A88;--or:#8E7110;
+  --display:'Bodoni Moda',Didot,'Times New Roman',serif;--texte:'Archivo','Helvetica Neue',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--mur);color:var(--encre);font-family:var(--texte);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--display);font-weight:500;line-height:1.08;font-variation-settings:'opsz' 22}
+p{margin:0 0 1em}
+figure{margin:0}
+.bord{width:min(1280px,100% - 64px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--porte-f);outline-offset:3px}
+.saut{position:absolute;left:-9999px;top:8px;background:var(--encre);color:#fff;padding:10px 16px;z-index:100}
+.saut:focus{left:8px}
+
+.bouton{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;background:var(--encre);color:#fff;font-family:var(--texte);font-weight:600;font-size:17px;text-decoration:none;border:0;cursor:pointer;transition:background .2s}
+.bouton:hover{background:var(--porte-f)}
+.lien{font-weight:500;font-size:17px;color:var(--porte-f);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.lien:hover{color:var(--encre)}
+
+/* cartel: l'étiquette de musée, utilisée partout */
+.cartel{background:var(--blanc);border:1px solid var(--filet);padding:14px 16px 15px;font-size:15px;line-height:1.45;color:var(--gris)}
+.cartel b{display:block;font-weight:700;color:var(--encre);font-size:15px;letter-spacing:.01em}
+.cartel i{display:block;font-family:var(--display);font-variation-settings:'opsz' 12;font-style:italic;font-size:18px;color:var(--encre);line-height:1.3;margin:2px 0 4px}
+.cartel small{display:block;font-size:13px;margin-top:6px;color:#7A7F86}
+
+/* en-tête */
+.entete{position:sticky;top:0;z-index:50;background:rgba(242,243,241,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--filet)}
+.entete .bord{display:flex;align-items:center;gap:28px;height:74px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo img{width:44px;height:54px}
+.logo span{font-family:var(--display);font-size:19px;line-height:1.1}
+.nav{display:flex;gap:26px;margin-left:auto;font-size:16px;font-weight:500}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+.nav a:hover{border-bottom-color:var(--encre)}
+.tel{font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.entete .bouton{min-height:44px;padding:8px 18px;font-size:16px}
+.burger{display:none;margin-left:auto;background:none;border:0;width:48px;height:48px;padding:12px;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--encre);margin:6px 0;transition:transform .25s,opacity .2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* héros */
+.heros{padding:clamp(40px,5vw,72px) 0 clamp(56px,7vw,104px)}
+.heros .bord{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,88px);align-items:center}
+.heros h1{font-size:clamp(40px,4.9vw,74px);letter-spacing:-.012em;font-variation-settings:'opsz' 30}
+.heros .sous{font-size:clamp(18px,1.35vw,21px);max-width:44ch;margin:28px 0 34px;color:var(--gris)}
+.actions{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.vitrine{position:relative;background:var(--blanc);padding:clamp(20px,2.4vw,36px) clamp(20px,2.4vw,36px) 0}
+.vitrine img{width:100%;max-height:68vh;object-fit:contain;object-position:bottom}
+.vitrine .cartel{position:absolute;left:-28px;bottom:28px;width:min(300px,78%);box-shadow:0 1px 0 var(--filet)}
+.clients{border-top:1px solid var(--filet);margin-top:clamp(48px,5vw,72px);padding-top:22px;font-size:17px;color:var(--gris);grid-column:1/-1}
+.clients strong{color:var(--encre);font-weight:600}
+
+.sec{padding:clamp(72px,9vw,128px) 0}
+.sec h2{font-size:clamp(34px,3.6vw,54px);letter-spacing:-.008em;max-width:18ch;font-variation-settings:'opsz' 26}
+.intro{max-width:58ch;color:var(--gris);font-size:19px}
+
+/* loupe */
+.loupe-sec{background:var(--blanc)}
+.loupe-grille{display:grid;grid-template-columns:8fr 4fr;gap:clamp(32px,4vw,64px);align-items:start}
+.planche{position:relative;overflow:hidden;cursor:none;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.planche img{width:100%;pointer-events:none}
+.loupe{position:absolute;width:clamp(150px,17vw,240px);aspect-ratio:1;border-radius:50%;border:3px solid var(--or);box-shadow:0 0 0 1px rgba(255,255,255,.7),0 12px 30px rgba(0,0,0,.35);background-repeat:no-repeat;pointer-events:none;transform:translate(-50%,-50%);left:64%;top:25%;transition:left .08s linear,top .08s linear}
+.planche:focus-visible{outline-offset:6px}
+.mode{font-size:15px;color:var(--gris);margin-top:12px}
+.savoir h3{font-size:26px;margin:0 0 14px}
+.savoir ul{list-style:none;margin:0 0 30px;padding:0;border-top:1px solid var(--filet)}
+.savoir li{padding:9px 0;border-bottom:1px solid var(--filet);font-size:17px}
+
+/* méthode */
+.methode{background:var(--porte);color:var(--encre)}
+.methode .intro{color:#14303D}
+.methode-grille{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,5vw,88px);align-items:start}
+.methode figure img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(1)}
+.methode figcaption{font-size:14px;color:#14303D;margin-top:8px}
+.etapes{list-style:none;margin:40px 0 0;padding:0;counter-reset:e}
+.etapes li{counter-increment:e;display:grid;grid-template-columns:88px 1fr;gap:20px;padding:24px 0;border-top:1px solid rgba(22,24,27,.35)}
+.etapes li::before{content:counter(e);font-family:var(--display);font-size:64px;line-height:.9;font-variation-settings:'opsz' 14}
+.etapes h3{font-size:27px;margin-bottom:8px}
+.etapes p{margin:0;font-size:18px;color:#14303D}
+.principes{margin-top:34px;padding:18px 0 0;border-top:2px solid var(--encre);font-family:var(--display);font-size:clamp(22px,2vw,28px);font-style:italic}
+
+/* collections */
+.salle{margin-top:clamp(48px,6vw,80px)}
+.salle-titre{display:flex;align-items:baseline;gap:20px;border-bottom:1px solid var(--encre);padding-bottom:12px;margin-bottom:28px}
+.salle-titre h3{font-size:clamp(26px,2.4vw,34px)}
+.salle-titre span{color:var(--gris);font-size:16px}
+.mur{display:grid;grid-template-columns:repeat(12,1fr);gap:28px 24px;align-items:end}
+.objet{display:flex;flex-direction:column}
+.objet .cadre{background:var(--blanc);padding:clamp(14px,1.6vw,24px);display:flex;align-items:flex-end;justify-content:center}
+.objet .cadre img{max-height:420px;width:auto;object-fit:contain}
+.objet .cartel{border-top:0}
+.c3{grid-column:span 3}.c4{grid-column:span 4}.c5{grid-column:span 5}.c6{grid-column:span 6}.c7{grid-column:span 7}.c8{grid-column:span 8}
+
+.creation{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,5vw,80px);align-items:center;margin-top:clamp(64px,8vw,112px);padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--filet)}
+.creation h3{font-size:clamp(28px,2.6vw,38px);margin-bottom:16px}
+
+/* transmission */
+.transmission{background:var(--blanc)}
+.lignee{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.lignee li{padding:22px 24px 26px 0;border-top:1px solid var(--encre);position:relative}
+.lignee li+li{padding-left:24px;border-left:1px solid var(--filet)}
+.lignee .an{font-family:var(--display);font-size:40px;line-height:1;font-variation-settings:'opsz' 14;color:var(--or)}
+.lignee h3{font-family:var(--texte);font-size:19px;font-weight:700;margin:12px 0 6px;line-height:1.3}
+.lignee p{margin:0;color:var(--gris);font-size:16px}
+.equipe{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:clamp(56px,7vw,96px)}
+.equipe img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.equipe .sans{align-self:end}
+.labels{margin-top:40px;font-size:16px;color:var(--gris);max-width:80ch}
+
+/* contact */
+.contact-grille{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,88px);align-items:start}
+form{display:grid;gap:22px;margin-top:36px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,label{font-weight:600;font-size:16px;display:block;margin-bottom:8px;padding:0}
+.puces{display:flex;flex-wrap:wrap;gap:8px}
+.puces label{margin:0;font-weight:500;cursor:pointer}
+.puces input{position:absolute;opacity:0;width:1px;height:1px}
+.puces span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid #A9AEB3;background:var(--blanc)}
+.puces input:checked+span{background:var(--encre);color:#fff;border-color:var(--encre)}
+.puces input:focus-visible+span{outline:3px solid var(--porte-f);outline-offset:2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+input[type=text],input[type=email],input[type=tel],textarea{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:1px solid #A9AEB3;background:var(--blanc);color:var(--encre);border-radius:0}
+textarea{min-height:140px;resize:vertical}
+input:focus,textarea:focus{outline:3px solid var(--porte-f);outline-offset:1px}
+.aide{font-size:14px;color:var(--gris);display:block;margin-top:6px}
+.champ .err{display:none;color:#A3261B;font-size:14px;margin-top:6px}
+.champ.ko input{border-color:#A3261B}
+.champ.ko .err{display:block}
+.merci{display:none;background:var(--blanc);border-left:3px solid var(--porte-f);padding:22px 26px;margin-top:36px;font-size:18px}
+.merci strong{display:block;font-family:var(--display);font-weight:500;font-size:28px;margin-bottom:6px}
+.adresse img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 30%}
+.adresse .cartel{border-top:0;font-size:16px}
+.adresse .cartel b{font-size:16px}
+.adresse a{text-decoration:none;font-weight:600;color:var(--encre)}
+.adresse a:hover{color:var(--porte-f)}
+
+.pied{background:var(--encre);color:#B9BDC2;padding:56px 0 44px;font-size:15px}
+.pied-grille{display:grid;grid-template-columns:auto 1fr 1fr;gap:48px;align-items:start}
+.pied img{width:58px;height:71px}
+.pied h3{font-family:var(--texte);font-weight:700;font-size:16px;color:#fff;margin-bottom:10px}
+.pied a{text-decoration:none}
+.pied a:hover{text-decoration:underline}
+.mention{border-top:1px solid #33373C;margin-top:36px;padding-top:22px;font-size:14px;color:#8E9399}
+.mention p{margin:0 0 6px}
+.barre-mobile{display:none}
+
+@media (max-width:1180px){.entete .tel{display:none}.nav{gap:18px}}
+@media (max-width:980px){
+  .nav,.entete .bouton.ent{display:none}
+  .burger{display:block}
+  .nav.ouvert{display:flex;flex-direction:column;gap:0;position:absolute;top:74px;left:0;right:0;background:var(--mur);padding:8px 32px 24px;border-bottom:1px solid var(--filet)}
+  .nav.ouvert a{padding:14px 0;font-size:19px;border-bottom:1px solid var(--filet)}
+  .heros .bord,.loupe-grille,.methode-grille,.creation,.contact-grille{grid-template-columns:1fr}
+  .vitrine .cartel{left:auto;right:12px}
+  .mur{grid-template-columns:repeat(6,1fr)}
+  .c3,.c4,.c5{grid-column:span 3}.c6,.c7,.c8{grid-column:span 6}
+  .lignee{grid-template-columns:1fr 1fr}
+  .lignee li:nth-child(odd){padding-left:0;border-left:0}
+  .lignee li:nth-child(even){padding-left:24px;border-left:1px solid var(--filet)}
+  .pied-grille{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  .bord{width:calc(100% - 40px)}
+  .entete .bord{height:64px;gap:12px}
+  .logo img{width:36px;height:44px}
+  .logo span{font-size:17px}
+  .nav.ouvert{top:64px;padding-inline:20px}
+  .heros h1{font-size:38px}
+  .vitrine{padding:14px 14px 0}
+  .vitrine img{max-height:56vh}
+  .vitrine .cartel{position:static;width:auto;margin:0 -14px;border-left:0;border-right:0}
+  .loupe{width:132px}
+  .etapes li{grid-template-columns:52px 1fr;gap:12px}
+  .etapes li::before{font-size:44px}
+  .mur{grid-template-columns:1fr 1fr;gap:20px 14px}
+  .c3,.c4,.c5,.c6,.c7,.c8{grid-column:span 1}
+  .mur .large{grid-column:1/-1}
+  .objet .cadre img{max-height:240px}
+  .objet .cartel{padding:10px 10px 12px;font-size:13px}
+  .objet .cartel i{font-size:15px}
+  .objet .cartel b{font-size:13px}
+  .lignee{grid-template-columns:1fr}
+  .salle-titre{flex-direction:column;gap:4px}
+  .lignee li,.lignee li+li,.lignee li:nth-child(even){padding:18px 0 20px;border-left:0}
+  .lignee .an{font-size:32px}
+  .equipe{grid-template-columns:1fr}
+  .duo{grid-template-columns:1fr}
+  .pied-grille{grid-template-columns:1fr}
+  .pied{padding-bottom:110px}
+  .barre-mobile{display:grid;grid-template-columns:1fr 1.5fr;position:fixed;left:0;right:0;bottom:0;z-index:40;border-top:1px solid var(--filet)}
+  .barre-mobile a{display:flex;align-items:center;justify-content:center;min-height:58px;text-decoration:none;font-weight:600;font-size:17px}
+  .barre-mobile a:first-child{background:var(--mur);color:var(--encre)}
+  .barre-mobile a:last-child{background:var(--encre);color:#fff}
+}
+</style>
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="bord">
+    <a class="logo" href="#haut"><img src="img/logo-emj.png" width="44" height="54" alt=""><span>Ébénisterie<br>Michel Jamet</span></a>
+    <nav class="nav" id="menu" aria-label="Menu principal">
+      <a href="#loupe">Savoir-faire</a>
+      <a href="#methode">Méthode</a>
+      <a href="#collections">Collections</a>
+      <a href="#transmission">L'atelier</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="tel" href="tel:+33146062788">01 46 06 27 88</a>
+    <a class="bouton ent" href="#contact">Confier un meuble</a>
+    <button class="burger" data-menu aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="heros" id="haut" aria-labelledby="titre">
+  <div class="bord">
+    <div>
+      <h1 id="titre">Conservation-restauration de mobilier, du XVII<sup style="font-size:.45em">e</sup>&nbsp;siècle au design d'après-guerre.</h1>
+      <p class="sous">Depuis 1977, un atelier d'ébénistes restaurateurs dans le XVIII<sup>e</sup>&nbsp;arrondissement de Paris. Deux Meilleurs Ouvriers de France et deux Maîtres d'art ont travaillé à ses établis.</p>
+      <div class="actions">
+        <a class="bouton" href="#contact">Confier un meuble à l'atelier</a>
+        <a class="lien" href="#collections">Voir les collections</a>
+      </div>
+    </div>
+    <figure class="vitrine">
+      <img src="img/riesener.webp" width="1100" height="1665" alt="Secrétaire à abattant d'époque Louis XVI en acajou, après restauration, dans la cour de l'atelier">
+      <figcaption class="cartel"><b>Jean-Henri Riesener</b><i>Secrétaire d'époque Louis XVI</i>1785. Collection du Mobilier national.<small>Après restauration à l'atelier.</small></figcaption>
+    </figure>
+    <p class="clients">Ils confient leurs meubles à l'atelier&nbsp;: <strong>musées nationaux, ministères, châteaux, ambassades, collectionneurs</strong>, et une clientèle de proximité.</p>
+  </div>
+</section>
+
+<section class="sec loupe-sec" id="loupe" aria-labelledby="t-loupe">
+  <div class="bord">
+    <h2 id="t-loupe" style="margin-bottom:clamp(28px,3vw,44px)">Sous la loupe</h2>
+    <div class="loupe-grille">
+      <div>
+        <div class="planche" id="planche" tabindex="0" role="img" aria-label="Marqueterie Boulle en cours de désoxydation, avec une loupe que l'on déplace au doigt, à la souris ou avec les flèches du clavier">
+          <img src="img/boulle.webp" width="1300" height="946" alt="">
+          <div class="loupe" id="loupe-rond" aria-hidden="true"></div>
+        </div>
+        <p class="mode" id="mode">Promenez la loupe sur la marqueterie&nbsp;: laiton gravé et écaille, désoxydés en douceur.</p>
+      </div>
+      <div class="savoir">
+        <h3>Les savoir-faire</h3>
+        <ul>
+          <li>Marqueterie polychrome de bois</li>
+          <li>Marqueterie Boulle</li>
+          <li>Gravure au burin</li>
+          <li>Écaille, corne, parchemin, os, nacre</li>
+          <li>Restauration de sièges</li>
+          <li>Finitions traditionnelles et modernes</li>
+        </ul>
+        <h3>Et les recherches récentes</h3>
+        <ul>
+          <li>Opérations sous vide d'air</li>
+          <li>Désoxydation douce des métaux</li>
+          <li>Régénération des colles et des finitions</li>
+          <li>Vieillissement naturel des bois</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec methode" id="methode" aria-labelledby="t-methode">
+  <div class="bord methode-grille">
+    <figure>
+      <img src="img/mains.webp" width="1280" height="854" alt="Mains d'un ébéniste tenant une fine feuille de placage" loading="lazy">
+      <figcaption>Photographie d'Edouard Elias.</figcaption>
+    </figure>
+    <div>
+      <h2 id="t-methode">Rien n'est décidé avant d'avoir compris le meuble</h2>
+      <ol class="etapes">
+        <li><div><h3>Constat d'état</h3><p>Un constat d'état et un diagnostic des altérations ciblent les axes de restauration possibles.</p></div></li>
+        <li><div><h3>Propositions</h3><p>Les membres de l'équipe définissent plusieurs propositions d'intervention.</p></div></li>
+        <li><div><h3>Le point d'équilibre</h3><p>Conservation préventive, curative ou restauration&nbsp;: le juste dosage naît d'une réflexion partagée.</p></div></li>
+        <li><div><h3>Un projet décidé ensemble</h3><p>Nous en discutons avec vous et retenons le meilleur projet&nbsp;: respecter l'histoire du meuble, et lui rendre son sens artistique.</p></div></li>
+      </ol>
+      <p class="principes">Toujours réversible, toujours dans le respect de la déontologie.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="collections" aria-labelledby="t-coll">
+  <div class="bord">
+    <h2 id="t-coll">Passés par l'atelier</h2>
+    <p class="intro" style="margin-top:22px">Une sélection de meubles et d'objets restaurés, accrochés comme dans un musée&nbsp;: salle par salle, de Louis&nbsp;XIV à Carlo Mollino.</p>
+
+    <div class="salle">
+      <div class="salle-titre"><h3>Du Grand Siècle à Louis XV</h3><span>Marqueterie Boulle, cabinets, bronzes dorés</span></div>
+      <div class="mur">
+        <figure class="objet c5 large"><div class="cadre"><img src="img/coffret.webp" width="1400" height="934" alt="Petit coffret en tombeau en marqueterie Boulle" loading="lazy"></div><figcaption class="cartel"><b>Attribué à André-Charles Boulle</b><i>Petit coffret en tombeau</i>Vers 1690. Collection particulière.</figcaption></figure>
+        <figure class="objet c3"><div class="cadre"><img src="img/coffret-int.webp" width="800" height="1422" alt="Intérieur du coffret, marqueterie d'écaille rouge et de laiton" loading="lazy"></div><figcaption class="cartel"><b>Le même coffret</b><i>Intérieur</i></figcaption></figure>
+        <figure class="objet c4"><div class="cadre"><img src="img/coffre.webp" width="1100" height="867" alt="Coffre en marqueterie Boulle à garnitures de bronze doré" loading="lazy"></div><figcaption class="cartel"><b>Attribué à André-Charles Boulle</b><i>Coffre d'époque Louis XIV</i>Collection particulière.<small>Photo&nbsp;: Christie's.</small></figcaption></figure>
+        <figure class="objet c6 large"><div class="cadre"><img src="img/vaux.webp" width="1100" height="788" alt="Façade d'un cabinet du XVIIe siècle en marqueterie" loading="lazy"></div><figcaption class="cartel"><b>Cabinet d'époque XVII<sup>e</sup></b><i>Détail de la façade</i>Collection Vaux-le-Vicomte.</figcaption></figure>
+        <figure class="objet c6"><div class="cadre"><img src="img/pagodes.webp" width="1100" height="619" alt="Bureau plat à garnitures de bronze doré" loading="lazy"></div><figcaption class="cartel"><b>Le Maître aux Pagodes</b><i>Bureau plat</i>Milieu du XVIII<sup>e</sup>&nbsp;siècle.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="salle">
+      <div class="salle-titre"><h3>Louis XVI</h3><span>Les grands ébénistes du XVIII<sup>e</sup></span></div>
+      <div class="mur">
+        <figure class="objet c4"><div class="cadre"><img src="img/carlin-secretaire.webp" width="900" height="1056" alt="Secrétaire à abattant en laque et bronze doré" loading="lazy"></div><figcaption class="cartel"><b>Martin Carlin</b><i>Secrétaire à abattant d'époque Louis XVI</i>Collection particulière.<small>Photo&nbsp;: Christie's.</small></figcaption></figure>
+        <figure class="objet c4"><div class="cadre"><img src="img/carlin-pente.webp" width="1000" height="943" alt="Bureau de pente laqué à décor de paysages" loading="lazy"></div><figcaption class="cartel"><b>Martin Carlin, estampille</b><i>Bureau de pente d'époque Louis XVI</i>Vers 1780. Collection particulière.<small>Photo&nbsp;: Christie's.</small></figcaption></figure>
+        <figure class="objet c4"><div class="cadre"><img src="img/riesener-ouvert.webp" width="1000" height="1325" alt="Secrétaire à abattant ouvert, casiers et tiroirs intérieurs" loading="lazy"></div><figcaption class="cartel"><b>Jean-Henri Riesener</b><i>Secrétaire, abattant ouvert</i>1785. Collection du Mobilier national.<small>Après restauration.</small></figcaption></figure>
+        <figure class="objet c7 large"><div class="cadre"><img src="img/weisweiler.webp" width="1100" height="816" alt="Paire de meubles à hauteur d'appui en laque et bronze doré" loading="lazy"></div><figcaption class="cartel"><b>Attribuée à Adam Weisweiler</b><i>Paire de meubles à hauteur d'appui</i>Époque Louis XVI. Collection particulière.<small>Photo&nbsp;: Christie's.</small></figcaption></figure>
+        <figure class="objet c5"><div class="cadre"><img src="img/levasseur.webp" width="900" height="938" alt="Meuble à hauteur d'appui en marqueterie Boulle" loading="lazy"></div><figcaption class="cartel"><b>Etienne Levasseur</b><i>Meuble à hauteur d'appui</i>Époque Louis XVI. Collection particulière.<small>Photo&nbsp;: Christie's.</small></figcaption></figure>
+        <figure class="objet c6"><div class="cadre"><img src="img/montigny.webp" width="1000" height="777" alt="Bureau plat en acajou dans la cour pavée de l'atelier" loading="lazy"></div><figcaption class="cartel"><b>Philippe-Claude Montigny</b><i>Bureau d'époque Louis XVI</i>Collection particulière.</figcaption></figure>
+        <figure class="objet c6"><div class="cadre"><img src="img/dester.webp" width="900" height="900" alt="Commode à deux portes en placage de ronce d'acajou" loading="lazy"></div><figcaption class="cartel"><b>Godefroy Dester</b><i>Commode Louis XVI à double portes</i>Placage de ronce d'acajou.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="salle">
+      <div class="salle-titre"><h3>XX<sup>e</sup> siècle</h3><span>Le modernisme d'après-guerre</span></div>
+      <div class="mur">
+        <figure class="objet c4"><div class="cadre"><img src="img/royere.webp" width="900" height="932" alt="Grand meuble-bar en bois clair" loading="lazy"></div><figcaption class="cartel"><b>Jean Royère</b><i>Grand meuble-bar</i>Vers 1940. Collection du ministère des Affaires étrangères.</figcaption></figure>
+        <figure class="objet c4"><div class="cadre"><img src="img/royere-detail.webp" width="800" height="857" alt="Poignées de tirage en laiton du meuble-bar" loading="lazy"></div><figcaption class="cartel"><b>Jean Royère</b><i>Détail des poignées de tirage</i></figcaption></figure>
+        <figure class="objet c4 large"><div class="cadre"><img src="img/mollino.webp" width="900" height="900" alt="Bureau en bois clair aux pieds obliques" loading="lazy"></div><figcaption class="cartel"><b>Carlo Mollino</b><i>Bureau «&nbsp;Casa editrice Lattes&nbsp;»</i>1951.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="creation">
+      <figure><img src="img/getty.webp" width="1000" height="787" alt="Bureau marqueté, copie d'une œuvre d'Oeben" loading="lazy"><figcaption class="cartel" style="border-top:0"><b>D'après Jean-François Oeben</b><i>Bureau pédagogique</i>Copie d'une œuvre du Getty Museum.</figcaption></figure>
+      <div>
+        <h3>L'atelier crée aussi</h3>
+        <p class="intro">Nos techniques traditionnelles, associées aux nouvelles technologies, s'adaptent aux démarches artistiques contemporaines&nbsp;: œuvres d'art, éco-conception, design artisanal.</p>
+        <a class="lien" href="#contact">Parler d'un projet de création</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec transmission" id="transmission" aria-labelledby="t-trans">
+  <div class="bord">
+    <h2 id="t-trans">Un savoir-faire qui passe de main en main</h2>
+    <p class="intro" style="margin-top:22px">Trois générations d'ébénistes, reliées par le dispositif Maître d'art et élève du ministère de la Culture.</p>
+    <ol class="lignee">
+      <li><span class="an">1977</span><h3>L'atelier se spécialise</h3><p>Conservation-restauration de mobilier et d'objets d'art.</p></li>
+      <li><span class="an">1997</span><h3>Alain Guéroult, Meilleur Ouvrier de France</h3><p>En ébénisterie, avec un secrétaire écritoire qui lui a demandé 1&nbsp;400&nbsp;heures.</p></li>
+      <li><span class="an">2008</span><h3>Michel Jamet, Maître d'art</h3><p>Il transmet ses savoir-faire à Alain Guéroult, son plus proche collaborateur.</p></li>
+      <li><span class="an">2017</span><h3>Alain Guéroult, Maître d'art</h3><p>À son tour, il forme son élève&nbsp;: Tristan Desforges, à l'atelier depuis 2011.</p></li>
+      <li><span class="an">2018</span><h3>Tristan Desforges, Meilleur Ouvrier de France</h3><p>En restauration de mobilier, avec un secrétaire Louis&nbsp;XVI de Riesener, propriété du Mobilier national.</p></li>
+      <li><span class="an">2020</span><h3>Tristan Desforges reprend l'atelier</h3><p>Pour pérenniser l'héritage de ses prédécesseurs par la transmission.</p></li>
+    </ol>
+    <div class="equipe">
+      <figure><img src="img/tristan.webp" width="1000" height="805" alt="Tristan Desforges devant la porte bleue de l'atelier" loading="lazy"><figcaption class="cartel" style="border-top:0"><b>Tristan Desforges</b><i>Gérant, Meilleur Ouvrier de France 2018</i>Élève de Maître d'art. Ébénisterie, marqueterie, gravure ornementale.</figcaption></figure>
+      <figure><img src="img/edouard.webp" width="1000" height="775" alt="Edouard Hochereau dans l'atelier" loading="lazy"><figcaption class="cartel" style="border-top:0"><b>Edouard Hochereau</b><i>À l'atelier depuis 2016</i>Ancien professeur de physique-chimie, formé au C2RMF et à l'atelier d'ébénisterie du château de Versailles.</figcaption></figure>
+      <figure class="sans"><figcaption class="cartel"><b>Hugo Pereira-Vaninetti</b><i>Dans l'équipe depuis janvier 2026</i>Diplômé de l'École Boulle (DNMADE conservation-restauration de mobilier), venu par le Prix Savoir-Faire en transmission de la Ville de Paris.</figcaption></figure>
+    </div>
+    <p class="labels">Titres et labels cités par l'atelier&nbsp;: Un des Meilleurs Ouvriers de France, Maître d'art et élève (ministère de la Culture), Entreprise du Patrimoine Vivant, Michelangelo Foundation for Creativity and Craftsmanship.</p>
+  </div>
+</section>
+
+<section class="sec" id="contact" aria-labelledby="t-contact">
+  <div class="bord contact-grille">
+    <div>
+      <h2 id="t-contact">Confier un meuble à l'atelier</h2>
+      <p class="intro" style="margin-top:22px">Décrivez l'objet en quelques lignes. Tristan Desforges vous répond et vous propose, si besoin, de venir le voir ou de nous envoyer des photos.</p>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>Votre objet</legend>
+          <div class="puces">
+            <label><input type="radio" name="objet" value="Meuble d'époque" checked><span>Meuble d'époque</span></label>
+            <label><input type="radio" name="objet" value="Siège"><span>Siège</span></label>
+            <label><input type="radio" name="objet" value="Objet d'art ou coffret"><span>Objet d'art ou coffret</span></label>
+            <label><input type="radio" name="objet" value="Design du XXe siècle"><span>Design du XX<sup>e</sup></span></label>
+            <label><input type="radio" name="objet" value="Projet de création"><span>Projet de création</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Vous êtes</legend>
+          <div class="puces">
+            <label><input type="radio" name="qui" value="Particulier" checked><span>Particulier</span></label>
+            <label><input type="radio" name="qui" value="Collectionneur"><span>Collectionneur</span></label>
+            <label><input type="radio" name="qui" value="Institution"><span>Musée ou institution</span></label>
+          </div>
+        </fieldset>
+        <div class="duo">
+          <div class="champ"><label for="epoque">Époque ou auteur, si vous le savez</label><input type="text" id="epoque" name="epoque" autocomplete="off"><span class="aide">Facultatif.</span></div>
+          <div class="champ"><label for="ville">Où se trouve l'objet&nbsp;?</label><input type="text" id="ville" name="ville" autocomplete="address-level2"></div>
+        </div>
+        <div class="duo">
+          <div class="champ" id="c-nom"><label for="nom">Nom</label><input type="text" id="nom" name="nom" autocomplete="name" required><span class="err">Indiquez votre nom.</span></div>
+          <div class="champ"><label for="tel">Téléphone</label><input type="tel" id="tel" name="tel" autocomplete="tel"></div>
+        </div>
+        <div class="champ" id="c-mail"><label for="mail">E-mail</label><input type="email" id="mail" name="mail" autocomplete="email" required><span class="err">Indiquez une adresse e-mail valide.</span></div>
+        <div class="champ"><label for="msg">L'objet et son état</label><textarea id="msg" name="msg"></textarea></div>
+        <div><button class="bouton" type="submit">Envoyer à l'atelier</button></div>
+      </form>
+      <div class="merci" id="merci" data-ok role="status" tabindex="-1"></div>
+    </div>
+    <aside class="adresse" aria-label="Coordonnées">
+      <figure><img src="img/cour.webp" width="900" height="1200" alt="La cour fleurie et la façade bleue de l'atelier" loading="lazy"></figure>
+      <div class="cartel">
+        <b>Ébénisterie Michel Jamet</b>
+        <i>43 rue des Cloÿs, 75018 Paris</i>
+        Du lundi au vendredi, de 8&nbsp;h à 17&nbsp;h.<br>
+        <a href="tel:+33146062788">01 46 06 27 88</a> &nbsp;ou&nbsp; <a href="tel:+33699252220">06 99 25 22 20</a><br>
+        <a href="mailto:contact@ebenisteriemicheljamet.fr">contact@ebenisteriemicheljamet.fr</a>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="bord">
+    <div class="pied-grille">
+      <img src="img/logo-emj-blanc.png" width="58" height="71" alt="Ébénisterie Michel Jamet">
+      <div>
+        <h3>Ébénisterie Michel Jamet</h3>
+        <p>43 rue des Cloÿs, 75018 Paris<br><a href="tel:+33146062788">01 46 06 27 88</a><br><a href="mailto:contact@ebenisteriemicheljamet.fr">contact@ebenisteriemicheljamet.fr</a></p>
+      </div>
+      <div>
+        <h3>Sur cette page</h3>
+        <p><a href="#loupe">Savoir-faire</a><br><a href="#methode">Méthode</a><br><a href="#collections">Collections</a><br><a href="#transmission">L'atelier</a></p>
+      </div>
+    </div>
+    <div class="mention">
+      <p>Concept de site sur mesure pour l'Ébénisterie Michel Jamet, par Sebbe.</p>
+      <p>Textes, photos et légendes repris du site actuel ebenisteriemicheljamet.fr. Photographies monochromes&nbsp;: Edouard Elias. Photos signalées&nbsp;: Christie's.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="barre-mobile">
+  <a href="tel:+33146062788">Appeler</a>
+  <a href="#contact">Confier un meuble</a>
+</div>
+
+<script>
+(function(){
+  var b=document.querySelector('.burger'),m=document.getElementById('menu');
+  function ferme(){m.classList.remove('ouvert');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Ouvrir le menu');}
+  b.addEventListener('click',function(){var o=m.classList.toggle('ouvert');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');});
+  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',ferme);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')ferme();});
+
+  /* loupe : image haute définition (2560 px) sous une image d'affichage */
+  var pl=document.getElementById('planche'),lo=document.getElementById('loupe-rond'),px=.64,py=.25,Z=2.6;
+  var hd=new Image();hd.src='img/boulle-loupe.webp';
+  function pose(){
+    var w=pl.clientWidth,h=pl.clientHeight,d=lo.offsetWidth;
+    px=Math.min(.98,Math.max(.02,px));py=Math.min(.98,Math.max(.02,py));
+    lo.style.left=(px*100)+'%';lo.style.top=(py*100)+'%';
+    lo.style.backgroundImage='url(img/boulle-loupe.webp)';
+    lo.style.backgroundSize=(w*Z)+'px '+(h*Z)+'px';
+    lo.style.backgroundPosition=(-(px*w*Z-d/2))+'px '+(-(py*h*Z-d/2))+'px';
+  }
+  function suit(e){var r=pl.getBoundingClientRect();px=(e.clientX-r.left)/r.width;py=(e.clientY-r.top)/r.height;pose();}
+  pl.addEventListener('pointermove',function(e){if(e.pointerType==='mouse')suit(e);});
+  pl.addEventListener('pointerdown',suit);
+  pl.addEventListener('keydown',function(e){var s=.03;
+    if(e.key==='ArrowLeft')px-=s;else if(e.key==='ArrowRight')px+=s;else if(e.key==='ArrowUp')py-=s;else if(e.key==='ArrowDown')py+=s;else return;
+    e.preventDefault();pose();});
+  if(matchMedia('(hover:none)').matches)document.getElementById('mode').innerHTML='Touchez la marqueterie pour y poser la loupe&nbsp;: laiton gravé et écaille, désoxydés en douceur.';
+  window.addEventListener('resize',pose);
+  if(document.readyState==='complete')pose();else window.addEventListener('load',pose);
+  pose();
+
+  var f=document.getElementById('form'),ok=document.getElementById('merci');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=f.nom.value.trim(),ml=f.mail.value.trim(),bon=true;
+    document.getElementById('c-nom').classList.toggle('ko',!n);if(!n)bon=false;
+    var vm=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ml);document.getElementById('c-mail').classList.toggle('ko',!vm);if(!vm)bon=false;
+    if(!bon){(n?f.mail:f.nom).focus();return;}
+    var c=f.querySelector('input[name=objet]:checked'),p=c?c.value:'Objet',s=function(x){return x.replace(/[<>&"]/g,'');};
+    ok.innerHTML='<strong>Merci, '+s(n)+'.</strong>Sur le vrai site, votre demande («&nbsp;'+s(p)+'&nbsp;») arriverait directement à l\'atelier. Dans cette maquette, rien n\'est envoyé.';
+    f.style.display='none';ok.style.display='block';ok.focus();
+  });
+})();
+</script>
+</body>
+</html>
