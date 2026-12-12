@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>B&amp;F Aluwerken | Aluminium veranda's, pergola's en carports in Holsbeek</title>
+<meta name="description" content="Ontwerp en plaatsing van aluminium veranda's, pergola's, carports, ramen en deuren. Familiebedrijf uit Holsbeek met toonzaal, open op zaterdag en zondag.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp" media="(min-width:701px)">
+<link rel="preload" as="image" href="img/hero-m.webp" media="(max-width:700px)">
+<style>
+:root{
+  --ink:#1d1d1b; --ink-2:#55554f; --rood:#e2001a; --rood-d:#b80015; --zwart:#1d1d1b; --grijs:#f3f3f1; --lijn:#e0e0dc; --wit:#fff;
+  --max:1200px; --pad:24px; --r:4px; --kop:84px; --balk:38px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--kop) + 8px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wit);color:var(--ink);font:400 18px/1.6 "Barlow",system-ui,-apple-system,"Segoe UI",sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--ink)}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(30px,3.2vw,42px)}
+h3{font-size:22px;line-height:1.25}
+p{margin:0 0 1em}
+ul,ol{margin:0;padding:0}
+:focus-visible{outline:3px solid var(--rood);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.sectie{padding:96px 0}
+.grijs{background:var(--grijs)}
+.lead{color:var(--ink-2);font-size:19px;max-width:40em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.kop-rij{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:44px}
+.kop-rij .lead{margin:14px 0 0}
+
+.knop{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:var(--r);border:2px solid var(--rood);background:var(--rood);color:#fff;font:600 17px/1 "Barlow",sans-serif;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.knop:hover{background:var(--rood-d);border-color:var(--rood-d)}
+.knop.wit{background:transparent;border-color:rgba(255,255,255,.85);color:#fff}
+.knop.wit:hover{background:#fff;color:var(--ink)}
+.knop.lijn{background:transparent;border-color:var(--ink);color:var(--ink)}
+.knop.lijn:hover{background:var(--ink);color:#fff}
+
+/* balk + kop */
+.balk{background:var(--zwart);color:#d2d2cc;font-size:15px;height:var(--balk)}
+.balk .wrap{display:flex;align-items:center;justify-content:space-between;height:100%;gap:20px}
+.balk .rechts{display:flex;gap:26px}
+.balk a{color:#fff;text-decoration:none}
+.balk a:hover{text-decoration:underline}
+.kop{position:sticky;top:0;z-index:40;background:#fff;height:var(--kop);box-shadow:0 1px 0 var(--lijn)}
+.kop .wrap{display:flex;align-items:center;height:100%;gap:32px}
+.logo{flex:none;display:block}
+.logo img{width:194px;height:auto}
+.menu{display:flex;gap:30px;margin-left:auto}
+.menu a{text-decoration:none;font-size:17px;font-weight:600;padding:6px 0;border-bottom:2px solid transparent}
+.menu a:hover{border-color:var(--rood)}
+.kop .bel{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:17px;white-space:nowrap}
+.kop .bel svg{color:var(--rood)}
+.kop .bel:hover{text-decoration:underline}
+.kop .knop{min-height:46px;padding:0 20px}
+.tel-ico{display:none}
+.hamburger{display:none;width:48px;height:48px;border:1px solid var(--lijn);border-radius:var(--r);background:#fff;cursor:pointer;align-items:center;justify-content:center;margin-left:10px}
+.hamburger span,.hamburger span::before,.hamburger span::after{display:block;width:20px;height:2px;background:var(--ink);position:relative;transition:transform .2s}
+.hamburger span::before,.hamburger span::after{content:"";position:absolute;left:0}
+.hamburger span::before{top:-6px}.hamburger span::after{top:6px}
+.kop.open .hamburger span{background:transparent}
+.kop.open .hamburger span::before{transform:translateY(6px) rotate(45deg)}
+.kop.open .hamburger span::after{transform:translateY(-6px) rotate(-45deg)}
+.gsm-menu{display:none}
+
+/* hero */
+.hero{position:relative;min-height:calc(100svh - var(--kop) - var(--balk));display:flex;align-items:center;color:#fff;background:#3a3a36}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,20,18,.86) 0%,rgba(20,20,18,.7) 34%,rgba(20,20,18,.2) 64%,rgba(20,20,18,.05) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:72px;padding-bottom:72px}
+.hero h1{font-size:clamp(40px,5vw,66px);line-height:1.04;max-width:10em;color:#fff}
+.hero p{font-size:clamp(18px,1.5vw,21px);max-width:29em;margin:22px 0 32px;color:#ededea}
+.hero .knoppen{display:flex;gap:14px;flex-wrap:wrap}
+
+/* troeven */
+.troeven{border-bottom:1px solid var(--lijn)}
+.troeven ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.troeven li{padding:28px 24px 28px 0;font-size:16px;color:var(--ink-2);line-height:1.45}
+.troeven li+li{padding-left:24px;border-left:1px solid var(--lijn)}
+.troeven b{display:block;color:var(--ink);font-size:19px;font-weight:600;margin-bottom:2px}
+
+/* aanbod */
+.aanbod{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.dienst{display:flex;flex-direction:column;border:1px solid var(--lijn);border-radius:var(--r);overflow:hidden;background:#fff}
+.dienst img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.dienst .in{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.dienst h3{margin-bottom:10px}
+.dienst p{color:var(--ink-2);font-size:16.5px;line-height:1.55;flex:1}
+.dienst a{font-weight:600;font-size:16.5px;text-decoration:none;color:var(--rood-d);align-self:flex-start;padding:4px 0;border-bottom:2px solid transparent}
+.dienst a:hover{border-color:var(--rood-d)}
+
+/* realisaties */
+.filter{display:flex;gap:26px;border-bottom:1px solid var(--lijn)}
+.filter button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 0;min-height:44px;font:600 17px "Barlow",sans-serif;color:var(--ink-2);cursor:pointer}
+.filter button:hover{color:var(--ink)}
+.filter button[aria-pressed="true"]{color:var(--ink);border-color:var(--rood)}
+.galerij{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 20px}
+.galerij button{display:flex;flex-direction:column;gap:10px;padding:0;border:0;background:none;cursor:zoom-in;text-align:left;font:inherit;color:inherit}
+.galerij img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r);background:#ddd;transition:opacity .2s}
+.galerij button:hover img{opacity:.88}
+.galerij button span{font-size:16px;line-height:1.35;color:var(--ink-2)}
+.galerij button:hover span{color:var(--ink)}
+.meer{display:flex;justify-content:center;margin-top:40px}
+.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
+.lb::backdrop{background:rgba(18,18,16,.94)}
+.lb figure{margin:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:64px 88px 24px}
+.lb img{max-width:100%;max-height:calc(100vh - 140px);object-fit:contain}
+.lb figcaption{color:#e8e8e4;margin-top:14px;font-size:16.5px;text-align:center}
+.lb button{position:absolute;width:52px;height:52px;border-radius:var(--r);border:0;background:rgba(255,255,255,.12);color:#fff;font-size:28px;line-height:1;cursor:pointer}
+.lb button:hover{background:rgba(255,255,255,.24)}
+.lb .sluit{top:16px;right:16px}
+.lb .vorige{left:18px;top:50%;margin-top:-26px}
+.lb .volgende{right:18px;top:50%;margin-top:-26px}
+
+/* glas */
+.glas{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px;align-items:start}
+.specs{margin:28px 0 0;border-top:1px solid var(--lijn)}
+.specs div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px;padding:14px 0;border-bottom:1px solid var(--lijn)}
+.specs dt{font-weight:600}
+.specs dd{margin:0;color:var(--ink-2)}
+.uwaarde{background:var(--grijs);border-radius:var(--r);padding:32px 32px 28px}
+.uwaarde h3{font-size:20px;margin-bottom:4px}
+.uwaarde > p{color:var(--ink-2);font-size:16px;margin-bottom:24px}
+.staaf{margin-bottom:20px}
+.staaf .lab{display:flex;justify-content:space-between;gap:12px;font-size:16.5px;margin-bottom:6px}
+.staaf .lab b{font-weight:600}
+.staaf .bar{height:14px;background:#dcdcd7;border-radius:2px;overflow:hidden}
+.staaf .bar i{display:block;height:100%;background:var(--ink-2)}
+.staaf.bf .bar i{background:var(--rood)}
+.uwaarde .tip{margin:26px 0 0;padding-top:18px;border-top:1px solid #d6d6d1;font-size:16px;color:var(--ink-2)}
+
+/* werkwijze */
+.stappen{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:stap}
+.stappen li{counter-increment:stap;padding:0 22px 0 0;position:relative}
+.stappen li+li{padding-left:22px;border-left:1px solid #d6d6d1}
+.stappen li::before{content:counter(stap);display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--rood);color:#fff;font-weight:600;font-size:18px;margin-bottom:18px}
+.stappen h3{font-size:19px;margin-bottom:8px}
+.stappen p{color:var(--ink-2);font-size:16px;line-height:1.5;margin:0}
+
+/* over */
+.over{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:center}
+.over img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px;align-items:start}
+.faq .lijst{border-top:1px solid var(--lijn)}
+.faq details{border-bottom:1px solid var(--lijn)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;min-height:48px;font-weight:600;font-size:19px;line-height:1.35}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-size:26px;font-weight:400;line-height:1;color:var(--rood);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0;padding:0 0 22px;color:var(--ink-2);max-width:60ch}
+
+/* toonzaal-band */
+.band{background:var(--zwart);color:#fff;padding:56px 0}
+.band .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.band h2{font-size:clamp(26px,2.6vw,34px)}
+.band p{margin:8px 0 0;color:#d2d2cc;font-size:18px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:44px;align-items:start}
+.formulier{background:var(--grijs);padding:36px 38px 38px;border-radius:var(--r)}
+fieldset{border:0;margin:0 0 24px;padding:0}
+legend{font-weight:600;font-size:17.5px;margin-bottom:12px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 16px;border:1px solid #c9c9c3;border-radius:var(--r);cursor:pointer;font-size:16.5px;background:#fff}
+.chips label:hover{border-color:var(--ink)}
+.chips input{accent-color:var(--rood);width:18px;height:18px;margin:0}
+.chips label:has(input:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.velden{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.veld{display:flex;flex-direction:column;gap:6px}
+.veld.vol{grid-column:1/-1}
+.veld label{font-weight:600;font-size:16px}
+.veld input,.veld textarea{font:400 17px/1.4 "Barlow",sans-serif;color:var(--ink);padding:12px 14px;min-height:52px;border:1px solid #c9c9c3;border-radius:var(--r);background:#fff;width:100%}
+.veld textarea{min-height:120px;resize:vertical}
+.veld input:focus,.veld textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(226,0,26,.22)}
+.veld [aria-invalid="true"]{border-color:#c0392b}
+.vink{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:16.5px;cursor:pointer}
+.vink input{accent-color:var(--rood);width:18px;height:18px;margin:0}
+.voet-form{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:26px}
+.klein{font-size:15px;color:var(--ink-2);margin:0}
+.melding{margin:18px 0 0;padding:14px 16px;border-radius:var(--r);background:#e8f2e1;color:#2c5418;font-size:16.5px}
+.melding.fout{background:#fbeceb;color:#9b2a1f}
+.kaart{border:1px solid var(--lijn);border-radius:var(--r);overflow:hidden}
+.kaart .in{padding:32px 32px 28px}
+.kaart h3{margin-bottom:16px}
+.kaart address{font-style:normal;line-height:1.6;margin-bottom:18px}
+.kaart .lijnen{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:17px}
+.kaart .lijnen span{color:var(--ink-2)}
+.kaart .lijnen a{font-weight:600}
+.uren{width:100%;border-collapse:collapse;margin-top:22px;font-size:16.5px}
+.uren caption{text-align:left;font-weight:600;padding-bottom:8px;font-size:17px}
+.uren th,.uren td{text-align:left;padding:8px 0;border-top:1px solid var(--lijn);font-weight:400}
+.uren td{color:var(--ink-2);text-align:right}
+.kaart iframe{display:block;width:100%;height:240px;border:0}
+
+/* footer */
+.voet{background:var(--zwart);color:#bcbcb6;font-size:16px;padding:64px 0 30px}
+.voet .kolommen{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.voet h4{margin:0 0 14px;color:#fff;font-size:17px;font-weight:600}
+.voet ul{list-style:none;display:grid;gap:8px}
+.voet a{color:#bcbcb6;text-decoration:none}
+.voet a:hover{color:#fff;text-decoration:underline}
+.voet .merk img{width:200px;height:auto;margin-bottom:18px}
+.voet .onder{margin-top:50px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px;color:#8e8e88}
+.concept{margin:0;width:100%}
+
+@media (max-width:1100px){
+  .menu{gap:20px}
+  .kop .bel{display:none}
+  .aanbod{grid-template-columns:1fr 1fr}
+  .stappen{grid-template-columns:1fr 1fr 1fr;row-gap:36px}
+  .stappen li:nth-child(4){padding-left:0;border-left:0}
+  .voet .kolommen{grid-template-columns:1fr 1fr}
+}
+@media (max-width:920px){
+  :root{--kop:72px}
+  .menu,.kop .knop{display:none}
+  .tel-ico{display:inline-flex;margin-left:auto;width:48px;height:48px;align-items:center;justify-content:center;border:1px solid var(--lijn);border-radius:var(--r);color:var(--rood)}
+  .hamburger{display:inline-flex}
+  .logo img{width:160px}
+  .gsm-menu{position:fixed;left:0;right:0;top:var(--kop);bottom:0;background:#fff;z-index:39;padding:12px var(--pad) 32px;overflow:auto}
+  .kop.open+.gsm-menu{display:block}
+  .gsm-menu a{display:block;padding:16px 0;border-bottom:1px solid var(--lijn);text-decoration:none;font-size:20px;font-weight:600}
+  .gsm-menu .knop{margin-top:24px;width:100%;border-bottom:2px solid var(--rood);font-size:17px}
+  .gsm-menu p{margin:22px 0 0;color:var(--ink-2);font-size:16.5px}
+  .troeven ul{grid-template-columns:1fr 1fr}
+  .troeven li:nth-child(3){padding-left:0;border-left:0}
+  .troeven li:nth-child(n+3){border-top:1px solid var(--lijn)}
+  .glas,.over,.faq,.contact{grid-template-columns:1fr}
+  .glas{gap:40px}
+  .galerij{grid-template-columns:1fr 1fr}
+}
+@media (max-width:700px){
+  :root{--pad:20px;--balk:0px}
+  body{font-size:17px}
+  .balk{display:none}
+  .sectie{padding:64px 0}
+  .hero{align-items:flex-end}
+  .hero::after{background:linear-gradient(180deg,rgba(20,20,18,.05) 0%,rgba(20,20,18,.3) 36%,rgba(20,20,18,.9) 100%)}
+  .hero picture img{object-position:50% 50%}
+  .hero .wrap{padding-bottom:40px}
+  .hero p{margin:16px 0 26px}
+  .hero .knop{flex:1 1 100%}
+  .troeven li{padding:20px 14px 20px 0;font-size:15px}
+  .troeven li+li{padding-left:14px}
+  .troeven b{font-size:17px}
+  .kop-rij{margin-bottom:28px}
+  .aanbod{grid-template-columns:1fr;gap:20px}
+  .filter{gap:20px;overflow-x:auto;width:100%}
+  .filter button{flex:none}
+  .galerij{gap:20px 12px}
+  .galerij button{gap:7px}
+  .galerij button span{font-size:15px}
+  .specs div{grid-template-columns:1fr;gap:2px}
+  .uwaarde{padding:24px 20px 22px}
+  .stappen{grid-template-columns:1fr;row-gap:0}
+  .stappen li:nth-child(n){padding:0 0 26px 58px;border-left:0}
+  .stappen li::before{position:absolute;left:0;top:-4px;margin:0}
+  .stappen li:last-child{padding-bottom:0}
+  .band{padding:44px 0}
+  .band .knop{width:100%}
+  .formulier{padding:26px 20px 28px}
+  .velden{grid-template-columns:1fr}
+  .kaart .in{padding:26px 22px 22px}
+  .voet .kolommen{grid-template-columns:1fr}
+  .lb figure{padding:64px 12px 16px}
+  .lb .vorige,.lb .volgende{top:auto;bottom:14px;margin:0}
+  .kaart a[href^="tel:"],.kaart a[href^="mailto:"],.voet a[href^="tel:"],.voet a[href^="mailto:"],.lead a{display:inline-block;padding-block:6px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="balk">
+  <div class="wrap">
+    <span>Toonzaal in Holsbeek open op zaterdag en zondag van 14u tot 18u</span>
+    <span class="rechts"><a href="tel:+3216571217">016 57 12 17</a><a href="mailto:info@bf-aluwerken.be">info@bf-aluwerken.be</a></span>
+  </div>
+</div>
+
+<header class="kop" id="kop">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="B&amp;F Aluwerken, naar boven"><img src="img/logo.png" width="465" height="120" alt="B&amp;F Aluwerken"></a>
+    <nav class="menu" aria-label="Hoofdmenu">
+      <a href="#aanbod">Aanbod</a>
+      <a href="#realisaties">Realisaties</a>
+      <a href="#werkwijze">Werkwijze</a>
+      <a href="#over-ons">Over ons</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="bel" href="tel:+3216571217"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>016 57 12 17</a>
+    <a class="knop" href="#contact">Gratis offerte</a>
+    <a class="tel-ico" href="tel:+3216571217" aria-label="Bel 016 57 12 17"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="gsm-menu" aria-label="Menu openen"><span></span></button>
+  </div>
+</header>
+<nav class="gsm-menu" id="gsm-menu" aria-label="Menu">
+  <a href="#aanbod">Aanbod</a>
+  <a href="#realisaties">Realisaties</a>
+  <a href="#werkwijze">Werkwijze</a>
+  <a href="#over-ons">Over ons</a>
+  <a href="#contact">Contact</a>
+  <a class="knop" href="#contact">Vraag een gratis offerte</a>
+  <p>Toonzaal open op zaterdag en zondag van 14u tot 18u. In de week op afspraak.</p>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <picture>
+    <source media="(max-width:700px)" srcset="img/hero-m.webp">
+    <img src="img/hero.webp" width="1880" height="936" alt="Aluminium veranda met glazen zadeldak tegen een bakstenen woning" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <h1>Aluminium veranda's, pergola's en carports</h1>
+    <p>Ontwerp en plaatsing op maat, door een familiebedrijf uit Holsbeek. De zaakvoerder komt zelf langs voor een gratis offerte.</p>
+    <div class="knoppen">
+      <a class="knop" href="#contact">Vraag een gratis offerte</a>
+      <a class="knop wit" href="#realisaties">Bekijk realisaties</a>
+    </div>
+  </div>
+</section>
+
+<div class="troeven">
+  <div class="wrap">
+    <ul>
+      <li><b>Familiebedrijf sinds 2005</b>Uit Holsbeek, Vlaams-Brabant</li>
+      <li><b>Gratis offerte bij u thuis</b>De zaakvoerder komt zelf langs</li>
+      <li><b>Tekeningen voor de gemeente</b>Gratis bij uw veranda of carport</li>
+      <li><b>Profielen van Reynaers</b>In alle RAL-kleuren</li>
+    </ul>
+  </div>
+</div>
+
+<section class="sectie" id="aanbod">
+  <div class="wrap">
+    <div class="kop-rij"><div><h2>Ons aanbod</h2><p class="lead">We ontwerpen en plaatsen alles in aluminium: duurzaam, onderhoudsarm en volledig op maat van uw woning.</p></div></div>
+    <div class="aanbod">
+      <article class="dienst">
+        <img src="img/a-veranda.webp" width="750" height="500" alt="Moderne aluminium veranda met plat dak" loading="lazy">
+        <div class="in">
+          <h3>Veranda's</h3>
+          <p>Een moderne of landelijke veranda als extra leefruimte, met zonwerend en isolerend glas. Ook voor de renovatie van uw bestaande veranda.</p>
+          <a href="#realisaties" data-zet="veranda">Bekijk veranda's</a>
+        </div>
+      </article>
+      <article class="dienst">
+        <img src="img/a-pergola.webp" width="800" height="534" alt="Aluminium pergola boven een terras" loading="lazy">
+        <div class="in">
+          <h3>Pergola's en terrasoverkappingen</h3>
+          <p>Beschut buiten zitten, met een dak in glas of aluminium panelen. Later uit te breiden tot een volwaardige veranda.</p>
+          <a href="#realisaties" data-zet="pergola">Bekijk pergola's</a>
+        </div>
+      </article>
+      <article class="dienst">
+        <img src="img/a-carport.webp" width="800" height="534" alt="Aluminium carport naast een woning" loading="lazy">
+        <div class="in">
+          <h3>Carports</h3>
+          <p>Sobere, moderne carports op standaardmaat of op maat, geplaatst op één dag. Ook met een dichte wand, berging of poort.</p>
+          <a href="#realisaties" data-zet="carport">Bekijk carports</a>
+        </div>
+      </article>
+      <article class="dienst">
+        <img src="img/a-ramen.webp" width="750" height="500" alt="Grote aluminium schuiframen" loading="lazy">
+        <div class="in">
+          <h3>Ramen, deuren en zonwering</h3>
+          <p>Aluminium ramen en deuren met profielen van Reynaers, en daarbij rolluiken, zonwering en vliegenramen op maat.</p>
+          <a href="#contact">Vraag een offerte</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sectie grijs" id="realisaties">
+  <div class="wrap">
+    <div class="kop-rij">
+      <div>
+        <h2>Realisaties</h2>
+        <p class="lead">Een greep uit veranda's, pergola's en carports die we bij klanten plaatsten.</p>
+      </div>
+      <div class="filter" role="group" aria-label="Filter realisaties">
+        <button type="button" data-f="alles" aria-pressed="true">Alles</button>
+        <button type="button" data-f="veranda" aria-pressed="false">Veranda's</button>
+        <button type="button" data-f="pergola" aria-pressed="false">Pergola's</button>
+        <button type="button" data-f="carport" aria-pressed="false">Carports</button>
+      </div>
+    </div>
+    <div class="galerij" id="galerij">
+      <button type="button" data-cat="veranda" data-groot="img/v-modern.webp"><img src="img/v-modern.webp" width="740" height="492" alt="" loading="lazy"><span>Aluminium veranda op maat</span></button>
+      <button type="button" data-cat="pergola" data-groot="img/p-houten-plafond.webp"><img src="img/p-houten-plafond.webp" width="800" height="534" alt="" loading="lazy"><span>Pergola met houten plafond</span></button>
+      <button type="button" data-cat="carport" data-groot="img/c-dubbel.webp"><img src="img/c-dubbel.webp" width="800" height="532" alt="" loading="lazy"><span>Carport voor twee wagens</span></button>
+      <button type="button" data-cat="veranda" data-groot="img/v-zadeldak.webp"><img src="img/v-zadeldak.webp" width="800" height="534" alt="" loading="lazy"><span>Veranda als tuinkamer, met zadeldak</span></button>
+      <button type="button" data-cat="pergola" data-groot="img/p-overkapping.webp"><img src="img/p-overkapping.webp" width="800" height="534" alt="" loading="lazy"><span>Terrasoverkapping</span></button>
+      <button type="button" data-cat="veranda" data-groot="img/v-leefveranda-binnen.webp"><img src="img/v-leefveranda-binnen.webp" width="800" height="534" alt="" loading="lazy"><span>Leefveranda, binnenzicht</span></button>
+      <button type="button" data-cat="carport" data-groot="img/c-gebogen.webp"><img src="img/c-gebogen.webp" width="760" height="560" alt="" loading="lazy"><span>Carport met gebogen dak</span></button>
+      <button type="button" data-cat="veranda" data-groot="img/v-terras.webp"><img src="img/v-terras.webp" width="640" height="424" alt="" loading="lazy"><span>Aluminium veranda aan het terras</span></button>
+      <button type="button" data-cat="pergola" data-groot="img/p-verhoogd.webp"><img src="img/p-verhoogd.webp" width="800" height="532" alt="" loading="lazy"><span>Pergola als terrasoverkapping</span></button>
+      <button type="button" data-cat="veranda" data-groot="img/v-tuinkamer.webp"><img src="img/v-tuinkamer.webp" width="800" height="534" alt="" loading="lazy"><span>Veranda als tuinkamer</span></button>
+      <button type="button" data-cat="veranda" data-groot="img/v-beglazing.webp"><img src="img/v-beglazing.webp" width="860" height="574" alt="" loading="lazy"><span>Verandabeglazing</span></button>
+      <button type="button" data-cat="pergola" data-groot="img/p-terras.webp"><img src="img/p-terras.webp" width="800" height="534" alt="" loading="lazy"><span>Pergola op het terras</span></button>
+      <button type="button" data-cat="veranda" data-groot="img/v-glazen-dak.webp"><img src="img/v-glazen-dak.webp" width="600" height="398" alt="" loading="lazy"><span>Veranda met glazen dak</span></button>
+      <button type="button" data-cat="veranda" data-groot="img/v-renovatie.webp"><img src="img/v-renovatie.webp" width="800" height="534" alt="" loading="lazy"><span>Veranda-renovatie</span></button>
+      <button type="button" data-cat="carport" data-groot="img/c-naast-woning.webp"><img src="img/c-naast-woning.webp" width="800" height="534" alt="" loading="lazy"><span>Carport naast de woning</span></button>
+      <button type="button" data-cat="veranda" data-groot="img/v-renovatie-2.webp"><img src="img/v-renovatie-2.webp" width="800" height="534" alt="" loading="lazy"><span>Gerenoveerde veranda</span></button>
+      <button type="button" data-cat="pergola" data-groot="img/p-aluminium.webp"><img src="img/p-aluminium.webp" width="800" height="532" alt="" loading="lazy"><span>Aluminium pergola</span></button>
+      <button type="button" data-cat="pergola" data-groot="img/p-aan-woning.webp"><img src="img/p-aan-woning.webp" width="700" height="466" alt="" loading="lazy"><span>Pergola aan de woning</span></button>
+      <button type="button" data-cat="veranda" data-groot="img/v-wit.webp"><img src="img/v-wit.webp" width="600" height="398" alt="" loading="lazy"><span>Veranda in lichte kleur</span></button>
+    </div>
+    <div class="meer"><button class="knop lijn" type="button" id="meer">Toon alle realisaties</button></div>
+  </div>
+  <dialog class="lb" id="lb" aria-label="Foto vergroot">
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+    <button class="sluit" type="button" aria-label="Sluiten">&times;</button>
+    <button class="vorige" type="button" aria-label="Vorige foto">&lsaquo;</button>
+    <button class="volgende" type="button" aria-label="Volgende foto">&rsaquo;</button>
+  </dialog>
+</section>
+
+<section class="sectie" id="glas">
+  <div class="wrap glas">
+    <div>
+      <h2>Glas en profielen</h2>
+      <p class="lead" style="margin-top:14px">Een veranda moet in de zomer niet te warm en in de winter niet te koud worden. Daarom plaatsen we in elke nieuwe veranda zonwerend en isolerend glas.</p>
+      <dl class="specs">
+        <div><dt>Zonwering in de wanden</dt><dd>Meestal 50 % zonwerend glas</dd></div>
+        <div><dt>Zonwering in het dak</dt><dd>Meestal 72 % zonwerend glas</dd></div>
+        <div><dt>Isolatie van het glas</dt><dd>Standaard 1,0 W/m²K, tot 0,8 W/m²K</dd></div>
+        <div><dt>Profielen</dt><dd>Reynaers Aluminium uit Duffel, thermisch onderbroken</dd></div>
+        <div><dt>Kleur en afwerking</dt><dd>Alle RAL-kleuren, mat of blinkend</dd></div>
+      </dl>
+    </div>
+    <div class="uwaarde">
+      <h3>Hoe goed isoleert het glas?</h3>
+      <p>U-waarde in W/m²K. Hoe lager, hoe beter het glas isoleert.</p>
+      <div class="staaf"><div class="lab"><span>Enkel glas</span><b>± 6,0</b></div><div class="bar"><i style="width:100%"></i></div></div>
+      <div class="staaf bf"><div class="lab"><span>Onze standaard</span><b>1,0</b></div><div class="bar"><i style="width:16.7%"></i></div></div>
+      <div class="staaf bf"><div class="lab"><span>Extra isolerend</span><b>0,8</b></div><div class="bar"><i style="width:13.3%"></i></div></div>
+      <p class="tip">Veranda op het noorden? Kies extra isolerend glas. Op het zuiden? Dan is goed zonwerend glas de slimme keuze. We adviseren u graag.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sectie grijs" id="werkwijze">
+  <div class="wrap">
+    <div class="kop-rij"><div><h2>Zo plaatsen we uw veranda</h2><p class="lead">Zo verloopt het, van het eerste bezoek tot de beglazing.</p></div></div>
+    <ol class="stappen">
+      <li><h3>Gratis offerte</h3><p>De zaakvoerder komt bij u langs, bekijkt de situatie en maakt vrijblijvend een offerte op.</p></li>
+      <li><h3>Ontwerp en tekeningen</h3><p>Na uw akkoord tekenen we het ontwerp uit. De tekeningen voor de gemeente maken we gratis.</p></li>
+      <li><h3>Opmeten</h3><p>Is de ondergrond klaar, dan komen we het terrein opmeten.</p></li>
+      <li><h3>Geraamte op één dag</h3><p>Een paar dagen later plaatsen we het aluminium geraamte. Dat is klaar op één dag.</p></li>
+      <li><h3>Beglazing</h3><p>We meten alles na en bestellen het glas. Ongeveer een week later plaatsen we de beglazing.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sectie" id="over-ons">
+  <div class="wrap over">
+    <img src="img/over.webp" width="800" height="548" alt="Leefveranda in aluminium met glazen dak" loading="lazy">
+    <div>
+      <h2>Familiebedrijf uit Holsbeek</h2>
+      <p class="lead" style="margin-top:16px">B&amp;F Aluwerken is opgericht in 2005 en gespecialiseerd in het ontwerp en de plaatsing van aluminium veranda's, pergola's, carports, ramen en deuren.</p>
+      <p>Persoonlijk contact vinden we belangrijk. Daarom komt de zaakvoerder zelf bij u langs om, gratis en vrijblijvend, de offerte op te maken. Elke veranda ontwerpen en bouwen we in ons eigen atelier.</p>
+      <p>We werken met aluminium van Reynaers uit Duffel: sterk, duurzaam en onderhoudsarm. Voor inspiratie bent u altijd welkom in onze toonzaal in Holsbeek.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sectie grijs" id="vragen">
+  <div class="wrap faq">
+    <div>
+      <h2>Veelgestelde vragen</h2>
+      <p class="lead" style="margin-top:14px">Staat uw vraag er niet bij? Bel ons op <a href="tel:+3216571217">016 57 12 17</a>.</p>
+    </div>
+    <div class="lijst">
+      <details><summary>Hoe lang duurt de plaatsing van een veranda?</summary><p>Is de ondergrond klaar, dan meten we eerst op. Een paar dagen later staat het aluminium geraamte, op één dag. Daarna bestellen we het glas, dat we ongeveer een week later plaatsen.</p></details>
+      <details><summary>Wordt het in de zomer niet te warm in een veranda?</summary><p>In nieuwe veranda's plaatsen we standaard zonwerend glas: meestal 50 % zonwerend in de wanden en 72 % op het dak. Wilt u meer, dan plaatsen we verandazonwering op het dak of zonnescreens voor de ramen.</p></details>
+      <details><summary>Kan ik van een pergola later een veranda maken?</summary><p>Ja. We bouwen pergola's altijd met thermisch onderbroken aluminium profielen. Zo kunt u later één zijde of de volledige pergola laten dichtmaken.</p></details>
+      <details><summary>Renoveren jullie ook bestaande veranda's?</summary><p>Ja. We vervangen beschadigde beglazing en verandaplaten, enkel glas door isolerend glas, en oude houten deuren of schuiframen door aluminium. Ook een volledig nieuw dak is mogelijk.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-label="Toonzaal">
+  <div class="wrap">
+    <div>
+      <h2>Kom langs in onze toonzaal in Holsbeek</h2>
+      <p>Zaterdag en zondag van 14u tot 18u, behalve op feestdagen. In de week op afspraak.</p>
+    </div>
+    <a class="knop" href="#contact">Maak een afspraak</a>
+  </div>
+</section>
+
+<section class="sectie" id="contact">
+  <div class="wrap">
+    <div class="kop-rij"><div><h2>Vraag een gratis offerte</h2><p class="lead">Vertel kort wat u in gedachten heeft. We nemen contact op om een bezoek bij u thuis te plannen.</p></div></div>
+    <div class="contact">
+      <form class="formulier" id="aanvraag" novalidate>
+        <fieldset>
+          <legend>Waarvoor wilt u een offerte?</legend>
+          <div class="chips">
+            <label><input type="radio" name="werk" value="veranda" checked> Veranda</label>
+            <label><input type="radio" name="werk" value="pergola"> Pergola of terrasoverkapping</label>
+            <label><input type="radio" name="werk" value="carport"> Carport</label>
+            <label><input type="radio" name="werk" value="ramen"> Ramen en deuren</label>
+            <label><input type="radio" name="werk" value="renovatie"> Renovatie van een veranda</label>
+            <label><input type="radio" name="werk" value="zonwering"> Zonwering of rolluiken</label>
+          </div>
+        </fieldset>
+        <div class="velden">
+          <div class="veld"><label for="naam">Naam *</label><input id="naam" name="naam" required autocomplete="name"></div>
+          <div class="veld"><label for="telefoon">Telefoon *</label><input id="telefoon" name="telefoon" type="tel" required autocomplete="tel"></div>
+          <div class="veld"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email"></div>
+          <div class="veld"><label for="gemeente">Gemeente *</label><input id="gemeente" name="gemeente" required autocomplete="address-level2"></div>
+          <div class="veld vol"><label for="bericht">Bericht</label><textarea id="bericht" name="bericht" placeholder="Bijvoorbeeld: veranda van ongeveer 4 op 5 meter achter de woning"></textarea></div>
+        </div>
+        <label class="vink"><input type="checkbox" name="toonzaal"> Ik kom ook graag eens langs in de toonzaal</label>
+        <div class="voet-form">
+          <p class="klein">Velden met * zijn verplicht.</p>
+          <button class="knop" type="submit">Verstuur aanvraag</button>
+        </div>
+        <p class="melding" role="status" hidden></p>
+      </form>
+      <aside class="kaart" aria-label="Contactgegevens">
+        <div class="in">
+          <h3>B&amp;F Aluwerken</h3>
+          <address>Kortrijksebaan 7A<br>3220 Holsbeek</address>
+          <div class="lijnen">
+            <span>Tel.</span><a href="tel:+3216571217">016 57 12 17</a>
+            <span>Gsm</span><a href="tel:+32498120320">0498 12 03 20</a>
+            <span>E-mail</span><a href="mailto:info@bf-aluwerken.be">info@bf-aluwerken.be</a>
+          </div>
+          <table class="uren">
+            <caption>Toonzaal</caption>
+            <tr><th scope="row">Maandag tot vrijdag</th><td>Op afspraak</td></tr>
+            <tr><th scope="row">Zaterdag en zondag</th><td>14u tot 18u</td></tr>
+            <tr><th scope="row">Feestdagen</th><td>Gesloten</td></tr>
+          </table>
+        </div>
+        <iframe title="Kaart: Kortrijksebaan 7A, Holsbeek" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Kortrijksebaan%207A%2C%203220%20Holsbeek&amp;z=14&amp;output=embed"></iframe>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="voet">
+  <div class="wrap">
+    <div class="kolommen">
+      <div class="merk">
+        <img src="img/logo-wit.png" width="465" height="120" alt="B&amp;F Aluwerken" loading="lazy">
+        <p>Ontwerp en plaatsing van aluminium veranda's, pergola's, carports, ramen en deuren.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Kortrijksebaan 7A<br>3220 Holsbeek</li>
+          <li><a href="tel:+3216571217">016 57 12 17</a></li>
+          <li><a href="tel:+32498120320">0498 12 03 20</a></li>
+          <li><a href="mailto:info@bf-aluwerken.be">info@bf-aluwerken.be</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Aanbod</h4>
+        <ul>
+          <li><a href="#aanbod">Veranda's</a></li>
+          <li><a href="#aanbod">Pergola's</a></li>
+          <li><a href="#aanbod">Carports</a></li>
+          <li><a href="#aanbod">Ramen en deuren</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Toonzaal</h4>
+        <ul>
+          <li>Zaterdag en zondag: 14u tot 18u</li>
+          <li>Maandag tot vrijdag: op afspraak</li>
+          <li>Gesloten op feestdagen</li>
+        </ul>
+      </div>
+    </div>
+    <div class="onder">
+      <span>&copy; 2026 B&amp;F Aluwerken bvba, BTW BE 0866.495.654</span>
+      <p class="concept">Concept van een website op maat voor B&amp;F Aluwerken, door Sebbe. Alle foto's en gegevens komen van B&amp;F Aluwerken.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const kop = document.getElementById('kop'), ham = kop.querySelector('.hamburger'), gm = document.getElementById('gsm-menu');
+  const zet = o => { kop.classList.toggle('open', o); ham.setAttribute('aria-expanded', o); ham.setAttribute('aria-label', o ? 'Menu sluiten' : 'Menu openen'); document.body.style.overflow = o ? 'hidden' : ''; };
+  ham.addEventListener('click', () => zet(!kop.classList.contains('open')));
+  gm.addEventListener('click', e => { if (e.target.closest('a')) zet(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && kop.classList.contains('open')) { zet(false); ham.focus(); } });
+
+  const g = document.getElementById('galerij'), items = [...g.children], meer = document.getElementById('meer'), fk = [...document.querySelectorAll('.filter button')];
+  let filter = 'alles', alles = false;
+  const toon = () => {
+    let n = 0;
+    items.forEach(b => { const ok = filter === 'alles' || b.dataset.cat === filter; const z = ok && (alles || filter !== 'alles' || n < 6); if (ok) n++; b.hidden = !z; });
+    meer.parentElement.hidden = alles || filter !== 'alles';
+  };
+  const kies = f => { filter = f; fk.forEach(x => x.setAttribute('aria-pressed', x.dataset.f === f)); toon(); };
+  fk.forEach(b => b.addEventListener('click', () => kies(b.dataset.f)));
+  document.querySelectorAll('[data-zet]').forEach(a => a.addEventListener('click', () => kies(a.dataset.zet)));
+  meer.addEventListener('click', () => { alles = true; toon(); items[6] && items[6].focus(); });
+  toon();
+
+  const lb = document.getElementById('lb'), li = lb.querySelector('img'), lc = lb.querySelector('figcaption');
+  let lijst = [], i = 0;
+  const open = n => { i = (n + lijst.length) % lijst.length; const b = lijst[i]; const t = b.querySelector('span').textContent; li.src = b.dataset.groot; li.alt = t; lc.textContent = t; if (!lb.open) lb.showModal(); };
+  items.forEach(b => b.addEventListener('click', () => { lijst = items.filter(x => !x.hidden); open(lijst.indexOf(b)); }));
+  lb.querySelector('.sluit').addEventListener('click', () => lb.close());
+  lb.querySelector('.vorige').addEventListener('click', () => open(i - 1));
+  lb.querySelector('.volgende').addEventListener('click', () => open(i + 1));
+  lb.addEventListener('click', e => { if (e.target === lb || e.target.tagName === 'FIGURE') lb.close(); });
+  lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') open(i - 1); if (e.key === 'ArrowRight') open(i + 1); });
+
+  const f = document.getElementById('aanvraag'), m = f.querySelector('.melding');
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const req = [...f.querySelectorAll('[required]')];
+    const leeg = req.filter(x => !x.value.trim());
+    req.forEach(x => x.setAttribute('aria-invalid', leeg.includes(x)));
+    m.hidden = false;
+    if (leeg.length) { m.classList.add('fout'); m.textContent = 'Vul nog uw naam, telefoonnummer en gemeente in.'; leeg[0].focus(); return; }
+    m.classList.remove('fout');
+    m.textContent = 'Bedankt, ' + f.naam.value.trim().split(' ')[0] + '. Op de echte site komt uw aanvraag nu rechtstreeks bij B&F Aluwerken toe. In dit voorstel wordt niets verstuurd.';
+  });
+})();
+</script>
+</body>
+</html>
