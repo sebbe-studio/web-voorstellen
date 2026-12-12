@@ -56,7 +56,7 @@ p{margin:0 0 14px}
 .panneau{position:relative;margin-top:-236px;background:var(--pierre);padding:36px 56px 36px;max-width:820px;border-top:4px solid var(--or)}
 .lieu{display:flex;align-items:center;gap:12px;margin:0 0 12px;color:var(--gris);font-size:16px}
 .lieu img{width:86px}
-h1{font-size:clamp(40px,4.6vw,66px);line-height:1.04;max-width:15ch}
+h1{font-size:clamp(33px,3.5vw,52px);line-height:1.06;max-width:17ch;text-wrap:balance}
 .ouv .chapeau{font-size:19px;max-width:50ch;margin:16px 0 22px}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
 
@@ -217,6 +217,9 @@ legend{font-weight:600;font-size:16px;margin-bottom:8px;padding:0}
  .barre-m{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(247,246,242,.97);border-top:1px solid var(--trait)}
  .barre-m .btn{min-height:46px;font-size:15px;padding:10px}
 }
+.actions{align-items:center}
+.bel{font-size:16px}
+.bel a{color:inherit;font-weight:600;text-underline-offset:4px}
 </style>
 </head>
 <body>
@@ -252,12 +255,11 @@ legend{font-weight:600;font-size:16px;margin-bottom:8px;padding:0}
  </figure>
  <div class="c">
   <div class="panneau">
-   <p class="lieu"><img src="img/epv.webp" width="400" height="185" alt="Label Entreprise du Patrimoine Vivant">Peintre d'églises à Guessling-Hémering, en Moselle</p>
-   <h1>Rendre aux églises leurs couleurs, des murs à la voûte.</h1>
-   <p class="chapeau">Depuis 1902, la famille Kling restaure l'intérieur des églises du Grand Est : murs et plafonds, statues, dorure à la feuille d'or, faux marbres et décors peints.</p>
+   <h1>La famille Kling restaure l'intérieur des églises du Grand Est depuis 1902</h1>
+   <p class="chapeau">Murs et plafonds, statues, dorure à la feuille d'or, faux marbres et décors peints&nbsp;: nous rendons aux églises leurs couleurs, depuis notre atelier de Guessling-Hémering, en Moselle.</p>
    <div class="actions">
     <a class="btn" href="#diagnostic">Demander un diagnostic</a>
-    <a class="btn sec" href="#geste">Voir une restauration</a>
+    <span class="bel">ou appelez le <a href="tel:+33387909294">03&nbsp;87&nbsp;90&nbsp;92&nbsp;94</a></span>
    </div>
   </div>
  </div>
@@ -270,7 +272,7 @@ legend{font-weight:600;font-size:16px;margin-bottom:8px;padding:0}
    <figcaption class="legende">Église de Bechy</figcaption>
   </figure>
   <div>
-   <h2 id="t-chantier">Un chantier d'église, dans l'ordre.</h2>
+   <h2 id="t-chantier">Comment se déroule la restauration d'une église</h2>
    <p class="intro">Avant le premier coup de pinceau, l'édifice est protégé et l'échafaudage monté. Une restauration intérieure se déroule ainsi.</p>
    <ol class="etapes">
     <li><div><strong>Bâchage complet de l'édifice</strong><span>L'intérieur de l'édifice est entièrement bâché avant les travaux.</span></div></li>
@@ -288,7 +290,7 @@ legend{font-weight:600;font-size:16px;margin-bottom:8px;padding:0}
 <section class="geste" id="geste" aria-labelledby="t-geste">
  <div class="c">
   <div class="geste-tete">
-   <h2 id="t-geste">Un Christ en croix, restauré geste par geste.</h2>
+   <h2 id="t-geste">Nous avons restauré ce Christ en croix en six étapes</h2>
    <p class="intro" style="margin:0">Faites glisser le curseur : six photos de l'atelier, du bois mis à nu à la polychromie terminée, avec les gestes de chaque étape.</p>
   </div>
   <div class="atelier">
@@ -326,7 +328,7 @@ legend{font-weight:600;font-size:16px;margin-bottom:8px;padding:0}
 
 <section class="ouvrages" id="ouvrages" aria-labelledby="t-ouvrages">
  <div class="c">
-  <h2 id="t-ouvrages">Ce que nous restaurons dans l'église.</h2>
+  <h2 id="t-ouvrages">Ce que nous restaurons dans l'église</h2>
   <p class="intro">Au-delà des murs et des plafonds, tout le petit patrimoine de l'édifice : ce qui fait qu'une église ressemble à elle-même.</p>
   <div class="mosaique">
    <article class="ouvrage o1">
@@ -363,7 +365,7 @@ legend{font-weight:600;font-size:16px;margin-bottom:8px;padding:0}
 
 <section class="eglises" id="eglises" aria-labelledby="t-eglises">
  <div class="c">
-  <h2 id="t-eglises">Églises restaurées.</h2>
+  <h2 id="t-eglises">Des églises que nous avons restaurées</h2>
   <p class="intro">Quelques chantiers parmi nos références, en Moselle, en Meurthe-et-Moselle, en Haute-Marne et en Alsace.</p>
   <ul class="nefs">
    <li><div class="arche"><img src="img/rohrbach.webp" width="800" height="600" alt="Chœur clair avec crucifix et vitraux"></div><h3>Rohrbach-lès-Bitche</h3><p>Moselle</p></li>
@@ -384,7 +386,7 @@ legend{font-weight:600;font-size:16px;margin-bottom:8px;padding:0}
  <div class="c">
   <div class="grille">
    <div>
-    <h2 id="t-maison">Une entreprise familiale depuis 1902.</h2>
+    <h2 id="t-maison">Le métier se transmet dans la famille Kling depuis 1902</h2>
     <p class="intro">Le métier se transmet dans la famille Kling depuis plus de cent vingt ans, d'Haguenau à Guessling-Hémering.</p>
     <ol class="frise">
      <li><b>1902</b><span>Victor Kling fonde l'entreprise, avec son siège à Haguenau, en Alsace. Son fils Marcel reprend ensuite l'atelier.</span></li>
@@ -417,7 +419,7 @@ legend{font-weight:600;font-size:16px;margin-bottom:8px;padding:0}
 <section class="diag" id="diagnostic" aria-labelledby="t-diag">
  <div class="c grille">
   <div>
-   <h2 id="t-diag">Demander une visite de l'édifice.</h2>
+   <h2 id="t-diag">Demandez un diagnostic de votre église</h2>
    <p class="intro">Mairie, conseil de fabrique, paroisse, architecte ou particulier : décrivez l'édifice et les travaux envisagés. Nous venons voir l'ouvrage, puis vous remettons un diagnostic et un devis détaillé.</p>
    <form id="form" novalidate>
     <div class="ligne">
