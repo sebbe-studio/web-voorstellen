@@ -302,6 +302,24 @@ button{font-family:inherit}
 .titres li,.titres li:nth-child(even),.titres li:not(:nth-child(3n+1)){padding:0!important}
 .coord{border:0!important;padding:0!important}
 @media (max-width:700px){.hero h1{font-size:34px}}
+
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:2px}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:2px}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
+.btn.laiton,.puces input:checked+span{background:#86662F;border-color:#86662F}.btn.laiton:hover{background:#735727;border-color:#735727}
 </style>
 </head>
 <body>
@@ -530,6 +548,22 @@ button{font-family:inherit}
   </div>
 </section>
 
+<!-- vragen -->
+<section class="vragen" id="vragen" aria-labelledby="vragen-kop">
+  <div class="wrap">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop">Ce qu&#x27;on demande à l&#x27;atelier avant de lui confier une pièce</h2>
+      <div class="vragen-lijst">
+        <details><summary>L&#x27;atelier travaille-t-il pour les particuliers ?</summary><p>Oui. L&#x27;atelier travaille pour le Sénat, les monuments historiques et les services de conservation du patrimoine, mais aussi pour des clients privés.</p></details>
+        <details><summary>Que faut-il envoyer pour une première demande ?</summary><p>Décrivez la pièce ou le projet, photos à l&#x27;appui si vous en avez : un meuble à restaurer, un intérieur à aménager ou une création.</p></details>
+        <details><summary>Qui dessine le projet ?</summary><p>Le bureau d&#x27;études de l&#x27;atelier analyse le projet et dessine les plans. En restauration, il identifie d&#x27;abord l&#x27;œuvre, puis établit un protocole d&#x27;intervention.</p></details>
+        <details><summary>Les finitions respectent-elles les techniques anciennes ?</summary><p>Oui. Les finitions anciennes se font aux cires et gommes laques, préparées et appliquées par l&#x27;atelier, qui conserve aussi un stock de placages anciens.</p></details>
+        <details><summary>Peut-on visiter l&#x27;atelier ?</summary><p>Oui, toute l&#x27;année, en visite guidée, pour 12 € par personne. Vous suivez chaque étape d&#x27;une réalisation, du bureau d&#x27;études à la cabine à vernir.</p></details>
+        <details><summary>Quand l&#x27;atelier est-il ouvert ?</summary><p>Du lundi au jeudi de 8 h à 12 h et de 13 h à 17 h 30, le vendredi de 8 h à 12 h 30. L&#x27;atelier ferme les trois premières semaines d&#x27;août.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="etude" id="etude" aria-labelledby="t-et">
   <div class="wrap">
     <div>
