@@ -38,7 +38,7 @@ button{font:inherit;color:inherit}
 .nav a{text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
 .nav a:hover{border-bottom-color:var(--vert)}
 .panier-btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 16px;border-radius:999px;background:var(--fonce);color:var(--blanc);text-decoration:none;font-weight:600;font-size:15.5px;white-space:nowrap}
-.panier-btn .n{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:12px;background:var(--vert);color:#fff;font-size:13.5px;padding:0 6px}
+.panier-btn .n{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:3px;background:var(--vert);color:#fff;font-size:13.5px;padding:0 6px}
 .menu-btn{display:none;background:none;border:1.5px solid var(--encre);border-radius:999px;padding:10px 16px;font-weight:600;cursor:pointer}
 
 /* ouverture */
@@ -104,7 +104,7 @@ button{font:inherit;color:inherit}
 .fiche{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;margin-top:34px;align-items:start}
 .galerie-grande{aspect-ratio:3/4;background:#DAD5CE;border-radius:4px;overflow:hidden;position:relative}
 .galerie-grande img{width:100%;height:100%;object-fit:cover}
-.galerie-grande .lab{position:absolute;left:12px;bottom:12px;background:rgba(30,22,18,.82);color:#fff;font-size:14px;padding:5px 11px;border-radius:999px}
+.galerie-grande .lab{position:absolute;left:12px;bottom:12px;background:rgba(30,22,18,.82);color:#fff;font-size:14px;padding:5px 11px;border-radius:2px}
 .vignettes{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .vignettes button{width:68px;height:68px;padding:0;border:2px solid transparent;border-radius:4px;overflow:hidden;cursor:pointer;background:#DAD5CE}
 .vignettes button[aria-pressed="true"]{border-color:var(--fonce)}
@@ -146,7 +146,7 @@ button{font:inherit;color:inherit}
 .frise li{display:grid;grid-template-columns:140px 1fr;gap:22px;padding:20px 0;border-top:1px solid var(--filet)}
 .frise b{font:600 24px/1.2 var(--serif);font-variant-numeric:lining-nums}
 .frise p{font-size:16.5px}
-.label-epv{margin-top:28px;padding:20px 22px;background:var(--blanc);border-left:4px solid var(--vert);font-size:16.5px}
+.label-epv{margin-top:28px;padding:20px 22px;background:var(--blanc);font-size:16.5px}
 
 /* contact */
 .contact{background:var(--blanc);border-top:1px solid var(--filet)}
@@ -175,7 +175,7 @@ fieldset.champ{border:0;margin:0;padding:0}
 .radios label:has(input:checked){border-color:var(--fonce);background:#ECE8E2}
 .envoi{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:24px}
 .erreur{font-weight:500;font-size:15px;color:#A3361F}
-.merci{margin-top:34px;padding:26px;background:#E8F1EA;border-left:4px solid var(--vert);font-size:18.5px}
+.merci{margin-top:34px;padding:26px;background:#E8F1EA;font-size:18.5px}
 .coord{font-size:16px}
 .coord h3{font:600 17px/1.3 var(--sans);margin-top:24px}
 .coord h3:first-child{margin-top:0}
@@ -228,6 +228,10 @@ fieldset.champ{border:0;margin:0;padding:0}
   .chiffres dt{font-size:22px}
   .pied-in{flex-direction:column}
 }
+.actions{align-items:center}
+.bel{font-size:16px;color:#B9AEA4}
+.bel a{color:#fff;font-weight:600;text-underline-offset:4px}
+.ouverture h1{text-wrap:balance}
 </style>
 </head>
 <body>
@@ -251,18 +255,12 @@ fieldset.champ{border:0;margin:0;padding:0}
 <section class="ouverture" id="haut" aria-labelledby="titre">
   <div class="cadre ouv-grille">
     <div class="ouv-texte">
-      <h1 id="titre">Cuirs de bovins tannés au Monastère, en Aveyron, depuis 1880.</h1>
+      <h1 id="titre">La Tannerie Arnal tanne des cuirs de bovins en Aveyron depuis 1880</h1>
       <p>Tannage végétal, minéral ou combiné, sur un même site : des cuirs pour la sellerie et la bourrellerie, la maroquinerie, la chaussure et les usages techniques. Indiquez-nous votre besoin, nous vous proposons le cuir adapté.</p>
       <div class="actions">
-        <a class="btn plein" href="#cuirs">Choisir un cuir</a>
-        <a class="btn clair" href="#contact">Demander des échantillons</a>
+        <a class="btn plein" href="#contact">Demander des échantillons</a>
+        <span class="bel">ou appelez le <a href="tel:+33565670066">05&nbsp;65&nbsp;67&nbsp;00&nbsp;66</a></span>
       </div>
-      <dl class="chiffres">
-        <div><dt>1880</dt><dd>fondation par Auguste Arnal</dd></div>
-        <div><dt>3 tannages</dt><dd>végétal, minéral et combiné</dd></div>
-        <div><dt>21 cuirs</dt><dd>avec fiche technique</dd></div>
-        <div><dt>EPV</dt><dd>Entreprise du Patrimoine Vivant depuis 2015</dd></div>
-      </dl>
     </div>
     <div class="peaux">
       <figure><img src="img/h-peaux.webp" width="600" height="800" alt="Peaux de cuir naturel suspendues dans l'atelier."><figcaption>Peaux en atelier</figcaption></figure>
@@ -274,7 +272,7 @@ fieldset.champ{border:0;margin:0;padding:0}
 
 <section class="section" id="cuirs" aria-labelledby="cuirs-titre">
   <div class="cadre">
-    <h2 class="titre" id="cuirs-titre">Choisissez votre cuir, épaisseur comprise</h2>
+    <h2 class="titre" id="cuirs-titre">Choisissez votre cuir et son épaisseur</h2>
     <p class="chapo">Chaque cuir est montré par sa tranche, du plus fin au plus épais : la hauteur correspond à son épaisseur standard. Filtrez par métier ou par tannage, ouvrez la fiche technique, puis ajoutez les cuirs qui vous intéressent à votre demande d'échantillons.</p>
 
     <div class="filtres">
@@ -337,7 +335,7 @@ fieldset.champ{border:0;margin:0;padding:0}
 
 <section class="section fabrication" id="fabrication" aria-labelledby="fab-titre">
   <div class="cadre">
-    <h2 class="titre" id="fab-titre">De la peau brute au cuir, en six étapes</h2>
+    <h2 class="titre" id="fab-titre">Comment nous tannons une peau, en six étapes</h2>
     <p class="chapo">Le tannage transforme les peaux issues de l'industrie agro-alimentaire en un matériau durable. À la Tannerie Arnal, chaque cuir passe par les mêmes étapes.</p>
     <ol class="etapes">
       <li><img src="img/e-triage.webp" width="600" height="800" alt="Peaux brutes empilées avant le tri." loading="lazy"><span class="num">Étape 1</span><h3>Le triage</h3><p>On tanne ensemble des peaux semblables en poids et en caractéristiques, pour un tannage homogène.</p></li>
@@ -358,7 +356,7 @@ fieldset.champ{border:0;margin:0;padding:0}
       <figure><img src="img/t-historique.webp" width="600" height="458" alt="Photographie ancienne des bâtiments de la tannerie au bord de l'Aveyron." loading="lazy"><figcaption>Les bâtiments au bord de l'Aveyron.</figcaption></figure>
     </div>
     <div>
-      <h2 class="titre" id="hist-titre">Plus de 140 ans au bord de l'Aveyron</h2>
+      <h2 class="titre" id="hist-titre">La tannerie travaille au bord de l'Aveyron depuis 1880</h2>
       <p class="chapo">D'une tannerie artisanale de bourrellerie à l'un des rares fabricants européens qui maîtrisent tous les types de tannage sur un même site.</p>
       <ol class="frise">
         <li><b>1880</b><p>Auguste Arnal acquiert au Monastère-sous-Rodez une tannerie artisanale d'environ 12 à 15 personnes, qui fabrique du cuir pour la bourrellerie et le harnachement.</p></li>
