@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Alain Le Ny · Couverture, zinguerie et monuments historiques à Dardilly (Rhône)</title>
+<meta name="description" content="Couvreurs, zingueurs et plieurs à Dardilly depuis trois générations : restauration de monuments historiques, toitures de particuliers, bardage, entretien et atelier de pliage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@80..100,600..800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>
+:root{--zinc:#EEF1F1;--blanc:#F8F9F8;--ardoise:#1E262B;--ardoise2:#2A343A;--vert:#2E7A70;--vert2:#24635B;--cuivre:#A9623A;--gris:#5B666C;
+--t:'Archivo',system-ui,sans-serif;--s:'Source Sans 3',system-ui,sans-serif;--cadre:1240px;--th:72px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--th) + 8px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--zinc);color:var(--ardoise);font:400 1.1rem/1.6 var(--s);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{color:var(--vert)}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+h1,h2,h3{font-family:var(--t);font-weight:700;font-stretch:88%;line-height:1.06;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,3.7vw,3.35rem);max-width:20ch}
+h2{font-size:clamp(1.9rem,3.2vw,2.9rem);max-width:20ch}
+h3{font-size:1.28rem;line-height:1.2;font-stretch:92%}
+p{margin:0 0 1em;max-width:64ch}
+.cadre{width:min(100% - 48px,var(--cadre));margin-inline:auto}
+.sec{padding-block:clamp(80px,10vw,136px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:2px;border:0;
+  background:var(--vert);color:#fff;font:600 1.05rem/1 var(--s);text-decoration:none;cursor:pointer;transition:background .25s}
+.btn:hover{background:var(--vert2);color:#fff}
+
+.tete{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--zinc) 94%,transparent);backdrop-filter:blur(8px)}
+.tete-in{height:var(--th);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.merk{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.merk span{font:700 1.4rem/1 var(--t);font-stretch:85%;letter-spacing:-.01em}
+.merk small{font:500 .8rem/1.3 var(--s);color:var(--gris);margin-top:4px}
+.nav{display:flex;gap:26px;align-items:center;font-size:1rem}
+.nav a{text-decoration:none}
+.nav .tel{font-weight:600}
+@media (max-width:1000px){.nav a:not(.tel){display:none}}
+
+/* opening */
+.ouv{min-height:calc(100svh - var(--th));display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.ouv-tekst{display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,6vw,96px) clamp(24px,5vw,80px) clamp(40px,6vw,96px) max(24px,calc((100vw - var(--cadre)) / 2))}
+.lead{font-size:1.2rem;line-height:1.55;max-width:44ch;color:#2E3940}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin:30px 0 0}
+.bel a{font-weight:600;white-space:nowrap}
+.ouv-foto{margin:0;position:relative;min-height:420px}
+.ouv-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ouv-foto figcaption{position:absolute;left:0;bottom:0;margin:0;padding:12px 16px;background:rgba(30,38,43,.82);color:#E8ECEC;font-size:.85rem;max-width:none}
+figcaption{font-size:.88rem;line-height:1.45;margin-top:10px;color:var(--gris);max-width:56ch}
+@media (max-width:860px){.ouv{grid-template-columns:1fr;min-height:0}.ouv-tekst{min-height:calc(100svh - var(--th));padding:32px 24px}.ouv-foto{min-height:62svh}}
+@media (max-width:700px){:root{--th:64px}.ouv-tekst{justify-content:flex-start;padding-top:36px}}
+
+/* Notre-Dame */
+.nd{background:var(--ardoise);color:#E7EBEC}
+.nd figcaption{color:#A9B3B7}
+.nd a:hover{color:#fff}
+.nd-kop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,6vw,96px);align-items:start;margin-bottom:56px}
+.nd-kop p{color:#C9D0D2}
+.fait{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.fait li{display:grid;grid-template-columns:2.6rem 1fr;gap:14px;align-items:start}
+.fait .mat{width:2.6rem;height:2.6rem;border-radius:50%;display:block}
+.mat-plomb{background:radial-gradient(circle at 35% 30%,#B9C1C5,#7D878C 60%,#5F696E)}
+.mat-cuivre{background:radial-gradient(circle at 35% 30%,#E7A57B,#B4683C 60%,#874624)}
+.mat-ardoise{background:radial-gradient(circle at 35% 30%,#6E7A82,#3D474D 60%,#2A3237)}
+.fait h3{margin:.1em 0 .25em;font-size:1.15rem}
+.fait p{margin:0;color:#C9D0D2;font-size:1rem}
+.nd-fotos{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:auto auto;gap:16px}
+.nd-fotos figure{margin:0}
+.nd-fotos img{width:100%;height:100%;object-fit:cover}
+.nd-fotos .groot{grid-row:span 2}
+.nd-fotos .groot img{aspect-ratio:3/4}
+.nd-fotos .klein img{aspect-ratio:4/3}
+.nd-bron{font-size:.85rem;color:#98A3A8;margin-top:28px}
+@media (max-width:860px){.nd-kop{grid-template-columns:1fr}.nd-fotos{grid-template-columns:1fr 1fr}.nd-fotos .groot{grid-column:span 2;grid-row:auto}.nd-fotos .groot img{aspect-ratio:4/3}}
+
+/* réalisations */
+.rea-kop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 64px;align-items:end;margin-bottom:44px}
+.rea-kop p{margin:0}
+.rea{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px clamp(20px,2.6vw,36px)}
+.rea figure{margin:0 0 16px;aspect-ratio:3/2;overflow:hidden;background:#d5dadb}
+.rea img{width:100%;height:100%;object-fit:cover}
+.rea h3{margin-bottom:.3em}
+.rea p{font-size:1rem;color:#36424A;margin:0}
+@media (max-width:980px){.rea{grid-template-columns:repeat(2,minmax(0,1fr))}.rea-kop{grid-template-columns:1fr}}
+@media (max-width:560px){.rea{grid-template-columns:1fr}}
+
+/* atelier de pliage */
+.atelier{background:var(--blanc)}
+.at-raster{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.at-fotos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.at-fotos figure{margin:0}
+.at-fotos img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.at-fotos .breed{grid-column:span 2}
+.at-fotos .breed img{aspect-ratio:3/2}
+.etapes{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:18px;counter-reset:e}
+.etapes li{display:grid;grid-template-columns:2.4rem 1fr;gap:14px;align-items:baseline}
+.etapes .num{font:700 1.5rem/1 var(--t);color:var(--cuivre)}
+.etapes h3{font-size:1.12rem;margin:0 0 .2em}
+.etapes p{margin:0;font-size:1rem;color:#36424A}
+@media (max-width:860px){.at-raster{grid-template-columns:1fr}}
+
+/* tijdlijn */
+.histoire{background:var(--zinc)}
+.h-kop{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 48px;margin-bottom:36px}
+.h-kop p{margin:0;max-width:52ch}
+.h-nav{display:flex;gap:10px}
+.h-nav button{width:52px;height:52px;border-radius:50%;border:0;background:var(--ardoise);color:#fff;font:600 1.3rem/1 var(--s);cursor:pointer;transition:background .2s,opacity .2s}
+.h-nav button:hover{background:var(--vert)}
+.h-nav button:disabled{opacity:.3;cursor:default;background:var(--ardoise)}
+.tijd{list-style:none;margin:0;padding:0 0 18px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,300px);gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;
+  padding-left:max(24px,calc((100vw - var(--cadre)) / 2));padding-right:24px;scroll-padding-left:max(24px,calc((100vw - var(--cadre)) / 2))}
+.t-item{scroll-snap-align:start}
+.t-item figure{margin:0 0 16px;height:220px;overflow:hidden;background:#d5dadb}
+.t-item figure img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.t-leeg{height:220px;margin-bottom:16px;background:var(--ardoise2);display:flex;align-items:flex-end;padding:18px 20px}
+.t-leeg .t-jaar{font-size:4.2rem;color:#D58A5E;margin:0}
+.t-jaar{display:block;font:700 2.6rem/1 var(--t);font-stretch:80%;color:var(--cuivre);margin-bottom:8px}
+.t-item h3{font-size:1.15rem;margin-bottom:.3em}
+.t-item p{font-size:1rem;margin:0;color:#36424A}
+.voortgang{height:4px;background:#D3D9DA;margin-top:20px;border-radius:2px;overflow:hidden}
+.voortgang span{display:block;height:100%;width:0;background:var(--cuivre);transition:width .2s}
+
+/* équipe */
+.eq{background:var(--blanc)}
+.eq-kop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 64px;align-items:end;margin-bottom:44px}
+.eq-kop p{margin:0}
+.trio{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,44px)}
+.trio h3{margin-bottom:.15em}
+.trio .rol{display:block;font-weight:600;color:var(--vert);margin-bottom:10px}
+.trio p{font-size:1rem;color:#36424A}
+.trio blockquote{margin:14px 0 0;padding:0;font:italic 400 1.08rem/1.45 var(--s);color:var(--ardoise)}
+.id{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 36px;margin:64px 0 0}
+.id dt{font-weight:600;font-size:.95rem;margin-bottom:4px}
+.id dd{margin:0;font-size:1rem;color:#36424A}
+@media (max-width:900px){.trio{grid-template-columns:1fr}.eq-kop{grid-template-columns:1fr}.id{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.id{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--ardoise);color:#E7EBEC}
+.contact a:hover{color:#fff}
+.ct-raster{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(32px,6vw,96px);align-items:start}
+.ct-intro{font-size:1.12rem;max-width:52ch;color:#C9D0D2}
+form{display:grid;gap:20px;margin-top:32px}
+fieldset{border:0;margin:0;padding:0}
+legend,label{display:block;font-weight:600;font-size:1rem;margin-bottom:8px;padding:0}
+.radios{display:flex;flex-wrap:wrap;gap:6px 22px}
+.radios label{display:flex;gap:9px;align-items:center;font-weight:400;margin:0;min-height:44px;cursor:pointer}
+input[type=radio]{accent-color:var(--vert);width:18px;height:18px}
+input[type=text],input[type=tel],input[type=email],select,textarea{width:100%;font:inherit;font-size:1.02rem;color:var(--ardoise);background:#F8F9F8;border:0;border-radius:2px;padding:13px 14px;min-height:50px}
+textarea{min-height:140px;resize:vertical}
+[aria-invalid="true"]{outline:2px solid #E9A27A;outline-offset:1px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.erreur{margin:0;color:#F2B48F;font-weight:600}
+.merci{font:700 1.6rem/1.3 var(--t);font-stretch:90%;max-width:30ch;margin-top:32px}
+.ct-aside h3{font:600 1rem/1.3 var(--s);margin:0 0 6px;color:#C9D0D2}
+.ct-aside p{margin:0 0 26px}
+.gros{font:700 1.9rem/1.1 var(--t);font-stretch:85%;text-decoration:none}
+@media (max-width:860px){.ct-raster{grid-template-columns:1fr}}
+@media (max-width:560px){.duo{grid-template-columns:1fr}}
+
+.pied{background:var(--ardoise);color:#C9D0D2;padding:0 0 40px;font-size:.9rem}
+.pied-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;padding-top:12px}
+.pied p{margin:0}
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:2px}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:2px}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
+</style>
+</head>
+<body>
+<header class="tete">
+  <div class="cadre tete-in">
+    <a class="merk" href="#main" aria-label="Alain Le Ny, accueil"><span>Alain Le Ny</span><small>Couverture, zinguerie, pliage</small></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#notre-dame">Notre-Dame</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#atelier">Atelier de pliage</a>
+      <a href="#histoire">Notre histoire</a>
+      <a href="#contact">Contact</a>
+      <a class="tel" href="tel:+33472520060">04 72 52 00 60</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="ouv" aria-labelledby="h1">
+  <div class="ouv-tekst">
+    <h1 id="h1">Couvreurs à Dardilly, pour les monuments historiques comme pour votre maison</h1>
+    <p class="lead">Couverture, zinguerie, charpente et bardage, avec notre propre atelier de pliage. Trois générations de couvreurs, du clocher d’Odenas à Notre-Dame de Paris.</p>
+    <p class="actions"><a class="btn" href="#contact">Demander un diagnostic</a><span class="bel">ou appelez le <a href="tel:+33472520060">04&nbsp;72&nbsp;52&nbsp;00&nbsp;60</a></span></p>
+  </div>
+  <figure class="ouv-foto"><img src="img/hero.webp" width="1200" height="1600" alt="Vue plongeante sur les toitures en plomb de Notre-Dame de Paris et sa flèche, au-dessus de la Seine" fetchpriority="high"><figcaption>Notre-Dame de Paris : la flèche et les toitures en plomb</figcaption></figure>
+</section>
+
+<section class="sec nd" id="notre-dame" aria-labelledby="nd-titre">
+  <div class="cadre">
+    <div class="nd-kop">
+      <div>
+        <h2 id="nd-titre">À Notre-Dame de Paris, nos couvreurs ont posé le plomb du transept nord et de la base de la flèche</h2>
+        <p>Pour la restauration de la cathédrale, nos équipes ont travaillé sur les couvertures, pendant que notre atelier de pliage façonnait à Lyon, durant plusieurs mois, des centaines de pièces en cuivre et en plomb.</p>
+        <p>Maîtrise d’ouvrage : Établissement public Rebâtir Notre-Dame de Paris. Maîtrise d’œuvre : Philippe Villeneuve, Pascal Prunet et Rémi Fromont, architectes en chef des monuments historiques.</p>
+      </div>
+      <ul class="fait">
+        <li><span class="mat mat-plomb" aria-hidden="true"></span><div><h3>Les couvertures du transept nord</h3><p>En plomb, avec leurs lucarnes, leurs outeaux et leurs faîtages.</p></div></li>
+        <li><span class="mat mat-plomb" aria-hidden="true"></span><div><h3>La base de la flèche</h3><p>Et le premier niveau ajouré, habillés de plomb coulé sur sable.</p></div></li>
+        <li><span class="mat mat-cuivre" aria-hidden="true"></span><div><h3>Des centaines de pièces façonnées à Lyon</h3><p>Éléments de couverture, cadrans d’horloges, abat-sons et frises, en cuivre ou en plomb.</p></div></li>
+        <li><span class="mat mat-ardoise" aria-hidden="true"></span><div><h3>La flèche, le beffroi nord, le parcours de visite</h3><p>Fraîchement restaurés par nos couvreurs, que l’équipe de l’atelier est venue voir sur place.</p></div></li>
+      </ul>
+    </div>
+    <div class="nd-fotos">
+      <figure class="groot"><img src="img/nd-fleche.webp" width="825" height="1100" alt="La flèche de Notre-Dame, sculptée et couverte de plomb, contre le ciel" loading="lazy" decoding="async"><figcaption>La flèche</figcaption></figure>
+      <figure class="klein"><img src="img/nd-frise.webp" width="1100" height="839" alt="Une frise en métal découpé en créneaux, posée en haut d’une charpente" loading="lazy" decoding="async"><figcaption>Une frise en métal, sur le chantier</figcaption></figure>
+      <figure class="klein"><img src="img/nd-toit.webp" width="1100" height="825" alt="Une équipe de couvreurs sur les toits de Notre-Dame, devant la flèche" loading="lazy" decoding="async"><figcaption>L’équipe sur les toits</figcaption></figure>
+      <figure class="klein"><img src="img/nd-tour.webp" width="1100" height="825" alt="Des compagnons en haut d’une tour de Notre-Dame, Paris en contrebas" loading="lazy" decoding="async"><figcaption>En haut des tours</figcaption></figure>
+      <figure class="klein"><img src="img/nd-portail.webp" width="1100" height="775" alt="Une dizaine de compagnons devant un portail de la cathédrale" loading="lazy" decoding="async"><figcaption>Les compagnons de l’atelier de pliage, en visite</figcaption></figure>
+    </div>
+    <p class="nd-bron">Sources : nos actualités, et la cartographie des entreprises de la restauration de Notre-Dame publiée par l’État.</p>
+  </div>
+</section>
+
+<section class="sec" id="realisations" aria-labelledby="r-titre">
+  <div class="cadre">
+    <div class="rea-kop">
+      <h2 id="r-titre">Des monuments historiques aux maisons de particuliers</h2>
+      <p>Tuiles, ardoises, zinc, cuivre et plomb : nos équipes interviennent dans tout le quart sud-est de la France et en région parisienne, pour les particuliers, les syndics, les architectes et les maîtres d’ouvrage publics.</p>
+    </div>
+    <ul class="rea"><li><figure><img src="img/brou.webp" width="1400" height="934" alt="Un toit de tuiles vernissées aux losanges jaunes, verts et rouges, vu d’en haut, au-dessus d’un cloître" loading="lazy" decoding="async"></figure><h3>Bourg-en-Bresse, monastère royal de Brou</h3><p>Les couvertures du bas-côté sud, en tuiles vernissées.</p></li><li><figure><img src="img/bonaventure.webp" width="1100" height="692" alt="Une toiture en tuiles canal de plusieurs teintes, avec un dôme d’ardoise au loin" loading="lazy" decoding="async"></figure><h3>Lyon, église Saint-Bonaventure</h3><p>Couverture en tuiles canal, panachées en trois teintes.</p></li><li><figure><img src="img/crematorium.webp" width="814" height="1000" alt="Les ardoises neuves d’un dôme, posées en écailles" loading="lazy" decoding="async"></figure><h3>Lyon, dôme du crématorium</h3><p>Réfection complète de la couverture du dôme, en ardoises naturelles.</p></li><li><figure><img src="img/maison.webp" width="1100" height="733" alt="Une maison individuelle à la toiture en zinc, sur une pelouse" loading="lazy" decoding="async"></figure><h3>Maisons de particuliers</h3><p>Diagnostic, réfection de toiture, zinguerie, fenêtres de toit et bardage.</p></li><li><figure><img src="img/bardage.webp" width="1100" height="726" alt="L’angle d’un immeuble entièrement habillé de bardage métallique sombre" loading="lazy" decoding="async"></figure><h3>Bardages et vêtures</h3><p>Bardages en zinc, en aluminium ou en acier, associés à une isolation par l’extérieur.</p></li><li><figure><img src="img/entretien.webp" width="1100" height="825" alt="Des tuiles couvertes de mousse et de lichen avant un démoussage" loading="lazy" decoding="async"></figure><h3>Entretien et urgences</h3><p>Contrats d’entretien, démoussage, nettoyage des chéneaux, et intervention rapide en cas de fuite.</p></li></ul>
+  </div>
+</section>
+
+<section class="sec atelier" id="atelier" aria-labelledby="a-titre">
+  <div class="cadre at-raster">
+    <div>
+      <h2 id="a-titre">Notre atelier de pliage façonne les pièces sur mesure</h2>
+      <p>Plieuse de 6 mètres et machines à commande numérique : nous fabriquons tous les profils dont nos chantiers ont besoin, des éléments de couverture aux ornements en cuivre. Nos confrères couvreurs peuvent aussi s’y fournir.</p>
+      <p>L’atelier est dirigé par Cyril Teoli, avec une équipe de neuf personnes pour les études et la fabrication.</p>
+      <ol class="etapes">
+        <li><span class="num" aria-hidden="true">1</span><div><h3>La cote sur site</h3><p>Nous mesurons sur le toit, ou avec notre drone quand l’accès est difficile.</p></div></li>
+        <li><span class="num" aria-hidden="true">2</span><div><h3>Les plans de fabrication</h3><p>Notre bureau d’études dessine les pièces et les plans de calepinage.</p></div></li>
+        <li><span class="num" aria-hidden="true">3</span><div><h3>La fabrication</h3><p>Les pièces sont pliées et assemblées dans notre atelier, à Dardilly.</p></div></li>
+        <li><span class="num" aria-hidden="true">4</span><div><h3>La pose</h3><p>Nos couvreurs posent selon les plans de pose du bureau d’études.</p></div></li>
+      </ol>
+    </div>
+    <div class="at-fotos">
+      <figure class="breed"><img src="img/p-cuivre.webp" width="1200" height="797" alt="Un compagnon façonne une pièce en cuivre à la pince" loading="lazy" decoding="async"></figure>
+      <figure><img src="img/p-lys.webp" width="946" height="1000" alt="Un ornement en cuivre en forme de fleur de lys" loading="lazy" decoding="async"></figure>
+      <figure><img src="img/p-bulbe.webp" width="1000" height="711" alt="Un bulbe en cuivre à pans, posé à l’atelier" loading="lazy" decoding="async"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec histoire" id="histoire" aria-labelledby="h-titre">
+  <div class="cadre h-kop">
+    <div>
+      <h2 id="h-titre">Trois générations de couvreurs, et une nouvelle équipe</h2>
+      <p>De Pierre Le Ny, compagnon du tour de France, aux trois collaborateurs formés dans la maison qui l’ont reprise en 2025.</p>
+    </div>
+    <div class="h-nav"><button type="button" id="t-vorige" aria-label="Étape précédente">&larr;</button><button type="button" id="t-volgende" aria-label="Étape suivante">&rarr;</button></div>
+  </div>
+  <ol class="tijd" id="tijd" tabindex="0" aria-label="Notre histoire, de 1933 à 2025"><li class="t-item"><figure><img src="img/h-tour.webp" width="553" height="900" alt="Photo ancienne : Pierre Le Ny et un compagnon, en habit de compagnon couvreur, pendant son tour de France" loading="lazy" decoding="async"></figure><span class="t-jaar">1933</span><h3>Pierre Le Ny s’installe à Saint-Lager</h3><p>Après son tour de France avec les Compagnons du Devoir, il rachète l’entreprise du couvreur de Saint-Lager, dans le Beaujolais.</p></li><li class="t-item"><figure><img src="img/h-1937.webp" width="570" height="900" alt="Photo ancienne : Pierre Le Ny au sommet du clocher de l’église d’Odenas, entouré d’échafaudages" loading="lazy" decoding="async"></figure><span class="t-jaar">1937</span><h3>Le clocher d’Odenas</h3><p>Son premier grand chantier. Suivront les églises de plus de 80 villes et villages du Beaujolais, de la Bresse, de l’Ain et des Savoies.</p></li><li class="t-item"><figure><img src="img/h-1950.webp" width="1100" height="725" alt="Photo ancienne : le stand de l’entreprise Le Ny sur un marché" loading="lazy" decoding="async"></figure><span class="t-jaar">1950</span><h3>Au marché de Quincié</h3><p>Le stand de l’entreprise Le Ny sur le marché de Quincié-en-Beaujolais.</p></li><li class="t-item"><figure><img src="img/h-alain.webp" width="580" height="391" alt="Photo ancienne : Alain Le Ny, à droite, sur un échafaudage" loading="lazy" decoding="async"></figure><span class="t-jaar">1963</span><h3>Alain Le Ny à son compte</h3><p>Après son CAP, un tour de France interrompu par le service militaire et le chantier de la gare des Brotteaux avec son père, il ouvre son entreprise à Lyon.</p></li><li class="t-item"><figure><img src="img/h-pierre.webp" width="590" height="396" alt="Photo ancienne : Pierre Le Ny à l’ouvrage, posant des ardoises" loading="lazy" decoding="async"></figure><span class="t-jaar">1966</span><h3>L’installation à Dardilly</h3><p>Le local de Lyon devient trop petit. À Dardilly viennent les chantiers publics, les clochers et les demeures des Monts d’Or.</p></li><li class="t-item"><div class="t-leeg"><span class="t-jaar">1970</span></div><h3>Pionniers du joint debout</h3><p>Pour refaire 20 000 m² de toitures à Lyon-Parilly, l’équipe apprend en Allemagne une technique alors méconnue en France.</p></li><li class="t-item"><div class="t-leeg"><span class="t-jaar">1979</span></div><h3>Meilleur Ouvrier de France</h3><p>Alain Le Ny obtient le titre en couverture, après plus de 1 200 heures de travail sur sa maquette.</p></li><li class="t-item"><div class="t-leeg"><span class="t-jaar">1984</span></div><h3>Le premier CAP couvreur du Rhône</h3><p>Alain Le Ny obtient l’ouverture d’une classe à Villeurbanne. Son fils Arnaud y entre comme apprenti, à 14 ans.</p></li><li class="t-item"><div class="t-leeg"><span class="t-jaar">1995</span></div><h3>Adil El Mansouri, apprenti</h3><p>Il commence son CAP de couvreur aux côtés d’Alain Le Ny.</p></li><li class="t-item"><div class="t-leeg"><span class="t-jaar">2005</span></div><h3>La deuxième génération</h3><p>Jean-Christophe Le Ny devient président, avec son frère Arnaud. La même année, Matthieu Millet arrive en alternance.</p></li><li class="t-item"><figure><img src="img/h-2025.webp" width="1400" height="990" alt="De gauche à droite : Matthieu Millet, Cyril Teoli, Jean-Christophe Le Ny, Adil El Mansouri, Arnaud Le Ny et Antoine Bonnet" loading="lazy" decoding="async"></figure><span class="t-jaar">2025</span><h3>Une nouvelle génération</h3><p>Le 24 juillet 2025, Adil El Mansouri, Cyril Teoli et Matthieu Millet reprennent l’entreprise, avec le soutien de la famille Le Ny.</p></li></ol>
+  <div class="cadre"><div class="voortgang" id="voortgang" aria-hidden="true"><span></span></div></div>
+</section>
+
+<section class="sec eq" id="equipe" aria-labelledby="e-titre">
+  <div class="cadre">
+    <div class="eq-kop">
+      <h2 id="e-titre">Trois dirigeants formés dans la maison</h2>
+      <p>Nous formons nos apprentis avec les Compagnons du Tour de France, de la Fédération et de l’Union, le CFA La Martinière et la MFR de Cormoranches, et nous accueillons des jeunes en insertion avec HandiBat, le GEICQ69 et le Foyer Mandela.</p>
+    </div>
+    <ul class="trio">
+      <li><h3>Adil El Mansouri</h3><span class="rol">Président</span><p>Apprenti couvreur en 1995, formé au plomb et à l’ardoise, puis chef d’équipe, conducteur de travaux et directeur technique.</p><blockquote>« J’ai la chance d’aimer ce que je fais, d’aimer partager, et de travailler en confiance avec mes partenaires. »</blockquote></li>
+      <li><h3>Matthieu Millet</h3><span class="rol">Directeur général, bureau d’études</span><p>Entré en alternance en BTS, il dirige le bureau d’études et le chiffrage, avec une équipe de trois personnes.</p><blockquote>« Le plus passionnant, c’est la diversité des édifices. »</blockquote></li>
+      <li><h3>Cyril Teoli</h3><span class="rol">Directeur général, atelier de pliage</span><p>Tourneur-fraiseur sur commande numérique de formation, arrivé en 2000 comme intérimaire, embauché comme aide plieur en 2001, il dirige l’atelier de pliage depuis plus de dix ans.</p></li>
+    </ul>
+    <dl class="id">
+      <div><dt>Adresse</dt><dd>3, chemin du Bois de Longe, 69575 Dardilly Cedex</dd></div>
+      <div><dt>Zone d’intervention</dt><dd>Quart sud-est de la France et région parisienne</dd></div>
+      <div><dt>Qualifications</dt><dd>Qualibat, dont 3194 couverture du patrimoine et des monuments historiques, et 3163 couverture en plomb</dd></div>
+      <div><dt>Moyens</dt><dd>30 véhicules, nacelles, camions plateaux, une grue de chantier, 1 000 m² d’échafaudages</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- vragen -->
+<section class="vragen" id="vragen" aria-labelledby="vragen-kop">
+  <div class="cadre">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop">Les questions qu’on nous pose avant un premier rendez-vous</h2>
+      <div class="vragen-lijst">
+        <details><summary>Intervenez-vous chez les particuliers ?</summary><p>Oui : diagnostic, réfection de toiture, zinguerie, fenêtres de toit, bardage et entretien. Pour le diagnostic, un conducteur de travaux se déplace avec son matériel ; selon la surface, il dure de une à quatre heures.</p></details>
+        <details><summary>J’ai une fuite. Que faire ?</summary><p>Appelez-nous, et n’essayez pas de colmater vous-même : un produit inadapté ne tient pas. Nos équipes font une réparation durable. Pour éviter la prochaine, nous proposons des contrats d’entretien avec un passage par an.</p></details>
+        <details><summary>Jusqu’où vous déplacez-vous ?</summary><p>Nos équipes interviennent dans tout le quart sud-est de la France, et en région parisienne.</p></details>
+        <details><summary>Êtes-vous qualifiés pour les monuments historiques ?</summary><p>Oui. Nous avons la qualification Qualibat 3194, pour la couverture du patrimoine ancien et des monuments historiques, et la 3163 pour la couverture en plomb.</p></details>
+        <details><summary>Peut-on vous commander seulement des pièces pliées ?</summary><p>Oui. Notre atelier de pliage fabrique aussi pour nos confrères couvreurs, sur plans, avec une plieuse de 6 mètres.</p></details>
+        <details><summary>Comment inspectez-vous un toit difficile d’accès ?</summary><p>Avec notre drone, piloté par une personne diplômée de la DGAC. Les images sont modélisées sur PIX4D, et notre bureau d’études en tire les métrés.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec contact" id="contact" aria-labelledby="ct-titre">
+  <div class="cadre ct-raster">
+    <div>
+      <h2 id="ct-titre">Demander un diagnostic</h2>
+      <p class="ct-intro">Une toiture à refaire, une fuite, un monument à restaurer ou des pièces à faire plier : décrivez votre projet. Un conducteur de travaux vous rappelle, et se déplace pour le diagnostic.</p>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>Vous êtes</legend>
+          <div class="radios">
+            <label><input type="radio" name="qui" value="particulier"> un particulier</label>
+            <label><input type="radio" name="qui" value="syndic"> un syndic ou un bailleur</label>
+            <label><input type="radio" name="qui" value="architecte"> un architecte ou un maître d’œuvre</label>
+            <label><input type="radio" name="qui" value="public"> un maître d’ouvrage public</label>
+            <label><input type="radio" name="qui" value="couvreur"> un couvreur (pièces pliées)</label>
+          </div>
+        </fieldset>
+        <div class="duo">
+          <div><label for="c-lieu">Commune du chantier</label><input type="text" id="c-lieu" name="lieu"></div>
+          <div><label for="c-type">Votre besoin</label>
+            <select id="c-type" name="besoin"><option value="">Je ne sais pas encore</option><option>Réfection de toiture</option><option>Une fuite, une urgence</option><option>Entretien, démoussage</option><option>Monument historique</option><option>Bardage</option><option>Pièces pliées sur mesure</option></select></div>
+        </div>
+        <div><label for="c-msg">Votre projet</label><textarea id="c-msg" name="msg"></textarea></div>
+        <div class="duo">
+          <div><label for="c-nom">Votre nom</label><input type="text" id="c-nom" name="nom" autocomplete="name"></div>
+          <div><label for="c-tel">Téléphone</label><input type="tel" id="c-tel" name="tel" autocomplete="tel"></div>
+        </div>
+        <div><label for="c-mail">E-mail</label><input type="email" id="c-mail" name="mail" autocomplete="email"></div>
+        <p class="erreur" id="erreur" role="alert" hidden></p>
+        <div><button class="btn" type="submit">Envoyer la demande</button></div>
+      </form>
+      <p class="merci" id="merci" tabindex="-1" hidden></p>
+    </div>
+    <aside class="ct-aside" aria-label="Coordonnées">
+      <h3>Par téléphone</h3>
+      <p><a class="gros" href="tel:+33472520060">04 72 52 00 60</a></p>
+      <h3>Par e-mail</h3>
+      <p><a href="mailto:sa.leny@leny-alain.fr">sa.leny@leny-alain.fr</a></p>
+      <h3>Adresse</h3>
+      <p>3, chemin du Bois de Longe<br>69575 Dardilly Cedex</p>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="cadre pied-in">
+    <p><strong>Alain Le Ny SAS</strong>, couverture, zinguerie, charpente et pliage à Dardilly (69). Photos : Alain Le Ny.</p>
+    <p>Concept de site sur mesure pour Alain Le Ny, par Sebbe.</p>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+// tijdlijn: knoppen en voortgang
+const tl = $('#tijd'), vor = $('#t-vorige'), vol = $('#t-volgende'), bar = $('#voortgang span');
+const stap = () => { const it = tl.querySelector('.t-item'); return it ? it.getBoundingClientRect().width + 28 : 300; };
+function stand() {
+  const max = tl.scrollWidth - tl.clientWidth;
+  vor.disabled = tl.scrollLeft <= 2; vol.disabled = tl.scrollLeft >= max - 2;
+  bar.style.width = (max > 0 ? Math.min(100, Math.max(8, (tl.scrollLeft / max) * 100)) : 100) + '%';
+}
+vor.addEventListener('click', () => tl.scrollBy({ left: -stap(), behavior: 'smooth' }));
+vol.addEventListener('click', () => tl.scrollBy({ left: stap(), behavior: 'smooth' }));
+tl.addEventListener('scroll', stand, { passive: true }); addEventListener('resize', stand); stand();
+tl.addEventListener('keydown', ev => { if (ev.key === 'ArrowRight') { ev.preventDefault(); vol.click(); } if (ev.key === 'ArrowLeft') { ev.preventDefault(); vor.click(); } });
+// formulier
+const form = $('#form'), err = $('#erreur');
+form.addEventListener('submit', ev => {
+  ev.preventDefault();
+  const manque = [], qui = form.querySelector('input[name=qui]:checked');
+  $$('#form [aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
+  if (!qui) manque.push('qui vous êtes');
+  [['#c-msg', 'votre projet'], ['#c-nom', 'votre nom'], ['#c-mail', 'votre e-mail']].forEach(([s, n]) => {
+    const el = $(s); const ok = s === '#c-mail' ? /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()) : el.value.trim();
+    if (!ok) { manque.push(n); el.setAttribute('aria-invalid', 'true'); }
+  });
+  if (manque.length) {
+    err.hidden = false; err.textContent = 'Il manque : ' + manque.join(', ') + '.';
+    (qui ? form.querySelector('[aria-invalid="true"]') : form.querySelector('input[name=qui]')).focus(); return;
+  }
+  err.hidden = true;
+  const m = $('#merci');
+  m.textContent = 'Merci, ' + $('#c-nom').value.trim() + '. Votre demande est prête. Sur le vrai site, elle arrive directement à Dardilly, et un conducteur de travaux vous rappelle.';
+  form.hidden = true; m.hidden = false; m.focus();
+});
+</script>
+</body>
+</html>
