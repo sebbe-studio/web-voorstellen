@@ -57,7 +57,7 @@ nav .btn:hover{color:#fff}
 /* hero */
 .hero{padding:clamp(36px,6vw,84px) 0 0}
 .hero-txt{display:grid;grid-template-columns:repeat(12,1fr);gap:0 24px;align-items:end}
-.hero h1{grid-column:1/9;font-size:clamp(44px,6vw,92px);line-height:1.02}
+.hero h1{grid-column:1/9;font-size:clamp(36px,4.3vw,66px);line-height:1.04;text-wrap:balance}
 .hero .chapo{grid-column:9/13;font-size:18px;color:var(--gris);padding-bottom:10px}
 .hero .actions{grid-column:1/13;display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:34px}
 .lien{color:var(--pullman);font-weight:500;text-decoration:none;border-bottom:1px solid var(--laiton);padding-bottom:3px}
@@ -286,6 +286,22 @@ button{font-family:inherit}
   .fenetre .cadre img{animation:none}
   *{transition:none!important}
 }
+/* herzien 12 dec: geen lijnen bij tekst, scheiden met ruimte en vlakken */
+.hero .bel{color:var(--gris)}
+.estampilles,.estampilles li,.estampilles li+li,.estampilles li:nth-child(3),.estampilles li:nth-child(n+3){border:0!important}
+.estampilles{gap:12px;margin-top:clamp(36px,4vw,56px)!important}
+.estampilles li{background:var(--blanc);padding:20px 22px!important}
+.etapes,.etapes li,.etapes li+li,.etapes li:nth-child(even){border:0!important}
+.etapes{gap:32px 28px!important}
+.etapes li,.etapes li+li,.etapes li:nth-child(even){padding:0!important}
+.metier,.metier:last-child{border:0}
+.metier+.metier{margin-top:8px}
+.clients{border-top:0}
+.titres,.titres li{border:0!important}
+.titres{gap:26px 32px}
+.titres li,.titres li:nth-child(even),.titres li:not(:nth-child(3n+1)){padding:0!important}
+.coord{border:0!important;padding:0!important}
+@media (max-width:700px){.hero h1{font-size:34px}}
 </style>
 </head>
 <body>
@@ -310,31 +326,23 @@ button{font-family:inherit}
 <main id="contenu">
 <section class="hero" aria-labelledby="titre">
   <div class="wrap hero-txt">
-    <h1 id="titre">Du bureau Louis&nbsp;XVI au wagon de l'Orient&nbsp;Express</h1>
-    <p class="chapo">L'Atelier Philippe Allemand restaure, aménage et crée en ébénisterie d'art depuis 1985, à Issoire. Pour le Sénat, les monuments historiques, l'Orient Express et des clients privés.</p>
+    <h1 id="titre">L'Atelier Philippe Allemand restaure et crée des meubles à&nbsp;Issoire depuis&nbsp;1985</h1>
+    <p class="chapo">Mobilier d'époque, aménagements intérieurs et voitures du Venice Simplon-Orient-Express&nbsp;: l'atelier travaille pour le Sénat, les monuments historiques et des clients privés.</p>
     <div class="actions">
       <a class="btn" href="#etude">Demander une étude</a>
-      <a class="lien" href="#convoi">Voir les voitures restaurées</a>
+      <span class="bel">ou appelez le <a class="lien" href="tel:+33473550206">04&nbsp;73&nbsp;55&nbsp;02&nbsp;06</a></span>
     </div>
   </div>
   <figure class="wrap fenetre">
     <div class="cadre"><img src="img/lac.webp" alt="Suite Le Lac de la voiture 4S du Venice Simplon-Orient-Express, murs en marqueterie de bois" width="1200" height="800" fetchpriority="high"></div>
     <figcaption><span>Suite «&nbsp;Le Lac&nbsp;», voiture 4S du Venice Simplon-Orient-Express</span><span>Création et restauration par l'atelier</span></figcaption>
   </figure>
-  <div class="wrap">
-    <ul class="estampilles">
-      <li><strong>Entreprise du Patrimoine Vivant</strong>Label obtenu en 2015</li>
-      <li><strong>Maître Artisan</strong>Ébénisterie d'art</li>
-      <li><strong>1 000 m² d'ateliers</strong>À Issoire, avec centre d'usinage</li>
-      <li><strong>Une quinzaine</strong>De salariés et apprentis</li>
-    </ul>
-  </div>
 </section>
 
 <section class="metiers" id="metiers" aria-labelledby="t-metiers">
   <div class="wrap">
     <div class="intro">
-      <h2 id="t-metiers">Trois métiers sous un même toit</h2>
+      <h2 id="t-metiers">L'atelier restaure l'ancien et fabrique le neuf</h2>
       <p>Une double compétence rare : restaurer l'ancien et fabriquer le neuf. Le même atelier, le même bureau d'études, les mêmes ébénistes.</p>
     </div>
 
@@ -409,7 +417,7 @@ button{font-family:inherit}
 <section id="patrimoine" aria-labelledby="t-pat">
   <div class="wrap">
     <div class="intro">
-      <h2 id="t-pat">Du Sénat aux monuments historiques</h2>
+      <h2 id="t-pat">L'atelier restaure aussi pour le Sénat et les monuments historiques</h2>
       <p>Portes de cathédrale, boiseries d'église, mobilier du Sénat : l'atelier intervient là où chaque pièce doit retrouver son état d'origine.</p>
     </div>
     <div class="grille">
@@ -452,7 +460,7 @@ button{font-family:inherit}
     <div class="haut">
       <figure><img src="img/atelier.webp" alt="Vue d'ensemble de l'atelier d'Issoire, établis et machines" width="1200" height="676" loading="lazy"></figure>
       <div class="texte">
-        <h2 id="t-at" style="margin-bottom:22px">Une affaire de famille, depuis 1985</h2>
+        <h2 id="t-at" style="margin-bottom:22px">Marjolaine et Grégoire Allemand ont repris l'atelier de leur père</h2>
         <p>Après les Compagnons du Devoir, l'École Boulle et de grands ateliers parisiens, Philippe Allemand crée son atelier d'ébénisterie d'art en 1985. Ses enfants, Marjolaine et Grégoire, ont repris l'entreprise ; Grégoire a appris la marqueterie auprès de son père, le soir après le travail.</p>
         <p>Les ébénistes viennent de toute la France pour travailler à Issoire. En marqueterie, les techniques restent celles d'autrefois, du sciage conique à la découpe élément par élément.</p>
         <figure class="citation">
@@ -461,6 +469,12 @@ button{font-family:inherit}
         </figure>
       </div>
     </div>
+    <ul class="estampilles">
+      <li><strong>Entreprise du Patrimoine Vivant</strong>Label obtenu en 2015</li>
+      <li><strong>Maître Artisan</strong>Ébénisterie d'art</li>
+      <li><strong>1 000 m² d'ateliers</strong>À Issoire, avec centre d'usinage</li>
+      <li><strong>Une quinzaine</strong>De salariés et apprentis</li>
+    </ul>
     <div class="bas">
       <figure><img src="img/marqueterie.webp" alt="Découpe d'une marqueterie au scalpel" width="1000" height="726" loading="lazy"><figcaption>L'atelier de marqueterie</figcaption></figure>
       <figure><img src="img/atelier-2.webp" alt="Zone de montage de l'atelier" width="900" height="507" loading="lazy"><figcaption>Fabrication, montage et finition : trois zones dans l'atelier</figcaption></figure>
@@ -499,7 +513,7 @@ button{font-family:inherit}
 <section class="presse" aria-labelledby="t-pr">
   <div class="wrap">
     <div class="intro">
-      <h2 id="t-pr">On en parle</h2>
+      <h2 id="t-pr">La presse et la télévision parlent de l'atelier</h2>
       <p>L'atelier a aussi été mis à l'honneur à la télévision, dans l'émission «&nbsp;Vous êtes formidables&nbsp;».</p>
     </div>
     <ul class="titres">
