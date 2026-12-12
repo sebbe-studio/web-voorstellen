@@ -57,9 +57,11 @@ p{margin:0 0 1em}
 /* ---------- héros ---------- */
 .heros{background:var(--vdg);color:#fff;display:grid;grid-template-columns:minmax(0,11fr) minmax(0,13fr);min-height:min(84vh,820px)}
 .heros-texte{padding:clamp(44px,5vw,80px) clamp(72px,7vw,120px) 56px var(--bord);display:flex;flex-direction:column;justify-content:center}
-.heros h1{font-size:clamp(40px,4.1vw,64px);font-variation-settings:"wdth" 114;font-weight:640;max-width:14ch}
+.heros h1{font-size:clamp(36px,3.7vw,58px);font-variation-settings:"wdth" 114;font-weight:640;max-width:17ch;text-wrap:balance}
 .heros .chapo{font-size:clamp(18px,1.5vw,21px);color:#DCE7E2;margin:28px 0 36px;max-width:36ch}
-.heros .actions{display:flex;flex-wrap:wrap;gap:14px}
+.heros .actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+.heros .bel{font-family:var(--sans);font-size:16px;opacity:.9}
+.heros .bel a{color:inherit;font-weight:650;text-underline-offset:4px}
 .heros-photo{position:relative;min-height:420px}
 .heros-photo picture,.heros-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:52% 60%}
 .heros-photo .credit{position:absolute;right:18px;bottom:14px;font-family:var(--sans);font-size:13px;color:#fff;background:rgba(23,32,30,.62);padding:5px 10px}
@@ -277,16 +279,11 @@ legend{font-family:var(--sans);font-weight:650;font-size:18px;padding:0;margin-b
 
 <section class="heros" aria-labelledby="titre">
   <div class="heros-texte">
-    <h1 id="titre">Des alambics en cuivre, chaudronnés à&nbsp;Condom depuis&nbsp;1973</h1>
+    <h1 id="titre">SOFAC construit des alambics en cuivre à&nbsp;Condom depuis&nbsp;1973</h1>
     <p class="chapo">Armagnac, whisky, rhum, calvados, huiles essentielles&nbsp;: nous concevons chaque appareil selon vos besoins, nous le construisons dans notre atelier du Gers, puis nous le montons, le mettons en service et formons votre équipe sur place.</p>
     <div class="actions">
       <a class="btn btn-cuivre" href="#projet">Décrire mon projet</a>
-      <a class="btn btn-ligne" href="tel:+33562280013">Appeler l'atelier</a>
-    </div>
-    <div class="plaque plaque-mobile" aria-hidden="true">
-      <div class="marque">S.O.F.A.C</div>
-      <div class="sous">Constructeur d'alambics</div>
-      <dl><dt>Fondée en</dt><dd>1973</dd><dt>Atelier</dt><dd>Condom, Gers</dd><dt>Matières</dt><dd>Cuivre et inox</dd><dt>Expédie vers</dt><dd>Outre-mer, Europe, Asie, États-Unis</dd></dl>
+      <span class="bel">ou appelez l'atelier au <a href="tel:+33562280013">05&nbsp;62&nbsp;28&nbsp;00&nbsp;13</a></span>
     </div>
   </div>
   <div class="heros-photo">
@@ -294,18 +291,13 @@ legend{font-family:var(--sans);font-weight:650;font-size:18px;padding:0;margin-b
       <source media="(max-width:760px)" srcset="img/hero-m.webp">
       <img src="img/hero.webp" alt="Alambic armagnacais ambulant AM 15 en cuivre, sur sa remorque devant l'atelier SOFAC" width="2000" height="1468" fetchpriority="high">
     </picture>
-    <div class="plaque" role="img" aria-label="Plaque SOFAC : fondée en 1973, atelier à Condom dans le Gers, cuivre et inox, expédie vers l'Outre-mer, l'Europe, l'Asie et les États-Unis">
-      <div class="marque">S.O.F.A.C</div>
-      <div class="sous">Constructeur d'alambics</div>
-      <dl><dt>Fondée en</dt><dd>1973</dd><dt>Atelier</dt><dd>Condom, Gers</dd><dt>Matières</dt><dd>Cuivre et inox</dd><dt>Expédie vers</dt><dd>Outre-mer, Europe, Asie, États-Unis</dd></dl>
-    </div>
     <span class="credit">AM 15 ambulant, chauffe au bois</span>
   </div>
 </section>
 
 <section class="clients" id="clients" aria-labelledby="t-clients">
   <div class="clients-tete">
-    <h2 id="t-clients">Parmi nos clients en distillation</h2>
+    <h2 id="t-clients">Des distilleries du Gers aux Antilles travaillent avec nos alambics</h2>
     <p>Des chais d'Armagnac aux rhumeries des Antilles, quelques-uns des noms qui travaillent avec SOFAC.</p>
   </div>
   <dl class="lieux">
@@ -322,7 +314,7 @@ legend{font-family:var(--sans);font-weight:650;font-size:18px;padding:0;margin-b
 
 <section class="section" id="alambics" aria-labelledby="t-alambics">
   <div class="intro">
-    <h2 id="t-alambics">Un alambic pour chaque eau-de-vie</h2>
+    <h2 id="t-alambics">Les alambics que nous construisons le plus souvent</h2>
     <p class="mesure">Chaque appareil part de votre production&nbsp;: ce que vous distillez, en quelle quantité et avec quelle énergie. Voici ce que l'atelier construit le plus souvent.</p>
   </div>
 
@@ -421,7 +413,7 @@ legend{font-family:var(--sans);font-weight:650;font-size:18px;padding:0;margin-b
 
 <section class="section realis" id="realisations" aria-labelledby="t-realis">
   <div class="intro">
-    <h2 id="t-realis">Sortis de l'atelier</h2>
+    <h2 id="t-realis">Des alambics récents sortis de notre atelier</h2>
     <p class="mesure">Quelques appareils récents, construits ou restaurés à Condom avant de partir chez leur distillateur.</p>
   </div>
   <div class="mosaique">
@@ -438,7 +430,7 @@ legend{font-family:var(--sans);font-weight:650;font-size:18px;padding:0;margin-b
 <section class="section methode" id="methode" aria-labelledby="t-methode">
   <div class="grille">
     <div class="colle">
-      <h2 id="t-methode">Du plan à la première chauffe</h2>
+      <h2 id="t-methode">Comment se déroule la construction de votre alambic</h2>
       <p class="mesure">Un seul interlocuteur du premier croquis jusqu'à la formation de votre distillateur.</p>
       <figure><img src="img/plan.webp" alt="Plan en trois dimensions d'un alambic avec sa colonne, au bureau d'étude" width="1100" height="844" loading="lazy"><figcaption>Un alambic au bureau d'étude, avant la chaudronnerie.</figcaption></figure>
     </div>
@@ -456,7 +448,7 @@ legend{font-family:var(--sans);font-weight:650;font-size:18px;padding:0;margin-b
   <div class="grille">
     <figure><img src="img/plaque.webp" alt="Plaque de constructeur SOFAC, Condom, France" width="720" height="960" loading="lazy"><figcaption>La plaque SOFAC, 32100 Condom.</figcaption></figure>
     <div>
-      <h2 id="t-atelier">Une famille de distillateurs devenue constructeur</h2>
+      <h2 id="t-atelier">Une famille de distillateurs construit ses propres alambics depuis 1973</h2>
       <dl class="dates">
         <dt>1927</dt><dd>Arthur Chiaradia fonde sa distillerie à Condom, au cœur de la Gascogne, pour produire l'eau-de-vie d'Armagnac.</dd>
         <dt>1973</dt><dd>Arthur et Michel Chiaradia créent SOFAC pour construire eux-mêmes des alambics armagnacais, avec une équipe de chaudronniers.</dd>
