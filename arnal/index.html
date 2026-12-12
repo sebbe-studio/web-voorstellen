@@ -232,6 +232,25 @@ fieldset.champ{border:0;margin:0;padding:0}
 .bel{font-size:16px;color:#B9AEA4}
 .bel a{color:#fff;font-weight:600;text-underline-offset:4px}
 .ouverture h1{text-wrap:balance}
+
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:4px}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:4px}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
+.btn.plein{background:#267A3B;border-color:#267A3B}.btn.plein:hover{background:#1F6631;border-color:#1F6631}
+@media (max-width:700px){#f-voir{padding-block:12px;margin-block:-12px}}
 </style>
 </head>
 <body>
@@ -373,6 +392,21 @@ fieldset.champ{border:0;margin:0;padding:0}
   </div>
 </section>
 
+<!-- vragen -->
+<section class="vragen section" id="vragen" aria-labelledby="vragen-kop">
+  <div class="cadre">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop" class="titre">Ce que les selliers et les fabricants nous demandent</h2>
+      <div class="vragen-lijst">
+        <details><summary>Peut-on recevoir des échantillons ?</summary><p>Oui. Ajoutez les cuirs qui vous intéressent à votre demande d&#x27;échantillons depuis les fiches, ou décrivez simplement votre besoin.</p></details>
+        <details><summary>Quels tannages proposez-vous ?</summary><p>Végétal, minéral ou combiné, sur un même site.</p></details>
+        <details><summary>Pour quels métiers sont vos cuirs ?</summary><p>Sellerie et bourrellerie, maroquinerie, chaussure et usages techniques.</p></details>
+        <details><summary>Et si je ne trouve pas ma couleur ?</summary><p>Pour toute autre couleur, contactez notre service commercial : il vous répond avec le cuir, l&#x27;épaisseur et la couleur adaptés.</p></details>
+        <details><summary>D&#x27;où viennent les peaux ?</summary><p>Ce sont des peaux de bovins issues de l&#x27;industrie agro-alimentaire, que le tannage transforme en un matériau durable.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="section contact" id="contact" aria-labelledby="contact-titre">
   <div class="cadre contact-grille">
     <div>
