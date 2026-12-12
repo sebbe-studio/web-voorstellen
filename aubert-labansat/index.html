@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Les Ateliers Aubert-Labansat · Charpente et menuiserie des monuments historiques, Coutances</title>
+<meta name="description" content="Entreprise du Patrimoine Vivant à Coutances (Manche) : restauration et création de charpentes, menuiseries, escaliers, parquets, sculptures et treillages pour les monuments historiques.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Brygada+1918:wght@500;600;700&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>
+:root{--blanc:#FAFAF8;--ciel:#E3E7E8;--ardoise:#20262B;--ardoise2:#2B3238;--encre:#1B1C1E;--gris:#5A6066;--lie:#6F1E2C;--lie2:#5A1724;--chene:#CFA56C;
+--serif:"Brygada 1918",Georgia,serif;--sans:"Red Hat Text",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 17px/1.6 var(--sans)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(30px,3.3vw,46px);line-height:1.1}
+p{text-wrap:pretty}
+.cadre{width:min(1240px,100% - 48px);margin-inline:auto}
+.sec{padding-block:clamp(80px,10vw,140px)}
+.saut{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 14px;z-index:99}
+.saut:focus{left:8px}
+:focus-visible{outline:3px solid #B8742E;outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:var(--lie);color:#fff;text-decoration:none;font:600 17px/1 var(--sans);border:0;border-radius:2px;cursor:pointer;transition:background .25s}
+.btn:hover{background:var(--lie2)}
+
+/* kop */
+.tete{position:sticky;top:0;z-index:20;background:rgba(250,250,248,.95);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.tete-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
+.merk{display:grid;text-decoration:none;line-height:1}
+.merk small{font:500 13px/1 var(--sans);color:var(--gris);margin-bottom:4px}
+.merk span{font:700 23px/1 var(--serif);color:var(--lie);letter-spacing:-.01em}
+.nav{display:flex;align-items:center;gap:clamp(16px,2.2vw,32px)}
+.nav a{text-decoration:none;font-weight:500;font-size:16px}
+.nav a:hover{color:var(--lie)}
+.nav .tel{font-weight:600;color:var(--lie);white-space:nowrap}
+
+/* opening */
+.ouv{display:grid;grid-template-rows:minmax(0,1fr) auto;height:calc(100svh - 72px);min-height:620px;max-height:1040px}
+.ouv-photo{position:relative;overflow:hidden;margin:0;background:#5d5a52}
+.ouv-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+.ouv-photo figcaption{position:absolute;right:max(24px,calc((100vw - 1240px)/2));bottom:16px;color:#fff;font-size:14px;text-shadow:0 1px 8px rgba(0,0,0,.7);max-width:48em;text-align:right}
+.ouv-band{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(32px,5vw,80px);align-items:end;padding:40px 0 46px}
+.ouv h1{font-size:clamp(34px,3.5vw,54px);line-height:1.07;max-width:17em}
+.ouv .lead{font-size:clamp(17px,1.25vw,19px);line-height:1.55;color:#33363A;margin:0 0 24px;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin:0}
+.actions .bel{color:var(--gris)}
+.actions .bel a{color:var(--encre);font-weight:600;white-space:nowrap;text-underline-offset:4px}
+
+/* notre-dame */
+.nd{background:var(--ardoise);color:#E7E9EA}
+.nd-raster{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(40px,6vw,96px);align-items:center}
+.nd h2{color:#fff;font-size:clamp(32px,3.8vw,54px);line-height:1.08;max-width:15em}
+.nd-tekst>p{font-size:clamp(18px,1.35vw,20px);line-height:1.6;color:#C8CDD1;max-width:34em;margin:26px 0 0}
+.nd-foto{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:end;margin:40px 0 0}
+.nd-foto img{width:clamp(150px,15vw,210px);border-radius:2px}
+.nd-foto figcaption{font-size:14px;color:#9BA5AD;max-width:22em}
+.nd-bron{font-size:14px!important;color:#8E989F!important}
+.trait{width:100%;max-width:440px;height:auto;margin-inline:auto;display:block;overflow:visible}
+.trait .aplomb{stroke:#5F6A72;stroke-width:1;stroke-dasharray:4 5}
+.trait .h-achter{fill:none;stroke:var(--chene);stroke-opacity:.32;stroke-width:1.4}
+.trait .h-voor{fill:none;stroke:var(--chene);stroke-width:3;stroke-linecap:round}
+.trait .marches{fill:none;stroke:var(--chene);stroke-opacity:.55;stroke-width:1}
+.trait .poteau{stroke:#E9D2AE;stroke-width:4;stroke-linecap:round}
+.trait .sol{stroke:#6E777E;stroke-width:1.5}
+.trait .cote line{stroke:#8E989F;stroke-width:1}
+.trait .cote text{fill:#C8CDD1;font:500 14px var(--sans)}
+.trait .cote .c-r{fill:var(--chene)}
+.js .trait{clip-path:inset(100% 0 0 0);transition:clip-path 2.6s cubic-bezier(.3,.6,.2,1)}
+.js .trait.vu{clip-path:inset(-40px -200px -20px -40px)}
+.trait-legende{font-size:14px;color:#8E989F;text-align:center;margin:14px 0 0}
+
+/* réalisations */
+.rea-kop{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 64px;align-items:end;margin-bottom:clamp(36px,4vw,56px)}
+.rea-kop p{margin:0;font-size:18px;color:#33363A;max-width:30em}
+.rea-raster{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(28px,4vw,64px);align-items:start}
+.metiers{list-style:none;margin:0;padding:0;display:grid;gap:2px;position:sticky;top:96px}
+.metiers button{width:100%;text-align:left;font:500 19px/1.25 var(--serif);color:var(--encre);background:none;border:0;border-radius:2px;padding:10px 14px;min-height:44px;cursor:pointer;transition:background .2s,color .2s}
+.metiers button:hover{background:var(--ciel)}
+.metiers button[aria-pressed="true"]{background:var(--lie);color:#fff}
+.m-vue h3{font-size:clamp(26px,2.4vw,34px);line-height:1.15}
+.m-x{margin:10px 0 26px;max-width:40em;color:#33363A}
+.gal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.gal figure{margin:0}
+.gal img{width:100%;object-fit:cover;background:var(--ciel);border-radius:2px}
+.g-groot{grid-column:1/-1}
+.g-groot img{aspect-ratio:16/9}
+.g-klein img{aspect-ratio:4/3}
+.s2{grid-column:span 2}.s3{grid-column:span 3}.s6{grid-column:span 6}
+.gal figcaption{font-size:14px;color:var(--gris);margin-top:8px;line-height:1.4}
+
+/* atelier */
+.atelier{background:var(--ciel)}
+.at-kop{max-width:44em;margin-bottom:clamp(36px,4vw,56px)}
+.at-kop p{font-size:19px;color:#33363A;margin:18px 0 0}
+.at-fotos{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px;margin-bottom:clamp(44px,5vw,72px)}
+.at-fotos figure{margin:0}
+.at-fotos img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:2px}
+.at-fotos figure:last-child img{aspect-ratio:auto;height:calc(100% - 30px)}
+.at-fotos figcaption{font-size:14px;color:var(--gris);margin-top:8px}
+.etapes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,3vw,48px)}
+.etapes li{display:grid;align-content:start;gap:8px}
+.etapes .num{font:600 46px/1 var(--serif);color:var(--lie)}
+.etapes h3{font-size:24px;line-height:1.2;margin-top:6px}
+.etapes p{margin:0}
+
+/* équipe */
+.eq-raster{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(36px,6vw,96px);align-items:start}
+.eq-raster p{font-size:18px;line-height:1.62;margin:22px 0 0;max-width:33em}
+.eq-raster figure{margin:0}
+.eq-raster figure img{border-radius:2px}
+.eq-raster figcaption{font-size:14px;color:var(--gris);margin-top:8px}
+.recrute{background:var(--ciel);padding:20px 24px;border-radius:2px;max-width:33em}
+.recrute strong{font-family:var(--serif);font-size:20px;display:block;margin-bottom:4px}
+.id{margin:clamp(48px,6vw,80px) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 40px}
+.id dt{font-size:14px;color:var(--gris);font-weight:500}
+.id dd{margin:4px 0 0;font-weight:600;font-size:17px;line-height:1.4}
+
+/* contact */
+.contact{background:var(--lie);color:#F6ECEC}
+.ct-raster{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(40px,7vw,112px);align-items:start}
+.contact h2{color:#fff}
+.ct-intro{font-size:19px;color:#EBD6D8;max-width:32em;margin:18px 0 36px}
+form{display:grid;gap:20px}
+fieldset{border:0;margin:0;padding:0}
+legend{font-weight:600;margin-bottom:10px;padding:0}
+.radios{display:flex;flex-wrap:wrap;gap:10px}
+.radios label{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;background:var(--lie2);border-radius:2px;cursor:pointer;min-height:44px;margin:0}
+.radios input{accent-color:#E9D2AE;width:18px;height:18px;margin:0}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+label{display:block;font-weight:500;margin-bottom:6px;font-size:15px}
+input[type=text],input[type=tel],input[type=email],select,textarea{width:100%;font:inherit;color:#fff;background:var(--lie2);border:1px solid #8A3A48;border-radius:2px;padding:12px 14px;min-height:48px}
+textarea{min-height:130px;resize:vertical}
+select option{color:#000}
+input:focus,select:focus,textarea:focus{outline:2px solid #E9D2AE;outline-offset:1px;border-color:#E9D2AE}
+[aria-invalid="true"]{border-color:#FFD08A!important}
+.erreur{color:#FFD9A0;font-weight:600;margin:0}
+.contact .btn{background:#fff;color:var(--lie)}
+.contact .btn:hover{background:#F1E4E4}
+.merci{font-size:21px;line-height:1.5;max-width:30em;padding:28px;background:var(--lie2);border-radius:2px;margin:0}
+.ct-aside h3{font:600 15px/1.3 var(--sans);color:#E9C9CD;margin:0 0 6px}
+.ct-aside p{margin:0 0 28px}
+.ct-aside .gros{font-family:var(--serif);font-weight:600;font-size:clamp(28px,2.6vw,36px);text-decoration:none;color:#fff;white-space:nowrap}
+.ct-aside a{text-underline-offset:4px}
+
+.pied{background:var(--ardoise);color:#9BA5AD;font-size:14px;padding:28px 0}
+.pied-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px}
+.pied strong{color:#E7E9EA;font-weight:600}
+.pied p{margin:0}
+
+@media (max-width:1060px){
+ .nav a:not(.tel){display:none}
+ .nd-raster,.rea-kop,.ct-raster,.eq-raster{grid-template-columns:1fr}
+ .rea-raster{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}
+ .etapes{grid-template-columns:1fr 1fr}
+ .id{grid-template-columns:1fr 1fr}
+ .trait{max-width:380px}
+}
+@media (max-width:860px){
+ .ouv{height:auto;min-height:calc(100svh - 72px);max-height:none}
+ .ouv-photo{min-height:230px}
+ .ouv-band{grid-template-columns:1fr;padding:26px 0 36px;gap:14px}
+ .rea-raster{grid-template-columns:1fr}
+ .metiers{position:static;grid-template-columns:1fr 1fr;gap:4px}
+ .metiers button{font-size:17px;background:var(--ciel)}
+ .at-fotos{grid-template-columns:1fr}
+ .at-fotos figure:last-child img{height:auto;aspect-ratio:3/2}
+}
+@media (max-width:700px){
+ body{font-size:16.5px}
+ .tete-in{height:64px}
+ .ouv{min-height:calc(100svh - 64px)}
+ html{scroll-padding-top:72px}
+ .merk span{font-size:20px}
+ .ouv h1{font-size:29px}
+ .ouv .lead{font-size:16.5px;margin-bottom:18px}
+ .ouv-photo figcaption{display:none}
+ .duo,.etapes,.id{grid-template-columns:1fr}
+ .gal{gap:8px}
+ .s2,.s3{grid-column:span 3}
+ .gal .g-klein:nth-child(4):last-child{grid-column:span 6}
+ .nd-foto{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js .trait{clip-path:none}}
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:2px}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:2px}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
+</style>
+</head>
+<body>
+<a class="saut" href="#main">Aller au contenu</a>
+<header class="tete">
+  <div class="cadre tete-in">
+    <a class="merk" href="#main" aria-label="Les Ateliers Aubert-Labansat, accueil"><small>Les Ateliers</small><span>Aubert-Labansat</span></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#notre-dame">Notre-Dame</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#atelier">L’atelier</a>
+      <a href="#equipe">L’équipe</a>
+      <a href="#contact">Contact</a>
+      <a class="tel" href="tel:+33233766060">02 33 76 60 60</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="ouv" aria-labelledby="h1">
+  <figure class="ouv-photo"><img src="img/hero.webp" width="1800" height="1196" alt="Une grande salle de lecture sous des coupoles portées par de fines colonnes, avec ses rangées de tables en bois" fetchpriority="high"><figcaption>Paris, Bibliothèque nationale de France : tables et banques d’accueil réalisées dans nos ateliers</figcaption></figure>
+  <div class="cadre ouv-band">
+    <h1 id="h1">Nous restaurons et créons les charpentes et les menuiseries des monuments historiques</h1>
+    <div>
+      <p class="lead">Châteaux, cathédrales, abbayes, hôtels particuliers : depuis 1890, nos charpentiers, menuisiers et sculpteurs travaillent le chêne. Nos ateliers sont à Coutances, dans la Manche.</p>
+      <p class="actions"><a class="btn" href="#contact">Consulter l’atelier</a><span class="bel">ou appelez le <a href="tel:+33233766060">02&nbsp;33&nbsp;76&nbsp;60&nbsp;60</a></span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec nd" id="notre-dame" aria-labelledby="nd-titre">
+  <div class="cadre nd-raster">
+    <div class="nd-tekst">
+      <h2 id="nd-titre">Dans la flèche de Notre-Dame de Paris, un escalier en chêne de 13 mètres</h2>
+      <p>Pour la flèche reconstruite de la cathédrale, nos ateliers ont réalisé l’escalier en chêne massif qui monte à l’intérieur. Un escalier courbe de 13 mètres de haut, qui fait cinq tours sur lui-même.</p>
+      <p>Son rayon diminue à mesure qu’il s’élève, et son poteau central est de faux aplomb d’environ 30 centimètres : chaque marche est différente de la précédente.</p>
+      <figure class="nd-foto"><img src="img/nd-escalier.webp" width="396" height="537" alt="Le limon courbe de l’escalier en chêne, en cours de montage autour de son poteau" loading="lazy" decoding="async"><figcaption>L’escalier de la flèche en cours de montage. Photo : Les Ateliers Aubert-Labansat.<br><span class="nd-bron">Source : cartographie des entreprises de la restauration de Notre-Dame, publiée par l’État.</span></figcaption></figure>
+    </div>
+    <div class="trait-wrap">
+      <svg class="trait" viewBox="0 0 440 660" role="img" aria-labelledby="trait-t trait-d">
+  <title id="trait-t">Schéma de l’escalier de la flèche de Notre-Dame</title>
+  <desc id="trait-d">Un escalier courbe de 13 mètres qui fait cinq tours autour d’un poteau central. Le rayon diminue en montant et le poteau penche d’environ 30 centimètres.</desc>
+  <line x1="240" y1="624" x2="240" y2="56" class="aplomb"/>
+  <path d="M240.0 610.0 L248.4 608.9 L256.7 607.8 L265.0 606.8 L273.1 605.7 L281.0 604.6 L288.8 603.5 L296.3 602.4 L303.6 601.3 L310.6 600.2 L317.3 599.2 L323.6 598.1 L329.6 597.0 L335.1 595.9 L340.3 594.8 L345.0 593.8 L349.2 592.7 L353.0 591.6 L356.3 590.5 L359.1 589.4 L361.3 588.3 L363.1 587.2 L364.3 586.2 L365.0 585.1 M124.3 532.0 L124.7 530.9 L125.6 529.8 L127.1 528.8 L129.0 527.7 L131.4 526.6 L134.2 525.5 L137.5 524.4 L141.3 523.3 L145.4 522.2 L150.0 521.2 L154.9 520.1 L160.3 519.0 L165.9 517.9 L171.9 516.8 L178.1 515.8 L184.6 514.7 L191.4 513.6 L198.3 512.5 L205.4 511.4 L212.6 510.3 L220.0 509.2 L227.4 508.2 L234.9 507.1 L242.4 506.0 L249.9 504.9 L257.3 503.8 L264.6 502.8 L271.9 501.7 L278.9 500.6 L285.8 499.5 L292.5 498.4 L299.0 497.3 L305.2 496.2 L311.2 495.2 L316.8 494.1 L322.1 493.0 L327.0 491.9 L331.6 490.8 L335.7 489.8 L339.5 488.7 L342.8 487.6 L345.7 486.5 L348.2 485.4 L350.2 484.3 L351.7 483.2 L352.8 482.2 L353.4 481.1 L353.5 480.0 M140.7 428.0 L141.1 426.9 L141.9 425.8 L143.2 424.8 L144.9 423.7 L147.0 422.6 L149.5 421.5 L152.5 420.4 L155.8 419.3 L159.5 418.2 L163.5 417.2 L167.9 416.1 L172.6 415.0 L177.5 413.9 L182.8 412.8 L188.3 411.8 L194.0 410.7 L199.9 409.6 L206.0 408.5 L212.3 407.4 L218.7 406.3 L225.1 405.2 L231.7 404.2 L238.2 403.1 L244.8 402.0 L251.4 400.9 L257.9 399.8 L264.3 398.8 L270.6 397.7 L276.8 396.6 L282.9 395.5 L288.8 394.4 L294.4 393.3 L299.9 392.2 L305.0 391.2 L310.0 390.1 L314.6 389.0 L318.9 387.9 L322.9 386.8 L326.5 385.8 L329.8 384.7 L332.7 383.6 L335.2 382.5 L337.3 381.4 L339.1 380.3 L340.4 379.2 L341.3 378.2 L341.8 377.1 L341.9 376.0 M157.1 325.1 L157.1 324.0 L157.5 322.9 L158.2 321.8 L159.3 320.8 L160.8 319.7 L162.7 318.6 L164.9 317.5 L167.4 316.4 L170.3 315.3 L173.5 314.2 L177.0 313.2 L180.8 312.1 L184.9 311.0 L189.2 309.9 L193.7 308.8 L198.5 307.8 L203.4 306.7 L208.5 305.6 L213.8 304.5 L219.2 303.4 L224.7 302.3 L230.3 301.2 L235.9 300.2 L241.5 299.1 L247.2 298.0 L252.8 296.9 L258.4 295.8 L264.0 294.8 L269.4 293.7 L274.7 292.6 L279.9 291.5 L285.0 290.4 L289.8 289.3 L294.5 288.2 L298.9 287.2 L303.1 286.1 L307.1 285.0 L310.8 283.9 L314.2 282.8 L317.3 281.8 L320.1 280.7 L322.5 279.6 L324.7 278.5 L326.5 277.4 L328.0 276.3 L329.1 275.2 L329.8 274.2 L330.2 273.1 L330.3 272.0 M173.5 220.0 L173.8 218.9 L174.5 217.8 L175.5 216.8 L176.7 215.7 L178.3 214.6 L180.2 213.5 L182.4 212.4 L184.8 211.3 L187.5 210.2 L190.5 209.2 L193.7 208.1 L197.2 207.0 L200.8 205.9 L204.6 204.8 L208.6 203.8 L212.8 202.7 L217.1 201.6 L221.6 200.5 L226.1 199.4 L230.7 198.3 L235.4 197.2 L240.1 196.2 L244.9 195.1 L249.6 194.0 L254.3 192.9 L259.0 191.8 L263.6 190.8 L268.2 189.7 L272.6 188.6 L277.0 187.5 L281.2 186.4 L285.2 185.3 L289.1 184.2 L292.8 183.2 L296.3 182.1 L299.6 181.0 L302.6 179.9 L305.5 178.8 L308.0 177.8 L310.3 176.7 L312.4 175.6 L314.1 174.5 L315.6 173.4 L316.8 172.3 L317.7 171.2 L318.4 170.2 L318.7 169.1 L318.7 168.0 M189.9 116.0 L190.2 114.9 L190.8 113.8 L191.6 112.8 L192.7 111.7 L194.0 110.6 L195.5 109.5 L197.3 108.4 L199.3 107.3 L201.6 106.2 L204.0 105.2 L206.6 104.1 L209.5 103.0 L212.4 101.9 L215.6 100.8 L218.8 99.8 L222.2 98.7 L225.7 97.6 L229.3 96.5 L233.0 95.4 L236.7 94.3 L240.5 93.2 L244.3 92.2 L248.2 91.1 L252.0 90.0" class="h-achter"/>
+  <line x1="240" y1="610" x2="252" y2="90" class="poteau"/>
+  <path d="M240.7 580.3 L361.6 580.3 M240.9 572.9 L337.0 572.9 M241.0 565.4 L294.0 565.4 M241.2 558.0 L241.2 558.0 M241.4 550.6 L189.3 550.6 M241.5 543.1 L148.5 543.1 M241.7 535.7 L126.7 535.7 M243.1 476.3 L350.3 476.3 M243.3 468.9 L328.5 468.9 M243.4 461.4 L290.3 461.4 M243.6 454.0 L243.6 454.0 M243.8 446.6 L197.8 446.6 M243.9 439.1 L161.9 439.1 M244.1 431.7 L142.7 431.7 M245.5 372.3 L339.1 372.3 M245.7 364.9 L319.9 364.9 M245.8 357.4 L286.6 357.4 M246.0 350.0 L246.0 350.0 M246.2 342.6 L206.3 342.6 M246.3 335.1 L175.2 335.1 M246.5 327.7 L158.8 327.7 M247.9 268.3 L327.8 268.3 M248.1 260.9 L311.4 260.9 M248.2 253.4 L282.9 253.4 M248.4 246.0 L248.4 246.0 M248.6 238.6 L214.7 238.6 M248.7 231.1 L188.5 231.1 M248.9 223.7 L174.8 223.7 M250.3 164.3 L316.6 164.3 M250.5 156.9 L302.8 156.9 M250.6 149.4 L279.3 149.4 M250.8 142.0 L250.8 142.0 M251.0 134.6 L223.2 134.6 M251.1 127.1 L201.9 127.1 M251.3 119.7 L190.9 119.7" class="marches"/>
+  <path d="M365.0 585.1 L365.1 584.0 L364.7 582.9 L363.8 581.8 L362.4 580.8 L360.4 579.7 L357.9 578.6 L355.0 577.5 L351.5 576.4 L347.6 575.3 L343.3 574.2 L338.5 573.2 L333.3 572.1 L327.7 571.0 L321.8 569.9 L315.5 568.8 L308.9 567.8 L302.1 566.7 L295.0 565.6 L287.7 564.5 L280.2 563.4 L272.6 562.3 L264.8 561.2 L257.0 560.2 L249.1 559.1 L241.2 558.0 L233.3 556.9 L225.5 555.8 L217.8 554.8 L210.1 553.7 L202.7 552.6 L195.4 551.5 L188.3 550.4 L181.5 549.3 L174.9 548.2 L168.7 547.2 L162.8 546.1 L157.2 545.0 L152.0 543.9 L147.2 542.8 L142.8 541.8 L138.8 540.7 L135.3 539.6 L132.3 538.5 L129.7 537.4 L127.6 536.3 L126.1 535.2 L125.0 534.2 L124.4 533.1 L124.3 532.0 M353.5 480.0 L353.1 478.9 L352.3 477.8 L351.0 476.8 L349.3 475.7 L347.1 474.6 L344.4 473.5 L341.4 472.4 L337.9 471.3 L334.0 470.2 L329.8 469.2 L325.1 468.1 L320.2 467.0 L314.9 465.9 L309.4 464.8 L303.6 463.8 L297.5 462.7 L291.2 461.6 L284.7 460.5 L278.1 459.4 L271.3 458.3 L264.5 457.2 L257.6 456.2 L250.6 455.1 L243.6 454.0 L236.6 452.9 L229.7 451.8 L222.9 450.8 L216.2 449.7 L209.6 448.6 L203.1 447.5 L196.9 446.4 L190.9 445.3 L185.1 444.2 L179.6 443.2 L174.4 442.1 L169.5 441.0 L164.9 439.9 L160.7 438.8 L156.8 437.8 L153.4 436.7 L150.3 435.6 L147.6 434.5 L145.4 433.4 L143.6 432.3 L142.2 431.2 L141.2 430.2 L140.8 429.1 L140.7 428.0 M341.9 376.0 L341.6 374.9 L340.8 373.8 L339.7 372.8 L338.1 371.7 L336.2 370.6 L333.9 369.5 L331.2 368.4 L328.2 367.3 L324.8 366.2 L321.1 365.2 L317.0 364.1 L312.7 363.0 L308.1 361.9 L303.3 360.8 L298.2 359.8 L292.9 358.7 L287.4 357.6 L281.8 356.5 L276.0 355.4 L270.1 354.3 L264.2 353.2 L258.1 352.2 L252.1 351.1 L246.0 350.0 L240.0 348.9 L233.9 347.8 L228.0 346.8 L222.2 345.7 L216.5 344.6 L210.9 343.5 L205.5 342.4 L200.3 341.3 L195.3 340.2 L190.5 339.2 L186.0 338.1 L181.8 337.0 L177.8 335.9 L174.2 334.8 L170.9 333.8 L167.9 332.7 L165.2 331.6 L163.0 330.5 L161.0 329.4 L159.5 328.3 L158.3 327.2 L157.5 326.2 L157.1 325.1 M330.3 272.0 L330.0 270.9 L329.4 269.8 L328.4 268.8 L327.0 267.7 L325.4 266.6 L323.4 265.5 L321.1 264.4 L318.4 263.3 L315.5 262.2 L312.3 261.2 L308.9 260.1 L305.2 259.0 L301.3 257.9 L297.1 256.8 L292.8 255.8 L288.3 254.7 L283.6 253.6 L278.8 252.5 L273.9 251.4 L268.9 250.3 L263.8 249.2 L258.7 248.2 L253.6 247.1 L248.4 246.0 L243.3 244.9 L238.2 243.8 L233.1 242.8 L228.2 241.7 L223.4 240.6 L218.7 239.5 L214.1 238.4 L209.7 237.3 L205.5 236.2 L201.4 235.2 L197.6 234.1 L194.1 233.0 L190.8 231.9 L187.7 230.8 L184.9 229.8 L182.4 228.7 L180.2 227.6 L178.3 226.5 L176.7 225.4 L175.4 224.3 L174.4 223.2 L173.8 222.2 L173.5 221.1 L173.5 220.0 M318.7 168.0 L318.4 166.9 L317.9 165.8 L317.0 164.8 L315.9 163.7 L314.5 162.6 L312.8 161.5 L310.9 160.4 L308.7 159.3 L306.3 158.2 L303.6 157.2 L300.8 156.1 L297.7 155.0 L294.4 153.9 L291.0 152.8 L287.4 151.8 L283.7 150.7 L279.8 149.6 L275.9 148.5 L271.8 147.4 L267.7 146.3 L263.5 145.2 L259.3 144.2 L255.0 143.1 L250.8 142.0 L246.6 140.9 L242.4 139.8 L238.3 138.8 L234.2 137.7 L230.3 136.6 L226.4 135.5 L222.7 134.4 L219.1 133.3 L215.6 132.2 L212.4 131.2 L209.3 130.1 L206.4 129.0 L203.7 127.9 L201.2 126.8 L198.9 125.8 L196.9 124.7 L195.2 123.6 L193.6 122.5 L192.3 121.4 L191.3 120.3 L190.6 119.2 L190.1 118.2 L189.9 117.1 L189.9 116.0" class="h-voor"/>
+  <line x1="82" y1="610" x2="398" y2="610" class="sol"/>
+  <g class="cote">
+    <line x1="46" y1="90" x2="46" y2="610"/><line x1="38" y1="90" x2="54" y2="90"/><line x1="38" y1="610" x2="54" y2="610"/>
+    <text x="60" y="355">13 m</text>
+    <line x1="240" y1="68" x2="252" y2="68"/>
+    <text x="262" y="73">faux aplomb ≈ 30 cm</text>
+    <text x="374" y="570" class="c-r">5 tours</text>
+  </g>
+</svg>
+      <p class="trait-legende">Schéma de principe, sans échelle exacte pour le rayon.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="realisations" aria-labelledby="r-titre">
+  <div class="cadre">
+    <div class="rea-kop">
+      <h2 id="r-titre">Nos réalisations, métier par métier</h2>
+      <p>Choisissez un métier : vous voyez des chantiers réels, avec leur lieu.</p>
+    </div>
+    <div class="rea-raster">
+      <ul class="metiers" aria-label="Nos métiers"><li><button type="button" data-m="charpente" aria-pressed="true" aria-controls="m-vue">Charpente</button></li><li><button type="button" data-m="escaliers" aria-pressed="false" aria-controls="m-vue">Escaliers</button></li><li><button type="button" data-m="menuiserie" aria-pressed="false" aria-controls="m-vue">Menuiserie et ébénisterie</button></li><li><button type="button" data-m="fenetres" aria-pressed="false" aria-controls="m-vue">Fenêtres et volets</button></li><li><button type="button" data-m="portes" aria-pressed="false" aria-controls="m-vue">Portes et portails</button></li><li><button type="button" data-m="parquets" aria-pressed="false" aria-controls="m-vue">Parquets</button></li><li><button type="button" data-m="sculpture" aria-pressed="false" aria-controls="m-vue">Sculpture</button></li><li><button type="button" data-m="treillage" aria-pressed="false" aria-controls="m-vue">Treillage et mobilier de jardin</button></li><li><button type="button" data-m="ferronnerie" aria-pressed="false" aria-controls="m-vue">Ferronnerie</button></li><li><button type="button" data-m="ouvrages" aria-pressed="false" aria-controls="m-vue">Ouvrages d’art</button></li></ul>
+      <div class="m-vue" id="m-vue" aria-live="polite">
+        <h3 id="m-naam">Charpente</h3>
+        <p class="m-x" id="m-x">Dans les cathédrales, les abbayes, les églises, les châteaux et les manoirs : nous restaurons, renforçons ou créons des charpentes, entre savoirs anciens et solutions techniques d’aujourd’hui.</p>
+        <div class="gal" id="gal"><figure class="g-groot"><img src="img/ch-dampierre.webp" width="1100" height="825" alt="Dampierre : la charpente du pigeonnier, montée à l’atelier" loading="lazy" decoding="async"><figcaption>Dampierre : la charpente du pigeonnier, montée à l’atelier</figcaption></figure><figure class="g-klein s2"><img src="img/ch-honfleur.webp" width="1100" height="619" alt="Honfleur, la Lieutenance" loading="lazy" decoding="async"><figcaption>Honfleur, la Lieutenance</figcaption></figure><figure class="g-klein s2"><img src="img/ch-coutances.webp" width="1100" height="825" alt="Coutances, cathédrale : charpente de la nef" loading="lazy" decoding="async"><figcaption>Coutances, cathédrale : charpente de la nef</figcaption></figure><figure class="g-klein s2"><img src="img/ch-mayenne.webp" width="1100" height="732" alt="Paris, hôtel de Mayenne" loading="lazy" decoding="async"><figcaption>Paris, hôtel de Mayenne</figcaption></figure></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec atelier" id="atelier" aria-labelledby="a-titre">
+  <div class="cadre">
+    <div class="at-kop">
+      <h2 id="a-titre">Du relevé à la repose, un chantier passe par notre atelier de Coutances</h2>
+      <p>Nous intervenons surtout à Paris, en région parisienne et dans le quart nord-ouest de la France. Les ouvrages, eux, se fabriquent et se restaurent chez nous.</p>
+    </div>
+    <div class="at-fotos">
+      <figure><img src="img/maclou.webp" width="1400" height="933" alt="Une galerie à pans de bois et un volet en chêne aux pentures forgées, sous l’inscription Cloître Saint-Maclou" loading="lazy" decoding="async"><figcaption>Rouen, aître Saint-Maclou</figcaption></figure>
+      <figure><img src="img/justice.webp" width="1200" height="658" alt="Un menuisier vérifie de la main le panneau mouluré d’une porte en chêne" loading="lazy" decoding="async"><figcaption>Le chantier de menuiserie du Palais de Justice de Paris</figcaption></figure>
+    </div>
+    <ol class="etapes">
+      <li><span class="num" aria-hidden="true">1</span><h3>L’étude</h3><p>Notre bureau d’études interne relève l’existant, dessine les ouvrages et prépare la fabrication, entre techniques traditionnelles et machines à commande numérique.</p></li>
+      <li><span class="num" aria-hidden="true">2</span><h3>La dépose</h3><p>Sur le chantier, nos équipes déposent les menuiseries et les pièces de charpente à restaurer, puis les ramènent à l’atelier.</p></li>
+      <li><span class="num" aria-hidden="true">3</span><h3>L’atelier</h3><p>Dans nos 2 300 m² d’ateliers, nous restaurons, reproduisons à l’identique ou créons, presque exclusivement en chêne français.</p></li>
+      <li><span class="num" aria-hidden="true">4</span><h3>La repose</h3><p>Les compagnons reposent les ouvrages restaurés et lèvent les charpentes taillées à l’atelier, en déplacement à la semaine.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="equipe" aria-labelledby="e-titre">
+  <div class="cadre">
+    <div class="eq-raster">
+      <div>
+        <h2 id="e-titre">Une cinquantaine de femmes et d’hommes de métier, propriétaires d’une grande partie de l’entreprise</h2>
+        <p>L’entreprise est indépendante et appartient en grande partie à ses salariés. Les compagnons les plus expérimentés transmettent chaque jour le trait, les techniques et les méthodes ; les jeunes se forment en alternance dans les meilleures écoles.</p>
+        <p>En 2024, notre apprenti menuisier Emilien M. a reçu le Prix de l’Apprenti du Patrimoine du Grand Prix Pèlerin du Patrimoine.</p>
+        <p class="recrute"><strong>Nous recrutons</strong>Menuisiers d’atelier et poseurs, charpentiers, peintre, conducteur de travaux. Débutants en monuments historiques acceptés : la formation se fait en interne.</p>
+      </div>
+      <figure><img src="img/chemere.webp" width="1400" height="1050" alt="Le chœur d’une église, bordé de stalles en chêne sculpté, avec l’autel au fond" loading="lazy" decoding="async"><figcaption>Chémeré-le-Roi : les stalles de l’église conventuelle, inaugurée le 12 septembre 2026</figcaption></figure>
+    </div>
+    <dl class="id">
+      <div><dt>Ateliers et bureaux</dt><dd>Le Grand Vaudôme, route de Lessay, 50200 Coutances</dd></div>
+      <div><dt>Le site</dt><dd>Un domaine du XIVe siècle de 4,5 hectares, ateliers HQE depuis 2006</dd></div>
+      <div><dt>Label</dt><dd>Entreprise du Patrimoine Vivant</dd></div>
+      <div><dt>Qualibat</dt><dd>Charpente 2313 et 2393, menuiserie 4323 et 4393, treillage 4372, RGE</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- vragen -->
+<section class="vragen" id="vragen" aria-labelledby="vragen-kop">
+  <div class="cadre">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop">Les questions qu’on nous pose avant une consultation</h2>
+      <div class="vragen-lijst">
+        <details><summary>Intervenez-vous loin de Coutances ?</summary><p>Oui. Nos ateliers sont à Coutances, mais nos chantiers sont surtout à Paris, en région parisienne et dans le quart nord-ouest de la France. Nos équipes de pose se déplacent à la semaine.</p></details>
+        <details><summary>Travaillez-vous seulement sur des monuments classés ?</summary><p>Non. Les monuments historiques sont notre spécialité, mais nous travaillons aussi sur le patrimoine ancien et pour des propriétaires privés : escaliers, portes, parquets, treillages.</p></details>
+        <details><summary>Pouvez-vous reproduire une menuiserie à l’identique ?</summary><p>Oui. Selon l’état de l’ouvrage, nous le restaurons, nous le reproduisons à l’identique, ou nous créons un ouvrage neuf qui respecte l’esthétique de l’ancien.</p></details>
+        <details><summary>Quel bois utilisez-vous ?</summary><p>Presque exclusivement du chêne français. Les bois importés ne servent que pour des ouvrages particuliers, comme les ouvrages immergés.</p></details>
+        <details><summary>Quelles sont vos qualifications ?</summary><p>Qualibat 2313 et 2393 en charpente, 4323 et 4393 en menuiserie (technicité supérieure et restauration de monuments historiques), 4372 en clôture et treillage bois, RGE charpente et menuiserie. Nous sommes labellisés Entreprise du Patrimoine Vivant.</p></details>
+        <details><summary>Avez-vous un bureau d’études ?</summary><p>Oui. Notre bureau d’études interne étudie et conçoit les projets avec vous, puis prépare la fabrication à l’atelier.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec contact" id="contact" aria-labelledby="ct-titre">
+  <div class="cadre ct-raster">
+    <div>
+      <h2 id="ct-titre">Consulter l’atelier</h2>
+      <p class="ct-intro">Un monument à restaurer, un ouvrage à reproduire ou à créer : décrivez le bâtiment et les travaux. Laissez aussi un numéro de téléphone, c’est souvent plus rapide.</p>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>Vous êtes</legend>
+          <div class="radios">
+            <label><input type="radio" name="qui" value="architecte"> un architecte ou un maître d’œuvre</label>
+            <label><input type="radio" name="qui" value="public"> un maître d’ouvrage public</label>
+            <label><input type="radio" name="qui" value="prive"> un propriétaire privé</label>
+            <label><input type="radio" name="qui" value="entreprise"> une entreprise</label>
+          </div>
+        </fieldset>
+        <div class="duo">
+          <div><label for="c-lieu">Lieu du chantier</label><input type="text" id="c-lieu" name="lieu"></div>
+          <div><label for="c-met">Métier concerné</label>
+            <select id="c-met" name="metier"><option value="">Je ne sais pas encore</option><option>Charpente</option><option>Escaliers</option><option>Menuiserie et ébénisterie</option><option>Fenêtres et volets</option><option>Portes et portails</option><option>Parquets</option><option>Sculpture</option><option>Treillage et mobilier de jardin</option><option>Ferronnerie</option><option>Ouvrages d’art</option></select></div>
+        </div>
+        <div><label for="c-msg">Votre projet</label><textarea id="c-msg" name="msg"></textarea></div>
+        <div class="duo">
+          <div><label for="c-nom">Votre nom</label><input type="text" id="c-nom" name="nom" autocomplete="name"></div>
+          <div><label for="c-tel">Téléphone</label><input type="tel" id="c-tel" name="tel" autocomplete="tel"></div>
+        </div>
+        <div><label for="c-mail">E-mail</label><input type="email" id="c-mail" name="mail" autocomplete="email"></div>
+        <p class="erreur" id="erreur" role="alert" hidden></p>
+        <div><button class="btn" type="submit">Envoyer la consultation</button></div>
+      </form>
+      <p class="merci" id="merci" tabindex="-1" hidden></p>
+    </div>
+    <aside class="ct-aside" aria-label="Coordonnées">
+      <h3>Par téléphone</h3>
+      <p><a class="gros" href="tel:+33233766060">02 33 76 60 60</a></p>
+      <h3>Par e-mail</h3>
+      <p><a href="mailto:contact@aubert-labansat.com">contact@aubert-labansat.com</a></p>
+      <h3>Adresse</h3>
+      <p>Le Grand Vaudôme<br>Route de Lessay<br>50200 Coutances</p>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="cadre pied-in">
+    <p><strong>Les Ateliers Aubert-Labansat</strong>, charpente et menuiserie des monuments historiques, Coutances (50). Photos : Les Ateliers Aubert-Labansat.</p>
+    <p>Concept de site sur mesure pour Aubert-Labansat, par Sebbe.</p>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const DATA = {"charpente": {"n": "Charpente", "x": "Dans les cathédrales, les abbayes, les églises, les châteaux et les manoirs : nous restaurons, renforçons ou créons des charpentes, entre savoirs anciens et solutions techniques d’aujourd’hui.", "im": [{"k": "ch-dampierre", "a": "Dampierre : la charpente du pigeonnier, montée à l’atelier", "w": 1100, "h": 825}, {"k": "ch-honfleur", "a": "Honfleur, la Lieutenance", "w": 1100, "h": 619}, {"k": "ch-coutances", "a": "Coutances, cathédrale : charpente de la nef", "w": 1100, "h": 825}, {"k": "ch-mayenne", "a": "Paris, hôtel de Mayenne", "w": 1100, "h": 732}]}, "escaliers": {"n": "Escaliers", "x": "Tout en bois ou associé au métal, de style ou contemporain : chaque escalier est dessiné par notre bureau d’études et naît dans nos ateliers.", "im": [{"k": "es-estouteville", "a": "Rouen, hôtel d’Estouteville", "w": 1100, "h": 733}, {"k": "es-malborough", "a": "Versailles, tour de Marlborough", "w": 825, "h": 1100}, {"k": "es-paris", "a": "Paris, chez un particulier", "w": 1100, "h": 825}]}, "menuiserie": {"n": "Menuiserie et ébénisterie", "x": "Chaque pièce est unique : un autel dans la pure tradition, une bibliothèque d’après des gravures du XVIIe siècle, des menuiseries monumentales ou le mobilier d’une salle de lecture.", "im": [{"k": "me-bnf-banque", "a": "Paris, Bibliothèque nationale de France : banque d’accueil", "w": 1100, "h": 731}, {"k": "me-bnf-tables", "a": "Paris, BnF : tables de consultation", "w": 1100, "h": 731}, {"k": "me-rouen-stalles", "a": "Rouen, archevêché : lambris et mobilier", "w": 1100, "h": 733}]}, "fenetres": {"n": "Fenêtres et volets", "x": "Fenêtres, croisées et volets restaurés ou reproduits à l’identique, avec leurs ferrures forgées : crémones, espagnolettes et verrous.", "im": [{"k": "fe-fontainebleau", "a": "Fontainebleau, château : quartier Henri IV", "w": 1100, "h": 825}, {"k": "fe-versailles", "a": "Versailles, château : corps central", "w": 825, "h": 1100}, {"k": "fe-mayenne", "a": "Paris, hôtel de Mayenne", "w": 1100, "h": 732}]}, "portes": {"n": "Portes et portails", "x": "Portails et portes cochères, sculptés ou moulurés, en création ou en restauration. Nous pouvons aussi motoriser un portail, même ancien et de grandes dimensions.", "im": [{"k": "po-valdegrace", "a": "Paris, église du Val-de-Grâce : le portail", "w": 1100, "h": 825}, {"k": "po-invalides", "a": "Paris, hôtel national des Invalides", "w": 1100, "h": 825}, {"k": "po-orangerie", "a": "Versailles, l’Orangerie du château", "w": 1100, "h": 644}, {"k": "po-sully", "a": "Paris, hôtel de Sully", "w": 825, "h": 1100}]}, "parquets": {"n": "Parquets", "x": "Parquets à panneaux et à motifs, préparés à l’atelier puis posés, ou restaurés en place.", "im": [{"k": "pa-trianon", "a": "Versailles, Petit Trianon", "w": 1100, "h": 825}, {"k": "pa-atelier", "a": "Un parquet à panneaux, assemblé à plat dans nos ateliers", "w": 1100, "h": 825}]}, "sculpture": {"n": "Sculpture", "x": "Avec les gouges, les ciseaux et les rifloirs, nos sculpteurs reproduisent les motifs et retrouvent les formes des meubles, des lambris et des pilastres.", "im": [{"k": "sc-oratoire", "a": "Paris, Oratoire du Louvre", "w": 1100, "h": 825}, {"k": "sc-orangerie", "a": "Versailles, l’Orangerie du château", "w": 1100, "h": 825}, {"k": "sc-aignan", "a": "Paris, hôtel de Saint-Aignan", "w": 1100, "h": 825}]}, "treillage": {"n": "Treillage et mobilier de jardin", "x": "Un métier rare. Lattes fendues ou rabotées, cintrées ou droites : galeries, kiosques et bancs, pour les jardins des hôtels particuliers et des châteaux.", "im": [{"k": "tr-kinsky", "a": "Paris, hôtel Kinsky : kiosque en treillage", "w": 1100, "h": 825}, {"k": "tr-molitor", "a": "Paris, villa Molitor", "w": 1100, "h": 825}, {"k": "tr-banc", "a": "Versailles, château : banc de jardin", "w": 1100, "h": 825}]}, "ferronnerie": {"n": "Ferronnerie", "x": "Grilles, rampes, garde-corps, serrures et verrous façonnés à la forge, chaque pièce adaptée au style et à la taille de la menuiserie qu’elle accompagne.", "im": [{"k": "fr-rouen", "a": "Rouen, archevêché : grille et ornements", "w": 1100, "h": 733}, {"k": "fr-malborough", "a": "Versailles, tour de Marlborough : rampe forgée", "w": 1100, "h": 825}]}, "ouvrages": {"n": "Ouvrages d’art", "x": "Quand le bois rencontre l’eau : passerelle et barrage du Mont-Saint-Michel, portes à flot du Cotentin, pont-levis du fort La Latte.", "im": [{"k": "oa-passerelle", "a": "Mont-Saint-Michel : le platelage de la passerelle, livré sur le chantier", "w": 1100, "h": 946}, {"k": "oa-barrage", "a": "Mont-Saint-Michel, barrage du Couesnon", "w": 1100, "h": 825}, {"k": "oa-vey", "a": "Pont-du-Vey : porte à flot", "w": 1100, "h": 825}, {"k": "oa-latte", "a": "Fort La Latte : le pont-levis", "w": 825, "h": 1100}]}};
+// tekening: één keer opbouwen als ze in beeld komt
+const tr = $('.trait');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { tr.classList.add('vu'); io.disconnect(); } }), { threshold: .25 });
+  io.observe(tr.parentNode);
+} else tr.classList.add('vu');
+// métiers
+const q = t => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+function kies(id, scroll) {
+  const m = DATA[id]; if (!m) return;
+  $$('[data-m]').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === id));
+  $('#m-naam').textContent = m.n; $('#m-x').textContent = m.x;
+  const rest = m.im.length - 1, span = rest ? Math.floor(6 / rest) : 6;
+  $('#gal').innerHTML = m.im.map((im, i) => '<figure class="' + (i ? 'g-klein s' + span : 'g-groot') + '"><img src="img/' + im.k + '.webp" width="' + im.w + '" height="' + im.h + '" alt="' + q(im.a) + '"' + (i ? ' loading="lazy"' : '') + '><figcaption>' + q(im.a) + '</figcaption></figure>').join('');
+  if (scroll && window.matchMedia('(max-width:860px)').matches) $('#m-vue').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+$$('[data-m]').forEach(b => b.addEventListener('click', () => kies(b.dataset.m, true)));
+// formulier
+const form = $('#form'), err = $('#erreur');
+form.addEventListener('submit', ev => {
+  ev.preventDefault();
+  const manque = [], qui = form.querySelector('input[name=qui]:checked');
+  $$('#form [aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
+  if (!qui) manque.push('qui vous êtes');
+  [['#c-msg', 'votre projet'], ['#c-nom', 'votre nom'], ['#c-mail', 'votre e-mail']].forEach(([s, n]) => {
+    const el = $(s); const ok = s === '#c-mail' ? /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()) : el.value.trim();
+    if (!ok) { manque.push(n); el.setAttribute('aria-invalid', 'true'); }
+  });
+  if (manque.length) {
+    err.hidden = false; err.textContent = 'Il manque : ' + manque.join(', ') + '.';
+    (qui ? form.querySelector('[aria-invalid="true"]') : form.querySelector('input[name=qui]')).focus(); return;
+  }
+  err.hidden = true;
+  const m = $('#merci');
+  m.textContent = 'Merci, ' + $('#c-nom').value.trim() + '. Votre consultation est prête. Sur le vrai site, elle arrive directement aux Ateliers Aubert-Labansat, qui vous recontactent.';
+  form.hidden = true; m.hidden = false; m.focus();
+});
+</script>
+</body>
+</html>
