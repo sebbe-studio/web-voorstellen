@@ -220,6 +220,25 @@ legend{font-weight:600;font-size:16px;margin-bottom:8px;padding:0}
 .actions{align-items:center}
 .bel{font-size:16px}
 .bel a{color:inherit;font-weight:600;text-underline-offset:4px}
+
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:var(--r)}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:var(--r)}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
+.g-num{color:#8E6A1C}.ouv-photo figcaption{text-shadow:0 1px 3px rgba(0,0,0,.7)}
+.reperes button{display:inline-block;padding-block:12px;margin-block:-12px}.reperes button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 </style>
 </head>
 <body>
@@ -416,6 +435,21 @@ legend{font-weight:600;font-size:16px;margin-bottom:8px;padding:0}
  </div>
 </section>
 
+<!-- vragen -->
+<section class="vragen" id="vragen" aria-labelledby="vragen-kop">
+  <div class="c">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop">Ce que les communes nous demandent avant de restaurer une église</h2>
+      <div class="vragen-lijst">
+        <details><summary>Comment protégez-vous l&#x27;église pendant les travaux ?</summary><p>L&#x27;intérieur est entièrement bâché, puis un échafaudage complet est monté, avec un faux plancher à 2 mètres du plafond.</p></details>
+        <details><summary>Comment choisissez-vous les teintes ?</summary><p>Elles sont recherchées en harmonie avec les vitraux et l&#x27;édifice, puis posées en peinture minérale. Sur les statues, nous recherchons la teinte d&#x27;origine.</p></details>
+        <details><summary>Restaurez-vous aussi les statues et les dorures ?</summary><p>Oui : statues et polychromie, dorure à la feuille d&#x27;or 23¾ carats, faux marbres, décors peints et fresques.</p></details>
+        <details><summary>Travaillez-vous hors de la Moselle ?</summary><p>Oui, dans tout le Grand Est : nos références sont en Moselle, en Meurthe-et-Moselle, en Haute-Marne et en Alsace.</p></details>
+        <details><summary>Avez-vous des références ?</summary><p>Oui. Les communes et paroisses de Betting, Millery, Rohrbach-lès-Bitche, Sarrebourg et Westhoffen, entre autres, nous ont remis des attestations de satisfaction.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="diag" id="diagnostic" aria-labelledby="t-diag">
  <div class="c grille">
   <div>
