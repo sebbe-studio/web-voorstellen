@@ -155,6 +155,22 @@ form .knop{width:100%;margin-top:22px;padding:16px}
   .schets{display:none}
   .beeld img{opacity:1;transition:none}
 }
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:0}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:0}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
 </style>
 </head>
 <body>
@@ -247,12 +263,26 @@ form .knop{width:100%;margin-top:22px;padding:16px}
     <div>
       <h2 class="sectiekop">Het atelier achter de toonzaal</h2>
       <p>Achter onze toonzaal in Herzele ligt het atelier waar elke keuken en elke kast gemaakt wordt. Zo houden we ontwerp, productie en plaatsing in eigen hand, en weet u altijd bij wie u terechtkunt.</p>
-      <p>Maatwerk is onze specialiteit, ervaring onze troef.</p>
       <div class="jaren"><b>1965</b><span>Het jaar waarin Beja begon. Vandaag zit de vierde generatie mee in de zaak.</span></div>
     </div>
   </div>
 </section>
 
+<!-- vragen -->
+<section class="vragen" id="vragen" aria-labelledby="vragen-kop">
+  <div class="wrap">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop" class="sectiekop">Wat klanten ons vragen voor ze een keuken laten maken</h2>
+      <div class="vragen-lijst">
+        <details><summary>Wat kost een offerte?</summary><p>Niets. U krijgt gratis een prijsofferte met schets. Zo ziet u hoe uw keuken of kast eruit zal zien en wat hij kost, voor u beslist.</p></details>
+        <details><summary>Waar wordt mijn keuken gemaakt?</summary><p>In ons eigen atelier, achter de toonzaal in Herzele. Ontwerp, productie en plaatsing blijven zo in eigen hand.</p></details>
+        <details><summary>Wie komt opmeten en plaatsen?</summary><p>Onze eigen ervaren vakmensen, van begin tot einde.</p></details>
+        <details><summary>Wat breng ik mee naar de toonzaal?</summary><p>Breng gerust uw plan of een paar foto&#x27;s van de ruimte mee. Op donderdagvoormiddag en zaterdag ontvangen we u op afspraak.</p></details>
+        <details><summary>Maken jullie ook kasten en de rest van het interieur?</summary><p>Ja. Wat we voor uw keuken doen, doen we ook voor de rest van het huis: kasten en dressings, badkamers, slaap- en jeugdkamers, zolderinrichting en binnendeuren.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="sectie toonzaal" id="toonzaal">
   <div class="wrap">
     <div>
