@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Établissement de Chant-Viron, restauration et fabrication de luminaires et d’œuvres en métal (concept)</title>
+<meta name="description" content="Restaurateurs diplômés de l’Institut national du patrimoine et bronziers d’art : luminaires, objets d’art, statuaire, soclage et vitrines, pour les musées, les monuments historiques et les collectionneurs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Noto+Serif+Display:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blanc:#FFFFFF; --ivoire:#F6F7F7; --reserve:#E5E8EB; --encre:#14191F; --gris:#555E68; --filet:rgba(20,25,31,.12);
+  --nuit:#172033; --nuit2:#0F1626; --nuit-txt:#E7EAF0; --nuit-gris:#A7B0C2; --or:#C9A55A; --or-fonce:#80632A;
+  --serif:'Noto Serif Display','Didot','Bodoni 72',Georgia,serif; --sans:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --pad:clamp(20px,4vw,48px); --cadre:min(1260px,100% - 2*var(--pad));
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--ivoire);color:var(--encre);font:400 17.5px/1.62 var(--sans);text-rendering:optimizeLegibility}
+img,svg{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.1vw,58px);line-height:1.04;letter-spacing:-.012em}
+h3{font-size:clamp(22px,1.9vw,26px);line-height:1.18}
+p{margin:0 0 1em} p:last-child{margin-bottom:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--or-fonce);outline-offset:3px}
+.cadre{width:var(--cadre);margin-inline:auto}
+.saut{position:absolute;left:-9999px;top:0;background:var(--encre);color:#fff;padding:10px 16px;z-index:20}
+.saut:focus{left:12px;top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--nuit);color:#fff;
+  font:600 16px/1.2 var(--sans);text-decoration:none;border:0;border-radius:0;cursor:pointer}
+.btn:hover{background:var(--nuit2)}
+.sec{padding-block:clamp(76px,9vw,136px)}
+.intro{font-size:19px;line-height:1.58;color:var(--gris);max-width:38em}
+.kop{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,5vw,80px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+@media (max-width:860px){.kop{grid-template-columns:1fr}}
+
+/* kop */
+.tete{background:var(--ivoire)}
+.tete-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px}
+.marque{display:block;text-decoration:none;padding-block:10px;line-height:1}
+.marque small{display:block;font:500 12.5px/1 var(--sans);letter-spacing:.02em;color:var(--gris);margin-bottom:5px}
+.marque span{display:block;font:500 27px/1 var(--serif);letter-spacing:-.01em}
+.nav{display:flex;gap:clamp(14px,1.7vw,28px);font-weight:500;font-size:15.5px}
+.nav a{text-decoration:none;padding-block:10px}
+.nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.tete-tel{font-weight:600;font-size:15.5px;text-decoration:none;white-space:nowrap;padding-block:10px}
+.tete-tel:hover{text-decoration:underline;text-underline-offset:5px}
+@media (max-width:1100px){.nav{display:none}}
+
+/* hero */
+.hero{padding-block:clamp(28px,4vw,56px) clamp(64px,8vw,112px)}
+.hero-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:center}
+.hero h1{font-size:clamp(40px,4.4vw,68px);line-height:1.02;letter-spacing:-.02em;margin-bottom:24px}
+.hero-txt>p{font-size:19.5px;line-height:1.58;color:var(--gris);max-width:30em}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:32px;color:var(--encre)}
+.hero-actions .tel{font-weight:600;font-size:17px;text-decoration:none;padding-block:12px}
+.hero-actions .tel:hover{text-decoration:underline;text-underline-offset:5px}
+.hero-fig{margin:0}
+.hero-fig img{width:100%;aspect-ratio:1.42;object-fit:cover;background:var(--reserve)}
+@media (max-width:900px){.hero-in{grid-template-columns:1fr}}
+
+/* cartels (bijschrift zoals in een museum) */
+.cartel{display:block;padding-top:12px}
+.c-titre{display:block;font:500 18px/1.3 var(--serif)}
+.c-lieu{display:block;font:400 14px/1.45 var(--sans);color:var(--gris);margin-top:2px}
+
+/* vitrine luminaires */
+.luminaires{background:var(--blanc)}
+.vitrine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 22px}
+.vitrine .piece:first-child{grid-column:span 2;grid-row:span 2}
+.piece{margin:0;min-width:0}
+.ouvrir{display:block;width:100%;padding:0;border:0;background:var(--reserve);cursor:zoom-in}
+.ouvrir img{width:100%;aspect-ratio:1.42;object-fit:cover;transition:opacity .25s}
+.ouvrir:hover img{opacity:.9}
+.vitrine .piece:first-child .c-titre{font-size:23px}
+@media (max-width:900px){.vitrine{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.vitrine{gap:26px 14px}.vitrine .piece:first-child{grid-column:1/-1;grid-row:auto}.vitrine .c-titre{font-size:16.5px}}
+
+/* réserve: objets in tabbladen */
+.objets{background:var(--reserve)}
+.onglets{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:clamp(28px,3vw,40px)}
+.onglets button{font:500 16px/1.2 var(--sans);color:var(--encre);background:transparent;border:0;border-radius:0;padding:13px 18px;min-height:48px;cursor:pointer}
+.onglets button:hover{background:rgba(20,25,31,.06)}
+.onglets button[aria-selected="true"]{background:var(--nuit);color:#fff}
+.onglets .nb{color:var(--gris);margin-left:4px;font-variant-numeric:tabular-nums}
+.onglets button[aria-selected="true"] .nb{color:var(--nuit-gris)}
+.js .p-titre{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.p-titre{margin-bottom:20px}
+.panneau+.panneau{margin-top:56px}
+.js .panneau+.panneau{margin-top:0}
+.panneau:focus-visible{outline-offset:8px}
+.reserve{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 20px}
+.reserve .ouvrir{background:#D3D8DD}
+@media (max-width:1000px){.reserve{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:700px){.reserve{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.reserve .c-titre{font-size:16.5px}}
+
+/* chronologie, donker vlak */
+.institutions{background:var(--nuit);color:var(--nuit-txt)}
+.institutions h2{color:#fff}
+.institutions .intro{color:var(--nuit-gris)}
+.frise{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:28px clamp(14px,1.6vw,24px)}
+.frise>li{min-width:0}
+.an{display:block;font:400 clamp(40px,4vw,60px)/1 var(--serif);color:var(--or);font-variant-numeric:lining-nums;margin-bottom:18px;letter-spacing:-.02em}
+.frise ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.frise strong{display:block;font:500 18.5px/1.25 var(--serif);color:#fff}
+.frise li li span{display:block;font-size:14px;line-height:1.45;color:var(--nuit-gris);margin-top:3px}
+.aussi{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(20px,4vw,64px);margin-top:clamp(56px,7vw,96px);background:rgba(255,255,255,.05);padding:clamp(24px,3vw,40px)}
+.aussi h3{color:#fff}
+.aussi ul{list-style:none;margin:0;padding:0;columns:3 15em;column-gap:32px}
+.aussi li{break-inside:avoid;margin-bottom:8px;color:var(--nuit-txt)}
+.institutions :focus-visible{outline-color:var(--or)}
+@media (max-width:1100px){.frise{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:640px){.frise{grid-template-columns:repeat(2,minmax(0,1fr))}.aussi{grid-template-columns:1fr}}
+
+/* châteaux pièce par pièce */
+.chateaux{background:var(--ivoire)}
+.ch-raster{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,6vw,96px);align-items:start}
+.ch-raster h3{margin-bottom:22px}
+.registre{margin:0;display:grid;gap:14px}
+.registre div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:6px 24px;padding:14px 18px;background:var(--blanc)}
+.registre dt{font:500 18px/1.3 var(--serif)}
+.registre dd{margin:0;font-size:15.5px;line-height:1.5;color:var(--gris)}
+.ch-droite>div+div{margin-top:56px}
+.ch-droite .registre div{grid-template-columns:1fr}
+@media (max-width:960px){.ch-raster{grid-template-columns:1fr}}
+@media (max-width:560px){.registre div{grid-template-columns:1fr}}
+
+/* métiers */
+.metiers{background:var(--blanc)}
+.m-raster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3.5vw,56px)}
+.metier h3{font-size:clamp(26px,2.4vw,34px);margin-bottom:22px}
+.metier dl{margin:0;display:grid;gap:20px}
+.metier dt{font-weight:600;font-size:16.5px}
+.metier dd{margin:3px 0 0;color:var(--gris);font-size:16.5px;line-height:1.55}
+.soclage{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:clamp(64px,8vw,112px)}
+.soclage figure{margin:0}
+.soclage img{width:100%;aspect-ratio:1.42;object-fit:cover;background:var(--reserve)}
+.chantiers{list-style:none;margin:0;padding:0;display:grid;gap:30px}
+.chantiers h3{font-size:22px}
+.quand{font-size:14.5px;color:var(--gris);margin:2px 0 8px}
+.chantiers p:last-child{font-size:16.5px;line-height:1.58}
+.soclage>div>h3{font-size:clamp(26px,2.4vw,34px);margin-bottom:24px}
+@media (max-width:960px){.m-raster{grid-template-columns:1fr}.soclage{grid-template-columns:1fr}}
+
+/* atelier */
+.atelier{background:var(--reserve)}
+.at-raster{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(36px,6vw,96px);align-items:start}
+.plan-fig{margin:0;background:var(--blanc);padding:clamp(18px,2.6vw,34px)}
+.plan .mur{stroke:var(--encre);stroke-width:7;stroke-linecap:square;fill:none}
+.plan .cloison{stroke:var(--encre);stroke-width:3;fill:none}
+.plan .z-restauration{fill:#E9DFC9}.plan .z-metallerie{fill:#D9DEE3}.plan .z-chimie{fill:#E3E8DD}.plan .z-forte{fill:#F1F2F3}.plan .z-bureaux{fill:#F7F7F7}
+.plan text{font-family:var(--sans);text-anchor:middle;fill:var(--encre)}
+.plan .nom{font-family:var(--serif);font-size:19px;font-weight:500}
+.plan .m2{font-size:15px;fill:var(--gris)}
+.plan .note{font-size:13px;fill:var(--gris)}
+.plan .echelle{stroke:var(--gris);stroke-width:2}
+.plan-fig figcaption{font-size:14px;line-height:1.5;color:var(--gris);padding-top:16px}
+.atelier h2{margin-bottom:22px}
+.equipe{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.equipe li{background:var(--blanc);padding:14px 18px;font:500 18px/1.3 var(--serif)}
+.garanties{margin:34px 0 0;display:grid;gap:18px}
+.garanties dt{font-weight:600;font-size:16px}
+.garanties dd{margin:2px 0 0;color:var(--gris);font-size:16px;line-height:1.55}
+.photos-at{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:clamp(44px,5vw,72px)}
+.photos-at figure{margin:0}
+.photos-at img{width:100%;background:#cfd3d7}
+.photos-at figcaption{font-size:14px;color:var(--gris);padding-top:9px}
+@media (max-width:960px){.at-raster{grid-template-columns:1fr}}
+@media (max-width:620px){.photos-at,.equipe{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--blanc)}
+.ct-raster{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,6vw,96px)}
+.contact h2{margin-bottom:14px}
+.ct-intro{color:var(--gris);max-width:32em;margin-bottom:30px}
+form{display:grid;gap:18px}
+fieldset{border:0;margin:0;padding:0}
+legend,label{font-weight:600;font-size:14.5px;display:block;margin-bottom:6px}
+.radios{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}
+.radios label{font-weight:400;font-size:16px;display:flex;align-items:center;gap:9px;margin:0;min-height:44px;cursor:pointer}
+.radios input{width:20px;height:20px;accent-color:var(--nuit);margin:0;flex:none}
+input[type=text],input[type=tel],input[type=email],select,textarea{width:100%;font:400 16px/1.4 var(--sans);color:var(--encre);
+  background:var(--ivoire);border:1px solid #AEB5BD;border-radius:0;padding:12px 14px;min-height:50px}
+textarea{min-height:130px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--or-fonce);outline-offset:1px;border-color:var(--encre)}
+[aria-invalid="true"]{border-color:#A3302A!important}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.erreur{color:#A3302A;font-weight:700;margin:0}
+.merci{font:400 23px/1.4 var(--serif);max-width:28em;padding:28px;background:var(--reserve)}
+.ct-aside h3{font:600 14px/1.4 var(--sans);color:var(--gris);margin:0 0 4px}
+.ct-aside p{margin:0 0 24px}
+.ct-aside .gros{font:500 32px/1.2 var(--serif);text-decoration:none}
+.ct-aside .gros:hover{text-decoration:underline;text-underline-offset:6px}
+.ct-aside .mail{word-break:break-all}
+@media (max-width:860px){.ct-raster{grid-template-columns:1fr}}
+@media (max-width:560px){.duo,.radios{grid-template-columns:1fr}}
+
+/* agrandissement */
+dialog.vue{border:0;padding:0;background:var(--nuit2);color:var(--nuit-txt);max-width:min(1400px,94vw);max-height:94vh;width:auto}
+dialog.vue::backdrop{background:rgba(10,14,22,.82)}
+.vue img{display:block;max-width:100%;max-height:calc(94vh - 110px);width:auto;margin-inline:auto}
+.vue-pied{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:16px 20px}
+.vue .c-titre{color:#fff}
+.vue .c-lieu{color:var(--nuit-gris)}
+.vue-fermer{font:600 15px/1 var(--sans);background:#fff;color:var(--encre);border:0;min-height:44px;padding:0 18px;cursor:pointer;flex:none}
+.vue :focus-visible{outline-color:var(--or)}
+
+.pied{background:var(--nuit2);color:#A7B0C2;font-size:14.5px;line-height:1.55;padding-block:34px}
+.pied-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px}
+.pied strong{color:#E7EAF0;font-weight:600}
+.pied p{margin:0}
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:0}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:0}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
+</style>
+</head>
+<body>
+<a class="saut" href="#main">Aller au contenu</a>
+<header class="tete">
+  <div class="cadre tete-in">
+    <a class="marque" href="#main"><small>Établissement de</small><span>Chant-Viron</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#luminaires">Luminaires</a>
+      <a href="#objets">Objets d’art</a>
+      <a href="#institutions">Institutions</a>
+      <a href="#metiers">Métiers</a>
+      <a href="#atelier">L’atelier</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="tete-tel" href="tel:+33147332912">01 47 33 29 12</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h-titre">
+  <div class="cadre hero-in">
+    <div class="hero-txt">
+      <h1 id="h-titre">Restauration et fabrication de luminaires, bronzes et objets d’art</h1>
+      <p>Restaurateurs diplômés de l’Institut national du patrimoine et bronziers d’art, nous travaillons depuis 2005 pour les musées, les monuments historiques, les antiquaires et les décorateurs, dans notre atelier aux portes de Paris.</p>
+      <p class="hero-actions"><a class="btn" href="#contact">Demander un devis</a><a class="tel" href="tel:+33147332912">01 47 33 29 12</a></p>
+    </div>
+    <figure class="hero-fig">
+      <img src="img/hero-1000.webp" srcset="img/hero-1000.webp 1000w, img/hero-1800.webp 1800w" sizes="(max-width:900px) 100vw, 58vw" width="1000" height="703" alt="Lustre de cristal démonté sous le plafond peint du salon d’Apollon, entre un échafaudage et une échelle" fetchpriority="high">
+      <figcaption class="cartel"><span class="c-titre">Lustre du salon d’Apollon</span><span class="c-lieu">Grand Appartement du Roi, château de Versailles</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec luminaires" id="luminaires" aria-labelledby="lu-titre">
+  <div class="cadre">
+    <div class="kop">
+      <h2 id="lu-titre">Luminaires</h2>
+      <p class="intro">Lustres, lanternes, girandoles et couronnes de lumière : nous les restaurons, les électrifions et les remettons en lumière, dans les châteaux comme dans les cathédrales. Cliquez sur une photo pour l’agrandir.</p>
+    </div>
+    <div class="vitrine"><figure class="piece"><button class="ouvrir" type="button" data-grand="img/l-reine.webp" data-titre="Lustre de la chambre à coucher de Marie-Antoinette" data-lieu="Château de Versailles" aria-label="Agrandir : Lustre de la chambre à coucher de Marie-Antoinette"><img src="img/l-reine.webp" width="1100" height="774" alt="Lustre à bougies en bronze doré dans une chambre aux murs vert pâle, et un détail de ses bras dorés autour d’un vase noir" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Lustre de la chambre à coucher de Marie-Antoinette</span><span class="c-lieu">Château de Versailles</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/l-trianon.webp" data-titre="Luminaires du Petit Trianon" data-lieu="Château de Versailles" aria-label="Agrandir : Luminaires du Petit Trianon"><img src="img/l-trianon.webp" width="1100" height="774" alt="Lanterne en bronze doré posée sur un parquet, des pièces de luminaires démontées et un détail de bronze doré" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Luminaires du Petit Trianon</span><span class="c-lieu">Château de Versailles</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/l-dauphine.webp" data-titre="Lustre du cabinet de la Dauphine" data-lieu="Château de Versailles" aria-label="Agrandir : Lustre du cabinet de la Dauphine"><img src="img/l-dauphine.webp" width="1100" height="774" alt="Lustre en métal orné de fleurs de porcelaine blanches, et un détail de ses fleurs" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Lustre du cabinet de la Dauphine</span><span class="c-lieu">Château de Versailles</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/l-boudoir.webp" data-titre="Lustre du boudoir de l’Impératrice" data-lieu="Palais impérial de Compiègne" aria-label="Agrandir : Lustre du boudoir de l’Impératrice"><img src="img/l-boudoir.webp" width="1100" height="774" alt="Gros plan sur les pendeloques de cristal et le bronze doré d’un lustre" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Lustre du boudoir de l’Impératrice</span><span class="c-lieu">Palais impérial de Compiègne</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/l-serlio.webp" data-titre="Lanterne du vestibule Serlio" data-lieu="Château de Fontainebleau" aria-label="Agrandir : Lanterne du vestibule Serlio"><img src="img/l-serlio.webp" width="1100" height="774" alt="Lanterne cylindrique en bronze doré qui abrite trois lampes en forme d’urne" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Lanterne du vestibule Serlio</span><span class="c-lieu">Château de Fontainebleau</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/l-quinquet.webp" data-titre="Quinquet de l’antichambre au col de cygne" data-lieu="Château de Fontainebleau" aria-label="Agrandir : Quinquet de l’antichambre au col de cygne"><img src="img/l-quinquet.webp" width="1100" height="774" alt="Deux lanternes en bronze doré, dont l’une contient des réservoirs de verre bleu" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Quinquet de l’antichambre au col de cygne</span><span class="c-lieu">Château de Fontainebleau</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/l-amiens.webp" data-titre="Grande roue de lumière" data-lieu="Cathédrale Notre-Dame d’Amiens" aria-label="Agrandir : Grande roue de lumière"><img src="img/l-amiens.webp" width="1100" height="774" alt="Gravure ancienne d’une couronne de lumière, sa bande de cuivre doré ornée et la couronne démontée" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Grande roue de lumière</span><span class="c-lieu">Cathédrale Notre-Dame d’Amiens</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/l-narbonne.webp" data-titre="Roues de lumière" data-lieu="Cathédrale Saint-Just-et-Saint-Pasteur de Narbonne" aria-label="Agrandir : Roues de lumière"><img src="img/l-narbonne.webp" width="1100" height="774" alt="Lustre allumé dans une cathédrale, à côté d’un grand tableau" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Roues de lumière</span><span class="c-lieu">Cathédrale Saint-Just-et-Saint-Pasteur de Narbonne</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/l-carcassonne.webp" data-titre="Lustres chauffants" data-lieu="Cathédrale Saint-Michel de Carcassonne" aria-label="Agrandir : Lustres chauffants"><img src="img/l-carcassonne.webp" width="1100" height="774" alt="Luminaires allumés dans une cathédrale plongée dans le noir, près d’un échafaudage" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Lustres chauffants</span><span class="c-lieu">Cathédrale Saint-Michel de Carcassonne</span></figcaption></figure></div>
+  </div>
+</section>
+
+<section class="sec objets" id="objets" aria-labelledby="ob-titre">
+  <div class="cadre">
+    <div class="kop">
+      <h2 id="ob-titre">Objets d’art, sculpture, armes et armures</h2>
+      <p class="intro">Des œuvres en métal de toutes les époques, de l’Antiquité à nos jours, confiées par les musées, les monuments et les collectionneurs.</p>
+    </div>
+    <div class="onglets" role="tablist" aria-label="Familles d’œuvres"><button type="button" role="tab" id="o-orfevrerie" aria-controls="p-orfevrerie" aria-selected="true">Orfèvrerie et objets d’art <span class="nb">7</span></button><button type="button" role="tab" id="o-sculpture" aria-controls="p-sculpture" aria-selected="false">Sculpture <span class="nb">5</span></button><button type="button" role="tab" id="o-armes" aria-controls="p-armes" aria-selected="false">Armes et armures <span class="nb">4</span></button><button type="button" role="tab" id="o-metal" aria-controls="p-metal" aria-selected="false">Ferronnerie, design et art contemporain <span class="nb">8</span></button></div>
+    <div class="panneau" role="tabpanel" id="p-orfevrerie" aria-labelledby="o-orfevrerie" tabindex="0"><h3 class="p-titre">Orfèvrerie et objets d’art</h3><div class="reserve"><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-saint-esprit-1400.webp" data-titre="Collier de l’ordre du Saint-Esprit" data-lieu="Palais du Tau, Reims" aria-label="Agrandir : Collier de l’ordre du Saint-Esprit"><img src="img/c-saint-esprit-600.webp" width="600" height="422" alt="Maillons d’un collier en or et émail : fleur de lys, flammes rouges et couronnes" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Collier de l’ordre du Saint-Esprit</span><span class="c-lieu">Palais du Tau, Reims</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-cristal-1400.webp" data-titre="Crucifix en cristal de roche" data-lieu="Palais du Tau, Reims" aria-label="Agrandir : Crucifix en cristal de roche"><img src="img/c-cristal-600.webp" width="600" height="422" alt="Crucifix en cristal de roche et argent posé sur une table en bois" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Crucifix en cristal de roche</span><span class="c-lieu">Palais du Tau, Reims</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-bernhardt-1400.webp" data-titre="Couronne de Sarah Bernhardt" data-lieu="Maison de Victor Hugo, Paris" aria-label="Agrandir : Couronne de Sarah Bernhardt"><img src="img/c-bernhardt-600.webp" width="600" height="422" alt="Couronne de théâtre en métal doré, perles et pierres de couleur" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Couronne de Sarah Bernhardt</span><span class="c-lieu">Maison de Victor Hugo, Paris</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-epee-1400.webp" data-titre="Épée portée par Frédérick Lemaître" data-lieu="Maison de Victor Hugo, Paris" aria-label="Agrandir : Épée portée par Frédérick Lemaître"><img src="img/c-epee-600.webp" width="600" height="422" alt="Quatre vues de la garde dorée d’une épée de théâtre" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Épée portée par Frédérick Lemaître</span><span class="c-lieu">Maison de Victor Hugo, Paris</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-siam-1400.webp" data-titre="Lettre en or du roi de Siam" data-lieu="Archives diplomatiques, ministère des Affaires étrangères" aria-label="Agrandir : Lettre en or du roi de Siam"><img src="img/c-siam-600.webp" width="600" height="422" alt="Feuille d’or gravée, posée dans son emballage" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Lettre en or du roi de Siam</span><span class="c-lieu">Archives diplomatiques, ministère des Affaires étrangères</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-vermeil-1400.webp" data-titre="Abat-jour en vermeil" data-lieu="Résidence de l’ambassadeur des États-Unis, Paris" aria-label="Agrandir : Abat-jour en vermeil"><img src="img/c-vermeil-600.webp" width="600" height="422" alt="Gros plan sur un abat-jour en vermeil ajouré, à décor de feuillages" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Abat-jour en vermeil</span><span class="c-lieu">Résidence de l’ambassadeur des États-Unis, Paris</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-procession-1400.webp" data-titre="Croix de procession" data-lieu="Église Saint-Sulpice, Paris" aria-label="Agrandir : Croix de procession"><img src="img/c-procession-600.webp" width="600" height="422" alt="Croix de procession en bronze doré et deux détails de ses ornements" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Croix de procession</span><span class="c-lieu">Église Saint-Sulpice, Paris</span></figcaption></figure></div></div><div class="panneau" role="tabpanel" id="p-sculpture" aria-labelledby="o-sculpture" tabindex="0"><h3 class="p-titre">Sculpture</h3><div class="reserve"><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-ours-1400.webp" data-titre="Ours blanc, par François Pompon" data-lieu="Muséum national d’histoire naturelle" aria-label="Agrandir : Ours blanc, par François Pompon"><img src="img/c-ours-600.webp" width="600" height="422" alt="Sculpture en bronze sombre d’un ours qui marche" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Ours blanc, par François Pompon</span><span class="c-lieu">Muséum national d’histoire naturelle</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-panthere-1400.webp" data-titre="Panthère noire, par François Pompon" data-lieu="Muséum national d’histoire naturelle" aria-label="Agrandir : Panthère noire, par François Pompon"><img src="img/c-panthere-600.webp" width="600" height="422" alt="Sculpture en bronze d’une panthère qui marche" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Panthère noire, par François Pompon</span><span class="c-lieu">Muséum national d’histoire naturelle</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-jack-1400.webp" data-titre="Jack, orang-outan, par Jean-Pierre Dantan" data-lieu="Muséum national d’histoire naturelle" aria-label="Agrandir : Jack, orang-outan, par Jean-Pierre Dantan"><img src="img/c-jack-600.webp" width="600" height="422" alt="Buste en bronze d’un orang-outan, vu de face et de profil" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Jack, orang-outan, par Jean-Pierre Dantan</span><span class="c-lieu">Muséum national d’histoire naturelle</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-general-1400.webp" data-titre="Portrait de général, par Firmin Michelet" data-lieu="Centre national des arts plastiques" aria-label="Agrandir : Portrait de général, par Firmin Michelet"><img src="img/c-general-600.webp" width="600" height="422" alt="Gros plan sur un buste en bronze d’homme moustachu" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Portrait de général, par Firmin Michelet</span><span class="c-lieu">Centre national des arts plastiques</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-troyes-1400.webp" data-titre="Monument aux morts du cimetière" data-lieu="Ville de Troyes" aria-label="Agrandir : Monument aux morts du cimetière"><img src="img/c-troyes-600.webp" width="600" height="422" alt="Groupe de statues en bronze dans un cimetière, sous échafaudage puis restauré, et le nom Morel gravé dans la pierre" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Monument aux morts du cimetière</span><span class="c-lieu">Ville de Troyes</span></figcaption></figure></div></div><div class="panneau" role="tabpanel" id="p-armes" aria-labelledby="o-armes" tabindex="0"><h3 class="p-titre">Armes et armures</h3><div class="reserve"><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-cheval-1400.webp" data-titre="Armure de cheval" data-lieu="Musée historique de la ville de Strasbourg" aria-label="Agrandir : Armure de cheval"><img src="img/c-cheval-600.webp" width="600" height="422" alt="Quatre pièces d’une armure de cheval en acier" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Armure de cheval</span><span class="c-lieu">Musée historique de la ville de Strasbourg</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-homme-fer-1400.webp" data-titre="Armure de l’homme de fer" data-lieu="Musée historique de la ville de Strasbourg" aria-label="Agrandir : Armure de l’homme de fer"><img src="img/c-homme-fer-600.webp" width="600" height="422" alt="Gros plan sur une armure en acier rivetée et gravée" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Armure de l’homme de fer</span><span class="c-lieu">Musée historique de la ville de Strasbourg</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-alma-1400.webp" data-titre="Canon français de l’Alma" data-lieu="Musée de l’Armée, Invalides" aria-label="Agrandir : Canon français de l’Alma"><img src="img/c-alma-600.webp" width="600" height="422" alt="Gros plan sur un canon en bronze à la patine verte et à l’anse en forme de dauphin" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Canon français de l’Alma</span><span class="c-lieu">Musée de l’Armée, Invalides</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-algerois-1400.webp" data-titre="Canon algérois" data-lieu="Musée de l’Armée, Invalides" aria-label="Agrandir : Canon algérois"><img src="img/c-algerois-600.webp" width="600" height="422" alt="Long canon en bronze à la patine verte, sur un support en bois" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Canon algérois</span><span class="c-lieu">Musée de l’Armée, Invalides</span></figcaption></figure></div></div><div class="panneau" role="tabpanel" id="p-metal" aria-labelledby="o-metal" tabindex="0"><h3 class="p-titre">Ferronnerie, design et art contemporain</h3><div class="reserve"><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-subes-1400.webp" data-titre="Porte de l’ancien ministère de la Marine marchande, par Raymond Subes" data-lieu="Paris" aria-label="Agrandir : Porte de l’ancien ministère de la Marine marchande, par Raymond Subes"><img src="img/c-subes-600.webp" width="600" height="422" alt="Deux vues d’une tête de jeune femme en bronze à la longue tresse" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Porte de l’ancien ministère de la Marine marchande, par Raymond Subes</span><span class="c-lieu">Paris</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-rochelle-1400.webp" data-titre="Portes de prison" data-lieu="Tours de La Rochelle" aria-label="Agrandir : Portes de prison"><img src="img/c-rochelle-600.webp" width="600" height="422" alt="Serrures, verrous et pentures en fer de portes de prison en bois" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Portes de prison</span><span class="c-lieu">Tours de La Rochelle</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-reims-1400.webp" data-titre="Lances monumentales" data-lieu="Cathédrale Notre-Dame de Reims" aria-label="Agrandir : Lances monumentales"><img src="img/c-reims-600.webp" width="600" height="422" alt="Pointes de lances en métal et la statue de pierre qui les porte" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Lances monumentales</span><span class="c-lieu">Cathédrale Notre-Dame de Reims</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-pompe-1400.webp" data-titre="Pompe à incendie" data-lieu="Hôpital du Kremlin-Bicêtre" aria-label="Agrandir : Pompe à incendie"><img src="img/c-pompe-600.webp" width="600" height="422" alt="Caisse de pompe à incendie peinte en rouge, marquée « Hospice de Bicêtre »" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Pompe à incendie</span><span class="c-lieu">Hôpital du Kremlin-Bicêtre</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-niki-1400.webp" data-titre="Lampe de Niki de Saint Phalle" data-lieu="Musée des Arts décoratifs, Paris" aria-label="Agrandir : Lampe de Niki de Saint Phalle"><img src="img/c-niki-600.webp" width="600" height="422" alt="Lampe en forme de serpent multicolore et un détail de son pied en métal" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Lampe de Niki de Saint Phalle</span><span class="c-lieu">Musée des Arts décoratifs, Paris</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-prouve-1400.webp" data-titre="Chaises de Jean Prouvé" data-lieu="Musée des Beaux-Arts de Nancy" aria-label="Agrandir : Chaises de Jean Prouvé"><img src="img/c-prouve-600.webp" width="600" height="422" alt="Chaises en métal et bois de Jean Prouvé, rouges, vertes et noires" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Chaises de Jean Prouvé</span><span class="c-lieu">Musée des Beaux-Arts de Nancy</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-stahly-1400.webp" data-titre="Coquille, de François Stahly" data-lieu="Centre national des arts plastiques" aria-label="Agrandir : Coquille, de François Stahly"><img src="img/c-stahly-600.webp" width="600" height="422" alt="Sculpture abstraite en bronze à la patine verte, aux formes enroulées" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Coquille, de François Stahly</span><span class="c-lieu">Centre national des arts plastiques</span></figcaption></figure><figure class="piece"><button class="ouvrir" type="button" data-grand="img/c-agam-1400.webp" data-titre="Maalot, de Yaacov Agam" data-lieu="Centre national des arts plastiques" aria-label="Agrandir : Maalot, de Yaacov Agam"><img src="img/c-agam-600.webp" width="600" height="422" alt="Sculpture en métal doré faite de tiges verticales en escalier" loading="lazy" decoding="async"></button><figcaption class="cartel"><span class="c-titre">Maalot, de Yaacov Agam</span><span class="c-lieu">Centre national des arts plastiques</span></figcaption></figure></div></div>
+  </div>
+</section>
+
+<section class="sec institutions" id="institutions" aria-labelledby="in-titre">
+  <div class="cadre">
+    <div class="kop">
+      <h2 id="in-titre">Les institutions qui nous confient leurs collections</h2>
+      <p class="intro">L’année de notre premier travail pour chacune d’elles.</p>
+    </div>
+    <ol class="frise"><li><span class="an">2005</span><ul><li><strong>Musée d’Orsay</strong><span>Restauration des collections d’objets d’art</span></li></ul></li><li><span class="an">2006</span><ul><li><strong>Les Arts décoratifs</strong><span>Restauration d’œuvres métalliques</span></li></ul></li><li><span class="an">2009</span><ul><li><strong>Château de Versailles</strong><span>Objets d’art, luminaires, soclage et sécurisation</span></li><li><strong>Château de Fontainebleau</strong><span>Restauration de luminaires</span></li></ul></li><li><span class="an">2010</span><ul><li><strong>Centre des monuments nationaux</strong><span>Objets d’art et luminaires</span></li><li><strong>OPPIC</strong><span>Restauration et fabrication de luminaires</span></li><li><strong>Musée Borély, Marseille</strong><span>Restauration d’œuvres métalliques</span></li><li><strong>Palais du Tau, Reims</strong><span>Restauration d’œuvres métalliques</span></li></ul></li><li><span class="an">2011</span><ul><li><strong>Musée des Beaux-Arts de Nancy</strong><span>Restauration d’œuvres métalliques</span></li><li><strong>Musée de l’École de Nancy</strong><span>Œuvres métalliques et luminaires</span></li></ul></li><li><span class="an">2012</span><ul><li><strong>Château de Compiègne</strong><span>Restauration de luminaires</span></li><li><strong>Patrimoine immobilier de l’État</strong><span>Restauration de luminaires</span></li></ul></li><li><span class="an">2013</span><ul><li><strong>Domaine national de Chambord</strong><span>Restauration de luminaires</span></li></ul></li></ol>
+    <div class="aussi">
+      <h3>Nous avons aussi travaillé pour</h3>
+      <ul><li>Musée de Cluny</li><li>Musée de l’Armée</li><li>Muséum national d’histoire naturelle</li><li>Musée Carnavalet</li><li>Musée Cognacq-Jay</li><li>Musée Matisse</li><li>Musée Pasteur</li><li>Maison de Victor Hugo</li><li>Musée historique de Strasbourg</li><li>Musée des Beaux-Arts de Rouen</li><li>Musée de Sainte-Menehould</li><li>Centre national des arts plastiques</li><li>Archives diplomatiques</li><li>Villa Cavrois</li><li>Château de Montal</li><li>Château de Châteaudun</li><li>Cathédrales d’Amiens, de Bourges, de Carcassonne, d’Angoulême, de Narbonne, de Reims et de Soissons</li><li>Théâtres de Cherbourg et de Saint-Omer</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec chateaux" id="chateaux" aria-labelledby="ch-titre">
+  <div class="cadre">
+    <div class="kop">
+      <h2 id="ch-titre">Dans les châteaux, pièce par pièce</h2>
+      <p class="intro">Le détail de nos interventions à Versailles, Fontainebleau et Chambord.</p>
+    </div>
+    <div class="ch-raster">
+      <div><h3>Château de Versailles</h3><dl class="registre"><div><dt>Appartement du Dauphin</dt><dd>Restauration et mise en lumière des luminaires.</dd></div><div><dt>Appartement de la Dauphine</dt><dd>Restauration et mise en lumière des luminaires.</dd></div><div><dt>Sacristie de la Chapelle royale</dt><dd>Restauration et mise en lumière des luminaires.</dd></div><div><dt>Hameau de la Reine</dt><dd>Restauration des objets d’art, restauration et mise en lumière des luminaires, fabrication de patères et de luminaires.</dd></div><div><dt>Petit Trianon</dt><dd>Restauration d’œuvres.</dd></div><div><dt>Grand Trianon</dt><dd>Restitution de patères et d’éléments de mobilier, restauration et mise en lumière de luminaires.</dd></div><div><dt>Appartement intérieur du Roi</dt><dd>Restauration des objets d’art du cabinet de la Garde-robe de Louis XVI.</dd></div><div><dt>Grand Appartement de la Reine</dt><dd>Restauration et mise en lumière des luminaires, restauration des objets d’art de l’antichambre du Grand Couvert.</dd></div><div><dt>Appartement du Roi</dt><dd>Restauration et mise en lumière des luminaires du salon des Jeux de Louis XVI.</dd></div><div><dt>Grand Appartement du Roi</dt><dd>Restauration et mise en lumière des luminaires et du lustre du salon de Mercure ; création des girandoles à lacés du salon de Mercure, fabrication de celles du salon de l’Abondance.</dd></div><div><dt>Cabinets intérieurs de la Reine</dt><dd>Luminaires de la salle des bains de Marie-Antoinette et du cabinet de la Méridienne ; sécurisation des objets d’art du Cabinet doré.</dd></div><div><dt>Appartement de Mesdames</dt><dd>Restauration et mise en lumière des luminaires.</dd></div><div><dt>Galerie de l’Histoire du château</dt><dd>Soclage des collections permanentes.</dd></div><div><dt>Expositions</dt><dd>Soclage des œuvres des expositions « André Le Nôtre en perspective » et « La mort du Roi ».</dd></div></dl></div>
+      <div class="ch-droite">
+        <div><h3>Château de Fontainebleau</h3><dl class="registre"><div><dt>Salle de bains de l’Impératrice</dt><dd>Restauration et mise en lumière de la lanterne.</dd></div><div><dt>Antichambre au col de cygne</dt><dd>Restauration de la lanterne, fabrication d’un quinquet.</dd></div><div><dt>Appartement du Pape</dt><dd>Restauration et mise en lumière d’un ensemble de plaques à lumière argentées.</dd></div><div><dt>Cabinet de travail de l’Empereur</dt><dd>Restauration et mise en lumière de la lanterne de l’antichambre.</dd></div><div><dt>Théâtre impérial</dt><dd>Restauration, fabrication et mise en lumière des luminaires.</dd></div><div><dt>Vestibule Serlio</dt><dd>Restauration et mise en lumière de la lanterne.</dd></div></dl></div>
+        <div><h3>Château de Chambord</h3><dl class="registre"><div><dt>Chambre de Louis XIV</dt><dd>Restauration et mise en lumière de la paire de girandoles.</dd></div></dl></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec metiers" id="metiers" aria-labelledby="me-titre">
+  <div class="cadre">
+    <div class="kop">
+      <h2 id="me-titre">Nos trois métiers</h2>
+      <p class="intro">Une approche mixte : la conservation-restauration d’œuvres métalliques, et le savoir-faire traditionnel du bronzier d’art.</p>
+    </div>
+    <div class="m-raster"><div class="metier"><h3>Restaurer</h3><dl><div><dt>Objets d’art</dt><dd>Des œuvres de toutes formes, techniques et matières, de l’Antiquité à nos jours.</dd></div><div><dt>Luminaires</dt><dd>La restauration d’un luminaire comprend son électrification et sa mise en lumière.</dd></div><div><dt>Statuaire</dt><dd>Des sculptures d’intérieur et d’extérieur, jusqu’aux proportions les plus imposantes.</dd></div></dl></div><div class="metier"><h3>Fabriquer</h3><dl><div><dt>Luminaires</dt><dd>Reproduction totale ou partielle, d’après les modèles originaux ou des documents d’archives.</dd></div><div><dt>Objets et petit mobilier</dt><dd>Création et fabrication en métal ou en matériaux composites, avec un réseau d’artisans et d’industriels.</dd></div><div><dt>Accessoires de luminaires</dt><dd>Filerie, douilles et fausses bougies, verrerie et cristallerie, abat-jour, chaînes, passementerie et soierie.</dd></div></dl></div><div class="metier"><h3>Présenter et protéger</h3><dl><div><dt>Soclage</dt><dd>Des supports sur mesure pour exposer ou stocker une œuvre : discrets et réversibles.</dd></div><div><dt>Sécurisation</dt><dd>Des dispositifs mécaniques contre le vol, conçus œuvre par œuvre, sans l’altérer.</dd></div><div><dt>Vitrines</dt><dd>Conception et fabrication de vitrines, et mise aux normes de vitrines anciennes : inertie climatique et sécurité.</dd></div></dl></div></div>
+    <div class="soclage">
+      <figure><img src="img/sc-mort-du-roi.webp" width="1100" height="774" alt="Livre ancien ouvert, présenté sur un socle dans une vitrine sombre, entre des pièces d’orfèvrerie" loading="lazy" decoding="async">
+        <figcaption class="cartel"><span class="c-titre">Soclage de l’exposition « La mort du Roi »</span><span class="c-lieu">Château de Versailles</span></figcaption></figure>
+      <div>
+        <h3>Trois chantiers</h3>
+        <ol class="chantiers"><li><h3>Grand Trianon, château de Versailles</h3><p class="quand">2019</p><p>Les luminaires n’avaient connu aucune intervention depuis les années 1960. Nous les avons restaurés et remis en conformité, à commencer par le lustre du salon des Jardins.</p></li><li><h3>Cathédrale Saint-Étienne de Bourges</h3><p class="quand">2018–2019</p><p>Pendant la mise aux normes électriques de la cathédrale, la DRAC Centre nous a confié l’étude et la restauration de tous ses luminaires de bronze, réalisés au XIXᵉ siècle par la manufacture parisienne Poussielgue-Rusand.</p></li><li><h3>Basilique Saint-Nazaire de Carcassonne</h3><p class="quand">2018</p><p>Les luminaires d’origine, de la maison Figaret Pernollet, avaient été détruits au XXᵉ siècle. Nous les avons restitués, en commençant par la conception du modèle.</p></li></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec atelier" id="atelier" aria-labelledby="at-titre">
+  <div class="cadre">
+    <div class="at-raster">
+      <figure class="plan-fig"><svg class="plan" viewBox="-14 -34 628 528" role="img" aria-labelledby="plan-t"><title id="plan-t">Plan schématique de l’atelier de 300 m² : 100 m² de conservation-restauration, 100 m² de métallerie, 50 m² de traitement chimique et de peinture, une chambre forte grillagée de 30 m² et 20 m² de bureaux.</title><defs><pattern id="grille" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0V15" fill="none" stroke="#14191F" stroke-opacity=".22" stroke-width="1.2"/></pattern></defs><rect class="z-restauration" x="0" y="0" width="300" height="300"/><rect class="z-metallerie" x="300" y="0" width="300" height="300"/><rect class="z-chimie" x="0" y="300" width="300" height="150"/><rect class="z-forte" x="300" y="300" width="180" height="150"/><rect x="300" y="300" width="180" height="150" fill="url(#grille)"/><rect class="z-bureaux" x="480" y="300" width="120" height="150"/><path class="mur" d="M0 0L390 0"/><path class="mur" d="M510 0L600 0"/><path class="mur" d="M600 0L600 450"/><path class="mur" d="M600 450L546.0 450"/><path class="mur" d="M510 450L0 450"/><path class="mur" d="M0 450L0 0"/><path class="cloison" d="M300 0L300 120"/><path class="cloison" d="M300 195.0L300 450"/><path class="cloison" d="M0 300L120 300"/><path class="cloison" d="M156.0 300L360 300"/><path class="cloison" d="M396.0 300L528.0 300"/><path class="cloison" d="M564.0 300L600 300"/><path class="cloison" d="M480 300L480 450"/><text class="nom" x="150.0" y="133.0">Conservation-</text><text class="nom" x="150.0" y="155.0">restauration</text><text class="m2" x="150.0" y="181.0">100 m²</text><text class="nom" x="450.0" y="144.0">Métallerie</text><text class="m2" x="450.0" y="170.0">100 m²</text><text class="nom" x="150.0" y="358.0">Traitement chimique</text><text class="nom" x="150.0" y="380.0">et peinture</text><text class="m2" x="150.0" y="406.0">50 m²</text><text class="nom" x="390.0" y="358.0">Chambre forte</text><text class="nom" x="390.0" y="380.0">grillagée</text><text class="m2" x="390.0" y="406.0">30 m²</text><text class="nom" x="540.0" y="369.0">Bureaux</text><text class="m2" x="540.0" y="395.0">20 m²</text><text class="note" x="450" y="-12">accès véhicules</text><text class="note" x="528.0" y="476">entrée</text><path class="echelle" d="M0 480H150"/><text class="note" x="75.0" y="500">5 m</text></svg>
+        <figcaption>Les surfaces sont celles de notre atelier ; la disposition du plan est schématique.</figcaption></figure>
+      <div>
+        <h2 id="at-titre">L’atelier et l’équipe</h2>
+        <p>Un atelier de 300 m² de plain-pied, accessible aux gros véhicules, et une équipe pluridisciplinaire, habituée aux musées et aux monuments. L’entreprise est dirigée par Olivier Lagarde.</p>
+        <ul class="equipe">
+          <li>Restaurateurs du patrimoine diplômés de l’INP</li>
+          <li>Techniciens en conservation-restauration</li>
+          <li>Régisseur installateur</li>
+          <li>Monteurs en bronze</li>
+        </ul>
+        <dl class="garanties">
+          <div><dt>Agréés au titre de la loi musée</dt><dd>Loi n° 2002-5 du 4 janvier 2002 relative aux musées de France.</dd></div>
+          <div><dt>Entreprise du Patrimoine Vivant</dt><dd>Le label reconnaît notre savoir-faire traditionnel de fabricant, partagé par peu d’entreprises. Nous sommes aussi affiliés à l’ICCROM et à l’ICOMOS.</dd></div>
+          <div><dt>Sûreté</dt><dd>Assurances spécifiques, alarme et télésurveillance 24 h/24, chambre forte grillagée, matériel de levage pour les pièces lourdes.</dd></div>
+          <div><dt>Nos partenaires</dt><dd>Bureau de contrôle, transporteurs, électriciens, cordistes, serruriers, scientifiques et graphistes, avec qui nous travaillons régulièrement.</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="photos-at">
+      <figure><img src="img/at-atelier.webp" width="960" height="480" alt="Deux vues en noir et blanc de l’atelier sous verrière : établis, rayonnages et un lustre en cours de restauration" loading="lazy" decoding="async"><figcaption>L’atelier</figcaption></figure>
+      <figure><img src="img/at-equipe.webp" width="960" height="480" alt="Deux photos en noir et blanc : une caisse de transport montée dans une galerie de château, et des mains qui mesurent une pièce à l’établi" loading="lazy" decoding="async"><figcaption>Sur place et à l’établi</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- vragen -->
+<section class="vragen" id="vragen" aria-labelledby="vragen-kop">
+  <div class="cadre">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop">Les questions qu’on nous pose avant de nous confier une œuvre</h2>
+      <div class="vragen-lijst">
+        <details><summary>Travaillez-vous pour les antiquaires et les particuliers ?</summary><p>Oui. Nous travaillons pour les musées et les monuments historiques, mais aussi pour une clientèle privée : grands antiquaires et professionnels de la décoration, en France et à l’étranger.</p></details>
+        <details><summary>Pouvez-vous électrifier un luminaire ancien ?</summary><p>Oui. L’électrification et la mise en lumière font partie de la restauration d’un luminaire. Les fournitures anciennes n’existent plus ou ne répondent plus aux normes : nous faisons donc fabriquer du matériel spécifique, comme la filerie, les douilles et fausses bougies, la verrerie ou les abat-jour.</p></details>
+        <details><summary>Pouvez-vous refaire une pièce manquante, ou un luminaire disparu ?</summary><p>Oui. Nous reproduisons des luminaires en totalité ou en partie, d’après les modèles originaux ou des documents d’archives. À la basilique Saint-Nazaire de Carcassonne, nous avons ainsi restitué des luminaires détruits au XXᵉ siècle.</p></details>
+        <details><summary>Pouvez-vous travailler sur les collections des musées de France ?</summary><p>Oui. Nos restaurateurs sont diplômés de l’Institut national du patrimoine, et nous sommes agréés au titre de la loi musée (loi n° 2002-5 du 4 janvier 2002). Nous sommes affiliés à l’ICCROM et à l’ICOMOS, et labellisés Entreprise du Patrimoine Vivant.</p></details>
+        <details><summary>Les œuvres sont-elles en sécurité à l’atelier ?</summary><p>Notre atelier est couvert par des assurances spécifiques, sous alarme et télésurveillance 24 h/24, avec une chambre forte grillagée de 30 m² pour le stockage.</p></details>
+        <details><summary>Intervenez-vous sur place ?</summary><p>Oui : dans les musées, les châteaux et les cathédrales. Nous avons le matériel de levage pour les pièces lourdes, et un réseau de partenaires pour les chantiers : électriciens, cordistes, transporteurs, bureau de contrôle.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec contact" id="contact" aria-labelledby="ct-titre">
+  <div class="cadre ct-raster">
+    <div>
+      <h2 id="ct-titre">Demander un devis</h2>
+      <p class="ct-intro">Décrivez l’œuvre ou le projet : un lustre à restaurer, une pièce manquante à refaire, un socle ou une vitrine pour une exposition. Nous vous recontactons pour en parler.</p>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>Vous êtes</legend>
+          <div class="radios">
+            <label><input type="radio" name="qui" value="institution"> un musée ou une institution</label>
+            <label><input type="radio" name="qui" value="antiquaire"> un antiquaire ou un décorateur</label>
+            <label><input type="radio" name="qui" value="architecte"> un architecte ou un maître d’œuvre</label>
+            <label><input type="radio" name="qui" value="particulier"> un particulier</label>
+          </div>
+        </fieldset>
+        <div class="duo">
+          <div><label for="c-lieu">Institution ou lieu</label><input type="text" id="c-lieu" name="lieu"></div>
+          <div><label for="c-trav">Type de demande</label>
+            <select id="c-trav" name="travaux"><option value="">Je ne sais pas encore</option><option>Luminaire à restaurer ou à électrifier</option><option>Luminaire à fabriquer ou à compléter</option><option>Objet d’art, orfèvrerie</option><option>Sculpture, bronze</option><option>Armes et armures</option><option>Soclage</option><option>Sécurisation</option><option>Vitrine</option><option>Accessoires de luminaires</option></select></div>
+        </div>
+        <div><label for="c-msg">Votre demande</label><textarea id="c-msg" name="msg"></textarea></div>
+        <div class="duo">
+          <div><label for="c-nom">Votre nom</label><input type="text" id="c-nom" name="nom" autocomplete="name"></div>
+          <div><label for="c-tel">Téléphone</label><input type="tel" id="c-tel" name="tel" autocomplete="tel"></div>
+        </div>
+        <div><label for="c-mail">E-mail</label><input type="email" id="c-mail" name="mail" autocomplete="email"></div>
+        <p class="erreur" id="erreur" role="alert" hidden></p>
+        <div><button class="btn" type="submit">Envoyer la demande</button></div>
+      </form>
+      <p class="merci" id="merci" tabindex="-1" hidden></p>
+    </div>
+    <aside class="ct-aside" aria-label="Coordonnées">
+      <h3>Par téléphone</h3>
+      <p><a class="gros" href="tel:+33147332912">01 47 33 29 12</a></p>
+      <h3>Par e-mail</h3>
+      <p><a class="mail" href="mailto:etablissementdechantviron@gmail.com">etablissementdechantviron@gmail.com</a></p>
+      <h3>Nos adresses</h3>
+      <p>11 bis avenue des Basses Bruyères<br>92600 Asnières-sur-Seine</p>
+      <p>105 avenue de Stalingrad<br>95100 Argenteuil</p>
+    </aside>
+  </div>
+</section>
+</main>
+
+<dialog class="vue" id="vue" aria-labelledby="vue-titre">
+  <img alt="">
+  <div class="vue-pied">
+    <p class="cartel" style="padding:0"><span class="c-titre" id="vue-titre"></span><span class="c-lieu" id="vue-lieu"></span></p>
+    <button class="vue-fermer" id="vue-fermer" type="button">Fermer</button>
+  </div>
+</dialog>
+
+<footer class="pied">
+  <div class="cadre pied-in">
+    <p><strong>Établissement de Chant-Viron</strong>, conservation-restauration d’œuvres métalliques et bronzier d’art. Photos : Établissement de Chant-Viron.</p>
+    <p>Concept de site sur mesure pour Établissement de Chant-Viron, par Sebbe.</p>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+// tabbladen
+const ong = $$('[role=tab]');
+function choisir(t, focus) {
+  ong.forEach(o => { const on = o === t; o.setAttribute('aria-selected', on); o.tabIndex = on ? 0 : -1; document.getElementById(o.getAttribute('aria-controls')).hidden = !on; });
+  if (focus) t.focus();
+}
+ong.forEach((o, i) => {
+  o.addEventListener('click', () => choisir(o));
+  o.addEventListener('keydown', ev => {
+    const d = { ArrowRight: 1, ArrowLeft: -1 }[ev.key]; let j = d ? (i + d + ong.length) % ong.length : ev.key === 'Home' ? 0 : ev.key === 'End' ? ong.length - 1 : -1;
+    if (j > -1) { ev.preventDefault(); choisir(ong[j], true); }
+  });
+});
+choisir(ong[0]);
+// vergroting
+const vue = $('#vue'), vImg = $('#vue img');
+let dernier = null;
+$$('.ouvrir').forEach(b => b.addEventListener('click', () => {
+  dernier = b; vImg.src = b.dataset.grand; vImg.alt = b.querySelector('img').alt;
+  $('#vue-titre').textContent = b.dataset.titre; $('#vue-lieu').textContent = b.dataset.lieu;
+  vue.showModal(); $('#vue-fermer').focus();
+}));
+$('#vue-fermer').addEventListener('click', () => vue.close());
+vue.addEventListener('click', ev => { if (ev.target === vue) vue.close(); });
+vue.addEventListener('close', () => { vImg.removeAttribute('src'); if (dernier) dernier.focus(); });
+// formulier
+const form = $('#form'), err = $('#erreur');
+form.addEventListener('submit', ev => {
+  ev.preventDefault();
+  const manque = [], qui = form.querySelector('input[name=qui]:checked');
+  $$('#form [aria-invalid]').forEach(x => x.removeAttribute('aria-invalid'));
+  if (!qui) manque.push('qui vous êtes');
+  [['#c-msg', 'votre demande'], ['#c-nom', 'votre nom'], ['#c-mail', 'votre e-mail']].forEach(([s, n]) => {
+    const el = $(s); const ok = s === '#c-mail' ? /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()) : el.value.trim();
+    if (!ok) { manque.push(n); el.setAttribute('aria-invalid', 'true'); }
+  });
+  if (manque.length) {
+    err.hidden = false; err.textContent = 'Il manque : ' + manque.join(', ') + '.';
+    (qui ? form.querySelector('[aria-invalid="true"]') : form.querySelector('input[name=qui]')).focus(); return;
+  }
+  err.hidden = true;
+  const m = $('#merci');
+  m.textContent = 'Merci, ' + $('#c-nom').value.trim() + '. Votre demande est prête. Sur le vrai site, elle arrive directement à l’Établissement de Chant-Viron, qui vous recontacte.';
+  form.hidden = true; m.hidden = false; m.focus();
+});
+</script>
+</body>
+</html>
