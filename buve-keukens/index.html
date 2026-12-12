@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Buvé Keukens &amp; Interieur | Keukens op maat in Zoutleeuw</title>
+<meta name="description" content="Familiebedrijf sinds 1929. Maatkeukens, badkamers en interieur op maat, ontworpen door binnenhuisarchitecten. Toonzaal in Dormaal (Zoutleeuw), ook op zondagnamiddag open.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp" media="(min-width:701px)">
+<link rel="preload" as="image" href="img/hero-m.webp" media="(max-width:700px)">
+<style>
+:root{
+  --ink:#2b2a28; --ink-2:#5c5a56; --oranje:#e0612e; --oranje-d:#c04f20; --grijs:#f2f2f1; --lijn:#e2e1de; --wit:#fff;
+  --max:1240px; --pad:28px; --r:2px; --kop:88px; --balk:40px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--kop) + 8px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wit);color:var(--ink);font:400 18px/1.65 "Jost",system-ui,-apple-system,"Segoe UI",sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--ink)}
+h1,h2,h3{margin:0;font-weight:500;line-height:1.12;letter-spacing:-.01em}
+h2{font-size:clamp(32px,3.4vw,44px)}
+h3{font-size:22px;line-height:1.3}
+p{margin:0 0 1em}
+:focus-visible{outline:2px solid var(--oranje);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.sectie{padding:100px 0}
+.grijs{background:var(--grijs)}
+.lead{color:var(--ink-2);font-size:19px;max-width:40em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.knop{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:var(--r);border:1.5px solid var(--oranje);background:var(--oranje);color:#fff;font:500 16.5px/1 "Jost",sans-serif;letter-spacing:.01em;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.knop:hover{background:var(--oranje-d);border-color:var(--oranje-d)}
+.knop.wit{background:transparent;border-color:#fff;color:#fff}
+.knop.wit:hover{background:#fff;color:var(--ink)}
+.knop.donker{background:var(--ink);border-color:var(--ink)}
+.knop.donker:hover{background:#000;border-color:#000}
+.knop.lijn{background:transparent;border-color:var(--ink);color:var(--ink)}
+.knop.lijn:hover{background:var(--ink);color:#fff}
+
+/* balk + kop */
+.balk{background:var(--grijs);font-size:15px;height:var(--balk);color:var(--ink-2)}
+.balk .wrap{display:flex;align-items:center;justify-content:space-between;height:100%;gap:20px}
+.balk a{color:var(--ink);text-decoration:none;font-weight:500}
+.balk a:hover{text-decoration:underline}
+.balk b{font-weight:500;color:var(--ink)}
+.kop{position:sticky;top:0;z-index:40;background:#fff;height:var(--kop);box-shadow:0 1px 0 var(--lijn)}
+.kop .wrap{display:flex;align-items:center;height:100%;gap:36px}
+.logo{flex:none;display:block}
+.logo img{width:184px;height:auto}
+.menu{display:flex;gap:34px;margin-left:auto}
+.menu a{text-decoration:none;font-size:17px;padding:6px 0;position:relative}
+.menu a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--oranje);transform:scaleX(0);transition:transform .2s}
+.menu a:hover::after{transform:scaleX(1)}
+.kop .knop{min-height:46px;padding:0 22px}
+.tel-ico{display:none}
+.hamburger{display:none;width:48px;height:48px;border:1px solid var(--lijn);border-radius:var(--r);background:#fff;cursor:pointer;align-items:center;justify-content:center;margin-left:10px}
+.hamburger span,.hamburger span::before,.hamburger span::after{display:block;width:20px;height:2px;background:var(--ink);position:relative;transition:transform .2s}
+.hamburger span::before,.hamburger span::after{content:"";position:absolute;left:0}
+.hamburger span::before{top:-6px}.hamburger span::after{top:6px}
+.kop.open .hamburger span{background:transparent}
+.kop.open .hamburger span::before{transform:translateY(6px) rotate(45deg)}
+.kop.open .hamburger span::after{transform:translateY(-6px) rotate(-45deg)}
+.gsm-menu{display:none}
+
+/* hero */
+.hero{position:relative;min-height:calc(100svh - var(--kop) - var(--balk));display:flex;align-items:flex-end;color:#fff;background:#3a3631}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(20deg,rgba(20,16,12,.84) 0%,rgba(20,16,12,.55) 34%,rgba(20,16,12,.08) 66%,rgba(20,16,12,0) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:80px;padding-bottom:84px}
+.hero h1{font-size:clamp(40px,5vw,66px);line-height:1.04;max-width:11.5em;color:#fff}
+.hero p{font-size:clamp(18px,1.6vw,21px);max-width:30em;margin:22px 0 34px;color:#f1ede8}
+.hero .knoppen{display:flex;gap:14px;flex-wrap:wrap}
+
+/* realisaties */
+.kop-rij{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:44px}
+.kop-rij .lead{margin:14px 0 0}
+.filter{display:flex;gap:28px;border-bottom:1px solid var(--lijn)}
+.filter button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 0;min-height:44px;font:500 17px "Jost",sans-serif;color:var(--ink-2);cursor:pointer}
+.filter button:hover{color:var(--ink)}
+.filter button[aria-pressed="true"]{color:var(--ink);border-color:var(--oranje)}
+.galerij{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 20px}
+.galerij button{display:flex;flex-direction:column;gap:10px;padding:0;border:0;background:none;cursor:zoom-in;text-align:left;font:inherit;color:inherit}
+.galerij button.groot{grid-column:span 2;grid-row:span 2}
+.galerij img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);background:#ddd;transition:opacity .2s}
+.galerij button.groot img{flex:1;min-height:0;aspect-ratio:auto}
+.galerij button:hover img{opacity:.88}
+.galerij button span{font-size:16px;line-height:1.35;color:var(--ink-2)}
+.galerij button:hover span{color:var(--ink)}
+.meer{display:flex;justify-content:center;margin-top:40px}
+.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
+.lb::backdrop{background:rgba(18,16,14,.94)}
+.lb figure{margin:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:64px 88px 24px}
+.lb img{max-width:100%;max-height:calc(100vh - 140px);object-fit:contain}
+.lb figcaption{color:#ece8e2;margin-top:14px;font-size:16px;text-align:center}
+.lb button{position:absolute;width:52px;height:52px;border-radius:var(--r);border:0;background:rgba(255,255,255,.12);color:#fff;font-size:28px;line-height:1;cursor:pointer}
+.lb button:hover{background:rgba(255,255,255,.24)}
+.lb .sluit{top:16px;right:16px}
+.lb .vorige{left:18px;top:50%;margin-top:-26px}
+.lb .volgende{right:18px;top:50%;margin-top:-26px}
+
+/* stijlen */
+.stijlen{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:center}
+.tabs{display:grid;gap:0;margin:30px 0 0;border-top:1px solid var(--lijn)}
+.tabs button{display:block;width:100%;padding:18px 0 18px 20px;border:0;border-bottom:1px solid var(--lijn);border-left:3px solid transparent;background:none;text-align:left;cursor:pointer;font:500 21px/1.25 "Jost",sans-serif;color:var(--ink-2);transition:border-color .2s,color .2s}
+.tabs button small{display:block;margin-top:3px;font-size:16px;font-weight:400;color:var(--ink-2)}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected="true"]{color:var(--ink);border-left-color:var(--oranje)}
+.paneel img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.paneel h3{margin:24px 0 8px}
+.paneel p{color:var(--ink-2);max-width:40em;margin:0}
+
+/* toonzaal */
+.toonzaal{background:var(--ink);color:#e9e6e1}
+.toonzaal h2{color:#fff}
+.toonzaal .raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:center}
+.toonzaal p{color:#cfcbc5}
+.uren{width:100%;max-width:380px;border-collapse:collapse;margin:26px 0 34px;font-size:17px}
+.uren th{text-align:left;font-weight:400;color:#bdb8b1;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.uren td{text-align:right;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.14);color:#fff}
+.toonzaal .knoppen{display:flex;gap:12px;flex-wrap:wrap}
+.tz-fotos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tz-fotos button{padding:0;border:0;border-radius:var(--r);overflow:hidden;cursor:zoom-in;aspect-ratio:4/3;background:#444}
+.tz-fotos button:first-child{grid-column:1/-1;aspect-ratio:16/9}
+.tz-fotos img{width:100%;height:100%;object-fit:cover;transition:opacity .2s}
+.tz-fotos button:hover img{opacity:.85}
+
+/* over ons */
+.over{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:72px;align-items:center}
+.over img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
+.citaat{margin:28px 0;padding:0 0 0 24px;border-left:3px solid var(--oranje);font-size:21px;line-height:1.5}
+.citaat cite{display:block;margin-top:12px;font-size:16px;font-style:normal;color:var(--ink-2)}
+.tijdlijn{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.tijdlijn li{border-top:1px solid var(--ink);padding-top:14px;font-size:16px;color:var(--ink-2);line-height:1.5}
+.tijdlijn b{display:block;font-weight:500;font-size:28px;color:var(--ink);margin-bottom:4px}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px;align-items:start}
+.faq .lijst{border-top:1px solid var(--lijn)}
+.faq details{border-bottom:1px solid var(--lijn)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;min-height:48px;font-weight:500;font-size:19px;line-height:1.35}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-size:26px;font-weight:400;line-height:1;color:var(--oranje);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0;padding:0 0 22px;color:var(--ink-2);max-width:60ch}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:start}
+.formulier{background:#fff;padding:38px 40px 40px;border-radius:var(--r)}
+fieldset{border:0;margin:0 0 24px;padding:0}
+legend{font-weight:500;font-size:17px;margin-bottom:12px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;border:1px solid #cfcdc9;border-radius:var(--r);cursor:pointer;font-size:16.5px;background:#fff}
+.chips label:hover{border-color:var(--ink)}
+.chips input{accent-color:var(--oranje);width:18px;height:18px;margin:0}
+.chips label:has(input:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.velden{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.veld{display:flex;flex-direction:column;gap:6px}
+.veld.vol{grid-column:1/-1}
+.veld label{font-weight:500;font-size:16px}
+.veld input,.veld select,.veld textarea{font:400 17px/1.4 "Jost",sans-serif;color:var(--ink);padding:12px 14px;min-height:52px;border:1px solid #cfcdc9;border-radius:var(--r);background:#fff;width:100%}
+.veld textarea{min-height:120px;resize:vertical}
+.veld input:focus,.veld select:focus,.veld textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(224,97,46,.22)}
+.veld [aria-invalid="true"]{border-color:#c0392b}
+.vinkje{display:flex;gap:12px;align-items:flex-start;font-size:17px;cursor:pointer}
+.vinkje input{accent-color:var(--oranje);width:19px;height:19px;margin-top:4px;flex:none}
+.voet-form{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:26px}
+.klein{font-size:15px;color:var(--ink-2);margin:0}
+.melding{margin:18px 0 0;padding:14px 16px;border-radius:var(--r);background:#edf5ee;color:#245a31;font-size:16.5px}
+.melding.fout{background:#fbeceb;color:#9b2a1f}
+.kaart{background:#fff;border-radius:var(--r);overflow:hidden}
+.kaart .in{padding:34px 34px 30px}
+.kaart h3{margin-bottom:18px}
+.kaart address{font-style:normal;line-height:1.6;margin-bottom:18px}
+.kaart a{color:var(--ink)}
+.kaart .lijnen{display:grid;gap:6px;margin-bottom:22px}
+.kaart .uren{max-width:none;margin:0;font-size:16.5px}
+.kaart .uren th{color:var(--ink-2);border-color:var(--lijn)}
+.kaart .uren td{color:var(--ink);border-color:var(--lijn)}
+.kaart iframe{display:block;width:100%;height:260px;border:0}
+
+/* footer */
+.voet{background:#1f1e1c;color:#bcb8b1;font-size:16px;padding:68px 0 30px}
+.voet .kolommen{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}
+.voet h4{margin:0 0 14px;color:#fff;font-size:17px;font-weight:500}
+.voet ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.voet a{color:#bcb8b1;text-decoration:none}
+.voet a:hover{color:#fff;text-decoration:underline}
+.voet .merk{font-size:24px;font-weight:500;color:#fff;margin-bottom:10px}
+.voet .onder{margin-top:52px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14.5px;color:#8f8b85}
+.concept{margin:0;width:100%}
+
+@media (max-width:1100px){
+  .menu{gap:22px}
+  .stijlen,.toonzaal .raster{gap:44px}
+  .voet .kolommen{grid-template-columns:1fr 1fr}
+}
+@media (max-width:920px){
+  :root{--kop:72px}
+  .menu,.kop .knop{display:none}
+  .tel-ico{display:inline-flex;margin-left:auto;width:48px;height:48px;align-items:center;justify-content:center;border:1px solid var(--lijn);border-radius:var(--r);color:var(--oranje)}
+  .hamburger{display:inline-flex}
+  .logo img{width:150px}
+  .gsm-menu{position:fixed;left:0;right:0;top:var(--kop);bottom:0;background:#fff;z-index:39;padding:12px var(--pad) 32px;overflow:auto}
+  .kop.open+.gsm-menu{display:block}
+  .gsm-menu a{display:block;padding:16px 0;border-bottom:1px solid var(--lijn);text-decoration:none;font-size:20px;font-weight:500}
+  .gsm-menu .knop{margin-top:24px;width:100%;border-bottom:0;color:#fff;font-size:17px}
+  .gsm-menu p{margin:22px 0 0;color:var(--ink-2);font-size:16px}
+  .stijlen,.toonzaal .raster,.over,.faq,.contact{grid-template-columns:1fr}
+  .over img{aspect-ratio:3/2}
+  .galerij{grid-template-columns:1fr 1fr}
+}
+@media (max-width:700px){
+  :root{--pad:20px;--balk:0px}
+  body{font-size:17px}
+  .balk{display:none}
+  .sectie{padding:64px 0}
+  .hero::after{background:linear-gradient(180deg,rgba(20,16,12,0) 0%,rgba(20,16,12,.35) 40%,rgba(20,16,12,.88) 100%)}
+  .hero .wrap{padding-bottom:40px}
+  .hero p{margin:16px 0 26px}
+  .hero .knop{flex:1 1 100%}
+  .kop-rij{margin-bottom:28px}
+  .filter{gap:20px;overflow-x:auto;width:100%}
+  .filter button{flex:none}
+  .galerij{gap:20px 12px}
+  .galerij button{gap:7px}
+  .galerij button.groot{grid-column:span 2;grid-row:auto}
+  .galerij button.groot img{aspect-ratio:4/3}
+  .galerij button span{font-size:14.5px}
+  .tabs button{font-size:19px;padding:15px 0 15px 16px}
+  .tz-fotos{gap:8px}
+  .toonzaal .knop{flex:1 1 100%}
+  .tijdlijn{grid-template-columns:1fr;gap:18px}
+  .citaat{font-size:19px}
+  .formulier{padding:26px 20px 28px}
+  .velden{grid-template-columns:1fr}
+  .kaart .in{padding:26px 22px 22px}
+  .voet .kolommen{grid-template-columns:1fr}
+  .lb figure{padding:64px 12px 16px}
+  .lb .vorige,.lb .volgende{top:auto;bottom:14px;margin:0}
+  .kaart a[href^="tel:"],.kaart a[href^="mailto:"],.voet a[href^="tel:"],.voet a[href^="mailto:"],.lead a{display:inline-block;padding-block:6px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="balk">
+  <div class="wrap">
+    <span>Toonzaal open <b>maandag tot vrijdag 9u tot 18u30</b> en <b>zondag 14u tot 17u30</b>, zaterdag gesloten</span>
+    <a href="tel:+3211781466">011 78 14 66</a>
+  </div>
+</div>
+
+<header class="kop" id="kop">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Buvé Keukenstudio, naar boven"><img src="img/logo.png" width="220" height="72" alt="Buvé Keukenstudio"></a>
+    <nav class="menu" aria-label="Hoofdmenu">
+      <a href="#realisaties">Realisaties</a>
+      <a href="#stijlen">Stijlen</a>
+      <a href="#toonzaal">Toonzaal</a>
+      <a href="#over-ons">Over ons</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="knop" href="#contact">Maak een afspraak</a>
+    <a class="tel-ico" href="tel:+3211781466" aria-label="Bel 011 78 14 66"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="gsm-menu" aria-label="Menu openen"><span></span></button>
+  </div>
+</header>
+<nav class="gsm-menu" id="gsm-menu" aria-label="Menu">
+  <a href="#realisaties">Realisaties</a>
+  <a href="#stijlen">Stijlen</a>
+  <a href="#toonzaal">Toonzaal</a>
+  <a href="#over-ons">Over ons</a>
+  <a href="#contact">Contact</a>
+  <a class="knop" href="#contact">Maak een afspraak</a>
+  <p>Toonzaal open maandag tot vrijdag 9u tot 18u30 en zondag 14u tot 17u30. Zaterdag gesloten.</p>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <picture>
+    <source media="(max-width:700px)" srcset="img/hero-m.webp">
+    <img src="img/hero.webp" width="2048" height="1664" alt="Keuken in warm hout met kookeiland en eettafel, gerealiseerd in Sint-Truiden" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <h1>Keukens en interieur op maat in Zoutleeuw</h1>
+    <p>Maatkeukens, badkamers en dressings, ontworpen door binnenhuisarchitecten. Familiebedrijf sinds 1929, met een toonzaal in Dormaal die ook op zondagnamiddag open is.</p>
+    <div class="knoppen">
+      <a class="knop" href="#contact">Maak een afspraak in de toonzaal</a>
+      <a class="knop wit" href="#realisaties">Bekijk realisaties</a>
+    </div>
+  </div>
+</section>
+
+<section class="sectie" id="realisaties">
+  <div class="wrap">
+    <div class="kop-rij">
+      <div>
+        <h2>Realisaties</h2>
+        <p class="lead">Keukens en interieurs die we plaatsten bij klanten in Sint-Truiden, Geetbets, Helen-Bos, Budingen, Landen en Tienen.</p>
+      </div>
+      <div class="filter" role="group" aria-label="Filter realisaties">
+        <button type="button" data-f="alles" aria-pressed="true">Alles</button>
+        <button type="button" data-f="keuken" aria-pressed="false">Keukens</button>
+        <button type="button" data-f="interieur" aria-pressed="false">Badkamer en interieur</button>
+      </div>
+    </div>
+    <div class="galerij" id="galerij">
+      <button type="button" class="groot" data-cat="keuken" data-groot="img/k-helenbos1.webp"><img src="img/k-helenbos1.webp" width="1600" height="1028" alt="" loading="lazy"><span>Keuken in Helen-Bos</span></button>
+      <button type="button" data-cat="keuken" data-groot="img/k-sinttruiden1.webp"><img src="img/k-sinttruiden1-k.webp" width="800" height="600" alt="" loading="lazy"><span>Keuken in Sint-Truiden</span></button>
+      <button type="button" data-cat="keuken" data-groot="img/k-geetbets1.webp"><img src="img/k-geetbets1-k.webp" width="800" height="600" alt="" loading="lazy"><span>Keuken in Geetbets</span></button>
+      <button type="button" data-cat="keuken" data-groot="img/k-sinttruiden2.webp"><img src="img/k-sinttruiden2-k.webp" width="800" height="600" alt="" loading="lazy"><span>Antraciet keuken, Sint-Truiden</span></button>
+      <button type="button" data-cat="interieur" data-groot="img/i-badkamer1.webp"><img src="img/i-badkamer1-k.webp" width="800" height="600" alt="" loading="lazy"><span>Badkamer in Sint-Truiden</span></button>
+      <button type="button" data-cat="keuken" data-groot="img/k-budingen1.webp"><img src="img/k-budingen1-k.webp" width="800" height="600" alt="" loading="lazy"><span>Keuken in Budingen</span></button>
+      <button type="button" data-cat="keuken" data-groot="img/k-helenbos2.webp"><img src="img/k-helenbos2-k.webp" width="800" height="600" alt="" loading="lazy"><span>Keuken in Helen-Bos</span></button>
+      <button type="button" data-cat="interieur" data-groot="img/i-dressing.webp"><img src="img/i-dressing-k.webp" width="800" height="600" alt="" loading="lazy"><span>Dressing in Sint-Truiden</span></button>
+      <button type="button" data-cat="keuken" data-groot="img/k-landen.webp"><img src="img/k-landen-k.webp" width="800" height="600" alt="" loading="lazy"><span>Keuken in Landen</span></button>
+      <button type="button" data-cat="keuken" data-groot="img/k-sinttruiden3.webp"><img src="img/k-sinttruiden3-k.webp" width="800" height="600" alt="" loading="lazy"><span>Keuken in Sint-Truiden</span></button>
+      <button type="button" data-cat="keuken" data-groot="img/k-geetbets2.webp"><img src="img/k-geetbets2-k.webp" width="800" height="600" alt="" loading="lazy"><span>Keuken in Geetbets</span></button>
+      <button type="button" data-cat="interieur" data-groot="img/i-berging.webp"><img src="img/i-berging-k.webp" width="800" height="600" alt="" loading="lazy"><span>Berging in Sint-Truiden</span></button>
+      <button type="button" data-cat="keuken" data-groot="img/k-sinttruiden4.webp"><img src="img/k-sinttruiden4-k.webp" width="800" height="600" alt="" loading="lazy"><span>Keuken in Sint-Truiden</span></button>
+      <button type="button" data-cat="interieur" data-groot="img/i-badkamer2.webp"><img src="img/i-badkamer2-k.webp" width="800" height="600" alt="" loading="lazy"><span>Badkamermeubel in Sint-Truiden</span></button>
+      <button type="button" data-cat="keuken" data-groot="img/k-budingen2.webp"><img src="img/k-budingen2-k.webp" width="800" height="600" alt="" loading="lazy"><span>Keuken in Budingen</span></button>
+      <button type="button" data-cat="interieur" data-groot="img/i-wc.webp"><img src="img/i-wc-k.webp" width="800" height="600" alt="" loading="lazy"><span>Toilet in Tienen</span></button>
+      <button type="button" data-cat="keuken" data-groot="img/k-geetbets3.webp"><img src="img/k-geetbets3-k.webp" width="800" height="600" alt="" loading="lazy"><span>Keuken in Geetbets</span></button>
+      <button type="button" data-cat="interieur" data-groot="img/i-badkamer3.webp"><img src="img/i-badkamer3-k.webp" width="800" height="600" alt="" loading="lazy"><span>Badkamer in Tienen</span></button>
+    </div>
+    <div class="meer"><button class="knop lijn" type="button" id="meer">Toon alle realisaties</button></div>
+  </div>
+  <dialog class="lb" id="lb" aria-label="Foto vergroot">
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+    <button class="sluit" type="button" aria-label="Sluiten">&times;</button>
+    <button class="vorige" type="button" aria-label="Vorige foto">&lsaquo;</button>
+    <button class="volgende" type="button" aria-label="Volgende foto">&rsaquo;</button>
+  </dialog>
+</section>
+
+<section class="sectie grijs" id="stijlen">
+  <div class="wrap stijlen">
+    <div>
+      <h2>Vier keukenstijlen</h2>
+      <p class="lead" style="margin-top:14px">Van strak greeploos tot landelijk klassiek.</p>
+      <div class="tabs" role="tablist" aria-label="Keukenstijlen">
+        <button type="button" role="tab" id="tab-y" aria-controls="p-y" aria-selected="true">Y-line <small>strak greeploos</small></button>
+        <button type="button" role="tab" id="tab-x" aria-controls="p-x" aria-selected="false" tabindex="-1">X-line <small>klassiek greeploos</small></button>
+        <button type="button" role="tab" id="tab-p" aria-controls="p-p" aria-selected="false" tabindex="-1">Proline 128 <small>ergonomisch</small></button>
+        <button type="button" role="tab" id="tab-c" aria-controls="p-c" aria-selected="false" tabindex="-1">Classicline <small>landelijk</small></button>
+      </div>
+    </div>
+    <div>
+      <div class="paneel" role="tabpanel" id="p-y" aria-labelledby="tab-y"><img src="img/s-y.webp" width="1100" height="825" alt="Witte greeploze keuken in Y-line" loading="lazy"><h3>Y-line: strak greeploos, met oog op design</h3><p>De greepprofielen worden onzichtbaar ingewerkt in de kastdeuren. De achterliggende lijst heeft altijd dezelfde kleur als de rest van de kasten. Dat zorgt voor een rustig geheel.</p></div>
+      <div class="paneel" role="tabpanel" id="p-x" aria-labelledby="tab-x" hidden><img src="img/s-x.webp" width="1100" height="825" alt="Greeploze keuken in X-line" loading="lazy"><h3>X-line: de traditioneel greeploze keuken</h3><p>De klassieker onder de greeploze keukens, met een C-vormig greepprofiel over de hele keukenbreedte. De kleuren kiest u vrij: van wit glanzend tot metaalkleur en matzwart.</p></div>
+      <div class="paneel" role="tabpanel" id="p-p" aria-labelledby="tab-p" hidden><img src="img/s-pro.webp" width="1100" height="825" alt="Keuken met kookeiland in Proline 128" loading="lazy"><h3>Proline 128: ergonomisch veelzijdig</h3><p>Met diverse plinten is elke hoogte realiseerbaar in stappen van 128 mm. Zo wordt uw keuken perfect afgestemd op uw noden en wensen.</p></div>
+      <div class="paneel" role="tabpanel" id="p-c" aria-labelledby="tab-c" hidden><img src="img/s-classic.webp" width="1100" height="825" alt="Landelijke keuken in Classicline" loading="lazy"><h3>Classicline: klassieke eenvoud</h3><p>Liever een klassieke keuken? Een landelijke keuken met een gelijnde deur of een kaderdeurtje: het kan allemaal met Classicline.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sectie toonzaal" id="toonzaal">
+  <div class="wrap raster">
+    <div>
+      <h2>Bezoek onze toonzaal in Dormaal</h2>
+      <p style="margin-top:18px">In de toonzaal staan verschillende keukenopstellingen. U ziet kleuren en materialen in het echt, en onze verkopers geven uitleg bij alle mogelijkheden.</p>
+      <table class="uren">
+        <caption class="sr">Openingsuren toonzaal</caption>
+        <tr><th scope="row">Maandag tot vrijdag</th><td>9u tot 18u30</td></tr>
+        <tr><th scope="row">Zaterdag</th><td>gesloten</td></tr>
+        <tr><th scope="row">Zondag</th><td>14u tot 17u30</td></tr>
+      </table>
+      <div class="knoppen">
+        <a class="knop" href="#contact">Maak een afspraak</a>
+        <a class="knop wit" href="https://www.google.be/maps/@50.8121407,5.1002024,3a,53.2y,343.75h,80.34t/data=!3m7!1e1!3m5!1sAF1QipNL4CcFIi7TdvbEEOMvk7GN4_k5WH9yUvRDety7!2e10!3e11!7i9610!8i4805?hl=nl" target="_blank" rel="noopener">Bekijk de toonzaal in Streetview</a>
+      </div>
+    </div>
+    <div class="tz-fotos" id="toonzaal-fotos">
+      <button type="button" data-groot="img/t-1.webp"><img src="img/t-1.webp" width="1600" height="1456" alt="Toonzaalkeuken in eik met wit eiland" loading="lazy"></button>
+      <button type="button" data-groot="img/t-2.webp"><img src="img/t-2-k.webp" width="800" height="600" alt="Zwarte toonzaalkeuken met open rek" loading="lazy"></button>
+      <button type="button" data-groot="img/t-4.webp"><img src="img/t-4-k.webp" width="800" height="600" alt="Keuken met zithoek in de toonzaal" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section class="sectie" id="over-ons">
+  <div class="wrap over">
+    <div>
+      <h2>Drie generaties keukens</h2>
+      <p class="lead" style="margin-top:16px">Buvé Keukens is een jong team van binnenhuisarchitecten en opgeleide vaklui. De ervaring zit in de familie: de leiding is in handen van de derde generatie Buvé.</p>
+      <blockquote class="citaat">“In 1985 beëindigde ik mijn opleiding als binnenhuisarchitect en trad ik in dienst bij mijn vader. De eerste jaren waren vooral een harde leerschool. De gewaagde architectendromen werden een tijdje in de kast gestoken en ingeruild voor een hamer en een beitel.”<cite>Bert Buvé, zaakvoerder</cite></blockquote>
+      <ol class="tijdlijn">
+        <li><b>1929</b>Grootvader Ferdinand Buvé start een schrijnwerkersatelier: ramen, deuren en daken.</li>
+        <li><b>1965</b>Rik Buvé maakt de eerste buffetkasten met ingewerkte gootsteen: het begin van de keukens.</li>
+        <li><b>Vandaag</b>Bert Buvé leidt het bedrijf met een team van binnenhuisarchitecten en vaklui.</li>
+      </ol>
+    </div>
+    <img src="img/over.webp" width="1100" height="1375" alt="Keuken met kookeiland in de toonzaal van Buvé" loading="lazy">
+  </div>
+</section>
+
+<section class="sectie grijs" id="vragen">
+  <div class="wrap faq">
+    <div>
+      <h2>Veelgestelde vragen</h2>
+      <p class="lead" style="margin-top:14px">Nog een vraag? Bel <a href="tel:+3211781466">011 78 14 66</a> of mail naar <a href="mailto:info@buvekeukens.be">info@buvekeukens.be</a>.</p>
+    </div>
+    <div class="lijst">
+      <details><summary>Wanneer kan ik de toonzaal bezoeken?</summary><p>Van maandag tot vrijdag van 9u tot 18u30 en op zondag van 14u tot 17u30. Op zaterdag is de toonzaal gesloten.</p></details>
+      <details><summary>Maken jullie ook badkamers en dressings?</summary><p>Ja. Naast keukens maken we interieur op maat: badkamers, toiletten, dressings, bergingen en halkasten.</p></details>
+      <details><summary>Kan mijn keuken op de juiste werkhoogte gemaakt worden?</summary><p>Ja. Met ons planningssysteem Proline is in combinatie met diverse plinten elke hoogte mogelijk, in stappen van 128 mm.</p></details>
+      <details><summary>Is er een catalogus?</summary><p>Ja, u kunt <a href="https://buvekeukens.be/catalogus/" target="_blank" rel="noopener">onze catalogus</a> online doorbladeren of downloaden. In de toonzaal ziet u de keukens en materialen in het echt.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sectie" id="contact">
+  <div class="wrap">
+    <div class="kop-rij"><div><h2>Maak een afspraak</h2><p class="lead">Vertel ons kort wat u zoekt. We contacteren u om een moment in de toonzaal af te spreken.</p></div></div>
+    <div class="contact">
+      <form class="formulier grijs" id="aanvraag" novalidate>
+        <fieldset>
+          <legend>Waarvoor komt u?</legend>
+          <div class="chips">
+            <label><input type="radio" name="onderwerp" value="keuken" checked> Keuken</label>
+            <label><input type="radio" name="onderwerp" value="badkamer"> Badkamer</label>
+            <label><input type="radio" name="onderwerp" value="dressing"> Dressing of berging</label>
+            <label><input type="radio" name="onderwerp" value="ander"> Ander interieur</label>
+          </div>
+        </fieldset>
+        <div class="velden">
+          <div class="veld vol"><label for="naam">Volledige naam *</label><input id="naam" name="naam" required autocomplete="name"></div>
+          <div class="veld"><label for="email">E-mail *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+          <div class="veld"><label for="tel">Telefoon</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+          <div class="veld vol"><label for="straat">Straat en nummer</label><input id="straat" name="straat" autocomplete="street-address"></div>
+          <div class="veld"><label for="postcode">Postcode</label><input id="postcode" name="postcode" inputmode="numeric" autocomplete="postal-code"></div>
+          <div class="veld"><label for="gemeente">Gemeente</label><input id="gemeente" name="gemeente" autocomplete="address-level2"></div>
+          <div class="veld vol"><label for="moment">Voorkeur voor een bezoek</label><select id="moment" name="moment"><option>Op een weekdag</option><option>Op zondagnamiddag</option><option>Nog geen bezoek, eerst informatie</option></select></div>
+          <div class="veld vol"><label for="bericht">Bericht</label><textarea id="bericht" name="bericht" placeholder="Bijvoorbeeld: nieuwbouw, keuken met eiland, greeploos in een lichte kleur"></textarea></div>
+        </div>
+        <div class="voet-form">
+          <p class="klein">Velden met * zijn verplicht.</p>
+          <button class="knop" type="submit">Verstuur</button>
+        </div>
+        <p class="melding" role="status" hidden></p>
+      </form>
+      <aside class="kaart grijs" aria-label="Contactgegevens">
+        <div class="in">
+          <h3>Buvé Keukens &amp; Interieur</h3>
+          <address>Zoutleeuwse Steenweg 18<br>3440 Dormaal (Zoutleeuw)</address>
+          <div class="lijnen">
+            <a href="tel:+3211781466">011 78 14 66</a>
+            <a href="mailto:info@buvekeukens.be">info@buvekeukens.be</a>
+          </div>
+          <table class="uren">
+            <caption class="sr">Openingsuren</caption>
+            <tr><th scope="row">Ma tot vr</th><td>9u tot 18u30</td></tr>
+            <tr><th scope="row">Zaterdag</th><td>gesloten</td></tr>
+            <tr><th scope="row">Zondag</th><td>14u tot 17u30</td></tr>
+          </table>
+        </div>
+        <iframe title="Kaart: Zoutleeuwse Steenweg 18, Dormaal" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Zoutleeuwse%20Steenweg%2018%2C%203440%20Zoutleeuw&amp;z=14&amp;output=embed"></iframe>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="voet">
+  <div class="wrap">
+    <div class="kolommen">
+      <div>
+        <p class="merk">Buvé Keukens</p>
+        <p>Keukens en interieur op maat. Familiebedrijf sinds 1929, in de derde generatie.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Zoutleeuwse Steenweg 18<br>3440 Dormaal</li>
+          <li><a href="tel:+3211781466">011 78 14 66</a></li>
+          <li><a href="mailto:info@buvekeukens.be">info@buvekeukens.be</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Toonzaal</h4>
+        <ul>
+          <li>Ma tot vr: 9u tot 18u30</li>
+          <li>Zaterdag: gesloten</li>
+          <li>Zondag: 14u tot 17u30</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ontdek</h4>
+        <ul>
+          <li><a href="#realisaties">Realisaties</a></li>
+          <li><a href="#stijlen">Keukenstijlen</a></li>
+          <li><a href="https://buvekeukens.be/catalogus/" target="_blank" rel="noopener">Catalogus</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="onder">
+      <span>&copy; 2026 Buvé Keukens, BTW BE 0432.846.563</span>
+      <p class="concept">Concept van een website op maat voor Buvé Keukens, door Sebbe. Alle foto's en gegevens komen van Buvé Keukens.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const kop = document.getElementById('kop'), ham = kop.querySelector('.hamburger'), gm = document.getElementById('gsm-menu');
+  const zet = o => { kop.classList.toggle('open', o); ham.setAttribute('aria-expanded', o); ham.setAttribute('aria-label', o ? 'Menu sluiten' : 'Menu openen'); document.body.style.overflow = o ? 'hidden' : ''; };
+  ham.addEventListener('click', () => zet(!kop.classList.contains('open')));
+  gm.addEventListener('click', e => { if (e.target.closest('a')) zet(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && kop.classList.contains('open')) { zet(false); ham.focus(); } });
+
+  // galerij
+  const g = document.getElementById('galerij'), items = [...g.children], meer = document.getElementById('meer'), fk = [...document.querySelectorAll('.filter button')];
+  let filter = 'alles', alles = false;
+  const toon = () => {
+    let n = 0;
+    items.forEach(b => { const ok = filter === 'alles' || b.dataset.cat === filter; const z = ok && (alles || filter !== 'alles' || n < 9); if (ok) n++; b.hidden = !z; b.classList.toggle('groot', filter === 'alles' && b === items[0]); });
+    meer.parentElement.hidden = alles || filter !== 'alles';
+  };
+  fk.forEach(b => b.addEventListener('click', () => { filter = b.dataset.f; fk.forEach(x => x.setAttribute('aria-pressed', x === b)); toon(); }));
+  meer.addEventListener('click', () => { alles = true; toon(); items[9] && items[9].focus(); });
+  toon();
+
+  // lightbox voor galerij en toonzaal
+  const lb = document.getElementById('lb'), li = lb.querySelector('img'), lc = lb.querySelector('figcaption');
+  let lijst = [], i = 0;
+  const open = n => { i = (n + lijst.length) % lijst.length; const b = lijst[i]; const t = (b.querySelector('span') || {}).textContent || b.querySelector('img').alt; li.src = b.dataset.groot; li.alt = t; lc.textContent = t; if (!lb.open) lb.showModal(); };
+  items.forEach(b => b.addEventListener('click', () => { lijst = items.filter(x => !x.hidden); open(lijst.indexOf(b)); }));
+  const tz = [...document.querySelectorAll('#toonzaal-fotos button')];
+  tz.forEach(b => b.addEventListener('click', () => { lijst = tz; open(tz.indexOf(b)); }));
+  lb.querySelector('.sluit').addEventListener('click', () => lb.close());
+  lb.querySelector('.vorige').addEventListener('click', () => open(i - 1));
+  lb.querySelector('.volgende').addEventListener('click', () => open(i + 1));
+  lb.addEventListener('click', e => { if (e.target === lb || e.target.tagName === 'FIGURE') lb.close(); });
+  lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') open(i - 1); if (e.key === 'ArrowRight') open(i + 1); });
+
+  // stijlen-tabs
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const kies = t => { tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; }); };
+  tabs.forEach((t, k) => { t.addEventListener('click', () => kies(t)); t.addEventListener('keydown', e => { const d = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 0; if (d) { e.preventDefault(); const n = tabs[(k + d + tabs.length) % tabs.length]; kies(n); n.focus(); } }); });
+
+  // formulier
+  const f = document.getElementById('aanvraag'), m = f.querySelector('.melding');
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const req = [...f.querySelectorAll('[required]')];
+    const leeg = req.filter(x => !x.value.trim() || (x.type === 'email' && !/^\S+@\S+\.\S+$/.test(x.value)));
+    req.forEach(x => x.setAttribute('aria-invalid', leeg.includes(x)));
+    m.hidden = false;
+    if (leeg.length) { m.classList.add('fout'); m.textContent = 'Vul nog uw naam en een geldig e-mailadres in, dan kunnen we u contacteren.'; leeg[0].focus(); return; }
+    m.classList.remove('fout');
+    m.textContent = 'Bedankt, ' + f.naam.value.trim().split(' ')[0] + '. Op de echte site komt uw bericht nu rechtstreeks bij Buvé Keukens toe. In dit voorstel wordt niets verstuurd.';
+  });
+})();
+</script>
+</body>
+</html>
