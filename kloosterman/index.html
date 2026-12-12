@@ -43,9 +43,11 @@ h1,h2,h3{font-family:var(--kop);font-weight:800;line-height:1.06;letter-spacing:
 .hero{background:var(--veen);color:var(--kalk);padding:clamp(48px,6vw,90px) 0 0;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:end}
 .hero .tekst{padding-bottom:clamp(48px,6vw,96px)}
-.hero h1{font-size:clamp(42px,5.2vw,78px)}
+.hero h1{font-size:clamp(34px,4.1vw,62px);line-height:1.04;text-wrap:balance}
 .hero .lead{color:#CFC8B6;font-size:clamp(17px,1.35vw,19.5px);margin-top:24px;max-width:31em}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:34px}
+.bel{color:#CFC8B6}
+.bel a{color:var(--kalk);font-weight:600;text-decoration-color:var(--riet);text-underline-offset:4px}
 .kap{position:relative}
 .kap svg{position:absolute;left:0;top:0;width:100%;height:auto;overflow:visible;z-index:2;pointer-events:none}
 .kap svg path{fill:none;stroke:var(--riet);stroke-width:2.2;stroke-linejoin:round;stroke-dasharray:1300;stroke-dashoffset:1300;animation:nok 1.8s cubic-bezier(.6,.1,.2,1) .3s forwards}
@@ -54,17 +56,17 @@ h1,h2,h3{font-family:var(--kop);font-weight:800;line-height:1.06;letter-spacing:
 .kap figcaption{position:absolute;right:0;bottom:16px;background:var(--veen);color:#CFC8B6;font-size:13px;padding:6px 12px;z-index:3}
 
 .sectie{padding:clamp(80px,9vw,130px) 0}
-.sectiekop{font-size:clamp(34px,4vw,58px);max-width:15em}
+.sectiekop{font-size:clamp(30px,3.4vw,50px);max-width:16em;text-wrap:balance}
 .intro{color:var(--grijs);font-size:18.5px;max-width:36em;margin-top:16px}
 
 .werk-drie{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:54px}
-.werk-drie article{background:var(--papier);border:1px solid var(--lijn);display:flex;flex-direction:column}
+.werk-drie article{background:var(--papier);display:flex;flex-direction:column}
 .werk-drie img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .werk-drie div{padding:24px 24px 28px}
 .werk-drie h3{font-size:27px}
 .werk-drie p{color:var(--grijs);margin-top:10px;font-size:16px}
 
-.kennis{background:var(--papier);border-block:1px solid var(--lijn)}
+.kennis{background:var(--papier)}
 .kennis .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,90px);align-items:start}
 .schakel{display:inline-flex;border:1px solid var(--veen);border-radius:3px;margin-top:30px;padding:3px;gap:3px}
 .schakel button{font:inherit;font-weight:600;font-size:15px;padding:10px 18px;border:0;background:transparent;color:var(--veen);cursor:pointer;border-radius:2px}
@@ -75,10 +77,10 @@ h1,h2,h3{font-family:var(--kop);font-weight:800;line-height:1.06;letter-spacing:
 .doorsnede .lat{fill:#8C7A55}.doorsnede .plaat{fill:#B9B2A2}.doorsnede .riet{stroke:var(--riet);stroke-width:2.2;stroke-linecap:round}
 .doorsnede .spant{fill:#5B4A30}.doorsnede .schroef{stroke:var(--veen);stroke-width:2}
 .doorsnede text{font-family:var(--tekst);font-size:13px;fill:var(--grijs)}
-.eig{list-style:none;border-top:1px solid var(--lijn)}
-.eig li{display:grid;grid-template-columns:24px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--lijn);font-size:16px}
-.eig li::before{content:"";width:10px;height:10px;margin-top:8px;border-radius:50%;background:var(--riet)}
-.eig li.min::before{background:transparent;box-shadow:inset 0 0 0 2px var(--grijs)}
+.eig{list-style:none;display:grid;gap:10px}
+.eig li{display:grid;grid-template-columns:28px 1fr;gap:8px;font-size:16px}
+.eig li::before{content:"+";font-family:var(--kop);font-weight:800;font-size:20px;line-height:1.3;color:var(--riet)}
+.eig li.min::before{content:"\2212";color:var(--grijs)}
 .duur{margin-top:12px}
 .duur h3{font-size:30px}
 .duur > p{color:var(--grijs);margin-top:10px}
@@ -109,16 +111,15 @@ h1,h2,h3{font-family:var(--kop);font-weight:800;line-height:1.06;letter-spacing:
 
 .onderhoud .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,90px);align-items:start}
 .onderhoud .beeld img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.lijst{list-style:none;margin-top:34px;border-top:1px solid var(--lijn)}
-.lijst li{padding:20px 0;border-bottom:1px solid var(--lijn)}
+.lijst{list-style:none;margin-top:34px;display:grid;gap:26px}
 .lijst b{font-family:var(--kop);font-size:23px;font-weight:700;display:block}
 .lijst p{color:var(--grijs);margin-top:4px;font-size:16px}
 
-.familie{background:var(--kalk);border-top:1px solid var(--lijn)}
+.familie{background:var(--kalk)}
 .familie .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,90px);align-items:center}
 .jaartal{font-family:var(--kop);font-weight:800;font-size:clamp(96px,14vw,210px);line-height:.85;color:var(--riet);letter-spacing:-.03em}
 .familie p{color:var(--grijs);margin-top:16px;max-width:34em}
-.keurmerk{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px solid var(--lijn)}
+.keurmerk{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px}
 .keurmerk div{max-width:16em;font-size:15.5px;color:var(--grijs)}
 .keurmerk b{display:block;color:var(--veen);font-weight:600}
 
@@ -127,7 +128,7 @@ h1,h2,h3{font-family:var(--kop);font-weight:800;line-height:1.06;letter-spacing:
 .prijs .sectiekop{color:#fff}
 .prijs .intro{color:#D6E2F1}
 .stappen{list-style:none;margin-top:34px;counter-reset:s}
-.stappen li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px 0;border-top:1px solid rgba(255,255,255,.25)}
+.stappen li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:12px 0}
 .stappen li::before{content:counter(s);font-family:var(--kop);font-weight:800;font-size:30px;line-height:1;color:var(--riet-l)}
 .stappen b{display:block;font-size:17px}
 .stappen span{color:#D6E2F1;font-size:15.5px}
@@ -201,7 +202,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
       <a href="#constructie">Constructie</a>
       <a href="#onderhoud">Onderhoud</a>
       <a href="#familie">Familie</a>
-      <a class="knop" href="#prijsopgave">Vrijblijvende prijsopgave</a>
+      <a class="knop" href="#prijsopgave">Prijsopgave aanvragen</a>
     </nav>
   </div>
 </header>
@@ -210,11 +211,11 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 <section class="hero">
   <div class="wrap">
     <div class="tekst">
-      <h1>Rieten daken, van generatie op generatie sinds 1890.</h1>
+      <h1>De familie Kloosterman dekt al sinds 1890 rieten daken</h1>
       <p class="lead">Bertus en Arjan Kloosterman dekken vanuit Genemuiden woningen, villa's en monumentale boerderijen, vrijwel altijd met Hollands riet. Kloosterman is een van de oudste rietdekkersbedrijven van ons land.</p>
       <div class="ctas">
-        <a class="knop" href="#prijsopgave">Nodig ons vrijblijvend uit</a>
-        <a class="knop licht" href="#daken">Bekijk onze daken</a>
+        <a class="knop" href="#prijsopgave">Vraag een vrijblijvende prijsopgave aan</a>
+        <span class="bel">of bel <a href="tel:+31383446426">038 344 64 26</a></span>
       </div>
     </div>
     <figure class="kap">
@@ -227,7 +228,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 
 <section class="sectie" id="werk">
   <div class="wrap">
-    <h2 class="sectiekop">Een nieuw dak, een ander dak, of uw dak weer als nieuw.</h2>
+    <h2 class="sectiekop">Nieuwe kappen, renovatie en onderhoud</h2>
     <p class="intro">Bent u een trotse bezitter van een rietgedekte woning of monumentale boerderij, of bouwt u een nieuwe woning of villa? Wij kennen de kneepjes van het vak, ook in het voortraject.</p>
     <div class="werk-drie">
       <article>
@@ -249,7 +250,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 <section class="sectie kennis" id="constructie">
   <div class="wrap">
     <div>
-      <h2 class="sectiekop">Open of gesloten?</h2>
+      <h2 class="sectiekop">Het verschil tussen een open en een gesloten rieten dak</h2>
       <p class="intro">Rietdekken gebeurt vrijwel altijd volgens hetzelfde systeem. Het verschil zit in de constructie eronder.</p>
       <div class="schakel" role="tablist" aria-label="Kies een constructie">
         <button role="tab" id="tab-gesloten" aria-controls="p-gesloten" aria-selected="true">Gesloten (schroefdak)</button>
@@ -303,7 +304,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 
 <section class="sectie galerij" id="daken">
   <div class="wrap">
-    <h2 class="sectiekop">Daken van Kloosterman.</h2>
+    <h2 class="sectiekop">Daken die wij dekten</h2>
     <p class="intro">Door de jaren heen hebben wij tal van woon- en verblijfsobjecten voorzien van een stijlvol en keurig afgewerkt rieten dak.</p>
     <div class="rooster">
       <figure class="breed"><img src="img/villa-wit.webp" alt="Witte villa met rieten dak en tuin" width="1000" height="750" loading="lazy"><figcaption>Villa met rieten kap</figcaption></figure>
@@ -313,7 +314,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
       <figure class="half"><img src="img/erker.webp" alt="Rieten dak dat over een erker met witte ramen loopt" width="1000" height="750" loading="lazy"><figcaption>Riet rond een erker</figcaption></figure>
     </div>
     <div class="details">
-      <h3>Het verschil zit in de afwerking.</h3>
+      <h3>Details in de afwerking</h3>
       <div class="rij">
         <figure><img src="img/koper-nok.webp" alt="Koperen nokafwerking op een rieten dak bij de schoorsteen" width="1000" height="750" loading="lazy"><figcaption>Koperen nok</figcaption></figure>
         <figure><img src="img/oog.webp" alt="Rond dakraam in het riet" width="1000" height="750" loading="lazy"><figcaption>Rond dakraam in het riet</figcaption></figure>
@@ -328,7 +329,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
   <div class="wrap">
     <div class="beeld"><img src="img/dekken.webp" alt="Rietdekkers met ladders aan het werk op een dak" width="1000" height="773" loading="lazy"></div>
     <div>
-      <h2 class="sectiekop">Een rieten dak heeft onderhoud nodig.</h2>
+      <h2 class="sectiekop">Onderhoud en restauratie van uw rieten dak</h2>
       <p class="intro">Afhankelijk van de staat van het dak repareren of restaureren we het. En voorkomen is beter dan genezen.</p>
       <ul class="lijst">
         <li><b>Reparatie</b><p>Waar mos en algen het dak hebben laten inslijten, stoppen we bij met nieuw riet en kloppen we alle randen glad en strak.</p></li>
@@ -344,7 +345,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
   <div class="wrap">
     <div class="jaartal" aria-hidden="true">1890</div>
     <div>
-      <h2 class="sectiekop">Een ambacht dat van vader op zoon gaat.</h2>
+      <h2 class="sectiekop">Het vak gaat in de familie van vader op zoon</h2>
       <p>Sinds 1890 wordt het vak in de familie Kloosterman van generatie op generatie doorgegeven. De technieken zijn door de jaren verbeterd, het eindresultaat is bij het oude vertrouwde gebleven: degelijke rieten daken van ambachtelijke kwaliteit.</p>
       <p>Vandaag werken Bertus en Arjan Kloosterman dagelijks met alle zorg en aandacht aan uiteenlopende rietprojecten.</p>
       <div class="keurmerk">
@@ -358,7 +359,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
 <section class="sectie prijs" id="prijsopgave">
   <div class="wrap">
     <div>
-      <h2 class="sectiekop">Nodig ons vrijblijvend uit.</h2>
+      <h2 class="sectiekop">Vraag een vrijblijvende prijsopgave aan</h2>
       <p class="intro">De kosten van een rieten dak hangen af van de moeilijkheidsgraad, de oppervlakte en de afwerking. Daarom maken we de prijsopgave persoonlijk.</p>
       <ol class="stappen">
         <li><div><b>U nodigt ons uit</b><span>Via het formulier, per mail of telefoon.</span></div></li>
@@ -368,7 +369,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
       <p class="contact">Kamperzeedijk 45, 8281 PB Genemuiden<br><a href="tel:+31383446426">038 344 64 26</a> of <a href="tel:+31627228155">06 272 28 155</a> (Bertus)<br><a href="mailto:info@kloostermanrietdekkers.nl">info@kloostermanrietdekkers.nl</a></p>
     </div>
     <form id="aanvraag" novalidate>
-      <h3>Vraag een prijsopgave aan</h3>
+      <h3>Vertel ons over uw dak</h3>
       <p>Vertel kort over uw dak, dan nemen we contact met u op.</p>
       <div class="velden">
         <div class="veld breed"><span class="lbl">Waarover gaat het?</span>
@@ -384,7 +385,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
         <div class="veld"><label for="plaats">Plaats van het pand</label><input id="plaats" name="plaats" autocomplete="address-level2"></div>
         <div class="veld breed"><label for="vraag">Uw vraag</label><textarea id="vraag" name="vraag" placeholder="Bijvoorbeeld: nieuwbouwvilla, ongeveer 250 m² dak, start bouw najaar"></textarea></div>
       </div>
-      <button class="knop" type="submit">Verstuur mijn aanvraag</button>
+      <button class="knop" type="submit">Prijsopgave aanvragen</button>
       <p class="ok" data-ok role="status"></p>
       <p class="noot">Dit is een ontwerpvoorstel: in deze versie wordt er nog niets verstuurd.</p>
     </form>
