@@ -46,12 +46,12 @@ h1,h2,h3{font-family:var(--kop);font-weight:600;letter-spacing:-.02em;line-heigh
 .bel{color:var(--grijs)}
 .bel a{font-weight:600;color:var(--kool);text-decoration-color:var(--rood);text-underline-offset:4px}
 .beeld{position:absolute;inset:0;overflow:hidden;background:var(--papier)}
-.beeld img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease .2s}
+.beeld img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s ease}
 .beeld.klaar img{opacity:1}
 .schets{position:absolute;inset:0;width:100%;height:100%;z-index:2;transition:opacity 1.2s ease}
 .beeld.klaar .schets{opacity:0}
-.schets path,.schets line,.schets rect,.schets circle{fill:none;stroke:var(--kool);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:teken 2.2s ease forwards}
-.schets .t2{animation-delay:.4s}.schets .t3{animation-delay:.8s}.schets .t4{animation-delay:1.1s}
+.schets path,.schets line,.schets rect,.schets circle{fill:none;stroke:var(--kool);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:teken 1s ease forwards}
+.schets .t2{animation-delay:.15s}.schets .t3{animation-delay:.3s}.schets .t4{animation-delay:.45s}
 @keyframes teken{to{stroke-dashoffset:0}}
 .beeld .label{position:absolute;z-index:3;right:max(24px,calc((100vw - 1260px)/2));bottom:18px;background:var(--wit);font-size:13.5px;padding:6px 12px;color:var(--kool)}
 
@@ -338,7 +338,7 @@ form .knop{width:100%;margin-top:22px;padding:16px}
   knop.addEventListener('click',()=>{const o=knop.getAttribute('aria-expanded')!=='true';knop.setAttribute('aria-expanded',o);knop.setAttribute('aria-label',o?'Menu sluiten':'Menu openen');nav.classList.toggle('open',o)});
   nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{knop.setAttribute('aria-expanded','false');nav.classList.remove('open')}));
   const b=document.getElementById('beeld'),stil=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  setTimeout(()=>b.classList.add('klaar'),stil?0:2600);
+  setTimeout(()=>b.classList.add('klaar'),stil?0:700);
   const f=document.getElementById('offerte'),ok=f.querySelector('[data-ok]');
   f.addEventListener('submit',e=>{e.preventDefault();
     const n=f.naam.value.trim(),m=f.mail.value.trim();
