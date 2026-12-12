@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Schrijnwerkerij Borra | Trappen, ramen en deuren op maat in Houthulst</title>
+<meta name="description" content="Familiebedrijf sinds 1984 met eigen atelier in Houthulst. Houten trappen, trapbekleding, ramen, voordeuren, poorten en interieurinrichting op maat, voor particulieren en bouwpartners in heel Vlaanderen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp" media="(min-width:701px)">
+<link rel="preload" as="image" href="img/hero-m.webp" media="(max-width:700px)">
+<style>
+:root{
+  --blauw:#0d3f97; --blauw-d:#0a2c66; --blauw-dd:#071f4a; --rood:#c8102e; --rood-d:#a20c24;
+  --tekst:#1c2430; --tekst-2:#4f5967; --grijs:#f3f5f8; --lijn:#dde2e9; --wit:#fff;
+  --max:1200px; --pad:24px; --r:4px; --kop:84px; --balk:38px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--kop) + 12px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wit);color:var(--tekst);font:400 17px/1.65 "Barlow",system-ui,-apple-system,"Segoe UI",sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--blauw)}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.15;color:var(--tekst)}
+h2{font-size:clamp(30px,3.2vw,40px);letter-spacing:-.005em}
+h3{font-size:21px;line-height:1.3}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--rood);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.sectie{padding:96px 0}
+.grijs{background:var(--grijs)}
+.intro{max-width:46em;color:var(--tekst-2);font-size:18px;margin-top:14px}
+.kop-rij{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:44px;flex-wrap:wrap}
+.kop-rij .intro{margin-bottom:0}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* knoppen */
+.knop{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:var(--r);border:2px solid var(--rood);background:var(--rood);color:#fff;font:600 16px/1 "Barlow",sans-serif;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.knop:hover{background:var(--rood-d);border-color:var(--rood-d)}
+.knop.lijn{background:transparent;border-color:rgba(255,255,255,.85);color:#fff}
+.knop.lijn:hover{background:#fff;color:var(--tekst);border-color:#fff}
+.knop.blauw{background:var(--blauw);border-color:var(--blauw)}
+.knop.blauw:hover{background:var(--blauw-d);border-color:var(--blauw-d)}
+.knop.licht{background:#fff;border-color:var(--lijn);color:var(--tekst)}
+.knop.licht:hover{border-color:var(--blauw);color:var(--blauw)}
+
+/* bovenbalk + kop */
+.balk{background:var(--blauw-d);color:#dfe7f5;font-size:14.5px;height:var(--balk)}
+.balk .wrap{display:flex;align-items:center;justify-content:space-between;height:100%;gap:16px}
+.balk a{color:#fff;text-decoration:none}
+.balk a:hover{text-decoration:underline}
+.balk .rechts{display:flex;gap:24px}
+.kop{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--lijn);height:var(--kop)}
+.kop .wrap{display:flex;align-items:center;height:100%;gap:28px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.logo img{width:66px;height:auto}
+.logo span{display:flex;flex-direction:column;font-family:Arial,Helvetica,sans-serif;font-weight:700;color:var(--blauw);line-height:1}
+.logo small{font-size:11.5px;letter-spacing:.06em}
+.logo b{font-size:27px;letter-spacing:.05em;margin-top:3px}
+.menu{display:flex;gap:30px;margin-left:auto}
+.menu a{color:var(--tekst);text-decoration:none;font-size:16px;font-weight:600;padding:8px 0;border-bottom:2px solid transparent}
+.menu a:hover{border-color:var(--rood)}
+.tel{display:flex;align-items:center;gap:8px;color:var(--tekst);text-decoration:none;font-weight:600;font-size:16px;white-space:nowrap}
+.tel svg{color:var(--rood)}
+.tel:hover{color:var(--blauw)}
+.kop .knop{min-height:46px;padding:0 20px}
+.hamburger{display:none;margin-left:auto;width:48px;height:48px;border:1px solid var(--lijn);border-radius:var(--r);background:#fff;cursor:pointer;align-items:center;justify-content:center}
+.hamburger span,.hamburger span::before,.hamburger span::after{display:block;width:20px;height:2px;background:var(--tekst);position:relative;transition:transform .2s}
+.hamburger span::before,.hamburger span::after{content:"";position:absolute;left:0}
+.hamburger span::before{top:-6px}.hamburger span::after{top:6px}
+.kop.open .hamburger span{background:transparent}
+.kop.open .hamburger span::before{transform:translateY(6px) rotate(45deg)}
+.kop.open .hamburger span::after{transform:translateY(-6px) rotate(-45deg)}
+.gsm-menu{display:none}
+
+/* hero */
+.hero{position:relative;min-height:calc(100svh - var(--kop) - var(--balk));display:flex;align-items:center;color:#fff;background:#1b1b1b}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,16,32,.82) 0%,rgba(8,16,32,.62) 38%,rgba(8,16,32,.12) 72%,rgba(8,16,32,0) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:64px;padding-bottom:64px}
+.hero h1{color:#fff;font-size:clamp(38px,4.6vw,60px);line-height:1.06;max-width:12.5em;letter-spacing:-.01em}
+.hero p{font-size:clamp(18px,1.5vw,20px);max-width:31em;margin:22px 0 34px;color:#e9edf3}
+.hero .knoppen{display:flex;gap:14px;flex-wrap:wrap}
+
+/* troeven */
+.troeven{border-bottom:1px solid var(--lijn)}
+.troeven ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.troeven li{display:flex;gap:16px;padding:34px 28px 34px 0}
+.troeven li+li{padding-left:28px;border-left:1px solid var(--lijn)}
+.troeven svg{flex:none;color:var(--blauw);margin-top:2px}
+.troeven b{display:block;font-weight:600;font-size:18px;line-height:1.3}
+.troeven span{color:var(--tekst-2);font-size:15.5px;line-height:1.5}
+
+/* diensten */
+.uitgelicht{display:grid;grid-template-columns:1fr 1.15fr;background:#fff;border-radius:var(--r);overflow:hidden;margin-bottom:56px}
+.uitgelicht img{width:100%;height:100%;max-height:560px;object-fit:cover;object-position:50% 60%}
+.uitgelicht>div{padding:52px 56px;display:flex;flex-direction:column;justify-content:center}
+.uitgelicht h3{font-size:30px}
+.uitgelicht p{color:var(--tekst-2);font-size:18px;margin:14px 0 22px;max-width:34em}
+.types{list-style:none;margin:0 0 30px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+.types li{position:relative;padding-left:22px;font-size:16.5px}
+.types li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--rood)}
+.uitgelicht .knoppen{display:flex;gap:12px;flex-wrap:wrap}
+.diensten{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.dienst img{aspect-ratio:3/2;object-fit:cover;width:100%;border-radius:var(--r);margin-bottom:18px}
+.dienst h3{font-size:20px}
+.dienst p{color:var(--tekst-2);font-size:16px;margin:8px 0 10px}
+.dienst a{font-weight:600;text-decoration:none;font-size:16px}
+.dienst a:hover{text-decoration:underline}
+.ook{margin:40px 0 0;padding-top:24px;border-top:1px solid var(--lijn);color:var(--tekst-2);font-size:16.5px}
+.ook b{color:var(--tekst);font-weight:600}
+
+/* realisaties */
+.filter{display:flex;gap:8px;flex-wrap:wrap}
+.filter button{min-height:44px;padding:0 18px;border:1px solid var(--lijn);border-radius:var(--r);background:#fff;color:var(--tekst);font:600 15.5px "Barlow",sans-serif;cursor:pointer}
+.filter button:hover{border-color:var(--blauw)}
+.filter button[aria-pressed="true"]{background:var(--blauw);border-color:var(--blauw);color:#fff}
+.galerij{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.galerij button{position:relative;display:block;padding:0;border:0;border-radius:var(--r);overflow:hidden;cursor:zoom-in;background:var(--grijs)}
+.galerij img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.galerij button:hover img{transform:scale(1.04)}
+.galerij button span{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 13px;background:linear-gradient(transparent,rgba(0,0,0,.62));color:#fff;font-size:15.5px;font-weight:600;text-align:left;line-height:1.3}
+.galerij [hidden]{display:none}
+.meer{display:flex;justify-content:center;margin-top:36px}
+.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
+.lb::backdrop{background:rgba(8,12,20,.92)}
+.lb figure{margin:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:64px 88px 24px}
+.lb img{max-width:100%;max-height:calc(100vh - 140px);object-fit:contain;border-radius:2px}
+.lb figcaption{color:#e8ecf2;margin-top:14px;font-size:16px;text-align:center}
+.lb button{position:absolute;width:52px;height:52px;border-radius:var(--r);border:0;background:rgba(255,255,255,.12);color:#fff;font-size:28px;line-height:1;cursor:pointer}
+.lb button:hover{background:rgba(255,255,255,.24)}
+.lb .sluit{top:16px;right:16px}
+.lb .vorige{left:18px;top:50%;margin-top:-26px}
+.lb .volgende{right:18px;top:50%;margin-top:-26px}
+
+/* doelgroepen */
+.twee{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.doel{background:#fff;border:1px solid var(--lijn);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.doel img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.doel div{padding:30px 32px 34px;display:flex;flex-direction:column;flex:1}
+.doel h3{font-size:24px}
+.doel p{color:var(--tekst-2);margin:12px 0 18px}
+.doel ul{margin:0 0 26px;padding:0;list-style:none;display:grid;gap:8px}
+.doel li{position:relative;padding-left:26px;font-size:16.5px}
+.doel li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:7px;border-left:2px solid var(--rood);border-bottom:2px solid var(--rood);transform:rotate(-45deg)}
+.doel .knop{align-self:flex-start;margin-top:auto}
+
+/* werkwijze */
+.stappen{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:stap}
+.stappen li{counter-increment:stap;border-top:3px solid var(--blauw);padding-top:22px}
+.stappen li::before{content:counter(stap);display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--blauw);color:#fff;font-weight:600;font-size:16px;margin-bottom:16px}
+.stappen h3{font-size:19px;margin-bottom:8px}
+.stappen p{color:var(--tekst-2);font-size:16px;margin:0}
+
+/* over ons */
+.over{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+.over-foto{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.over p{color:var(--tekst-2)}
+.over .cijfers{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:40px;margin:30px 0 32px;padding:24px 0;border-top:1px solid var(--lijn);border-bottom:1px solid var(--lijn)}
+.over .cijfers b{display:block;font-size:34px;font-weight:600;color:var(--blauw);line-height:1}
+.over .cijfers span{font-size:15px;color:var(--tekst-2)}
+
+/* cta-band */
+.band{background:var(--blauw);color:#fff;padding:56px 0}
+.band .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.band h2{color:#fff;font-size:clamp(26px,2.6vw,32px)}
+.band p{margin:8px 0 0;color:#d9e2f2}
+.band .knoppen{display:flex;gap:12px;flex-wrap:wrap}
+
+/* faq */
+.faq{display:grid;grid-template-columns:1fr 1.6fr;gap:64px;align-items:start}
+.faq .lijst{display:grid;gap:10px}
+.faq details{background:#fff;border:1px solid var(--lijn);border-radius:var(--r)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:center;padding:19px 22px;min-height:48px;font-weight:600;font-size:17.5px;line-height:1.35}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:10px;height:10px;border-right:2px solid var(--blauw);border-bottom:2px solid var(--blauw);transform:rotate(45deg) translateY(-3px);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(-135deg) translateY(-3px)}
+.faq details p{margin:0;padding:0 22px 20px;color:var(--tekst-2);max-width:64ch}
+
+/* offerte + contact */
+.offerte{display:grid;grid-template-columns:1.55fr 1fr;gap:40px;align-items:start}
+.formulier{background:#fff;border:1px solid var(--lijn);border-radius:var(--r);padding:34px 36px 36px}
+.voortgang{display:flex;gap:6px;margin:0 0 26px;padding:0;list-style:none}
+.voortgang li{flex:1;font-size:14px;font-weight:600;color:var(--tekst-2);padding-top:10px;border-top:4px solid var(--lijn)}
+.voortgang li.actief,.voortgang li.klaar{border-color:var(--blauw);color:var(--tekst)}
+.stap h3{font-size:22px;margin-bottom:20px}
+.stap[hidden]{display:none}
+fieldset{border:0;margin:0 0 22px;padding:0}
+legend{font-weight:600;font-size:16px;margin-bottom:10px;padding:0}
+.keuzes{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.keuzes label{position:relative;display:flex;align-items:center;gap:10px;min-height:52px;padding:12px 16px;border:1px solid var(--lijn);border-radius:var(--r);cursor:pointer;font-size:16px;line-height:1.3;background:#fff}
+.keuzes label:hover{border-color:var(--blauw)}
+.keuzes input{accent-color:var(--blauw);width:18px;height:18px;flex:none;margin:0}
+.keuzes label:has(input:checked){border-color:var(--blauw);background:#eef3fb;box-shadow:inset 0 0 0 1px var(--blauw)}
+.keuzes.breed{grid-template-columns:1fr}
+.velden{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+.veld{display:flex;flex-direction:column;gap:6px}
+.veld.vol{grid-column:1/-1}
+.veld label{font-weight:600;font-size:15.5px}
+.veld input,.veld select,.veld textarea{font:400 16px/1.4 "Barlow",sans-serif;color:var(--tekst);padding:12px 14px;min-height:50px;border:1px solid #c7ced8;border-radius:var(--r);background:#fff;width:100%}
+.veld textarea{min-height:110px;resize:vertical}
+.veld input:focus,.veld select:focus,.veld textarea:focus{outline:none;border-color:var(--blauw);box-shadow:0 0 0 3px rgba(13,63,151,.18)}
+.veld [aria-invalid="true"]{border-color:var(--rood)}
+.hint{font-size:14.5px;color:var(--tekst-2)}
+.vinkje{display:flex;gap:10px;align-items:flex-start;font-size:16px;margin-top:4px;cursor:pointer}
+.vinkje input{accent-color:var(--blauw);width:18px;height:18px;margin-top:3px;flex:none}
+.navknoppen{display:flex;justify-content:space-between;gap:12px;margin-top:28px;padding-top:22px;border-top:1px solid var(--lijn)}
+.melding{margin:18px 0 0;padding:14px 16px;border-radius:var(--r);background:#eaf5ee;color:#1d5a36;font-size:16px}
+.melding.fout{background:#fdecee;color:var(--rood-d)}
+.gegevens{background:var(--blauw-d);color:#fff;border-radius:var(--r);overflow:hidden}
+.gegevens .in{padding:32px 32px 28px}
+.gegevens h3{color:#fff;font-size:22px;margin-bottom:18px}
+.gegevens dl{margin:0;display:grid;gap:16px}
+.gegevens dt{font-size:14px;color:#aebfdc;font-weight:600}
+.gegevens dd{margin:2px 0 0;font-size:17px}
+.gegevens a{color:#fff}
+.gegevens .let{margin:22px 0 0;padding:14px 16px;background:rgba(255,255,255,.08);border-radius:var(--r);font-size:15.5px;color:#e3e9f4}
+.gegevens iframe{display:block;width:100%;height:260px;border:0;filter:saturate(.85)}
+
+/* footer */
+.voet{background:var(--blauw-dd);color:#c4cfe2;font-size:15.5px;padding:64px 0 28px}
+.voet .kolommen{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.voet h4{margin:0 0 14px;color:#fff;font-size:16px;font-weight:600}
+.voet ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.voet a{color:#c4cfe2;text-decoration:none}
+.voet a:hover{color:#fff;text-decoration:underline}
+.voet .merk{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.voet .merk img{width:62px;background:#fff;border-radius:var(--r);padding:6px}
+.voet .merk span{font-family:Arial,Helvetica,sans-serif;font-weight:700;color:#fff;line-height:1;display:flex;flex-direction:column}
+.voet .merk small{font-size:10.5px;letter-spacing:.06em}
+.voet .merk b{font-size:23px;letter-spacing:.05em;margin-top:3px}
+.voet .onder{margin-top:48px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px;color:#94a3bf}
+.concept{width:100%;margin:0}
+
+@media (max-width:1080px){
+  .menu{gap:20px}.tel span{display:none}
+  .troeven ul{grid-template-columns:1fr 1fr}
+  .troeven li:nth-child(3){padding-left:0;border-left:0}
+  .troeven li:nth-child(n+3){border-top:1px solid var(--lijn)}
+  .galerij{grid-template-columns:repeat(2,1fr)}
+  .diensten{grid-template-columns:1fr 1fr}
+  .uitgelicht{grid-template-columns:1fr}
+  .uitgelicht img{max-height:420px}
+  .uitgelicht>div{padding:36px 32px}
+  .stappen{grid-template-columns:1fr 1fr;row-gap:40px}
+  .voet .kolommen{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  :root{--kop:72px}
+  .menu,.kop .knop{display:none}
+  .hamburger{display:inline-flex;margin-left:10px}
+  .kop .tel{display:inline-flex;margin-left:auto;width:48px;height:48px;justify-content:center;border:1px solid var(--lijn);border-radius:var(--r)}
+  .kop .tel span{display:none}
+  .gsm-menu{position:fixed;left:0;right:0;top:var(--kop);bottom:0;background:#fff;z-index:39;padding:12px var(--pad) 32px;overflow:auto}
+  .kop.open+.gsm-menu{display:block}
+  .gsm-menu a{display:block;padding:16px 0;border-bottom:1px solid var(--lijn);color:var(--tekst);text-decoration:none;font-size:19px;font-weight:600}
+  .gsm-menu .knop{margin-top:24px;width:100%;border-bottom:0;color:#fff;font-size:17px}
+  .gsm-menu .tel-gsm{color:var(--blauw)}
+  .twee,.over,.faq,.offerte{grid-template-columns:1fr}
+  .over{gap:40px}.faq{gap:28px}
+}
+@media (max-width:700px){
+  :root{--pad:20px;--balk:0px}
+  body{font-size:17px}
+  .balk{display:none}
+  .sectie{padding:60px 0}
+  .logo img{width:54px}.logo b{font-size:23px}.logo small{font-size:10px}
+  .hero{align-items:flex-end}
+  .hero::after{background:linear-gradient(180deg,rgba(8,16,32,.05) 0%,rgba(8,16,32,.45) 40%,rgba(8,16,32,.88) 100%)}
+  .hero .wrap{padding-top:120px;padding-bottom:40px}
+  .hero p{margin:16px 0 26px}
+  .hero .knop{flex:1 1 100%}
+  .troeven ul{grid-template-columns:1fr}
+  .troeven li,.troeven li+li{padding:20px 0;border-left:0}
+  .troeven li+li{border-top:1px solid var(--lijn)}
+  .diensten{grid-template-columns:1fr}
+  .uitgelicht>div{padding:28px 22px 30px}
+  .uitgelicht h3{font-size:26px}
+  .types{grid-template-columns:1fr 1fr;gap:8px 16px}
+  .uitgelicht .knop{flex:1 1 100%}
+  .galerij{grid-template-columns:1fr 1fr;gap:8px}
+  .galerij button span{font-size:13.5px;padding:22px 10px 8px}
+  .filter{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(var(--pad) * -1);padding:0 var(--pad) 4px}
+  .filter button{flex:none}
+  .kop-rij{margin-bottom:28px}
+  .stappen{grid-template-columns:1fr}
+  .doel div{padding:24px 22px 26px}
+  .over .cijfers{gap:24px}
+  .over .cijfers b{font-size:28px}
+  .formulier{padding:24px 20px 26px}
+  .velden{grid-template-columns:1fr}
+  .voortgang li{font-size:0}
+  .gegevens .in{padding:26px 22px 22px}
+  .voet .kolommen{grid-template-columns:1fr}
+  .lb figure{padding:64px 12px 16px}
+  .lb .vorige,.lb .volgende{top:auto;bottom:14px;margin:0}
+  .band .knop{flex:1 1 100%}
+  main a[href^="tel:"]:not(.knop),main a[href^="mailto:"],.voet a[href^="tel:"],.voet a[href^="mailto:"]{padding-block:6px;display:inline-block}
+  .hero picture img{object-position:50% 50%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="balk">
+  <div class="wrap">
+    <span>Bouwverlof: gesloten van maandag 21 december 2026 tot en met zondag 3 januari 2027</span>
+    <span class="rechts"><a href="mailto:info@borra.be">info@borra.be</a><a href="#vacatures">Vacatures</a></span>
+  </div>
+</div>
+
+<header class="kop" id="kop">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Schrijnwerkerij Borra, naar boven">
+      <img src="img/embleem.png" width="240" height="187" alt="">
+      <span><small>SCHRIJNWERKERIJ</small><b>BORRA</b></span>
+    </a>
+    <nav class="menu" aria-label="Hoofdmenu">
+      <a href="#diensten">Diensten</a>
+      <a href="#realisaties">Realisaties</a>
+      <a href="#werkwijze">Werkwijze</a>
+      <a href="#over-ons">Over ons</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="tel" href="tel:+3251703370"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>051 70 33 70</span></a>
+    <a class="knop" href="#offerte">Offerte aanvragen</a>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="gsm-menu" aria-label="Menu openen"><span></span></button>
+  </div>
+</header>
+<nav class="gsm-menu" id="gsm-menu" aria-label="Menu">
+  <a href="#diensten">Diensten</a>
+  <a href="#realisaties">Realisaties</a>
+  <a href="#werkwijze">Werkwijze</a>
+  <a href="#over-ons">Over ons</a>
+  <a href="#contact">Contact</a>
+  <a class="tel-gsm" href="tel:+3251703370">Bel 051 70 33 70</a>
+  <a class="knop" href="#offerte">Offerte aanvragen</a>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <picture>
+    <source media="(max-width:700px)" srcset="img/hero-m.webp">
+    <img src="img/hero.webp" width="2200" height="1467" alt="Schrijnwerker draagt een traponderdeel door het atelier van Borra in Houthulst" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <h1>Houten trappen, ramen en deuren uit Houthulst</h1>
+    <p>Familiebedrijf sinds 1984, met een eigen atelier en 40 medewerkers. Voor particulieren en bouwpartners in heel Vlaanderen.</p>
+    <div class="knoppen">
+      <a class="knop" href="#offerte">Offerte aanvragen</a>
+      <a class="knop lijn" href="#realisaties">Bekijk realisaties</a>
+    </div>
+  </div>
+</section>
+
+<section class="troeven" aria-label="Waarom Borra">
+  <div class="wrap">
+    <ul>
+      <li><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg><div><b>Familiebedrijf sinds 1984</b><span>Geleid door Wouter en Geert Borra</span></div></li>
+      <li><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="7" width="18" height="12" rx="1"/><path d="M7 7V4h10v3M7 12h10M7 15h6"/></svg><div><b>Eigen atelier</b><span>CNC-gestuurd machinepark in Houthulst</span></div></li>
+      <li><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.8 6 5.5"/></svg><div><b>40 medewerkers</b><span>Opmeting, productie en plaatsing in eigen beheer</span></div></li>
+      <li><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg><div><b>Altijd een 3D-ontwerp</b><span>U ziet uw trap voor we hem maken</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sectie grijs" id="diensten">
+  <div class="wrap">
+    <div class="kop-rij">
+      <div>
+        <h2>Wat wij maken</h2>
+        <p class="intro">Binnen- en buitenschrijnwerk op maat, gemaakt in ons atelier en geplaatst door onze eigen schrijnwerkers.</p>
+      </div>
+    </div>
+    <div class="uitgelicht">
+      <img src="img/t-landelijk1.webp" width="1200" height="1600" alt="Landelijke eiken trap met smeedijzeren leuning" loading="lazy">
+      <div>
+        <h3>Trappen op maat</h3>
+        <p>Elke trap wordt in 3D uitgetekend, gemaakt in ons atelier en geplaatst door ons eigen team. In massieve eik, beuk of rubberwood, met een leuning in hout, inox of smeedijzer.</p>
+        <ul class="types">
+          <li>Rechte trap</li><li>Kwartdraaitrap</li><li>Wenteltrap</li><li>Spiltrap</li><li>Open trap</li><li>Zwevende trap</li><li>Houten buitentrap</li><li>Trapbekleding op beton</li>
+        </ul>
+        <div class="knoppen"><a class="knop" href="#offerte">Trap aanvragen</a><a class="knop licht" href="#realisaties" data-filter="trappen">Bekijk trappen</a></div>
+      </div>
+    </div>
+    <div class="diensten">
+      <article class="dienst"><img src="img/s-bekleding.webp" width="900" height="675" alt="Betonnen trap bekleed met eiken treden en een zwarte handgreep" loading="lazy"><h3>Trapbekleding</h3><p>Massiefhouten overzettreden en stootborden op uw betontrap. Klassiek met tredeneus of modern met Z- of L-treden.</p></article>
+      <article class="dienst"><img src="img/s-ramen.webp" width="900" height="675" alt="Houten raam en deur in een gerenoveerde gevel" loading="lazy"><h3>Houten ramen</h3><p>Buitenramen in afrormosia, afzelia, padoek en andere houtsoorten. Standaard, in Brugse stijl of als blokraam.</p><a href="#realisaties" data-filter="ramen">Bekijk ramen</a></article>
+      <article class="dienst"><img src="img/s-deuren.webp" width="900" height="675" alt="Houten voordeur in een gevel van rode baksteen" loading="lazy"><h3>Deuren en poorten</h3><p>Voordeuren, binnendeuren en garagepoorten in eik, afzelia, padoek, sipo of sapeli, in eigen werkplaats gemaakt.</p><a href="#realisaties" data-filter="deuren">Bekijk deuren</a></article>
+      <article class="dienst"><img src="img/s-interieur.webp" width="900" height="675" alt="Onthaalbalie en glazen wanden in een houten interieur" loading="lazy"><h3>Interieurinrichting</h3><p>Wanden, binnenramen, ingebouwde kasten en toonbanken voor grotere projecten.</p><a href="#realisaties" data-filter="interieur">Bekijk projecten</a></article>
+    </div>
+    <p class="ook"><b>Verder:</b> gevelbekleding, buitenbalustrades en houten leuningen, houten gebouwen en houtskeletbouw, dakconstructies, carports en terrassen.</p>
+  </div>
+</section>
+
+<section class="sectie" id="realisaties">
+  <div class="wrap">
+    <div class="kop-rij">
+      <div>
+        <h2>Realisaties</h2>
+        <p class="intro">Een greep uit recent werk. Klik op een foto om ze groot te bekijken.</p>
+      </div>
+      <div class="filter" role="group" aria-label="Filter realisaties">
+        <button type="button" data-f="alles" aria-pressed="true">Alles</button>
+        <button type="button" data-f="trappen" aria-pressed="false">Trappen</button>
+        <button type="button" data-f="deuren" aria-pressed="false">Deuren en poorten</button>
+        <button type="button" data-f="ramen" aria-pressed="false">Ramen</button>
+        <button type="button" data-f="interieur" aria-pressed="false">Interieur en gebouwen</button>
+      </div>
+    </div>
+    <div class="galerij" id="galerij">
+      <button type="button" data-cat="deuren" data-groot="img/d-voordeur1.webp"><img src="img/d-voordeur1-k.webp" width="720" height="540" alt="" loading="lazy"><span>Houten voordeur</span></button>
+      <button type="button" data-cat="ramen" data-groot="img/r-omnia.webp"><img src="img/r-omnia-k.webp" width="720" height="540" alt="" loading="lazy"><span>Houten ramen en poorten</span></button>
+      <button type="button" data-cat="trappen" data-groot="img/t-modern.webp"><img src="img/t-modern-k.webp" width="720" height="540" alt="" loading="lazy"><span>Moderne trap</span></button>
+      <button type="button" data-cat="interieur" data-groot="img/g-paviljoen.webp"><img src="img/g-paviljoen-k.webp" width="720" height="540" alt="" loading="lazy"><span>Houten gebouw</span></button>
+      <button type="button" data-cat="deuren" data-groot="img/d-schuurpoort.webp"><img src="img/d-schuurpoort-k.webp" width="720" height="540" alt="" loading="lazy"><span>Houten poort</span></button>
+      <button type="button" data-cat="trappen" data-groot="img/t-smeedwerk.webp"><img src="img/t-smeedwerk-k.webp" width="720" height="540" alt="" loading="lazy"><span>Eiken trap met smeedijzeren balusters</span></button>
+      <button type="button" data-cat="interieur" data-groot="img/i-onthaal.webp"><img src="img/i-onthaal-k.webp" width="720" height="540" alt="" loading="lazy"><span>Interieurinrichting met onthaalbalie</span></button>
+      <button type="button" data-cat="trappen" data-groot="img/t-zwevend.webp"><img src="img/t-zwevend-k.webp" width="720" height="540" alt="" loading="lazy"><span>Zwevende trap</span></button>
+      <button type="button" data-cat="deuren" data-groot="img/d-lamellen.webp"><img src="img/d-lamellen-k.webp" width="720" height="540" alt="" loading="lazy"><span>Voordeur met verticale lamellen</span></button>
+      <button type="button" data-cat="trappen" data-groot="img/t-beton.webp"><img src="img/t-beton-k.webp" width="720" height="540" alt="" loading="lazy"><span>Betontrap bekleed met eik</span></button>
+      <button type="button" data-cat="trappen" data-groot="img/t-landelijk2.webp"><img src="img/t-landelijk2-k.webp" width="720" height="540" alt="" loading="lazy"><span>Landelijke eiken trap, detail</span></button>
+      <button type="button" data-cat="deuren" data-groot="img/d-kerkdeur.webp"><img src="img/d-kerkdeur-k.webp" width="720" height="540" alt="" loading="lazy"><span>Deur op maat in een historische gevel</span></button>
+      <button type="button" data-cat="interieur" data-groot="img/i-kantoor.webp"><img src="img/i-kantoor-k.webp" width="720" height="540" alt="" loading="lazy"><span>Interieurinrichting met trap</span></button>
+      <button type="button" data-cat="trappen" data-groot="img/t-led.webp"><img src="img/t-led-k.webp" width="720" height="540" alt="" loading="lazy"><span>Z-treden in eik met verlichte handgreep</span></button>
+      <button type="button" data-cat="deuren" data-groot="img/d-voordeur2.webp"><img src="img/d-voordeur2-k.webp" width="720" height="540" alt="" loading="lazy"><span>Voordeur en poort</span></button>
+      <button type="button" data-cat="trappen" data-groot="img/t-spijlen.webp"><img src="img/t-spijlen-k.webp" width="720" height="540" alt="" loading="lazy"><span>Trap met houten balustrade</span></button>
+      <button type="button" data-cat="interieur" data-groot="img/i-gang.webp"><img src="img/i-gang-k.webp" width="720" height="540" alt="" loading="lazy"><span>Wandbekleding en binnendeuren</span></button>
+      <button type="button" data-cat="ramen" data-groot="img/r-ramen.webp"><img src="img/r-ramen-k.webp" width="720" height="540" alt="" loading="lazy"><span>Houten ramen</span></button>
+      <button type="button" data-cat="deuren" data-groot="img/d-poort.webp"><img src="img/d-poort-k.webp" width="720" height="540" alt="" loading="lazy"><span>Houten garagepoort</span></button>
+      <button type="button" data-cat="trappen" data-groot="img/t-landelijk1.webp"><img src="img/t-landelijk1-k.webp" width="720" height="540" alt="" loading="lazy"><span>Landelijke eiken trap met smeedijzeren leuning</span></button>
+      <button type="button" data-cat="trappen" data-groot="img/t-landelijk3.webp"><img src="img/t-landelijk3-k.webp" width="720" height="540" alt="" loading="lazy"><span>Landelijke trap, bovenaanzicht</span></button>
+      <button type="button" data-cat="deuren" data-groot="img/d-binnendeur.webp"><img src="img/d-binnendeur-k.webp" width="720" height="540" alt="" loading="lazy"><span>Binnendeur</span></button>
+      <button type="button" data-cat="ramen" data-groot="img/r-winkel.webp"><img src="img/r-winkel-k.webp" width="720" height="540" alt="" loading="lazy"><span>Houten raam en deur</span></button>
+      <button type="button" data-cat="interieur" data-groot="img/i-lamellen.webp"><img src="img/i-lamellen-k.webp" width="720" height="540" alt="" loading="lazy"><span>Houten lamellenwand</span></button>
+    </div>
+    <div class="meer"><button class="knop licht" type="button" id="meer">Toon alle realisaties</button></div>
+  </div>
+  <dialog class="lb" id="lb" aria-label="Foto vergroot">
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+    <button class="sluit" type="button" aria-label="Sluiten">&times;</button>
+    <button class="vorige" type="button" aria-label="Vorige foto">&lsaquo;</button>
+    <button class="volgende" type="button" aria-label="Volgende foto">&rsaquo;</button>
+  </dialog>
+</section>
+
+<section class="sectie grijs" id="voor-wie">
+  <div class="wrap">
+    <div class="kop-rij"><div><h2>Voor particulieren en bouwpartners</h2></div></div>
+    <div class="twee">
+      <article class="doel">
+        <img src="img/t-landelijk2-k.webp" width="720" height="540" alt="Eiken trap met smeedijzeren leuning in een inkomhal" loading="lazy">
+        <div>
+          <h3>Voor particulieren</h3>
+          <p>Een nieuwe trap, uw betontrap bekleden of een voordeur die bij uw woning past. U krijgt persoonlijke begeleiding van het eerste idee tot de plaatsing.</p>
+          <ul>
+            <li>Trappen en trapbekleding in West- en Oost-Vlaanderen</li>
+            <li>Schets en 3D-ontwerp voor de productie start</li>
+            <li>Bespreking in onze toonzaal in Houthulst</li>
+          </ul>
+          <a class="knop" href="#offerte">Trap of deur aanvragen</a>
+        </div>
+      </article>
+      <article class="doel">
+        <img src="img/pro.webp" width="900" height="675" alt="Gang met houten wandbekleding en binnendeuren in een groot project" loading="lazy">
+        <div>
+          <h3>Voor bouwpartners</h3>
+          <p>Bouwpromotoren, aannemers, architecten en overheidsdiensten rekenen op Borra voor schrijnwerk in onderaanneming, in aanbesteding of in directe uitvoering.</p>
+          <ul>
+            <li>Werken volgens lastenboek of architectenplan</li>
+            <li>Projectbouw, appartementen, scholen en zorginstellingen</li>
+            <li>Strikte werfopvolging en duidelijke planning</li>
+          </ul>
+          <a class="knop blauw" href="#offerte">Project bespreken</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sectie" id="werkwijze">
+  <div class="wrap">
+    <div class="kop-rij"><div><h2>Zo werken we</h2><p class="intro">Alles gebeurt in eigen beheer: van de opmeting tot de laatste schroef.</p></div></div>
+    <ol class="stappen">
+      <li><h3>Kennismaking</h3><p>U vertelt wat u zoekt, bij u thuis of in onze toonzaal. Plannen en foto's van de situatie helpen ons op weg.</p></li>
+      <li><h3>Opmeting en 3D-ontwerp</h3><p>We meten op en tekenen alles uit. Voor we in productie gaan, krijgt u altijd een 3D-simulatie te zien.</p></li>
+      <li><h3>Productie in ons atelier</h3><p>Uw trap, deur of raam wordt gemaakt in onze ateliers in Houthulst. De houtvoorraad is er steeds op peil.</p></li>
+      <li><h3>Plaatsing</h3><p>Onze eigen schrijnwerkers plaatsen en werken af, met strikte werfopvolging.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sectie grijs" id="over-ons">
+  <div class="wrap over">
+    <img class="over-foto" src="img/a-raam.webp" width="1200" height="900" alt="Twee schrijnwerkers verplaatsen een groot houten raamkader in het atelier" loading="lazy">
+    <div>
+      <h2>Maatwerk in hout sinds 1984</h2>
+      <p style="margin-top:18px">Schrijnwerkerij Borra is een familiebedrijf uit Houthulst, vandaag geleid door Wouter en Geert Borra. We combineren traditionele vakkennis met een modern, CNC-gestuurd machinepark. Zo houden we de productie en de deadlines in eigen handen.</p>
+      <p>We werken voor particulieren en voor professionele bouwpartners, aan kleine opdrachten en aan totaalprojecten, van ruwbouw tot afgewerkt schrijnwerk.</p>
+      <div class="cijfers">
+        <div><b>1984</b><span>opgericht</span></div>
+        <div><b>40</b><span>medewerkers</span></div>
+        <div><b>100%</b><span>in eigen beheer</span></div>
+      </div>
+      <a class="knop blauw" href="#contact">Kom langs in Houthulst</a>
+    </div>
+  </div>
+</section>
+
+<section class="sectie" id="vragen">
+  <div class="wrap faq">
+    <div>
+      <h2>Veelgestelde vragen</h2>
+      <p class="intro">Staat uw vraag er niet bij? Bel 051 70 33 70 of mail naar <a href="mailto:info@borra.be">info@borra.be</a>.</p>
+    </div>
+    <div class="lijst">
+      <details><summary>Welke houtsoorten kan ik kiezen voor mijn trap?</summary><p>Standaard werken we met rubberwood, beuk en eik. Andere houtsoorten zijn ook mogelijk. U kiest daarnaast de stijl: eerste keus (weinig tot geen knopen), landelijk (met knopen) of rustiek (meer en grotere knopen).</p></details>
+      <details><summary>Kunnen jullie een bestaande betontrap bekleden?</summary><p>Ja. We plaatsen massiefhouten overzettreden en stootborden op uw betontrap, op maat gemaakt in ons atelier. Dat kan klassiek met een tredeneus of modern met Z- of L-treden.</p></details>
+      <details><summary>Wanneer kan de trap opgemeten worden?</summary><p>Voor een nieuwe trap meten we op wanneer het pleisterwerk en de chape volledig droog zijn. In de ontwerpfase of tijdens de ruwbouw kunnen we de trap al uittekenen op basis van uw plannen.</p></details>
+      <details><summary>Werken jullie ook voor aannemers en architecten?</summary><p>Ja. We werken in onderaanneming voor bouwpromotoren, aannemers, architecten en overheidsdiensten, volgens lastenboek of architectenplan, voor projectbouw, appartementen, scholen en zorginstellingen, in heel Vlaanderen.</p></details>
+      <details><summary>Kan ik de toonzaal bezoeken?</summary><p>Ja, in onze toonzaal in Houthulst bespreken we uw trap of deur. Maak vooraf een afspraak via 051 70 33 70 of via het formulier hieronder.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sectie grijs" id="contact">
+  <div class="wrap">
+    <div class="kop-rij" id="offerte"><div><h2>Offerte aanvragen</h2><p class="intro">Vier korte stappen. Voeg gerust uw bouwplan of foto's van de situatie toe.</p></div></div>
+    <div class="offerte">
+      <form class="formulier" id="aanvraag" novalidate>
+        <ol class="voortgang" aria-hidden="true"><li class="actief">1. Aanvraag</li><li>2. Project</li><li>3. Details</li><li>4. Gegevens</li></ol>
+
+        <div class="stap" data-stap="1">
+          <h3>Waarvoor vraagt u een offerte?</h3>
+          <fieldset>
+            <legend class="sr">Soort aanvraag</legend>
+            <div class="keuzes">
+              <label><input type="radio" name="soort" value="trap" checked> Trap of trapbekleding</label>
+              <label><input type="radio" name="soort" value="deur"> Deuren of poorten</label>
+              <label><input type="radio" name="soort" value="ander"> Ramen of ander schrijnwerk</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>U bent</legend>
+            <div class="keuzes">
+              <label><input type="radio" name="klant" value="particulier" checked> Particulier</label>
+              <label><input type="radio" name="klant" value="professioneel"> Professioneel</label>
+            </div>
+          </fieldset>
+          <div class="velden" data-pro hidden>
+            <div class="veld"><label for="bedrijf">Bedrijf</label><input id="bedrijf" name="bedrijf" autocomplete="organization"></div>
+            <div class="veld"><label for="type">Type</label><select id="type" name="type"><option>Aannemer</option><option>Schrijnwerker</option><option>Architect</option></select></div>
+          </div>
+        </div>
+
+        <div class="stap" data-stap="2" hidden>
+          <h3>Over uw project</h3>
+          <fieldset>
+            <legend>Nieuwbouw of renovatie</legend>
+            <div class="keuzes">
+              <label><input type="radio" name="bouw" value="nieuwbouw" checked> Nieuwbouw</label>
+              <label><input type="radio" name="bouw" value="renovatie"> Renovatie</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Fase van uw project</legend>
+            <div class="keuzes breed">
+              <label><input type="radio" name="fase" value="ontwerp" checked> Ontwerpfase: de bouw of renovatie moet nog starten</label>
+              <label><input type="radio" name="fase" value="ruwbouw"> Ruwbouwfase: de structuur staat, de afwerking volgt binnenkort</label>
+              <label><input type="radio" name="fase" value="opmeting"> Klaar voor opmeting: pleisterwerk en chape zijn volledig droog</label>
+              <label><input type="radio" name="fase" value="geen"> Renovatie zonder pleister- of chapewerken</label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="stap" data-stap="3" hidden>
+          <h3>Details</h3>
+          <div data-voor="trap">
+            <fieldset>
+              <legend>Gewenste houtsoort</legend>
+              <div class="keuzes">
+                <label><input type="radio" name="hout" value="rubberwood" checked> Rubberwood</label>
+                <label><input type="radio" name="hout" value="beuk"> Beuk</label>
+                <label><input type="radio" name="hout" value="eik"> Eik</label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Stijl</legend>
+              <div class="keuzes">
+                <label><input type="radio" name="stijl" value="eerste keus" checked> Eerste keus</label>
+                <label><input type="radio" name="stijl" value="landelijk"> Landelijk</label>
+                <label><input type="radio" name="stijl" value="rustiek"> Rustiek</label>
+              </div>
+            </fieldset>
+          </div>
+          <div data-voor="deur" hidden>
+            <div class="velden" style="margin-bottom:22px">
+              <div class="veld vol"><label for="deurtype">Type deur</label><select id="deurtype" name="deurtype"><option>Schilderdeur</option><option>HPL</option><option>Fineer</option><option>Eik</option><option>Draaideur</option><option>Staaldeur</option><option>Branddeur</option><option>Voordeur</option><option>Garagepoort</option></select></div>
+              <div class="veld"><label for="binnen">Aantal binnendeuren</label><input id="binnen" name="binnen" type="number" min="0" inputmode="numeric"></div>
+              <div class="veld"><label for="buiten">Aantal buitendeuren</label><input id="buiten" name="buiten" type="number" min="0" inputmode="numeric"></div>
+            </div>
+          </div>
+          <div class="velden">
+            <div class="veld vol"><label for="plannen">Bouwplan of foto's van de situatie</label><input id="plannen" name="plannen" type="file" multiple accept=".pdf,.doc,.docx,.png,.jpg,.jpeg"><span class="hint">Pdf, Word of foto. Maximaal 3 bestanden.</span></div>
+            <div class="veld vol"><label for="vraag">Uw vraag of opmerking</label><textarea id="vraag" name="vraag" placeholder="Bijvoorbeeld: kwartdraaitrap in eik met smeedijzeren balusters"></textarea></div>
+          </div>
+        </div>
+
+        <div class="stap" data-stap="4" hidden>
+          <h3>Uw gegevens</h3>
+          <div class="velden">
+            <div class="veld"><label for="voornaam">Voornaam *</label><input id="voornaam" name="voornaam" required autocomplete="given-name"></div>
+            <div class="veld"><label for="naam">Achternaam *</label><input id="naam" name="naam" required autocomplete="family-name"></div>
+            <div class="veld vol"><label for="straat">Straat en nummer *</label><input id="straat" name="straat" required autocomplete="street-address"></div>
+            <div class="veld"><label for="postcode">Postcode *</label><input id="postcode" name="postcode" required inputmode="numeric" autocomplete="postal-code"></div>
+            <div class="veld"><label for="gemeente">Gemeente *</label><input id="gemeente" name="gemeente" required autocomplete="address-level2"></div>
+            <div class="veld"><label for="email">E-mail *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+            <div class="veld"><label for="telefoon">Telefoon *</label><input id="telefoon" name="telefoon" type="tel" required autocomplete="tel"></div>
+            <label class="vinkje veld vol"><input type="checkbox" name="toonzaal"> Ik kom mijn project graag bespreken in de toonzaal</label>
+          </div>
+          <p class="hint" style="margin:14px 0 0">We gebruiken uw gegevens alleen om u terug te contacteren.</p>
+        </div>
+
+        <div class="navknoppen">
+          <button class="knop licht" type="button" data-terug hidden>Vorige</button>
+          <button class="knop" type="button" data-verder style="margin-left:auto">Volgende</button>
+          <button class="knop" type="submit" data-verstuur hidden style="margin-left:auto">Aanvraag versturen</button>
+        </div>
+        <p class="melding" role="status" hidden></p>
+      </form>
+
+      <aside class="gegevens" aria-label="Contactgegevens">
+        <div class="in">
+          <h3>Schrijnwerkerij Borra</h3>
+          <dl>
+            <div><dt>Adres en toonzaal</dt><dd>Nijverheidsstraat 24 (zone D)<br>8650 Houthulst</dd></div>
+            <div><dt>Telefoon</dt><dd><a href="tel:+3251703370">051 70 33 70</a></dd></div>
+            <div><dt>E-mail</dt><dd><a href="mailto:info@borra.be">info@borra.be</a></dd></div>
+            <div><dt>Ondernemingsnummer</dt><dd>BE 0466.586.727</dd></div>
+          </dl>
+          <p class="let">Bouwverlof: wij zijn gesloten van 21 december 2026 tot en met 3 januari 2027. Vanaf maandag 4 januari staan we weer voor u klaar.</p>
+        </div>
+        <iframe title="Kaart: Nijverheidsstraat 24, Houthulst" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Nijverheidsstraat%2024%2C%208650%20Houthulst&amp;z=14&amp;output=embed"></iframe>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="voet">
+  <div class="wrap">
+    <div class="kolommen">
+      <div>
+        <div class="merk"><img src="img/embleem.png" width="240" height="187" alt=""><span><small>SCHRIJNWERKERIJ</small><b>BORRA</b></span></div>
+        <p>Ramen, deuren en trappen op maat. Familiebedrijf uit Houthulst sinds 1984.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Nijverheidsstraat 24 (zone D)<br>8650 Houthulst</li>
+          <li><a href="tel:+3251703370">051 70 33 70</a></li>
+          <li><a href="mailto:info@borra.be">info@borra.be</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Diensten</h4>
+        <ul>
+          <li><a href="#diensten">Trappen en trapbekleding</a></li>
+          <li><a href="#diensten">Ramen en deuren</a></li>
+          <li><a href="#diensten">Poorten</a></li>
+          <li><a href="#diensten">Interieurinrichting</a></li>
+        </ul>
+      </div>
+      <div id="vacatures">
+        <h4>Werken bij Borra</h4>
+        <p>Spontaan solliciteren kan altijd. Mail uw cv en een korte motivatie naar <a href="mailto:wouter@borra.be">wouter@borra.be</a>.</p>
+      </div>
+    </div>
+    <div class="onder">
+      <span>&copy; 2026 Schrijnwerkerij Borra NV, BTW BE 0466.586.727</span>
+      <p class="concept">Concept van een website op maat voor Schrijnwerkerij Borra, door Sebbe. Alle foto's en gegevens komen van Schrijnwerkerij Borra.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  // menu
+  const kop = document.getElementById('kop'), ham = kop.querySelector('.hamburger'), gm = document.getElementById('gsm-menu');
+  const zet = o => { kop.classList.toggle('open', o); ham.setAttribute('aria-expanded', o); ham.setAttribute('aria-label', o ? 'Menu sluiten' : 'Menu openen'); document.body.style.overflow = o ? 'hidden' : ''; };
+  ham.addEventListener('click', () => zet(!kop.classList.contains('open')));
+  gm.addEventListener('click', e => { if (e.target.closest('a')) zet(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && kop.classList.contains('open')) { zet(false); ham.focus(); } });
+
+  // galerij: filter + meer + lightbox
+  const g = document.getElementById('galerij'), items = [...g.children], meer = document.getElementById('meer');
+  const fknoppen = [...document.querySelectorAll('.filter button')];
+  let filter = 'alles', alles = false;
+  const toon = () => {
+    let n = 0;
+    items.forEach(b => { const ok = filter === 'alles' || b.dataset.cat === filter; const zicht = ok && (alles || filter !== 'alles' || n < 12); if (ok) n++; b.hidden = !zicht; });
+    meer.parentElement.hidden = alles || filter !== 'alles';
+  };
+  const kies = f => { filter = f; fknoppen.forEach(b => b.setAttribute('aria-pressed', b.dataset.f === f)); toon(); };
+  fknoppen.forEach(b => b.addEventListener('click', () => kies(b.dataset.f)));
+  meer.addEventListener('click', () => { alles = true; toon(); items[12] && items[12].focus(); });
+  document.querySelectorAll('[data-filter]').forEach(a => a.addEventListener('click', () => kies(a.dataset.filter)));
+  toon();
+
+  const lb = document.getElementById('lb'), li = lb.querySelector('img'), lc = lb.querySelector('figcaption');
+  let i = 0;
+  const zicht = () => items.filter(b => !b.hidden);
+  const open = n => { const z = zicht(); i = (n + z.length) % z.length; const b = z[i]; li.src = b.dataset.groot; li.alt = b.textContent.trim(); lc.textContent = b.textContent.trim(); if (!lb.open) lb.showModal(); };
+  items.forEach(b => b.addEventListener('click', () => open(zicht().indexOf(b))));
+  lb.querySelector('.sluit').addEventListener('click', () => lb.close());
+  lb.querySelector('.vorige').addEventListener('click', () => open(i - 1));
+  lb.querySelector('.volgende').addEventListener('click', () => open(i + 1));
+  lb.addEventListener('click', e => { if (e.target === lb || e.target.tagName === 'FIGURE') lb.close(); });
+  lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') open(i - 1); if (e.key === 'ArrowRight') open(i + 1); });
+
+  // offerteformulier in stappen
+  const f = document.getElementById('aanvraag'), stappen = [...f.querySelectorAll('.stap')], vg = [...f.querySelectorAll('.voortgang li')];
+  const terug = f.querySelector('[data-terug]'), verder = f.querySelector('[data-verder]'), verstuur = f.querySelector('[data-verstuur]'), melding = f.querySelector('.melding');
+  let s = 0;
+  const ga = n => {
+    s = n; stappen.forEach((x, k) => x.hidden = k !== s);
+    vg.forEach((x, k) => { x.classList.toggle('actief', k === s); x.classList.toggle('klaar', k < s); });
+    terug.hidden = s === 0; verder.hidden = s === stappen.length - 1; verstuur.hidden = s !== stappen.length - 1; melding.hidden = true;
+    const soort = f.soort.value;
+    f.querySelector('[data-voor="trap"]').hidden = soort !== 'trap';
+    f.querySelector('[data-voor="deur"]').hidden = soort !== 'deur';
+  };
+  f.addEventListener('change', e => { if (e.target.name === 'klant') f.querySelector('[data-pro]').hidden = f.klant.value !== 'professioneel'; });
+  verder.addEventListener('click', () => { ga(s + 1); f.scrollIntoView({ block: 'start' }); stappen[s].querySelector('input,select,textarea').focus({ preventScroll: true }); });
+  terug.addEventListener('click', () => ga(s - 1));
+  f.plannen.addEventListener('change', () => { if (f.plannen.files.length > 3) { alert('U kunt maximaal 3 bestanden toevoegen.'); f.plannen.value = ''; } });
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const req = [...stappen[3].querySelectorAll('[required]')];
+    const leeg = req.filter(x => !x.value.trim() || (x.type === 'email' && !/^\S+@\S+\.\S+$/.test(x.value)));
+    req.forEach(x => x.setAttribute('aria-invalid', leeg.includes(x)));
+    melding.hidden = false;
+    if (leeg.length) { melding.classList.add('fout'); melding.textContent = 'Vul nog de velden met een sterretje in, dan kunnen we u terugcontacteren.'; leeg[0].focus(); return; }
+    melding.classList.remove('fout');
+    melding.textContent = 'Bedankt, ' + f.voornaam.value.trim() + '. Op de echte site komt uw aanvraag nu rechtstreeks bij Schrijnwerkerij Borra toe. In dit voorstel wordt niets verstuurd.';
+  });
+  ga(0);
+})();
+</script>
+</body>
+</html>
