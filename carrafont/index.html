@@ -51,7 +51,7 @@ p{margin:0 0 1em;max-width:62ch}
 .hero{padding:clamp(40px,6vw,84px) 0 clamp(56px,7vw,96px)}
 .hero-g{display:grid;grid-template-columns:1fr 1.12fr;gap:clamp(32px,5vw,72px);align-items:center}
 .sig{font-weight:600;color:var(--violet);margin-bottom:22px}
-.hero h1{font-size:clamp(40px,4.9vw,72px);max-width:13ch;font-variation-settings:"opsz" 144}
+.hero h1{font-size:clamp(34px,3.7vw,56px);max-width:17ch;text-wrap:balance;font-variation-settings:"opsz" 144}
 .hero .lead{font-size:20px;margin:26px 0 32px;max-width:40ch;color:#2E3445}
 .actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .faits{display:flex;flex-wrap:wrap;gap:10px 28px;margin:38px 0 0;padding:22px 0 0;border-top:1px solid var(--trait);list-style:none;font-size:15px;color:var(--gris)}
@@ -212,7 +212,7 @@ form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
  .wrap{padding:0 20px}
  .tete .tel,.tete .btn{display:none}
  .marque img{width:128px}
- .hero h1{font-size:40px}
+ .hero h1{font-size:33px}
  .hero .lead{font-size:18px}
  .faits b{font-size:22px}
  .ligne{grid-template-columns:1fr}
@@ -223,6 +223,9 @@ form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
  .barre-m .btn{min-height:48px;padding:0 12px;font-size:15px}
  .pied{padding-bottom:120px}
 }
+.actions{align-items:center}
+.bel{font-size:16px}
+.bel a{color:inherit;font-weight:600;text-underline-offset:4px}
 </style>
 </head>
 <body>
@@ -254,18 +257,12 @@ form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
 <section class="hero">
  <div class="wrap hero-g">
   <div>
-   <p class="sig">Maquettiste, prototypiste, coloriste à Montreuil</p>
-   <h1>Prototypes et maquettes, de la pièce unique à la petite série.</h1>
-   <p class="lead">Depuis 1985, pour les grands noms de la cosmétique, des parfums, du luxe, de l'industrie et du design. Usinage, laser, sculpture et peinture réunis dans un même atelier.</p>
+   <h1>Carrafont fabrique des prototypes et des maquettes à Montreuil depuis 1985</h1>
+   <p class="lead">Pour les grands noms de la cosmétique, des parfums, du luxe, de l'industrie et du design, de la pièce unique à la petite série. Usinage, laser, sculpture et peinture sont réunis dans un même atelier.</p>
    <div class="actions">
     <a class="btn" href="#brief">Envoyer un brief</a>
-    <a class="btn creux" href="#nuancier">Composer une finition</a>
+    <span class="bel">ou appelez le <a href="tel:+33148517676">01&nbsp;48&nbsp;51&nbsp;76&nbsp;76</a></span>
    </div>
-   <ul class="faits">
-    <li><b>1985</b>création de l'atelier</li>
-    <li><b>3 et 5 axes</b>fraisage numérique</li>
-    <li><b>EPV</b>Entreprise du Patrimoine Vivant</li>
-   </ul>
   </div>
   <div class="hero-v">
    <figure class="grand" style="margin:0">
@@ -284,7 +281,7 @@ form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
 <section class="domaines sec" id="realisations">
  <div class="wrap">
   <div class="dom-tete">
-   <h2>Quatre métiers, un seul atelier.</h2>
+   <h2>Ce que l'atelier réalise pour vous</h2>
    <p>Ce que Carrafont réalise, par domaine.</p>
   </div>
 
@@ -333,7 +330,7 @@ form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
 
 <section class="nuancier sec" id="nuancier">
  <div class="wrap">
-  <h2>Composez une finition.</h2>
+  <h2>Composez la finition de votre prototype</h2>
   <p class="intro">Vernis mat, satin, brillant ou soft touch. Teinte unie ou en dégradé. Scintillement de paillettes. Essayez les combinaisons ici, puis joignez-les à votre brief : la vraie se règle en cabine de peinture.</p>
 
   <div class="cabine">
@@ -409,7 +406,7 @@ form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
 
 <section class="atelier sec" id="atelier">
  <div class="wrap">
-  <h2>Tout l'outillage sous un même toit.</h2>
+  <h2>Tout notre outillage se trouve dans le même atelier</h2>
   <p class="intro">L'équipe Carrafont, forte de quarante ans d'expertise, vous conseille pour vos réalisations. Nos maquettistes, tous passionnés dans leur domaine, répondent à vos demandes d'usinage, de découpe, de modelage et de finition.</p>
   <div class="at-g">
    <div class="at-photos">
@@ -433,7 +430,7 @@ form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
 
 <section class="presente sec" id="presentation">
  <div class="wrap">
-  <h2>Livré dans son écrin.</h2>
+  <h2>Nous livrons chaque prototype dans un emballage sur mesure</h2>
   <p class="intro">Nous réalisons des emballages sur mesure pour la protection et la présentation de vos projets. De la pièce unique à la petite série, le prototype arrive prêt à être montré.</p>
   <div class="presente-g">
    <figure class="p1"><img src="img/valise-rouge.webp" width="1400" height="933" alt="Valise ouverte, calages en mousse noire maintenant une pièce longue et des éléments rouges" loading="lazy"><figcaption>Valise de présentation, calages découpés.</figcaption></figure>
@@ -447,7 +444,7 @@ form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
  <div class="wrap vi-g">
   <figure><img src="img/vitrine.webp" width="1400" height="1050" alt="Espace de présentation éclairé dans la pénombre, pièces exposées au mur" loading="lazy"><figcaption>La vitrine, à Montreuil.</figcaption></figure>
   <div>
-   <h2>Venez voir l'atelier.</h2>
+   <h2>Venez voir l'atelier</h2>
    <p class="intro">Nous présentons notre savoir-faire dans une vitrine, puis tout au long d'une visite de l'atelier, au moment qui vous convient.</p>
    <p>Pratique quand un projet demande de toucher les matières, de comparer des vernis ou de rencontrer le maquettiste qui le suivra.</p>
    <div class="actions">
@@ -460,7 +457,7 @@ form .choix{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
 
 <section class="brief sec" id="brief">
  <div class="wrap">
-  <h2>Envoyez votre brief.</h2>
+  <h2>Envoyez votre brief</h2>
   <p class="intro">Quelques lignes suffisent : le type de projet, la quantité, l'échéance. Joignez plans, fichiers 3D ou croquis si vous les avez.</p>
   <div class="brief-g">
    <form id="form" novalidate>
