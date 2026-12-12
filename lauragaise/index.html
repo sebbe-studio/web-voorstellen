@@ -284,6 +284,24 @@ form{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
 .ctas{align-items:center}
 .bel{font-size:16px;color:#CDBFAE}
 .bel a{color:#F3EEE8;font-weight:600;text-underline-offset:4px}
+
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:2px}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:2px}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
+.fiche .vis b{color:#8A8276}
 </style>
 </head>
 <body>
@@ -473,6 +491,21 @@ form{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
  </div>
 </section>
 
+<!-- vragen -->
+<section class="vragen" id="vragen" aria-labelledby="vragen-kop">
+  <div class="w">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop">Ce que les sculpteurs et les clients nous demandent</h2>
+      <div class="vragen-lijst">
+        <details><summary>Je suis sculpteur : puis-je retravailler mes cires à la fonderie ?</summary><p>Oui. Un atelier est mis à la disposition des artistes pour retravailler leurs cires, et vous finalisez la ciselure et la patine avec l&#x27;équipe.</p></details>
+        <details><summary>Combien d&#x27;exemplaires pour une édition ?</summary><p>Le tirage est limité par l&#x27;artiste ou ses ayants droit, de 20 à 150 exemplaires selon les usages. Le numéro est inscrit sur le bronze.</p></details>
+        <details><summary>Pouvez-vous réaliser un monument ?</summary><p>Oui, jusqu&#x27;à 5 mètres de haut, à partir d&#x27;une œuvre initiale de 30 à 70 cm grâce à l&#x27;impression 3D. La fonderie restaure aussi des monuments publics ou privés.</p></details>
+        <details><summary>Peut-on faire une médaille à partir d&#x27;un dessin ?</summary><p>Oui. Les médailles en bronze ou en laiton se font à partir d&#x27;un modèle existant, d&#x27;une photo, d&#x27;un schéma ou d&#x27;un simple dessin.</p></details>
+        <details><summary>Comment commander un bronze de la collection ?</summary><p>Ajoutez les modèles qui vous intéressent à votre demande : la fonderie vous répond avec les délais et la patine.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="contact" id="contact">
  <div class="w grid">
   <div>
