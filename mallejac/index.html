@@ -299,6 +299,23 @@ legend{font-weight:600;margin-bottom:12px}
 .heros .bel{font-size:16px}
 .citation{border-left:0!important;padding:22px 24px!important;background:var(--chaux)}
 #merci{border-left:0!important}
+
+
+/* vragen + kwaliteitsvloer (12 dec, flagship-ronde) */
+.vragen{padding-block:clamp(72px,9vw,128px)}
+.vragen-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.vragen-raster>h2{margin:0}
+.vragen-lijst{display:grid;gap:8px}
+.vragen-lijst details{background:color-mix(in srgb,currentColor 5%,transparent);border-radius:3px}
+.vragen-lijst summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:20px 24px;min-height:44px;font-weight:600;font-size:1.06em;line-height:1.4}
+.vragen-lijst summary::-webkit-details-marker{display:none}
+.vragen-lijst summary::after{content:"+";flex:none;font-weight:400;font-size:1.35em;line-height:1;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.vragen-lijst details[open] summary::after{transform:rotate(45deg)}
+.vragen-lijst summary:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:3px}
+.vragen-lijst details p{margin:0;padding:0 24px 22px;max-width:62ch;line-height:1.6;opacity:.92}
+@media (max-width:860px){.vragen-raster{grid-template-columns:1fr}.vragen-lijst summary{padding:18px 18px}.vragen-lijst details p{padding:0 18px 20px}}
+@media (max-width:700px){a[href^="tel:"],a[href^="mailto:"]{padding-block:12px}}
+@media (prefers-reduced-motion:reduce){.vragen-lijst summary::after{transition:none}}
 </style>
 </head>
 <body>
@@ -495,6 +512,21 @@ legend{font-weight:600;margin-bottom:12px}
   </div>
 </section>
 
+<!-- vragen -->
+<section class="vragen sec" id="vragen" aria-labelledby="vragen-kop">
+  <div class="bord">
+    <div class="vragen-raster">
+      <h2 id="vragen-kop">Ce que les propriétaires nous demandent avant un devis</h2>
+      <div class="vragen-lijst">
+        <details><summary>Intervenez-vous chez moi ?</summary><p>Nous intervenons jusqu&#x27;à 50 kilomètres autour de Rennes, en ville comme à la campagne. Tapez votre commune dans la carte plus haut pour savoir où vous vous situez.</p></details>
+        <details><summary>Sur quels bâtiments travaillez-vous ?</summary><p>Maisons à pans de bois, longères en bauge, manoirs et châteaux, immeubles anciens en pierre, individuels ou collectifs.</p></details>
+        <details><summary>Avec quels matériaux restaurez-vous ?</summary><p>Avec ceux qui ont bâti l&#x27;édifice : terre, granit, schiste, grès et pierre calcaire, avec des enduits et badigeons à la chaux. La terre du bassin rennais, nous la préparons nous-mêmes à Pacé.</p></details>
+        <details><summary>Vendez-vous votre terre ?</summary><p>Oui, aux professionnels qui construisent en terre, en big bag d&#x27;un demi-mètre cube ou d&#x27;un mètre cube.</p></details>
+        <details><summary>Construisez-vous aussi du neuf ?</summary><p>Oui. Nous accompagnons la conception de maisons passives en éco-matériaux, du diagnostic et de l&#x27;étude thermique jusqu&#x27;à la construction.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="sec contact" id="contact" aria-labelledby="t-contact">
   <div class="bord">
     <div>
